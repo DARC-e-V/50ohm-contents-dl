@@ -52,6 +52,8 @@ Ein Rundstrahler funktioniert in der Regel besser, wenn er möglichst hoch und r
 
 [question:NG111]
 
+<indepth>
 Die in der falschen Antwort erwähnten *Magnetfußantennen* werden übrigens gerne für mobilen VHF/UHF-Funkbetrieb aufs Autodach gesetzt. Das Blech des Daches bildet dann das Gegengewicht, ähnlich wie die Erde bei der Marconi-Antenne. Wird eine Magetfußantenne ohne größere Metallfläche betrieben, zum Beispiel auf dem Dachboden eines Hauses, fehlt ihr das Gegengewicht und sie funktioniert nicht gut.
+</indepth>
 
 Auf Magnetfussantennen werden wir im Abschnitt [Einbau Kfz](N_einbau_kfz.html) noch näher eingehen.

@@ -1,13 +1,13 @@
-Anstatt in der Mitte kann man das Antennenkabel auch an einem Ende des Dipols anschließen [ref:n_antennenformen_schaltbild_endfed]. Diese Antenne bezeichnet man dann als *Endgespeiste Antenne* oder auch kurz *End-Fed*.
+Anstatt in der Mitte kann man das Antennenkabel auch an einem Ende des Dipols anschließen [ref:n_antennenformen_schaltbild_endfed]. Diese Antenne bezeichnet man dann als *endgespeiste Antenne* oder auch kurz *End-Fed*.
 
 <margin>
 [picture:615:n_antennenformen_schaltbild_endfed:Schaltbild einer endgespeisten Antenne]
 </margin>
 
-Eine häufige Bauform ist der endgespeiste Halbwellendipol. Der Draht wird wieder etwa $\lambda / 2$ lange gemacht wie beim Halbwellendipol. Damit die Antenne funktioniert, wird ein spezielles Anpassglied verwendet.
+Eine häufige Bauform ist der endgespeiste Halbwellendipol. Auch hier wird der Draht wieder etwa $\lambda / 2$ lang gemacht wie bei jedem Halbwellendipol, aber der Anschluss liegt am Ende des Drahtes, nicht in der Mitte. Damit der Sender seine Energie an diese Antenne gut loswerden kann, wird ein spezielles Anpassglied verwendet.
 
 <tip>
-Die End-Fed ist eine beliebte Antennenbauform. Es erleichtert oft den Aufbau, dass der Antennenanschluss nicht im Mittelpunkt, sondern an einem der Enden liegt.
+Die End-Fed ist eine beliebte Antennenbauform. Es erleichtert oft den Aufbau, dass der Antennenanschluss nicht in der Mitte, sondern am Ende liegt.
 </tip>
 
 <indepth>
@@ -20,10 +20,10 @@ Wo ist eigentlich das *Gegengewicht bei der End-Fed-Antenne*? Wir haben ja geler
 
 [question:NG107]
 
-Im Kurzwellenbereich werden manchmal besonders lange endgespeiste Antennen benutzt. Eine endgespeiste Antenne, deren Draht länger als $\lambda$ ist, nennt man *Langdraht-Antenne*.  Für Nutzung im VHF/UHF-Bereich sind Langdrahtantennen unüblich.
+Im Kurzwellenbereich werden manchmal besonders lange endgespeiste Antennen benutzt. Eine endgespeiste Antenne, deren Draht länger als $\lambda$ ist, nennt man *Langdraht-Antenne*. Für den VHF/UHF-Bereich werden Langdrahtantennen normalerweise nicht benutzt.
 
 <indepth>
-Der Begriff *Langdraht-Antenne* wird machmal für endgespeiste Halbwellendipole inkorrekt benutzt, obwohl diese kürzer als $\lambda$ ist.
+Der Begriff *Langdraht-Antenne* wird machmal für endgespeiste Halbwellendipole inkorrekt benutzt, obwohl diese kürzer als $\lambda$ sind.
 </indepth>
 
 [question:NG109]
