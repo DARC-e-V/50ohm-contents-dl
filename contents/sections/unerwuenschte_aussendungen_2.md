@@ -1,12 +1,20 @@
-Im Kapitel [sec:unerwuenschte_aussendungen_1] haben wir bereits unerwünschte Aussendungen kennengelernt. Solche Aussendungen sollten unbedingt vermieden werden, was durch verschiedene technische Maßnahmen erreicht werden kann – auf diese gehen wir in dieser Lektion näher ein. Unerwünschte Aussendungen entstehen bei Funksendern häufig durch *Oberwellen*, also ganzzahlige Vielfache der Grundfrequenz, sowie durch sogenannte *Nebenaussendungen*, wie in der Abbildung [ref:e_unerwuenschte_aussendungen_uebersicht] gezeigt. Zunächst befassen wir uns mit den Oberwellen, da sie andere Funkdienste beeinträchtigen oder stören können. Von einer Störung spricht man, wenn eine Amateurfunkstation unerwünschte Frequenzanteile so stark abstrahlt, dass die zulässigen Grenzwerte überschritten werden. Ein typisches Beispiel ist die Aussendung einer Oberschwingung eines Transceivers im UKW-Rundfunkbereich, wie in Abbildung [ref:e_unerwuenschte_aussendungen_oberwelle] dargestellt. Hierbei führt die vierfache Frequenz ($\qty{145,9}{\mega\hertz}\cdot 4 = \qty{583,6}{\mega\hertz}$) der Grundfrequenz zu einer Störung. Die Nebenaussendungen betrachten wir am Ende dieser Lektion.
+Im Kapitel [sec:unerwuenschte_aussendungen_1] haben wir bereits unerwünschte Aussendungen kennengelernt. Solche Aussendungen sollten unbedingt vermieden werden, was durch verschiedene technische Maßnahmen erreicht werden kann – auf diese gehen wir in dieser Lektion näher ein. Unerwünschte Aussendungen entstehen bei Funksendern häufig durch *Oberwellen*, also ganzzahlige Vielfache der Grundfrequenz, sowie durch sogenannte *Nebenaussendungen*, wie in der Abbildung [ref:e_unerwuenschte_aussendungen_uebersicht] gezeigt. Zunächst befassen wir uns mit den Oberwellen, da sie andere Funkdienste beeinträchtigen oder stören können. Von einer *Störung* spricht man, wenn unerwünschte Aussendungen den Empfang eines anderen Funksystems beeinträchtigen, etwa durch eine schlechtere Übertragungsqualität oder den Verlust von Informationen. Ein typisches Beispiel ist die Aussendung einer Oberwelle eines Transceivers im UHF-Fernsehbereich, wie in Abbildung [ref:e_unerwuenschte_aussendungen_oberwelle] dargestellt. Hierbei führt die vierfache Frequenz ($\qty{145,9}{\mega\hertz}\cdot 4 = \qty{583,6}{\mega\hertz}$) der Grundfrequenz zu einer Störung. Die Nebenaussendungen betrachten wir am Ende dieser Lektion.
+
+<law>
+[VNF Art. 2](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_2)
+</law>
 
 <margin>
 [picture:1008:e_unerwuenschte_aussendungen_uebersicht:Unerwünschte Aussendungen durch Oberwellen (OW) und Nebenaussendungen (NA)]
 </margin>
 
 <margin>
-[picture:745:e_unerwuenschte_aussendungen_oberwelle:Störung des DVB-T2-Empfang eines Fernsehers durch die Oberwelle einer Amateurfunkaussendung]
+[picture:745:e_unerwuenschte_aussendungen_oberwelle:Störung des DVB-T2-Empfangs eines Fernsehers durch die Oberwelle einer Amateurfunkaussendung]
 </margin>
+
+<tip>
+In der Schweiz wird seit 2019 kein terrestrisches Fernsehen mehr ausgestrahlt. In Grenzregionen kann jedoch DVB-T2 aus den Nachbarländern empfangen werden – und genau dieser Empfang kann durch Oberwellen gestört werden.
+</tip>
 
 ---
 
@@ -19,7 +27,7 @@ Hierdurch wird sichergestellt, dass nur die unerwünschten Aussendungen gemessen
 
 [question:EJ209]
 
-Ein ideales Sendesignal, welches nur auf einer gewünschten Frequenz aussendet sollte ein idealer Sinus sein. Dieser enthält außer der Grundfrequenz keine weiteren Frequenzanteile.
+Ein ideales Sendesignal, welches nur auf einer gewünschten Frequenz aussendet, sollte ein idealer Sinus sein. Dieser enthält außer der Grundfrequenz keine weiteren Frequenzanteile.
 
 [question:EJ201]
 
@@ -32,7 +40,7 @@ Signalformen, welche nicht sinusförmig sind und insbesondere scharfe "Ecken und
 
 ---
 
-Zur Unterdrückung von Oberwellen werden im Kurzwellenbereich üblicherweise *Oberwellenfilter* eingesetzt. Ihre Charakteristik ist so ausgelegt, dass Frequenzen unterhalb einer bestimmten Grenzfrequenz das Filter nahezu ungedämpft passieren, während Frequenzen oberhalb dieser Grenze nicht oder nur stark abgeschwächt durchgelassen werden. Ein *Oberwellenfilter* ist somit ein *Tiefpassfilter*, wie wir es bereits im Kapitel Schwingkreise kennengelernt haben. Der Frequenzgang eines solchen Tiefpasses ist in Abbildung [ref:e_ua_tiefpass] dargestellt. Abbildung [ref:e_ua_tiefpass_selbstbau] zeigt ein selbstgebautes Tiefpassfilter bestehend aus Kondensatoren und Spulen welche auf Ringkerne gewickelt wurden. Schaltet man bei einem Mehrbandsender das Band um, wird dabei in der Regel auch ein passendes Oberwellenfilter ausgewählt. Oft ist dann das Klicken eines Relais zu hören, das diese Umschaltung vornimmt.
+Zur Unterdrückung von Oberwellen werden im Kurzwellenbereich üblicherweise *Oberwellenfilter* eingesetzt. Ihre Charakteristik ist so ausgelegt, dass Frequenzen unterhalb einer bestimmten Grenzfrequenz das Filter nahezu ungedämpft passieren, während Frequenzen oberhalb dieser Grenze nicht oder nur stark abgeschwächt durchgelassen werden. Ein *Oberwellenfilter* ist somit ein *Tiefpassfilter*, wie wir es bereits im Abschnitt [sec:schwingkreis_1] kennengelernt haben. Der Frequenzgang eines solchen Tiefpasses ist in Abbildung [ref:e_ua_tiefpass] dargestellt. Abbildung [ref:e_ua_tiefpass_selbstbau] zeigt ein selbstgebautes Tiefpassfilter bestehend aus Kondensatoren und Spulen, welche auf Ringkerne gewickelt wurden. Schaltet man bei einem Mehrbandsender das Band um, wird dabei in der Regel auch ein passendes Oberwellenfilter ausgewählt. Oft ist dann das Klicken eines Relais zu hören, das diese Umschaltung vornimmt.
 
 Dass dieses Thema sehr wichtig ist, zeigt sich an der großen Zahl von Prüfungsfragen dazu. Mit dem Wissen über Oberwellen und Tiefpässe lassen sich diese jedoch sehr leicht beantworten.
 
@@ -41,7 +49,7 @@ Dass dieses Thema sehr wichtig ist, zeigt sich an der großen Zahl von Prüfungs
 </margin>
 
 <margin>
-[photo:320:e_ua_tiefpass_selbstbau:Selbgebautes Tiefpassfilters]
+[photo:320:e_ua_tiefpass_selbstbau:Selbstgebautes Tiefpassfilter]
 </margin>
 
 ---
@@ -60,7 +68,7 @@ Dass dieses Thema sehr wichtig ist, zeigt sich an der großen Zahl von Prüfungs
 Eine weitere Möglichkeit Oberwellen zu unterdrücken stellt der Einsatz eines Bandpassfilters dar. Bandpassfilter werden häufig bei Einbandsendern sowie bei Sendern für den VHF/UHF/SHF-Bereich verwendet. Hierbei müssen oft auch Signalanteile, welche innerhalb der Aufbereitung des Sendesignals entstehen, und sich auch unterhalb der Sendefrequenz befinden können, unterdrückt werden.
 </indepth>
 
-Wie schon zuvor erwähnt sind sinusförmige Signale für die Vermeidung von Oberwellenanteilen essentiell. Dies wird unter anderem dadurch erreicht, dass die Senderstufen, insbesondere die Leistungsendstufen eines Senders verzerrungsfrei arbeiten. Erfolgt eine Neueinstellung des Arbeitspunktes einer Sender-Endstufe ist im Anschluss auf jeden Fall auf deren Linearität und die Qualität der Aussendung auf Oberwellenarmut zu prüfen.
+Wie schon zuvor erwähnt sind sinusförmige Signale für die Vermeidung von Oberwellenanteilen essentiell. Dies wird unter anderem dadurch erreicht, dass die Senderstufen, insbesondere die Leistungsendstufen eines Senders verzerrungsfrei arbeiten. Erfolgt eine Neueinstellung des Arbeitspunktes einer Sender-Endstufe, sind im Anschluss auf jeden Fall deren Linearität und die Oberwellenarmut der Aussendung zu prüfen.
 
 [question:EF404]
 
