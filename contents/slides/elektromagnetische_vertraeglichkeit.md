@@ -23,21 +23,12 @@ Elektrische Schwingungen gelangen in andere Leitungen
 * Kein Gerät darf so starke Störungen erzeugen, dass andere Geräte nicht mehr funktionieren
 
 ---
-[question:VC118]
-
----
 
 ## Beim Empfang
 
 * Geräte und Anlagen müssen eine gewisse Störfestigkeit aufweisen
 * Funkamateur darf Störfestigkeit der eigenen Geräte und Anlagen selbst bestimmen
 * Die Abweichung vom EMVG ist ein Privileg
-
----
-[question:VC120]
-
----
-[question:VC119]
 
 ---
 ## Maßnahmen
