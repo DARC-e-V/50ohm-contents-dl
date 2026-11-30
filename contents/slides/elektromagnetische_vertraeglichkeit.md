@@ -16,6 +16,13 @@ Elektrische Schwingungen gelangen in andere Leitungen
 </right>
 
 ---
+[question:VS001]
+
+---
+[question:VS002]
+
+---
+[question:VS003]
 
 ## Beim Senden
 
