@@ -1,3 +1,5 @@
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+
 --- style="font-size: smaller;"
 ## Beim Senden
 
@@ -24,9 +26,11 @@ Elektrische Schwingungen gelangen in andere Leitungen
 ---
 [question:VS003]
 
+----
+
 ## Beim Senden
 
-* Einhalten der *Schutzanforderungen zur Gewährleistung der elektromagnetischen Verträglichkeit* im Sinne des *Gesetzes über die elektromagnetische Verträglichkeit von Betriebsmitteln (EMVG)*
+* *Verordnung über die elektromagnetische Verträglichkeit* [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
 * Kein Gerät darf so starke Störungen erzeugen, dass andere Geräte nicht mehr funktionieren
 
 ---
@@ -35,7 +39,7 @@ Elektrische Schwingungen gelangen in andere Leitungen
 
 * Geräte und Anlagen müssen eine gewisse Störfestigkeit aufweisen
 * Funkamateur darf Störfestigkeit der eigenen Geräte und Anlagen selbst bestimmen
-* Die Abweichung vom EMVG ist ein Privileg
+* Die Abweichung vom VEMV ist ein Privileg
 
 ---
 ## Maßnahmen
