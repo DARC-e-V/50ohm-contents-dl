@@ -43,11 +43,17 @@ Sollen bestimmte Oberwellen oder Harmonische eines Signals einzeln unterdrückt 
 
 Das BAKOM verweist bezüglich der einzuhaltenden technischen Daten auf die **Radio Interface Regulations** 
 **RIR**. RIR1101 enthält die Anforderungen an Amateurfunkanlagen. Die Schweiz lehnt sich hierbei eng an das ITU Radioreglement (Anhang 3) und die harmonisierten europäischen Normen (ETSI EN 301 783) an.
-Die Dämpfung der Nebenaussendungen (Spurious Emissions) relativ zur Leistung der Hauptfrequenz muss folgende Mindestwerte einhalten.
+Die Dämpfung der Nebenaussendungen (*Spurious Emissions*) relativ zur Leistung der Hauptfrequenz muss folgende Mindestwerte einhalten.
 
 | **Frequenzen**   | **Grenzwert für Nebenaussendungen**                     |
 | **Bis 30 MHz**   | Höherer Wert aus −(43 + 10 · log₁₀(PEP)) dBc und −50 dBc |
 | **Über 30 MHz**  | Höherer Wert aus −(43 + 10 · log₁₀(PEP)) dBc und −70 dBc |
+
+Die Abbildung [ref:a_uagw3] stellt die zulässigen Grenzwerte für zwei verschiedene Sendeleistungen dar.
+
+<margin>
+[picture:1139:a_uagw3:Oberwellendämpfungen nach ETSI EN 301 783 für verschiedene Frequenzen und Leistungen]
+</margin>
 
 <indepth>
 Der Erfolg der modernen Telekommunikation beruht auch auf gut verfügbaren, internationalen Normen. Wichtige Normen-Organisationen sind:
@@ -88,8 +94,6 @@ Unerwünschte Aussendungen sind auf das geringstmögliche Maß zu beschränken u
 
 Für den Kurzwellenbereich unter $\qty{30}{\mega\hertz}$ gilt, dass Nebenaussendungen und Oberwellen mindestens $\qty{50}{\dB}$ gegenüber dem maximalen Sendesignalspitzenpegel des Senders (PEP) gedämpft werden müssen, solange sich die Leistung der Signale oberhalb eines Pegels von $\qty{50}{\micro\watt}$ befindet (vgl. Abbildung [ref:a_uagw1]).
 
-Die Abbildung [ref:a_uagw3] stellt die zulässigen Grenzwerte dar.
-
 [question:AJ224]
 
 <margin>
@@ -100,16 +104,12 @@ Die Abbildung [ref:a_uagw3] stellt die zulässigen Grenzwerte dar.
 [picture:918:a_uagw:Oberwellendämpfung VHF/UHF/SHF-Bereich]
 </margin>
 
-<margin>
-[picture:1139:a_uagw3:Oberwellendämpfungen nach ETSI EN 301 783 für verschiedene Frequenzen und Leistungen]
-</margin>
-
 Für den VHF/UHF/SHF-Bereich über $\qty{30}{\mega\hertz}$ gilt, dass Nebenaussendungen und Oberwellen mindestens $\qty{70}{\dB}$ gegenüber dem maximalen Sendesignalspitzenpegel des Senders (PEP) gedämpft werden müssen, so lange sich die Leistung der Signale oberhalb eines Pegels von $\qty{50}{\micro\watt}$ befindet (vgl. Abbildung [ref:a_uagw]).
 
 [question:AJ225]
 
 %DARC TODO BILD VON DL1COM EINBAUEN
-Mit einem Spektrumanalysator lässt sich im Modus spurious emissions eine Messung der Oberwellen bzw. Harmonischen (engl. harmonics) durchführen, wie in Abbildung [ref:a_uagw1] und [ref:a_uagw] dargestellt. Der Spektrumanalysator erfasst dabei automatisch den Pegel des Trägers sowie die Unterdrückung der Harmonischen und zeigt diese zusätzlich auf dem Bildschirm an. Wenn man ein Gerät selbst baut, ist es entscheidend, durch Messungen sicherzustellen, dass die vorgeschriebenen Grenzwerte eingehalten werden. Ein kommerzieller Funkgerätehersteller bestätigt mit der CE-Erklärung zwar die Einhaltung dieser Grenzwerte, dennoch kommt es vor, dass einzelne Geräte die Vorgaben nicht erfüllen – in solchen Fällen kann das BAKOM deren Betrieb, Import und Verkauf verbieten.
+Mit einem Spektrumanalysator lässt sich im Modus *Spurious Emissions* eine Messung der Oberwellen bzw. Harmonischen (engl. harmonics) durchführen, wie in Abbildung [ref:a_uagw1] und [ref:a_uagw] dargestellt. Der Spektrumanalysator erfasst dabei automatisch den Pegel des Trägers sowie die Unterdrückung der Harmonischen und zeigt diese zusätzlich auf dem Bildschirm an. Wenn man ein Gerät selbst baut, ist es entscheidend, durch Messungen sicherzustellen, dass die vorgeschriebenen Grenzwerte eingehalten werden. Ein kommerzieller Funkgerätehersteller bestätigt mit der CE-Erklärung zwar die Einhaltung dieser Grenzwerte, dennoch kommt es vor, dass einzelne Geräte die Vorgaben nicht erfüllen – in solchen Fällen kann das BAKOM deren Betrieb, Import und Verkauf verbieten.
 
 Unerwünschte Aussendungen entstehen nicht nur durch Oberwellen, sondern können auch in der Frequenzaufbereitung von Sendern auftreten – etwa durch unerwünschte Mischprodukte, durch Schwankungen in der Versorgungsspannung oder durch eine Übersteuerung des NF-Signals. Das wollen wir uns im Folgenden noch etwas genauer anschauen. 
 
