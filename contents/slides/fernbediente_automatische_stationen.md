@@ -1,3 +1,5 @@
+%ARK: Inhalt muss überarbeitet werden 
+
 ## Normalerweise
 * Funkamateur muss die Station besetzt betreiben
 * Aussendungen dürfen nur unter Aufsicht erfolgen
@@ -9,7 +11,7 @@ Ausnahme: Fernbediente und automatische Stationen
 
 ---
 
-## Relaisfunkstelle
+## Relais
 * Ermöglicht Funkverbindungen zwischen Funkamateuren, die sich nicht direkt erreichen können
 * Sendet alles, was sie auf einer Frequenz empfängt, auf einer anderen wieder aus
 
@@ -28,10 +30,12 @@ Mehr dazu im nächsten Abschnitt
 ---
 
 ## Voraussetzung
-* Rufzeichenzuteilung für fernbedient oder automatisch arbeitende Station notwendig
-* Standort wird in der Zuteilungsurkunde festgeschrieben
-* Station ist an diesen Standort gebunden
+* Fernbediente oder automatisch arbeitende Amateurfunkstationen benötigen eine Bewilligung durch das BAKOM 
+* Diese Bewilligung wird nur Vereinen erteilt
 
+<law>
+[VNV](    )
+</law>
 ---
 [question:VD501]
 ---
