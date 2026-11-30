@@ -12,7 +12,7 @@ Diese Buchreihe dient der Vorbereitung auf die Prüfungen für die verschiedenen
 
 An dieser Stelle möchten wir uns herzlich bei allen Mitwirkenden bedanken, die am Entwurf des Fragenkatalogs, der Buchreihe, sowie an der Ausbildungsplattform beteiligt waren. Ohne dieses großartiges Team wäre die Realisierung dieses Projekts nicht möglich gewesen.
 
-vy 73 (Viele Grüße) und 55 (Viel Erfolg) wünschen
+Wir wünschen euch viel Erfolg und rufen euch fröhlich zu "vy 73" (Amateurfunkabkürzung für "viele Grüße")
 Matthias Jung (DL9MJ) und Björn Swierczek (DL1PZ)
 
 <latexonly>
