@@ -12,13 +12,7 @@
 <left>
 Beispiele:
 * Internationale Raumstation (ISS)
- Je nach Modul, Land und Betriebsart
-- NA1SS: USA (häufig im Columbus-Modul genutzt)
-- RS0ISS: Russland (Servicemodul Swesda, u. a. auch für SSTV)
-- DP0ISS: Deutschland
-- OR4ISS: Belgien (oft von europäischen Crewmitgliedern bei Schulkontakten verwendet)
-- IR0ISS: Italien
-  
+* Je nach Modul, Land und Betriebsart NA1SS, RS0ISS, DP0ISS, OR4ISS,IR0ISS
 * Neumayer III-Forschungsstation in der Antarktis: DP0GVN
 * Forschungsschiff Polarstern: DP0POL
 </left>
