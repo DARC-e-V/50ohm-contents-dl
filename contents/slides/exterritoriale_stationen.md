@@ -1,5 +1,5 @@
 <left>
-* Amateurfunkstelle außerhalb des Hoheitsgebiets eines Landes
+* Amateurfunkstation außerhalb des Hoheitsgebiets eines Landes
 * Und kein anderes Land hat an diesem Standort ein Hoheitsgebiet
 * Deutschland vergibt Rufzeichen aus dem Block DP0AA bis DP2ZZZ
 * Ein aktuelles Schweizer Beispiel ist dazu nicht bekannt 
