@@ -1,3 +1,5 @@
+%ARK: Grundhelvetisierung durchgeführt 
+
 <left>
 * Amateurfunkstation außerhalb des Hoheitsgebiets eines Landes
 * Und kein anderes Land hat an diesem Standort ein Hoheitsgebiet
