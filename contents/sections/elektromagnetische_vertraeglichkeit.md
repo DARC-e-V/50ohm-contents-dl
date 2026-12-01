@@ -14,6 +14,7 @@ Grundsätzlich kann jede Art von elektronischem Gerät gestört werden. Möglich
 * Fehler in der Steuerung von Heizungen
 
 <law>
+
 - Die Rechtsgrundlage zur elektromagnetischen Verträglichkeit ist die **Verordnung über die elektromagnetische Verträglichkeit**
 [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
 
@@ -25,22 +26,23 @@ Grundsätzlich kann jede Art von elektronischem Gerät gestört werden. Möglich
 
 - Massnahmen bei Störungen regelt Art. 15 der **Verordnung über die Nutzung des Funkfrequenzspektrums**
 [VNF](https://www.fedlex.admin.ch/eli/cc/2020/1024/de)
+
 </law>
 
 Auszug aus Art. 3 der VEMV. Diese Verordnung gilt nicht für:
-a. ... 
-b. ...
+a. ..
+b. ..
 c. Funkanlagen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung vom 25. November 2015 über Fernmeldeanlagen für die Teilnahme am Amateurfunk, mit Ausnahme der auf dem Markt bereitgestellten Anlagen;
 
 d. Bausätze, die von Funkamateurinnen und -amateuren zusammenzubauen sind, und auf dem Markt bereitgestellte Anlagen, die von solchen Personen und für solche Personen umgebaut werden;
 
-* Was bedeutet das konkret?
+*Was bedeutet das konkret?*
 
 Die Anlagen und Bausätze nach Buchstabe c und d fallen nicht unter die VEMV. Auch von der Konformitätsbewertung nach der Verordnung über Fernmeldeanlagen (FAV) sind selbst gebaute, nicht auf dem Markt bereitgestellte Anlagen, Bausätze sowie für den Eigenbedarf umgebaute Geräte ausgenommen. Es braucht dafür weder eine Konformitätserklärung noch Messungen einer akkreditierten Prüfstelle.
 
 Selbst bauen und die eigenen Anlagen verändern dürfen nur Funkamateurinnen und Funkamateure mit entsprechendem Fähigkeitszeugnis (HB9). Mit dem Einsteigerausweis (HB3) dürfen nur im Handel erhältliche Geräte betrieben werden; der Senderteil darf nicht verändert werden.
 
-* Dürfen solche Geräte also beliebig stören?
+*Dürfen solche Geräte also beliebig stören?*
 
 Nein. Die Ausnahme ist kein Freibrief. Verursacht eine Anlage Störungen, kann das BAKOM die Ursache ermitteln und Massnahmen zu ihrer Behebung anordnen. Entspricht eine Anlage beispielsweise nicht dem Stand der Technik, können dem Betreiber die Kosten der Untersuchung verrechnet werden (Art. 15 VNF).
 
