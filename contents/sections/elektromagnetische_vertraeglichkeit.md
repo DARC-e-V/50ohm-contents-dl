@@ -35,8 +35,8 @@ Der Art. 3 der [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3). nimm
 
 **HB9 ist auch "Die Lizenz zum Basteln"**
 
-*Funkamateure mit einem CEPT-Fähigkeitszeugnis (HB9) dürfen selbst bauen und die eigenen Anlagen verändern.
-*Mit dem NOVICE-Fähigkeitszeugnis (HB3) dürfen nur im Handel erhältliche Geräte betrieben werden; der Senderteil darf nicht verändert werden.
+* Funkamateure mit einem CEPT-Fähigkeitszeugnis (HB9) dürfen selbst bauen und die eigenen Anlagen verändern.
+* Mit dem NOVICE-Fähigkeitszeugnis (HB3) dürfen nur im Handel erhältliche Geräte betrieben werden; der Senderteil darf nicht verändert werden.
 
 *Dürfen solche Geräte also beliebig stören?*
 
