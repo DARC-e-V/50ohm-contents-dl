@@ -13,7 +13,7 @@ Durch Änderung der Kapazität des frequenzbestimmenden Kondensators innerhalb e
 [question:AE303]
 
 <margin>
-[picture:155:fm_modulation_schaltung:Einfache Schlatung zur Frequenzmodulation eines Oszillators mit Kapazitätsdiode]
+[picture:155:fm_modulation_schaltung:Einfache Schaltung zur Frequenzmodulation eines Oszillators mit Kapazitätsdiode]
 </margin>
 
 Die Modulationsfrequenz beeinflusst hierbei, wie häufig sich die Frequenz des Oszillators ändert.
