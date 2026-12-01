@@ -19,8 +19,14 @@ Grundsätzlich kann jede Art von elektronischem Gerät gestört werden. Möglich
 Die Rechtsgrundlage zur elektromagnetischen Verträglichkeit ist die **Verordnung über die elektromagnetische Verträglichkeit**
 [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
 
+Ausnahmen von der Konformitätsbewertung für Amateurfunkanlagen regelt Art. 25 der **Verordnung über Fernmeldeanlagen**
+[FAV](https://www.fedlex.admin.ch/eli/cc/2016/24/de)
+
 Für auf dem Markt bereitgestellte Amateurfunkgeräte:
 [ETSI EN 301 489-15](https://www.etsi.org/deliver/etsi_en/301400_301499/30148915/02.02.01_60/en_30148915v020201p.pdf)
+
+Massnahmen bei Störungen regelt Art. 15 der **Verordnung über die Nutzung des Funkfrequenzspektrums**
+[VNF](https://www.fedlex.admin.ch/eli/cc/2020/1024/de)
 </law>
 
 Auszug aus Art. 3 der VEMV. Diese Verordnung gilt nicht für:
