@@ -29,18 +29,15 @@ Grundsätzlich kann jede Art von elektronischem Gerät gestört werden. Möglich
 
 </law>
 
-Auszug aus Art. 3 der VEMV. Diese Verordnung gilt nicht für:
-a. ..
-b. ..
-c. Funkanlagen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung vom 25. November 2015 über Fernmeldeanlagen für die Teilnahme am Amateurfunk, mit Ausnahme der auf dem Markt bereitgestellten Anlagen;
-
-d. Bausätze, die von Funkamateurinnen und -amateuren zusammenzubauen sind, und auf dem Markt bereitgestellte Anlagen, die von solchen Personen und für solche Personen umgebaut werden;
+Der Art. 3 der [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3). nimmt Bausätze und für den Eigenbedarf selbst gebaute Amateurfunkgeräte von der Verordnung VEMV und einer Konformitätserklärung gemäss FAV aus.
 
 *Was bedeutet das konkret?*
 
-Die Anlagen und Bausätze nach Buchstabe c und d fallen nicht unter die VEMV. Auch von der Konformitätsbewertung nach der Verordnung über Fernmeldeanlagen (FAV) sind selbst gebaute, nicht auf dem Markt bereitgestellte Anlagen, Bausätze sowie für den Eigenbedarf umgebaute Geräte ausgenommen. Es braucht dafür weder eine Konformitätserklärung noch Messungen einer akkreditierten Prüfstelle.
+**HB9 ist auch "Die Lizenz zum Basteln"**
 
-Selbst bauen und die eigenen Anlagen verändern dürfen nur Funkamateurinnen und Funkamateure mit entsprechendem Fähigkeitszeugnis (HB9). Mit dem Einsteigerausweis (HB3) dürfen nur im Handel erhältliche Geräte betrieben werden; der Senderteil darf nicht verändert werden.
+- Funkamateure mit einem CEPT-Fähigkeitszeugnis (HB9) dürfen selbst bauen und die eigenen Anlagen verändern.
+  
+- Mit dem NOVICE-Fähigkeitszeugnis (HB3) dürfen nur im Handel erhältliche Geräte betrieben werden; der Senderteil darf nicht verändert werden.
 
 *Dürfen solche Geräte also beliebig stören?*
 
