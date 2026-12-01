@@ -47,7 +47,7 @@ Dieses Privileg verlangt deshalb einen verantwortungsvollen Umgang: Wer eine Anl
 %TODO: Kontrolle durch rechtskundige Person erforderlich.
 %TODO: Gelten für Anlagen nach lit. c/d weitere verbindliche Grenzwerte für unerwünschte Aussendungen (RIR1101, Radioreglement)? Allenfalls beim BAKOM nachfragen.
 
-Auch die Störfestigkeit gehört zur elektromagnetischen Verträglichkeit. Für Anlagen nach Buchstabe c und d macht die VEMV dazu ebenfalls keine Vorgaben. Es liegt somit im eigenen Interesse, die Anlage ausreichend störfest aufzubauen. Auf dem Markt bereitgestellte Amateurfunkgeräte müssen dagegen bei der Bereitstellung die Anforderungen der FAV erfüllen, auch jene zur elektromagnetischen Verträglichkeit.
+Auch die Störfestigkeit gehört zur elektromagnetischen Verträglichkeit. Es liegt somit im eigenen Interesse, die Anlage ausreichend störfest aufzubauen. Auf dem Markt bereitgestellte Amateurfunkgeräte müssen dagegen bei der Bereitstellung die Anforderungen der FAV erfüllen, auch jene zur elektromagnetischen Verträglichkeit.
 
 [question:VS001]
 %VS001 Rechtsgrundlage VEMV Art. 3 Ausnahmen: Diese Verordnung gilt nicht für: d. Bausätze, die von Funkamateurinnen und -amateuren zusammenzubauen sind, und auf dem Markt bereitgestellte Anlagen, die von solchen Personen und für solche Personen umgebaut werden
