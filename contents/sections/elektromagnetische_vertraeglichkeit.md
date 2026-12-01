@@ -45,9 +45,7 @@ Das ist ein sehr grosses Privileg für Funkamateure HB9 und erfordert einen ents
 
 %TODO: Kontrolle durch rechtskundige Person erforderlich. 
 
-Das Gesetz über die elektromagnetische Verträglichkeit von Betriebsmitteln (EMVG) legt zur Vermeidung solcher Störungen bestimmte *Schutzanforderunte gen zur Gewährleistung der elektromagnetischen Verträglichkeit* fest, die von allen technischen Geräten eingehalten werden müssen. Einerseits wird verlangt, dass kein Gerät so starke Störungen erzeugen darf, dass andere Geräte nicht mehr funktionieren. Andererseits verlangt das Gesetz, dass alle Geräte eine gewisse Störfestigkeit aufweisen. Das bedeutet, dass sie unempfindlich gegenüber zu erwartenden elektromagnetischen Störungen sein müssen.
-
-Diese Schutzanforderungen sind grundsätzlich auch von Amateurfunkstationen einzuhalten. Das Amateurfunkgesetz gibt Funkamateuren allerdings das Privileg, beim zweiten Aspekt, also der Störfestigkeit einer Amateurfunkanlage, von den gesetzlichen Vorgaben abzuweichen und selber festzulegen, wie störfest die Anlage sein soll.
+Die Anforderungen an die Störfestigkeit sind grundsätzlich auch von Amateurfunkstationen einzuhalten. Funkamateuren haben das Privileg, beim zweiten Aspekt, also der Störfestigkeit einer Amateurfunkanlage, von den gesetzlichen Vorgaben abzuweichen und selber festzulegen, wie störfest die Anlage sein soll.
 
 [question:VS001]
 %VS001 Rechtsgrundlage VEMV Art. 3 Ausnahmen: Diese Verordnung gilt nicht für: d. Bausätze, die von Funkamateurinnen und -amateuren zusammenzubauen sind, und auf dem Markt bereitgestellte Anlagen, die von solchen Personen und für solche Personen umgebaut werden
