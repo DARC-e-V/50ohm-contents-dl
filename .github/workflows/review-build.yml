@@ -91,7 +91,7 @@ jobs:
 #           user@your-server.com:/var/www/reviews/${GITHUB_REF_NAME}/${GITHUB_SHA}/
 
       - name: Update remote git worktree for diffs
-        run: ssh -o StrictHostKeyChecking=no -p 2222 github-ci@50ohm.uska.ch "cd /home/dev/50ohm-diff-worktrees/review && git pull origin review/$APP_LANG/main"
+        run: ssh -o StrictHostKeyChecking=no -p 2222 github-ci@50ohm.uska.ch "cd /home/dev/50ohm-diff-worktrees/$APP_LANG/review && git pull origin review/$APP_LANG/main"
 
       - name: Set status to completed
         working-directory: workspace/app
