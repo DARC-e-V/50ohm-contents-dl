@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           repository: USKA-FOS/50ohm-generator.git
-          ref: main
+          ref: design/object-centric-canonical
           path: workspace/app
 
       - name: Install uv
