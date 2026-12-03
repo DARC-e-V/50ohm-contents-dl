@@ -3,7 +3,7 @@
 * Es kann beim Buchstabieren zu Missverständnissen kommen
 
 <note>
-* Beispiel: DM4EAX und DN4EAX
+* Beispiel: HB3CGF und HB3EGF
 </note>
 
 ---
@@ -17,8 +17,8 @@
 
 ### Buchstabiertafeln
 
-* In Deutschland ist die deutsche Buchstabiertafel bekannt
-* Im Amateurfunk wird gemäß Verfügung 13/2005 der Bundesnetzagentur die internationale Buchstabiertafel verwendet
+* Es gibt nationale Buchstabiertafeln (z. B. die schweizerische)
+* Funkamateure verwenden für das Rufzeichen die internationale Buchstabiertafel
 * Erste Einführung 1927 durch die International Telecommunication Union (ITU)
 * Anhang 14 der Radio Regulations (RR)
 * Wird auch in der Luftfahrt, dem Seefunk und von der NATO verwendet
@@ -81,10 +81,8 @@
 
 * Kann auch zum Buchstabieren von Namen oder Orten verwendet werden
 * Es gibt Variationen (Nancy, Sugar, Ocean, Queen,...), die zusätzlich verwendet werden dürfen
-* Umlaute als AE, OE, UE und SS buchstabieren
+* Umlaute als Alfa Echo, Oscar Echo, Uniform Echo buchstabieren
 
----
-[question:VD206]
 ---
 [question:BA103]
 ---
