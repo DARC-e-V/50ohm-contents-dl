@@ -1,7 +1,7 @@
 ## Rufzeichen
 
 <left>
-[photo:167:rufzeichen_flugzeug:Flugzeug mit dem Rufzeichen DEBPF]
+[photo:1006:rufzeichen_flugzeug:Flugzeug mit dem Rufzeichen HB-PBW]
 </left>
 <right>
 * Funkstationen verwenden Rufzeichen, um sich zu identifizieren
@@ -9,7 +9,7 @@
 * Jedes mit Funk ausgerüstete Flugzeug und Schiff hat ein Rufzeichen
 </right>
 <note>
-Rufzeichen DEBPF im Bild zeigen
+Rufzeichen HB-PBW im Bild zeigen
 </note>
 
 ---
@@ -18,14 +18,17 @@ Rufzeichen DEBPF im Bild zeigen
 
 * Persönliches Rufzeichen wird zugeteilt
 * Weltweit eindeutig
-* Muss am Anfang und Ende jeder Verbindung genannt werden
+* Muss am Anfang jeder Verbindung genannt werden
 * Und alle 10 Minuten bei längeren Verbindungen
 
+<note>
+VVNF Art. 2, Abs. 1. In Liechtenstein, Deutschland und Österreich zusätzlich am Ende der Verbindung.
+</note>
+
 ---
 
-[question:VD207]
+[question:VO003]
 
 ---
 
-[question:VD205]
-
+[question:VO002]

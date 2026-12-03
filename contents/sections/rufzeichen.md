@@ -1,4 +1,4 @@
-Funkstationen verwenden Rufzeichen [index:Rufzeichen], um sich zu identifizieren. Rufzeichen bestehen aus einer Folge von Buchstaben und Ziffern. So hat beispielsweise jedes Flugzeug oder Schiff ein eigenes Rufzeichen, wenn es mit Funk ausgerüstet ist. Bei Flugzeugen ist das Rufzeichen sogar von außen zu erkennen. Das Flugzeug in Abbildung [ref:rufzeichen_flugzeug] hat beispielsweise das Rufzeichen HB-PBW. Der Zweck der Rufzeichen ist, andere Funkstationen leicht zu erkennen.
+Funkstationen verwenden Rufzeichen [index:Rufzeichen], um sich zu identifizieren. Rufzeichen bestehen aus einer Folge von Buchstaben und Ziffern. So hat beispielsweise jedes Flugzeug oder Schiff ein eigenes Rufzeichen, wenn es mit Funk ausgerüstet ist. Bei Flugzeugen ist das Rufzeichen sogar von aussen zu erkennen. Das Flugzeug in Abbildung [ref:rufzeichen_flugzeug] hat beispielsweise das Rufzeichen HB-PBW. Der Zweck der Rufzeichen ist, andere Funkstationen leicht zu erkennen.
 
 
 <margin>
@@ -10,7 +10,7 @@ Auch jeder Funkamateur bekommt ein persönliches Rufzeichen [index:Rufzeichen:Pe
 [question:VO002]
 
 <tip>
-Die 10 Minuten müssen nicht mit der Stoppuhr gemessen werden. Im Funkalltag ist es oft so, dass bei der Mikrofonübergabe die Rufzeichen der beiden Gesprächsparter genannt werden. Dies muss aber nicht bei jeder Mikrofonübergabe passieren.
+Die 10 Minuten müssen nicht mit der Stoppuhr gemessen werden. Im Funkalltag ist es oft so, dass bei der Mikrofonübergabe die Rufzeichen der beiden Gesprächspartner genannt werden. Dies muss aber nicht bei jeder Mikrofonübergabe passieren.
 </tip>
 
 <law>
@@ -18,7 +18,7 @@ Die 10 Minuten müssen nicht mit der Stoppuhr gemessen werden. Im Funkalltag ist
  
 In anderen Ländern können andere Vorschriften gelten. 
 In Liechtenstein, Deutschland und Österreich beispielsweise muss es zusätzlich am Ende der Verbindung genannt werden.
-<law>
+</law>
   
 
 
