@@ -23,7 +23,7 @@ Das Bild [ref:nea_linkstrecken_antenne_Pilatus] zeigt die Montage einer Uplink-A
 <law>
 Direktlink zur Meldeseite im [eGov](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 
-[Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) 1.7
+Merkblatt Amateurfunk des BAKOM: [1.3 Betrieb von unbedienten Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=4) (Seite 4)
 </law>
 
 

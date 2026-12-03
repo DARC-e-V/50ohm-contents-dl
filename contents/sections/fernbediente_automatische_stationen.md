@@ -1,14 +1,28 @@
-% Diese Seite wird als Einleitungsseite genutzt. Neuer Text erfinden, der auch die Remotestation miteinbezieht (weil ganz klar "fernbedient") oder nur allgemein  "fernbedient und automatisch" beschreiben oder der die Seite ganz weglassen.
-% Text wurde nicht verändert
+% Einleitungsseite für die Abschnitte Remotestationen, Relaisfunkstellen und Baken. Für die Schweiz neu geschrieben (Grundlage: BAKOM-Merkblatt Amateurfunk, Stand 30.09.2026, Ziffern 1.3 und 1.7).
 
-Normalerweise muss ein Funkamateur seine Funkstation besetzt betreiben. "Besetzt" bedeutet, dass die Aussendungen nur unter Aufsicht erfolgen dürfen. Die Aufsicht erfolgt entweder unmittelbar an der Sendeanlage oder bei einer Remote-Station auch mittelbar, z. B. über das Internet.
+Normalerweise betreibt ein Funkamateur seine Station selbst und vor Ort: Er sitzt am Funkgerät, stellt die Frequenz ein und bestimmt, wann und wie lange gesendet wird. Daneben gibt es Amateurfunkstationen, die nicht auf diese Weise bedient werden. Man unterscheidet dabei zwei Arten:
 
-Es gibt aber auch die Möglichkeit, eine Station unbesetzt zu betreiben, als sogenannte fernbediente oder automatische Station. Darunter versteht man eine Station, die ohne Aufsicht läuft. Meist handelt es sich dabei um sogenannte Relaisfunkstellen oder um Baken:
-* Eine *Relaisfunkstelle* ermöglicht Funkverbindungen zwischen Funkamateuren, die sich nicht direkt erreichen können. Dazu sendet die Relaisfunkstelle alles, was sie auf einer Frequenz empfängt, wieder auf einer anderen aus.
-* Eine *Bake* hingegen sendet nur und immer wieder das gleiche in regelmäßigen Abständen, oftmals einfach nur ein Rufzeichen. Der Zweck dahinter ist die Untersuchung der Ausbreitungsbedingungen.
+* Eine *fernbediente Station* (Remotestation) steht an einem anderen Ort als der Funkamateur, der sie bedient. Die Bedienung erfolgt aus der Ferne, z. B. über das Internet. Der Funkamateur bestimmt dabei weiterhin selbst, auf welcher Frequenz und wann gesendet wird.
+* Eine *unbediente Station* arbeitet dagegen selbsttätig, ohne dass ein Funkamateur jede einzelne Aussendung auslöst. Typische Beispiele sind Relaisfunkstellen und Baken:
+  * Eine *Relaisfunkstelle* ermöglicht Funkverbindungen zwischen Funkamateuren, die sich nicht direkt erreichen können. Dazu sendet sie alles, was sie auf einer Frequenz empfängt, auf einer anderen Frequenz wieder aus.
+  * Eine *Bake* sendet in regelmässigen Abständen immer wieder das Gleiche aus, oft nur ihr Rufzeichen. Sie dient vor allem der Beobachtung der Ausbreitungsbedingungen.
 
-In den nächsten beiden Abschnitten gehen wir noch näher auf Relaisfunkstellen und auf Baken ein. Für beide gilt, dass man sie nur mit einer Rufzeichenzuteilung für eine automatisch oder fernbedient arbeitende Station in Betrieb nehmen darf. Der Standort wird in der Zuteilungsurkunde festgeschrieben und die Amateurfunkstelle ist an diesen Standort gebunden.  
+---
 
-[question:VD501]
-[question:VD502]
+<law>
+Die Bedingungen sind im Merkblatt Amateurfunk des BAKOM beschrieben:
+* [1.3 Betrieb von unbedienten Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=4) (Seite 4)
+* [1.7 Fernbediente Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=5) (Seite 5)
 
+Direktlink ins eGov zur [Meldung](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
+</law>
+
+In der Schweiz unterliegen beide Arten der Meldepflicht an das BAKOM. Die Meldung erfolgt vor der Inbetriebnahme über das eGov-Portal. Bei einer fernbedienten Station muss sie den genauen Standort der Anlage sowie Name und Rufzeichen des verantwortlichen technischen Leiters enthalten.
+
+Es gibt aber einen wichtigen Unterschied: Eine fernbediente Station darf auch eine Einzelperson mit entsprechender Berechtigung betreiben. Unbediente Stationen wie Relais und Baken dürfen in der Schweiz dagegen nur Amateurfunkvereine betreiben.
+
+Remotestationen haben wir bereits im Abschnitt [sec:remote_stationen] kennengelernt. Auf Relaisfunkstellen und Baken gehen wir in den folgenden Abschnitten [sec:relaisfunkstellen] und [sec:baken] näher ein.
+
+% VD501/VD502 (DE): verlangen eine "Rufzeichenzuteilung für eine fernbediente oder automatisch arbeitende Amateurfunkstelle" durch "einen Funkamateur". In HB dürfen nur Vereine unbediente Stationen betreiben; Meldung statt Rufzeichenzuteilung. Fragen deshalb deaktiviert, bis eine CH-Fassung existiert.
+% [question:VD501]
+% [question:VD502]

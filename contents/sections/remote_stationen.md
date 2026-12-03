@@ -13,7 +13,7 @@ Die Nutzung von Remotestationen ermöglicht es Funkamateuren, eine Station an ei
 <law>
 Direktlink ins eGov zur [Meldung einer Remotestation](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 
-Die Nutzungsbedingungen sind im [Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) unter 1.7 beschrieben.
+Merkblatt Amateurfunk des BAKOM: [1.7 Fernbediente Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=5) (Seite 5)
 </law>
 
 
