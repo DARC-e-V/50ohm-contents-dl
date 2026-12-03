@@ -1,13 +1,13 @@
 * Funkverbindungen finden auf derselben Frequenz statt
 * Nur eine Seite kann sprechen – die andere kann nur hören
 * Beim gleichzeitigen Senden hört sich niemand
-* Kenntnisse für einen ordnungsgemäßen Betriebsablauf notwendig
+* Kenntnisse für einen ordnungsgemässen Betriebsablauf notwendig
 
 ---
 
 ### Ablauf im Amateurfunk
 
-* Es gibt keine verpflichtenden Vorgaben außer Nennung des Rufzeichens
+* Es gibt keine verpflichtenden Vorgaben ausser Nennung des Rufzeichens
 * Es macht aber Sinn, sich an der Betriebsabwicklung zu orientieren
 
 <note>
@@ -46,7 +46,7 @@ In der Antwort wird erst das Rufzeichen der anrufenden Station, dann das eigene 
 </fragment>
 
 <note>
-* Es heißt wie beim Telefon "Anruf"
+* Es heisst wie beim Telefon "Anruf"
 * CQ in etwa wie "seek you"
 * Im Deutschen auch "Allgemeiner Anruf"
 </note>
@@ -56,12 +56,12 @@ In der Antwort wird erst das Rufzeichen der anrufenden Station, dann das eigene 
 #### Allgemeiner Anruf
 
 <qso>
-Ist diese Frequenz frei? DL1PZ
+Ist diese Frequenz frei? HB9RW
 > *(keine Antwort)*
-Ist diese Frequenz frei? DL1PZ
+Ist diese Frequenz frei? HB9RW
 > *(keine Antwort)*
-CQ CQ hier ist DL1PZ mit einem allgemeinen Anruf, hier ist DL1PZ und hört.
-> DL1PZ hier ist DL9MJ bitte kommen
+CQ CQ hier ist HB9RW mit einem allgemeinen Anruf, hier ist HB9RW und hört.
+> HB9RW hier ist HB9CN bitte kommen
 </qso>
 
 ---
@@ -69,8 +69,8 @@ CQ CQ hier ist DL1PZ mit einem allgemeinen Anruf, hier ist DL1PZ und hört.
 #### Gezielter Anruf
 
 <qso>
-DL9MJ für DL1PZ bitte kommen
-> DL1PZ hier ist DL9MJ
+HB9CN von HB9RW bitte kommen
+> HB9RW hier ist HB9CN
 </qso>
 
 ---
@@ -86,8 +86,8 @@ DL9MJ für DL1PZ bitte kommen
 #### Unklare Verständigung
 
 <qso>
-D*(krschkrsch)*MJ für DK5WP, bitte kommen
-> Hier ist DL9MJ, wurde ich gerufen?
+H*(krschkrsch)*RW von HB9CN, bitte kommen
+> Hier ist HB9RW, wurde ich gerufen?
 </qso>
 
 <fragment>
