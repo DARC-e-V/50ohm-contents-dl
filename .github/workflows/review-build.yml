@@ -3,7 +3,7 @@ name: Review Build & Deploy
 on:
   push:
     branches:
-      - 'review/de/main'
+      - 'feature/hb9frv/multilingual-integration-actions'
 
   workflow_dispatch:
 
