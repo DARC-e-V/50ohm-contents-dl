@@ -67,7 +67,8 @@ jobs:
             "input" : "50ohm-contents-ch",
             "questions" : "fragenkatalog_ch.json",
             "questions_upstream" : "fragenkatalog_4pre.json",
-            "repo_base_url" : "https://github.com/USKA-FOS/50ohm-contents-ch"
+            "repo_base_url" : "https://github.com/USKA-FOS/50ohm-contents-ch",
+            "review_workflow" : true
           }
           EOF
 

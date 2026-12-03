@@ -1,0 +1,57 @@
+{
+  "html_lang": "de",
+  "page_title": "50Ω Lernplattform für Amateurfunk",
+  "slide_page_title": "DARC Ausbildungsplattform",
+  "brand_tagline": "Lernplattform für Amateurfunk",
+  "nav_start": "Start",
+  "nav_learn": "Lernen",
+  "nav_search": "Suche",
+  "nav_info": "Infos",
+  "nav_exam": "Prüfung",
+  "footer_with": "Mit",
+  "footer_developed_with": "vom",
+  "footer_team": "50ohm-Team",
+  "footer_developed_by": "entwickelt",
+  "footer_offer": "Ein Angebot der Union Schweizerischer Kurzwellen Amateure (USKA)",
+  "footer_imprint": "Impressum",
+  "footer_privacy": "Datenschutz",
+  "video_open_title": "Video öffnen",
+  "slides_open_title": "Präsentationsfolien öffnen",
+  "download_tools_title": "Hilfsmittel herunterladen",
+  "edit_content_title": "Inhalt editieren",
+  "open_issue_title": "GitHub Issue eröffnen",
+  "show_diff_title": "Änderungen anzeigen",
+  "breadcrumb_home": "Home",
+  "figure_label": "Abbildung",
+  "table_label": "Tabelle",
+  "missing_description": "Bildbeschreibung noch nicht verfügbar",
+  "solution_button_text": "Lösungsweg anzeigen",
+  "solution_aria_label_prefix": "Lösungshinweis zu Frage ",
+  "solution_title": "Lösungshinweis",
+  "solution_question_label": "Frage:",
+  "solution_answer_label": "Lösung:",
+  "solution_wrong_label": "Falsch:",
+  "solution_card_title": "Lösungsweg: ",
+  "alert_error_json": "\"Fehler\"",
+  "alert_connection_error_json": "\"Verbindungsfehler\"",
+  "question_deleted_label": "gelöscht",
+  "question_new_label": "neu",
+  "rationale_label": "Rationale:",
+  "carousel_previous": "Previous",
+  "carousel_next": "Next",
+  "generator_status_last_build": "Last build:",
+  "generator_status_crashed": "Generator crashed?",
+  "generator_status_finalizing": "Finalizing...",
+  "generator_status_running": "Generator running:"
+  ,"slide_index_title_prefix": "Folien:"
+  ,"margin_tip_label": "Tipp"
+  ,"margin_unit_label": "Neue Einheit"
+  ,"margin_indepth_label": "Vertiefung"
+  ,"margin_attention_label": "Achtung"
+  ,"margin_danger_label": "Gefahr"
+  ,"margin_law_label": "Gesetzliche Grundlage"
+  ,"release_label": "Version"
+  ,"feedback_button": "Fehler oder Problem melden"
+  ,"beta_warning_aria": "Hinweis zur Beta-Version anzeigen"
+  ,"beta_disclaimer": "Diese Beta-Version ist noch nicht vollständig überprüft. Die Informationen sind daher mit entsprechender Vorsicht zu verwenden. Fehler und Probleme können über die vorgesehene Schaltfläche gemeldet werden."
+}
