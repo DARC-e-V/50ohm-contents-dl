@@ -16,7 +16,7 @@ Hier findet man den Wortlaut des Gesetzes in voller Länge. [VFAV Art. 7 Abs. 2]
 
 %YPA Frage müsste präzisiert werden (Sendegerät)
 [question:VR001]
-[question:VD102]
+%[question:VD102]
 
 <margin>
 [photo:117:n_erste_schritte_transceiver:Ein Transceiver (Funkgerät) für den Amateurfunk]
