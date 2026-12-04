@@ -11,9 +11,9 @@
 Wort _Transceiver_ einführen: Kofferwort aus Transmitter (Sender) und Receiver (Empfänger)
 </note>
 
----
+%---
 
-[question:VD102]
+%[question:VD102]
 
 ---
 
