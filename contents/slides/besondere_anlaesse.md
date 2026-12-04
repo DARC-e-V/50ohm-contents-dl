@@ -2,7 +2,7 @@
 [photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:QSL-Karte der Klubstation mit dem Sonderrufzeichen DA200TF anlässlich des 200. Geburtstag von Theodor Fontane]
 </left>
 <right>
-* Klubstationsrufzeichen mit 4-7stelligem Suffix
+* Amateurfunkvereine können Sonderrufzeichen mit 4- bis 7-stelligem Suffix beantragen
 * z.B. für historische Ereignisse, Stadtfeste oder Sportereignisse
 * Die ganze Amateurfunkwelt kann an dem Ereignis teilhaben
 </right>
@@ -10,7 +10,7 @@
 ---
 
 ## Vorgaben
-* Maximale Zuweisung für 1 Jahr durch die BNetzA
+* Maximale Zuweisung für 1 Jahr durch das BAKOM
 * Keine Verlängerung möglich
 * Suffix kann aus Ziffern und Buchstaben bestehen
 * Das letzte Zeichen muss immer ein Buchstabe sein
@@ -32,7 +32,7 @@
 | DC0YOTA | 2021 | Youngsters On The Air |
 | DL22MAUS | 2022 | Türen auf mit der Maus! |
 | DL0ELEFANT | 2022 | Türen auf mit der Maus! |
-[table:n_besondere_anlaesse:Beispiele für Sonderstationen]
+[table:n_besondere_anlaesse:Beispiele für Sonderstationen in Deutschland]
 
 <note>
 * Es gibt viele Möglichkeiten für Funkaktivitäten
@@ -42,4 +42,6 @@
 </note>
 
 ---
-[question:VD204]
+[question:BD114]
+---
+[question:VP002]

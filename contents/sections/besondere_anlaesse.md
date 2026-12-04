@@ -1,4 +1,4 @@
-Für besondere Anlässe, die von allgemeiner Bedeutung sind, wie z. B. historische Ereignisse, Stadtfeste und Sportereignisse, können Amateurfunkvereine in der Schweiz, Sonderrufzeichen mit vier- bis siebenstelligem Suffix beantragen. So kann die ganze Amateurfunkwelt an einem Ereignis teilhaben.
+Für besondere Anlässe, die von allgemeiner Bedeutung sind, wie z. B. historische Ereignisse, Stadtfeste und Sportereignisse, können Amateurfunkvereine in der Schweiz Sonderrufzeichen mit vier- bis siebenstelligem Suffix beantragen. So kann die ganze Amateurfunkwelt an einem Ereignis teilhaben.
 
 Diese speziellen Rufzeichen werden vom BAKOM für maximal ein Jahr zugeteilt. Eine Verlängerung ist nicht möglich. Das Suffix kann, im Gegensatz zu den bisher erwähnten Rufzeichen, aus Ziffern und Buchstaben bestehen. Das letzte Zeichen muss immer ein Buchstabe sein. So sind zum Beispiel auch Kombinationen wie HB100USKA möglich.
 
@@ -26,7 +26,7 @@ Aus der Tabelle [ref:n_besondere_anlaesse] kann man erkennen, dass es eine Vielz
 <webmargin>
 | l: Rufzeichen | l: Zuteilung | X: Ereignis |
 | HB100USKA | 2017 | 1250 Jahre Stadt Bretten |
-| HB9ESAF | 2025 | Eidgenössischen Schwing- und Älplerfests 2025 |
+| HB9ESAF | 2025 | Eidgenössisches Schwing- und Älplerfest 2025 |
 | DF13DEJU | 2019 | Erstflug der Junkers F 13 |
 | DL73AFUG | 2022 | 73. Geburtstag des Amateurfunkgesetzes |
 | DB50AFZ | 2022 | 50 Jahre Amateurfunkzentrum |
