@@ -1,14 +1,16 @@
 Einige Frequenzbereiche sind uns primär und andere sekundär zugewiesen
 * *Primär* bedeutet, dass wir vor anderen Funkdiensten Vorrang haben und von diesen keine Störungen hinnehmen müssen
 * *Sekundär* bedeutet, dass wir als Funkamateure andere Funkdienste nicht stören dürfen und Störungen durch diese hinnehmen müssen
-* Der Status ist in Spalte 3 der Anlage 1 der AFuV mit P und S gekennzeichnet
+* Der Status steht im Anhang 4 der VVNF in der Spalte «Status für terrestrische Verbindungen»
+
+<note>
+Das hochgestellte b verweist auf die Legende: Der Frequenzbereich steht auch anderen Nutzerinnen und Nutzern zur Verfügung, die bei der Nutzung Vorrang haben.
+</note>
 
 ---
-[question:VD704]
+[question:VO035]
 ---
-[question:VD705]
----
-[question:VD706]
+[question:VO036]
 ---
 
 ## Zuweisungen in anderen Ländern
@@ -18,28 +20,13 @@ Einige Frequenzbereiche sind uns primär und andere sekundär zugewiesen
 
 ---
 
-## Seefunkdienst
-
-* Das $\qty{80}{\meter}$-Band ist dem Amateurfunk primär zugeordnet
-* Küstenfunkstellen des Seefunkdienstes haben dennoch Vorrang
-* Grund: Feste Frequenz zugeteilt
-
-<note>
-* Praktisch wird dank Satellitenfunk kaum noch Küstenfunk auf 80m betrieben
-* Ziviler Küstenfunkdienst ist am 31.12.1998 in Deutschland eingestellt worden
-* Es gibt noch militärische Küstenfunkstellen
-</note>
----
-[question:VD707]
----
-
 ## ISM-Bereich
 
 <left>
 * "*I*ndustrial, *S*cientific and *M*edical Band"
 * Teilbereich des $\qty{70}{\centi\meter}$-Amateurfunkbandes
 * Viele Haushaltsgeräte nutzen dieses
-* Störungen im Amateurfunk müssen trotz primärer Zuweisung hingenommen werden
+* In der Schweiz ist der Amateurfunk dort sekundär
 </left>
 
 <right>
@@ -51,5 +38,6 @@ Einige Frequenzbereiche sind uns primär und andere sekundär zugewiesen
   * …
 </right>
 
----
-[question:VD708]
+<note>
+In Deutschland ist der Amateurfunk dort eigentlich primär, muss Störungen durch ISM-Geräte aber ausnahmsweise hinnehmen.
+</note>
