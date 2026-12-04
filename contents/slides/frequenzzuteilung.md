@@ -1,38 +1,58 @@
 * Jede Frequenznutzung bedarf einer vorherigen *Frequenzzuteilung*
-* Verankert im Telekommunikationsgesetz (TKG)
+* Verankert im Fernmeldegesetz (FMG)
 * Einzelzuteilung
   * Einem Unternehmen, z.B. Betriebsfunk
 * Allgemeinzuteilung
-  * Allgemeinheit, z.B. Amateurfunk
+  * Allgemeinheit oder bestimmter Personenkreis, z.B. Funkamateure
+* Dokumentiert im Nationalen Frequenzzuweisungsplan (NaFZ) des BAKOM
 
 ---
 
 * Amateurfunk darf nur auf den zugeteilten Frequenzen durchgeführt werden
 * Frequenzbereiche sind zwar international vereinbart
-* *Aber* die nationalen Bestimmungen sind maßgebend
+* *Aber* die nationalen Bestimmungen sind massgebend
 
 ---
-[question:VE102]
+[question:VO034]
 ---
-[question:VD701]
----
-[question:VC110]
+[question:VO037]
 ---
 ## Frequenzbereiche für den Amateurfunkdienst
 
-* Sind in Deutschland in der Anlage 1 der *Verordnung über den Amateurfunk (AFuV)* geregelt
-* Senden nur auf den der Zeugnisklasse zugewiesenen Frequenzen
-* Weitere einzuhaltende Nutzungsbestimmungen
-* Es gibt ergänzende bindende Verfügungen und Mitteilungen
-* Werden im Amtsblatt und auf der Webseite der Bundesnetzagentur (BNetzA) veröffentlicht
+* Sind in der Schweiz im Anhang 4 der *VVNF* geregelt
+* Zwei Tabellen: Amateurfunkzulassung (HB9) und NOVICE (HB3)
+* Senden nur auf den der Zulassung zugewiesenen Frequenzen
 
 ---
-[photo:99:n_frequenzbereiche_afuv_anlage_1:Tabellarische Übersicht, Anlage 1, AFuV (Korrektur in den Leistungen für Klasse N notwendig)]
+## Nutzungsbestimmungen
 
-<note>
-Bei Klasse N sind nun auf 2m und 70cm in der offiziellen Tabelle "6,1W ERP" eingetragen. Ist technisch gleich, jedoch eine andere Bemessungsgrundlage. Die Grafik hier muss noch aktualisiert werden.
-</note>
+* Z.B. maximale Leistung
+* Teilweise nur sekundäre Nutzung: primären Dienst nicht stören
+* Für einige Frequenzen ist eine Meldung an das BAKOM nötig (elektronisch)
+
 ---
-[question:VD101]
+[question:VN008]
 ---
-[question:VD702]
+[question:VN009]
+---
+## Hilfstabelle
+
+<left>
+[photo:1004:hb9_frequenzen:Ausschnitt der Hilfstabelle]
+</left>
+<right>
+* Anhang 4 VVNF = „Hilfstabelle“
+* Wird an der Prüfung abgegeben
+* Nicht auswendig lernen, sondern richtig lesen können
+</right>
+
+---
+[photo:1005:Legende_zu_Verweiszeichen:Legende zu den Verweiszeichen]
+---
+[question:VO004]
+---
+[question:VO005]
+---
+[question:VO010]
+---
+[question:VO019]
