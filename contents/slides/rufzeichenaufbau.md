@@ -33,7 +33,7 @@ Drei Teile:
 * Zur Lokalisierung von Amateurfunkstationen
 * Werden durch die Internationale Fernmeldeunion (International Telecommunication Union, ITU) festgelegt
 * Stehen in den Radio Regulations (RR)
-* Mitgliedsstaaten sollen dieses in nationales Recht umsetzen
+* Mitgliedsstaaten sollen diese in nationales Recht umsetzen
 
 ---
 
@@ -44,7 +44,9 @@ Drei Teile:
 * HB0
 
 <note>
-* Y8 Zuletzt bei der Amateurfunkweltmeisterschaft WRTC 2018
+* Präfixe laut Radio Regulations: HB und HE
+* HE wird für Höramateure verwendet
+* HB0: Liechtenstein
 </note>
 
 ---
@@ -83,7 +85,7 @@ Beispiele:
 
 ## Weitere Rufzeichen
 
-* Fernbediente und automatisch arbeitende Amateurfunkstellen
+* Fernbediente und automatische Stationen
 * Klubstationen
 
 ---
