@@ -1,6 +1,7 @@
 Die Bandpläne teilen ein Band in einzelne Frequenzsegmente auf. Für jeden Frequenzbereich (Spalte «Frequency Segment») werden bevorzugte Übertragungsverfahren und Nutzungen (Spalte «Preferred Mode and Usage») ausgewiesen.
 
 %YPA: Anderer Bandplan als Bild? Ohne Nummerierung im Titel. Übersichtlicher (Konsistentere Darstellung)?
+%ARK: Es ist zwar eine deutsches Bandplanbild, aber für IARU R1 schon gültig für HB.
 <margin>
 [photo:102:n_iaru_bandplan_2m:IARU-Bandplan $\qty{2}{\meter}$]
 </margin>
