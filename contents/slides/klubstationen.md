@@ -2,113 +2,55 @@
 [photo:58:n_klubstationen_klubstation:Die Klubstation DL0AO des DARC-Ortsverbands Amberg]
 </left>
 <right>
-* Gemeinsamer Betrieb einer Station
-* Gruppe von mindestens 3 Funkamateuren
-* Können ein spezielles Rufzeichen beantragen
+* Station eines Amateurfunkvereins = *Klubstation*
+* Eigenes Rufzeichen: *Vereinsrufzeichen*
 </right>
 
 ---
-[question:VD117]
 
---- style="font-size: 0.7em;"
+## Vereinsrufzeichen
 
-## Rufzeichenplan
-
-<left>
-| l: Rufzeichen | l: | l: | X: Klasse |
-| DAØAA | - | DAØZZZ | A |
-| DAØA | - | DA3Z | A |
-| DBØA | - | DD9Z | A |
-| DFØA | - | DH9Z | A |
-| DJØA | - | DM9Z | A |
-| DFØAA | - | DFØZZZ | A |
-| DKØAA | - | DKØZZZ | A |
-[table:n_klubstation_rufzeichen_1:Rufzeichen für Klubstationen]
-</left>
-<right>
-| l: Rufzeichen | l: | l: | l: Klasse |
-| DLØAA | - | DLØZZZ | A |
-| DNØA | - | DNØZ | E |
-| DNØAA | - | DNØZZZ | E |
-| DOØA | - | DO9Z | E |
-| DP3A | - | DP9Z | A |
-| DQØA | - | DR9Z | A |
-[table:n_klubstation_rufzeichen_2:Rufzeichen für Klubstationen]
-</right>
-<note>
-Aus dem [Rufzeichenplan](https://50ohm.de/rzp) entnommen
-</note>
+* Nur für Amateurfunkvereine
+* Zweistelliges Suffix
+* Wunschrufzeichen möglich, wenn seit mindestens 5 Jahren frei
+* Antrag beim BAKOM über das eGov-Portal
 
 ---
-[question:BD101]
+
+## Unterlagen für den Antrag
+
+* Kopie der Vereinsstatuten
+* Aktuelle Zusammensetzung des Vorstands
+* Name und Rufzeichen des technischen Leiters
+  * Muss Inhaber eines Fähigkeitszeugnisses CEPT (HB9) sein
+
 ---
 [question:BD103]
----
-
-## Stationsverantwortlicher
-
-* Zur Beantragung ist ein Stationsverantwortlicher zu benennen
-* Muss selbst Funkamateur mit Zulassung sein
-* Rufzeichenklasse muss der für die Klubstation gleich sein
-* Wird Inhaber eines auf 5 Jahre zugeteilten Rufzeichens
-* Verlängerung muss rechtzeitig beantragt werden
-* Verwendung erst nach Zuteilung möglich
-
----
-[question:VD401]
----
-[question:VD402]
----
-[question:VD403]
 ---
 
 ## Nutzung
 
 * Von jedem Funkamateur mit Zulassung
-* Nicht auf die Mitglieder der Gruppe beschränkt
+* Nicht auf die Mitglieder des Vereins beschränkt
+* NOVICE (HB3): nur im Rahmen der eigenen Berechtigung (Bänder und Leistung)
 
 ---
-[question:VD404]
+[question:VN028]
 ---
-[question:VD405]
+[question:VU008]
 ---
-
-## Funkbetrieb
-
-* Klasse N oder E darf an Klubstation mit Klasse A Betrieb machen
-  * Jedoch nur im Rahmen seiner Bänder und Leistung
-* Klasse A darf an Klubstation der Klasse E oder N Betrieb machen
-  * Jedoch nur im Rahmen der Bänder und Leistung der Klubstation
-
-<fragment>
-Die niedrigste Klasse gibt die maximale Berechtigung vor.
-</fragment>
-
---- style="font-size: 0.8em;"
-| X: | c: Station N | c: Station E | c: Station A |
-| Funkamateur N | N | N | N |
-| Funkamateur E | N | E | E |
-| Funkamateur A | N | E | A |
-[table:n_klubstation_unterschiedliche_klassen:Darstellung im Rahmen welcher Klasse Funkbetrieb durchgeführt werden darf, wenn sich Klasse des Funkamateurs und Klasse der Klubstation unterscheiden]
-
+[question:VU009]
 ---
 
-Zwei Beispiele anhand des $\qty{40}{\meter}$-Bands, das nur Inhaber einer Amateurfunkzulassung der Klasse A nutzen dürfen:
+## Contest- und Militärrufzeichen
 
-* Der Funkamateur der Klasse E darf die Klubstation der Klasse A nutzen, aber nicht das $\qty{40}{\meter}$-Band, da dieses für die Klasse E nicht freigegeben ist.
-* Der Funkamateur der Klasse A darf die Klubstation der Klasse E nutzen, aber dort nicht das $\qty{40}{\meter}$-Band, da dieses nicht für die Klasse E zugelassen ist.
-
----
-[question:VD406]
----
-[question:VD407]
----
-
-## Standort
-
-* Eine Klubstation darf *kurzzeitig* an anderen Standorten betrieben werden
-* Eine Meldung an die BNetzA ist nicht erforderlich
-* Bei Veranstaltungen oder ähnlichem nützlich
+* Vereine können zusätzlich Contestrufzeichen beantragen
+  * HB1… / HB2… / HB5… / HB6… / HB7… / HB8…
+* HB4…: nur für Vereine und Stationen mit Militärbezug
 
 ---
-[question:VD408]
+[question:BD111]
+---
+[question:BD110]
+---
+[question:BD116]
