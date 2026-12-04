@@ -1,4 +1,4 @@
-8%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alte Fragen gelöscht, neue Fragen eingefügt
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alte Fragen gelöscht, neue Fragen eingefügt
 
 * In der Schweiz gibt es zwei Zulassungsklassen
 
@@ -18,7 +18,7 @@
 | l: Klasse | X: Präfix und Ziffer |
 | Klasse Novice | HB3 |
 | Klasse CEPT | HB9 |
-[table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebunde Rufzeichen]
+[table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebundene Rufzeichen]
 
 ---
 
@@ -27,7 +27,7 @@
 | Kontestrufzeichen | HB1 / HB2 / HB5 / HB6 / HB7 / HB8 |
 | Sonderrufzeichen für Events| HB100EVENT|
 | Sonderrufzeichen für Vereine| HB9HSLU|
-[table:n_sonder_rufzeichen_beispiele:Beispiele für Sonderufzeichen]
+[table:n_sonder_rufzeichen_beispiele:Beispiele für Sonderrufzeichen]
 
 ---
 [question:BD105]
@@ -40,7 +40,7 @@
 
 * Nach bestandener Prüfung beim BAKOM im eGovernment Portal [Rufzeichen Amateurfunk beantragen (Privatpersonen)](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
 * Erst danach darf Funkbetrieb aufgenommen werden
-* Die Rufzeichen ist persönlich und ist nicht übertragbar
+* Das Rufzeichen ist persönlich und ist nicht übertragbar
 
 ---
 

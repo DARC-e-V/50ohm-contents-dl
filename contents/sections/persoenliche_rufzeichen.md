@@ -1,4 +1,4 @@
-Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In der Schweiz gibt es zwei unterschiedliche Zulassungsklassen, mit jeweils eigenen Bereichen im Rufzeichenplan. Die einzelnen Klassen lauten, CEPT und NOVICE. Aus der Tabelle [ref:n_persoenliche_rufzeichen_praefixe] kann man entnehmen, welche Präfixe und Ziffern den Amateurfunkklassen zugeordnet sind. In der Tabelle [ref:n_persoenliche_rufzeichen_beispiele] finden sich einige Beispiele für personengebundene Rufzeichen der 2 Klassen. *Die meisten Funkamateure in der Schweiz besitzen die Amateurfunkzulassung CEPT, deshalb wird dafür auch der vollständige Buchstabenblock des ersten Suffixzeichens verwendet.*
+Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In der Schweiz gibt es zwei unterschiedliche Zulassungsklassen, mit jeweils eigenen Bereichen im Rufzeichenplan. Die beiden Klassen lauten CEPT und NOVICE. Aus der Tabelle [ref:n_persoenliche_rufzeichen_praefixe] kann man entnehmen, welche Präfixe und Ziffern den Amateurfunkklassen zugeordnet sind. In der Tabelle [ref:n_persoenliche_rufzeichen_beispiele] finden sich einige Beispiele für personengebundene Rufzeichen der beiden Klassen. *Die meisten Funkamateure in der Schweiz besitzen die Amateurfunkzulassung CEPT, deshalb wird dafür auch der vollständige Buchstabenblock des ersten Suffixzeichens verwendet.*
 % *Text* evtl irgendwo anders einbauen und oder umbauen oder löschen.
 
 
@@ -11,7 +11,7 @@ Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In d
 | FL-NOVICE | HB0Y |
 | FL-CEPT | HB0 |
 | SWL | HE9 |
-[table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebunde Rufzeichen]
+[table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebundene Rufzeichen]
 </margin>
 
 
@@ -21,7 +21,7 @@ Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In d
 | CEPT | HB9AAA - HB9ZZZ |
 | NOVICE | HB3XAA - HB3YZZ |
 | FL-CEPT | HB0AA - HB0ZZ |
-| FL-NOVICE| HB0YAA - HB9YZZ |
+| FL-NOVICE| HB0YAA - HB0YZZ |
 [table:n_persoenliche_rufzeichen_beispiele:Beispiele für personengebundene Rufzeichen]
 </margin>
 
@@ -42,7 +42,7 @@ Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateur
 
 ---
 
-Das BAKOM teilt Rufzeichen, an Inhaber eines Fähigkeitszeugnisses, fortlaufend aus der aktuellen Rufzeichenreihe zu. Rufzeichenwünsche können nicht berücksichtigt werden. Einmal zugeteilte Rufzeichen können nicht gewechselt werden.
-Inhaber eines NOVICE-Rufzeichens (HB3), müssen zuerst auf dieses verzichten, bevor Sie ein neues CEPT-Rufzeichen (HB9) beantragen können.
+Das BAKOM teilt Rufzeichen an Inhaber eines Fähigkeitszeugnisses fortlaufend aus der aktuellen Rufzeichenreihe zu. Rufzeichenwünsche können nicht berücksichtigt werden. Einmal zugeteilte Rufzeichen können nicht gewechselt werden.
+Inhaber eines NOVICE-Rufzeichens (HB3) müssen zuerst auf dieses verzichten, bevor sie ein neues CEPT-Rufzeichen (HB9) beantragen können.
 [question:VU006]
 [question:VP001]
