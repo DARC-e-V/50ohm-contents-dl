@@ -7,8 +7,8 @@
 
 <note>
 * Selbstregulierung des Amateurfunks
-* Der DARC e. V. ist der einzige deutsche Verband in der IARU
-* Man kann Mitglied im DARC e. V. werden
+* Die USKA vertritt die Schweizer Funkamateure in der IARU
+* Man kann Mitglied der USKA werden: https://uska.ch/de/uska-beitreten/
 </note>
 
 ---
