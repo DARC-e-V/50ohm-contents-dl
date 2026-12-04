@@ -1,5 +1,5 @@
 <left>
-* Bereich, wo die *Bodenwelle nicht mehr* hin gelangt
+* Bereich, wo die *Bodenwelle nicht mehr* hingelangt
 * Und die *Raumwelle noch nicht* hingelangt
 * Abhängig vom Reflexionswinkel der Raumwelle
 * Funkstationen in der Toten Zone können mich nicht hören
