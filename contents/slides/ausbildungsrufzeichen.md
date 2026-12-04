@@ -11,13 +11,11 @@
 </note>
 
 ---
-[question:VD302]
+[question:BD210]
+---
+[question:BD209]
 ---
 [question:BD211]
----
-[question:VD304]
----
-[question:BD210]
 ---
 
 ## Ausbildungsfunkbetrieb ist Funkbetrieb …
@@ -26,8 +24,6 @@
 * für die praktische Vorbereitung auf das Ablegen der Amateurfunkprüfung
 * für spezielle Events, besonders im Rahmen von MINT Veranstaltungen
 
----
-[question:VD301]
 ---
 
 ## Ausbildner …
@@ -43,5 +39,3 @@
 * auch nicht über Funk
 * unmittelbare Anleitung und Aufsicht muss gewährleistet sein
 </note>
----
-[question:VD305]
