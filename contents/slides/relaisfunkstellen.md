@@ -40,7 +40,7 @@ eine fernbediente Amateurfunkstation (auch in Satelliten), die empfangene Amateu
 
 ## Funktionsweise
 <left>
-* Empfängt auf der Eingangsfrequenz das Signal einer Amateurfunkstation
+* Empfängt auf der Eingabefrequenz das Signal einer Amateurfunkstation
 * Strahlt es zeitgleich auf der Ausgabefrequenz aus
 * Damit der Sender nicht stört, sind die Frequenzen unterschiedlich
 </left>
@@ -95,7 +95,7 @@ Beispiel eines $\qty{70}{\centi\meter}$-Relais:
 ---
 
 ## Besondere Einstellungen
-* Ggf. sind weitere Einstellungen ( z. Bsp. Subton mit CTCSS) für die Verbindung zum Relais notwendig
+* Ggf. sind weitere Einstellungen (z. B. Subton mit CTCSS) für die Verbindung zum Relais notwendig
 * Diese Informationen sind in Repeaterverzeichnissen, auf Webseiten oder beim Relaisverantwortlichen erhältlich
 * Neben FM-Repeatern gibt es welche für digitale Sprache wie DMR oder D-Star
 
