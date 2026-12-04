@@ -15,7 +15,7 @@ Im Fernmeldegesetz [index:Fernmeldegesetz] (FMG) ist das Prinzip verankert, dass
 </law>
 Funkamateure dürfen Funkbetrieb nur auf den ihnen zugeteilten Frequenzen durchführen.
 Die Frequenzbereiche für den Amateurfunkdienst in der Schweiz sind im Anhang 4 der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums" (VVNF) geregelt. 
-Auch wenn die Frequenzbereiche international vereinbart werden, sind ausschliesslich die nationalen Bestimmungen massgebend, die sich jedoch an den internationalen Vereinbarungen orientieren.
+Auch wenn die Frequenzbereiche international vereinbart werden, sind ausschließlich die nationalen Bestimmungen massgebend, die sich jedoch an den internationalen Vereinbarungen orientieren.
 [question:VO034]
 [question:VO037]
 
