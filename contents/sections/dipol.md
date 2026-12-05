@@ -8,7 +8,7 @@ Die Grundform der Antenne ist die *Dipol-Antenne* (Abbildung [ref:n_dipol]). Sie
 Der Begriff *Dipol* kommt aus dem Griechischen und bedeutet "Zweipol".
 </wordorigin>
 
-----
+---
 
 In der Praxis wird häufig der sogenannte Halbwellendipol verwendet.  Das ist eine Dipol-Antenne, die $\lambda / 2$ lang ist, also eine halbe Wellenlänge.  Beispiel: Im $\qty{10}{\meter}$-Band beträgt die Wellenlänge rund $\qty{10}{\meter}$. Die halbe Wellenlänge ist demnach rund $\qty{5}{\meter}$. Ein Halbwellendipol für das $\qty{10}{\meter}$-Band hat also etwa $\qty{5}{\meter}$ lang zu sein.  Soll er in der Mitte gespeist werden, muss jedes Teilstück eine Länge von ca. $\qty{2,5}{\meter}$ haben.
 
@@ -22,11 +22,11 @@ Bei der richtigen Länge von ungefähr einer halben Wellenlänge (in Wirklichkei
 *Resonanz* gibt es nicht nur bei Antennen, sondern beispielsweise auch bei Musikinstrumenten, zum Beispiel bei Kontrabass und Geige: Ein Kontrabass hat vergleichsweise lange Saiten und erzeugt tiefe Töne, also tiefe Frequenzen. Eine Geige hingegen hat eher kurze Saiten und erzeugt hohe Töne, also hohe Frequenzen. Bei Antennen ist es ähnlich: Lange Dipol-Antennen haben ihre Halbwellenresonanz bei tiefen Frequenzen und kurze bei hohen.
 </indepth>
 
-Ist der Dipol länger, so liegt die Resonanzfrequenz tiefer. So ein Dipol kann auf die gewünschte höhere Resonanzfrequenz gebracht werden, indem er an beiden Enden gleichmäßig passend gekürzt wird.
+Ist der Dipol länger, so liegt die Resonanzfrequenz tiefer. So ein Dipol kann auf eine gewünschte höhere Resonanzfrequenz gebracht werden, indem er an beiden Enden gleichmäßig passend gekürzt wird.
 
 [question:NG304]
 
-----
+---
 
 Andersherum kann eine zu hohe Resonanzfrequenz eines Dipols nach unten verändert werden, indem man beide Seiten gleichmäßig verlängert.
 

@@ -15,7 +15,7 @@ Das *Anpassglied* ist erforderlich, da die Antenne im Gegensatz zu den bisher vo
 </indepth>
 
 <indepth>
-Wo ist eigentlich das *Gegengewicht bei der End-Fed-Antenne*? Wir haben ja gelernt, dass eine Antenne immer aus zwei Teilen besteht. Im Bild oben ist das Anpassglied geerdet, dann wirkt die Erde als Gegengewicht. Alternativ wird bei endgespeisten Antennen machmal ein Teil der Speiseleitung als Gegengewicht genutzt. Das funktioniert oft, führt aber auch schnell dazu, dass beim Senden HF-Ströme vagabundieren und elektrische Geräte einschließlich der eigenen Funkanlage stören. Solche Störungen können durch ein $\lambda / 4$-langes Radial oder ein Erdnetz aus Radials vermieden werden. Zusätzlich hilft eine Mantelwellensperre oft; was eine Mantelwellensperre ist, wird [im E-Kurs](E_mantelwellen_1.html) erklärt.
+Wo ist eigentlich das *Gegengewicht bei der End-Fed-Antenne*? Wir haben ja gelernt, dass eine Antenne immer aus zwei Teilen besteht. Im Bild oben ist das Anpassglied geerdet, dann wirkt die Erde als Gegengewicht. Alternativ wird bei endgespeisten Antennen machmal ein Teil der Speiseleitung als Gegengewicht genutzt. Das funktioniert oft, kann aber auch dazu führen, dass beim Senden HF-Ströme vagabundieren und elektrische Geräte einschließlich der eigenen Funkanlage stören. Solche Störungen können durch ein $\lambda / 4$-langes Radial oder ein Erdnetz aus Radials vermieden werden. Zusätzlich hilft eine Mantelwellensperre oft; was eine Mantelwellensperre ist, wird [im E-Kurs](E_mantelwellen_1.html) erklärt.
 </indepth>
 
 [question:NG107]
@@ -23,7 +23,7 @@ Wo ist eigentlich das *Gegengewicht bei der End-Fed-Antenne*? Wir haben ja geler
 Im Kurzwellenbereich werden manchmal besonders lange endgespeiste Antennen benutzt. Eine endgespeiste Antenne, deren Draht länger als $\lambda$ ist, nennt man *Langdraht-Antenne*. Für den VHF/UHF-Bereich werden Langdrahtantennen normalerweise nicht benutzt.
 
 <indepth>
-Der Begriff *Langdraht-Antenne* wird machmal für endgespeiste Halbwellendipole inkorrekt benutzt, obwohl diese kürzer als $\lambda$ sind.
+Der Begriff *Langdraht-Antenne* wird machmal inkorrekt für endgespeiste Halbwellendipole benutzt, die kürzer als $\lambda$ sind.
 </indepth>
 
 [question:NG109]
