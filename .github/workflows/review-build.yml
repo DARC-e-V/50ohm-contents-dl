@@ -7,6 +7,9 @@ on:
 
   workflow_dispatch:
 
+env:
+  APP_LANG: de
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -47,7 +50,7 @@ jobs:
         working-directory: workspace/app
         run: |
           uv run python3 generate_status.py --output generator_status.json running
-          rsync -e "ssh -p 2222 -o StrictHostKeyChecking=no" generator_status.json github-ci@50ohm.uska.ch:/home/dev/50ohm_review/
+          rsync -e "ssh -p 2222 -o StrictHostKeyChecking=no" generator_status.json "github-ci@50ohm.uska.ch:/home/dev/50ohm_review/$APP_LANG/"
 
       - name: Checkout 50Ohm content
         uses: actions/checkout@v6
@@ -83,15 +86,15 @@ jobs:
       - name: Deploy build
         run: |
           rsync -avz --delete -e "ssh -o StrictHostKeyChecking=no -p 2222" workspace/app/build/ \
-            github-ci@50ohm.uska.ch:/home/dev/50ohm_review/
+            "github-ci@50ohm.uska.ch:/home/dev/50ohm_review/$APP_LANG/"
 #         rsync -avz workspace/app/build/ \
 #           user@your-server.com:/var/www/reviews/${GITHUB_REF_NAME}/${GITHUB_SHA}/
 
       - name: Update remote git worktree for diffs
-        run: ssh -o StrictHostKeyChecking=no -p 2222 github-ci@50ohm.uska.ch 'cd /home/dev/50ohm-diff-worktrees/review && git pull origin review/de/main'
+        run: ssh -o StrictHostKeyChecking=no -p 2222 github-ci@50ohm.uska.ch "cd /home/dev/50ohm-diff-worktrees/$APP_LANG/review && git pull origin review/$APP_LANG/main"
 
       - name: Set status to completed
         working-directory: workspace/app
         run: |
           uv run python3 generate_status.py --output generator_status.json completed
-          rsync -e "ssh -p 2222 -o StrictHostKeyChecking=no" generator_status.json github-ci@50ohm.uska.ch:/home/dev/50ohm_review/
+          rsync -e "ssh -p 2222 -o StrictHostKeyChecking=no" generator_status.json "github-ci@50ohm.uska.ch:/home/dev/50ohm_review/$APP_LANG/"
