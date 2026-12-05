@@ -14,7 +14,7 @@ Im folgenden Kapitel werden mehrere Begriffe verwendet, die vorab erklärt werde
 * In der Troposphäre finden Erscheinungen des Wetters statt
 </left>
 <right>
-[picture:731:e_atmosphaeren_schichten:Für den Amateurfunk relevante Schichten in der Atmosphäre]
+[picture:731:e_atmosphaeren_schichten:Für den Amateurfunk relevante Schichten in der Atmosphäre; nicht maßstabgetreues Prinzipbild]
 </right>
 <note>
 * Unterste Schicht

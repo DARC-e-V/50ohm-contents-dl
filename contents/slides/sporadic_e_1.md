@@ -1,5 +1,5 @@
 <left>
-[picture:733:n_sporadic_e:Refraktion (Brechung) von Funkwellen an stark ionisierten Bereichen der E-Schicht]
+[picture:733:n_sporadic_e:Refraktion (Brechung) von Funkwellen an stark ionisierten Bereichen der E-Schicht; nicht maßstabgetreues Prinzipbild]
 </left>
 <right>
 * Im Sommer mit größeren Reichweiten ($\qtyrange{1000}{2000}{\kilo\meter}$)

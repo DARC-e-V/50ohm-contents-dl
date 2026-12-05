@@ -21,7 +21,7 @@ Für den Kurzwellenbereich sind insbesondere drei Regionen der Ionosphäre von B
 [question:EH102]
 
 <margin>
-[picture:874:e_schichten_jahreszeiten:Regionen in Abhängigkeit von der Jahres- und Tageszeit]
+[picture:874:e_schichten_jahreszeiten:Regionen in Abhängigkeit von der Jahres- und Tageszeit; Erdkrümmung nicht maßstabgetreu]
 </margin>
 
 **D-Region**
@@ -42,7 +42,7 @@ In $\num{90}$ bis $\qty{130}{\kilo\meter}$ Höhe schließt sich die *E-Region* a
 In dieser Region findet sich in den gemäßigten Breiten vor allem in den Sommermonaten ein besonderes Phänomen, die *sporadische E-Schicht* (kurz *Es*). Sie besteht aus meist kleinräumigen, sehr stark ionosierten Bereichen und ist in der Lage, Funkwellen viel höherer Frequenz zu brechen, bis hinauf in das $\qty{2}{\meter}$-Band.
 
 <margin>
-[picture:733:e_sporadic_e:Refraktion (Brechung) von Funkwellen an stark ionisierten Bereichen der E-Schicht]
+[picture:733:e_sporadic_e:Refraktion (Brechung) von Funkwellen an stark ionisierten Bereichen der E-Schicht; nicht maßstabgetreues Prinzipbild]
 </margin>
 
 [question:EH106]

@@ -18,7 +18,7 @@
 * Insbesondere im $\qty{10}{\meter}$-Band
 </left>
 <right>
-[picture:733:e_sporadic_e:Refraktion bei Sporadic-E]
+[picture:733:e_sporadic_e:Refraktion bei Sporadic-E; nicht maßstabgetreues Prinzipbild]
 </right>
 
 ---
