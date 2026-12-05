@@ -15,7 +15,7 @@ Im Abschnitt [sec:dezibel_1] haben wir bereits das Dezibel als Werkzeug zum Besc
 | $6$ | $\num{4}$ |
 | $10$ | $\num{10}$ |
 | $20$ | $\num{100}$ |
-[table:a_dezibel_leistungsfaktoren:Wichtige Leistungsverhältnis in $\unit{\dB}$]
+[table:a_dezibel_leistungsfaktoren:Wichtige Leistungsverhältnisse in $\unit{\dB}$]
 </margin>
 
 Die Formelsammlung gibt für das Umrechnen eines Leistungsverhältnisses in $\unit{\dB}$ folgende Formel an, welche wir auch schonmal im Abschnitt [sec:dezibel_1] kennen gelernt haben. Das Verhältnis $g$ zweier Leistungen $P_1$ und $P_2$ in $\unit{\dB}$ ist:
