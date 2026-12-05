@@ -1,7 +1,7 @@
-Im Abschnitt [sec:dezibel_1] haben wir bereits das Dezibel als Werkzeug zum Beschreiben von Verhältnissen kennengelernt und gesehen, dass eine Leistungsänderung von $\qty{3}{\dB}$ einem Leistungsfaktor von $\num{2}$ entspricht. In der Formelsammlung finden wir die Tabelle [ref:a_dezibel_leistungsfaktoren], welche weitere wichtige Entsprechungen beinhaltet. 
+Im Abschnitt [sec:dezibel_1] haben wir bereits das Dezibel als Werkzeug zum Beschreiben von Verhältnissen kennengelernt und gesehen, dass eine Leistungsänderung von $\qty{3}{\dB}$ einem Leistungsverhältnis von $\num{2}$ entspricht. In der Formelsammlung finden wir die Tabelle [ref:a_dezibel_leistungsfaktoren], welche weitere wichtige Entsprechungen beinhaltet. 
 
 <margin>
-| c:dB | c:≈ Leistungsfaktor |
+| c:dB | c:≈ Leistungsverhältnis |
 | $-20$ | $\num{0,01}$ |
 | $-10$ | $\num{0,1}$ |
 | $-6$ | $\num{0,25}$ |
@@ -15,7 +15,7 @@ Im Abschnitt [sec:dezibel_1] haben wir bereits das Dezibel als Werkzeug zum Besc
 | $6$ | $\num{4}$ |
 | $10$ | $\num{10}$ |
 | $20$ | $\num{100}$ |
-[table:a_dezibel_leistungsfaktoren:Wichtige Leistungsfaktoren in $\unit{\dB}$]
+[table:a_dezibel_leistungsfaktoren:Wichtige Leistungsverhältnis in $\unit{\dB}$]
 </margin>
 
 Die Formelsammlung gibt für das Umrechnen eines Leistungsverhältnisses in $\unit{\dB}$ folgende Formel an, welche wir auch schonmal im Abschnitt [sec:dezibel_1] kennen gelernt haben. Das Verhältnis $g$ zweier Leistungen $P_1$ und $P_2$ in $\unit{\dB}$ ist:
