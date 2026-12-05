@@ -3,7 +3,7 @@
 ## Ionosphäre und Kurzwelle
 
 <left>
-[picture:732:swl_ionosphaere_brechung:Brechung von Kurzwellen an der Ionosphäre]
+[picture:732:swl_ionosphaere_brechung:Brechung von Kurzwellen an der Ionosphäre; nicht maßstabgetreues Prinzipbild]
 </left>
 <right>
 * liegt im oberen Bereich der Erdatmosphäre

@@ -1,5 +1,5 @@
 <left>
-[picture:733:e_sporadic_e:Refraktion bei Sporadic-E]
+[picture:733:e_sporadic_e:Refraktion bei Sporadic-E; nicht maßstabgetreues Prinzipbild]
 * Sporadic-E: stark ionisierte Bereiche in der E-Region
 * Reflexion von hohen Kurzwellenbändern und VHF
 </left>

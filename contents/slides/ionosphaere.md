@@ -1,5 +1,5 @@
 <left>
- [picture:732:n_ionosphaere:Brechung an der Ionosphäre]
+ [picture:732:n_ionosphaere:Brechung an der Ionosphäre; nicht maßstabgetreues Prinzipbild]
 </left>
 <right>
 * Im oberen Teil der Erdatmosphäre

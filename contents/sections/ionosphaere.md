@@ -1,9 +1,9 @@
 Im oberen Teil der Erdatmosphäre befindet sich die *Ionosphäre* [index:Ionosphäre]. Sie hat großen Einfluss auf die Funkwellenausbreitung im Kurzwellenbereich.
 
-Durch die Strahlung der Sonne werden in der Ionosphäre elektrisch geladene Teilchen erzeugt. An diesen elektrisch geladenen Teilchen werden elektromagnetische Wellen gebrochen (refraktiert) und dadurch zur Erde zurückgelenkt (Abbildung [ref:n_ionosphaere]). So können im Kurzwellenbereich große Reichweiten erzielt und weltweite Funkverbindungen möglich werden. An der Ionosphäre gebrochene Funkwellen werden als Raumwelle [index:Raumwelle] bezeichnet - im Gegensatz zur Bodenwelle [index:Bodenwelle], die der Erdkrümmung folgt, aber meist nicht so weit reicht wie die Raumwelle.
+Durch die Strahlung der Sonne werden in der Ionosphäre in Höhen von 200 bis 400 km elektrisch geladene Teilchen erzeugt. An diesen elektrisch geladenen Teilchen werden elektromagnetische Wellen gebrochen (refraktiert) und dadurch zur Erde zurückgelenkt (Abbildung [ref:n_ionosphaere]). So können im Kurzwellenbereich große Reichweiten erzielt und weltweite Funkverbindungen möglich werden. An der Ionosphäre gebrochene Funkwellen werden als Raumwelle [index:Raumwelle] bezeichnet - im Gegensatz zur Bodenwelle [index:Bodenwelle], die der Erdkrümmung folgt, aber meist nicht so weit reicht wie die Raumwelle.
 
 <webmargin>
-[picture:732:n_ionosphaere:Brechung an der Ionosphäre]
+[picture:732:n_ionosphaere:Brechung an der Ionosphäre; nicht maßstabsgetreues Prinzipbild]
 </webmargin>
 
 [question:NH101]

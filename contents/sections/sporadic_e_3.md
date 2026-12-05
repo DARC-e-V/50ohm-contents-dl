@@ -1,5 +1,5 @@
 <margin>
-[picture:733:a_sporadic_e:Refraktion bei Sporadic-E]
+[picture:733:a_sporadic_e:Refraktion bei Sporadic-E; nicht maßstabgetreues Prinzipbild]
 </margin>
 
 In den Klassen N und E haben wir ja bereits gelernt, dass Funkverbindungen über Sporadic E (Besonders stark ionisierten Bereichen der E-Region) vor allem vom oberen Kurzwellenbereich bis zum $\qty{2}{\meter}$-Band durchgeführt werden. 
