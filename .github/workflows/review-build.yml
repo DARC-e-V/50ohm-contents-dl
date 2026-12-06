@@ -1,0 +1,127 @@
+name: Review Build & Deploy
+
+on:
+  push:
+    branches:
+      - 'review/fr/main'
+
+  workflow_dispatch:
+
+concurrency:
+  group: content-review-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  APP_LANG: fr
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout 50Ohm generator
+        uses: actions/checkout@v6
+        with:
+          repository: USKA-FOS/50ohm-generator.git
+          ref: main
+          path: workspace/app
+
+      - name: Install uv
+        run: curl -Ls https://astral.sh/uv/install.sh | sh
+
+      - name: Add uv to PATH
+        run: echo "$HOME/.local/bin" >> $GITHUB_PATH
+
+      - name: Cache uv
+        uses: actions/cache@v5
+        with:
+          path: |
+            ~/.cache/uv
+            workspace/app/.venv
+          key: uv-${{ runner.os }}-${{ hashFiles('workspace/app/uv.lock', 'workspace/app/.python-version') }}
+
+      - name: Sync dependencies
+        working-directory: workspace/app
+        run: uv sync --locked
+
+      - name: Setup SSH key
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.SSH_DEPLOY_KEY }}" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+
+      - name: Set status to running
+        working-directory: workspace/app
+        run: |
+          uv run --locked python generate_status.py --output generator_status.json running
+          rsync -e "ssh -p 2222 -o StrictHostKeyChecking=no" generator_status.json "github-ci@50ohm.uska.ch:/home/dev/50ohm_review/$APP_LANG/"
+
+      - name: Checkout 50Ohm content
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          path: workspace/app/50ohm-contents-ch
+
+      - name: Write config.json
+        working-directory: workspace/app
+        run: |
+          uv run --locked python - <<'PY_CONFIG'
+          import json
+          import os
+          from pathlib import Path
+
+          config = json.loads(Path("50ohm-contents-ch/review/build-config.json").read_text())
+          manifest = json.loads(Path("50ohm-contents-ch/review/manifest.json").read_text())
+          language = os.environ["APP_LANG"]
+          if language not in ("fr", "it") or config["language"] != language or manifest["language"] != language:
+              raise SystemExit("Review branch, manifest and generator language must match")
+          if config["questions"] != "fragenkatalog_4.json" or config["questions_upstream"] != "fragenkatalog_4pre.json":
+              raise SystemExit("Use the language catalogs committed in this review branch")
+          config.update(input="50ohm-contents-ch", output="./build")
+          Path("config").mkdir(exist_ok=True)
+          Path("config/config.json").write_text(json.dumps(config, indent=2) + "\n")
+          PY_CONFIG
+
+      - name: Run full build
+        working-directory: workspace/app
+        run: uv run --locked python build.py
+
+      - name: Validate search before deployment
+        working-directory: workspace/app
+        run: uv run --locked python 50ohm-contents-ch/tools/check_review_search.py build
+
+      - name: Check deployment disk space
+        working-directory: workspace/app
+        run: |
+          build_kib=$(du -sk build | cut -f1)
+          available_kib=$(ssh -o StrictHostKeyChecking=no -p 2222 github-ci@50ohm.uska.ch "df -Pk /home/dev/50ohm_review/$APP_LANG/" | awk 'NR == 2 {print $4}')
+          [[ "$available_kib" =~ ^[0-9]+$ ]]
+          required_kib=$((2 * build_kib + 524288))
+          echo "Deployment disk space: available=${available_kib} KiB required=${required_kib} KiB (twice build size plus 512 MiB reserve)"
+          if [ "$available_kib" -lt "$required_kib" ]; then
+            echo "Insufficient disk space; deployment was not started."
+            exit 1
+          fi
+
+      - name: Deploy build
+        run: |
+          rsync -avz --delete -e "ssh -o StrictHostKeyChecking=no -p 2222" workspace/app/build/ \
+            "github-ci@50ohm.uska.ch:/home/dev/50ohm_review/$APP_LANG/"
+
+      - name: Update remote git worktree for diffs
+        run: |
+          ssh -o StrictHostKeyChecking=no -p 2222 github-ci@50ohm.uska.ch "bash -s -- '$APP_LANG'" <<'REMOTE'
+          set -euo pipefail
+          language=$1
+          pushd "/home/dev/50ohm-diff-worktrees/$language/review" >/dev/null
+          test "$(git branch --show-current)" = "review/$language/main"
+          test -z "$(git status --porcelain)"
+          git pull --ff-only origin "review/$language/main"
+          popd >/dev/null
+          REMOTE
+
+      - name: Set status to completed
+        working-directory: workspace/app
+        run: |
+          uv run --locked python generate_status.py --output generator_status.json completed
+          rsync -e "ssh -p 2222 -o StrictHostKeyChecking=no" generator_status.json "github-ci@50ohm.uska.ch:/home/dev/50ohm_review/$APP_LANG/"

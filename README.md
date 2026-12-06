@@ -21,13 +21,18 @@ live connection to German progress.
 
 ## Builds and workflow
 
-Use the normal `50ohm-generator` at the commit recorded in the manifest.
+Use the normal `50ohm-generator`. Automatic builds use its `main` branch;
+the initial manifest records the generator commit used for the initial preview.
 `review/build-config.json` contains the language-specific configuration; resolve
 input and output paths before building from a separate generator checkout.
 The review widgets expect `/review_workflow/fr/`, the diff expects
 `/50ohm-diff-worktrees/fr/original/` and `/review/`, and edit links target
-`review/fr/main`. No automatic deployment workflow is enabled in this
-test branch. Publishing the branch does not activate an ISQ service.
+`review/fr/main`. Pushes to this branch trigger `.github/workflows/review-build.yml`,
+which builds its own language catalogs and publishes to
+`/home/dev/50ohm_review/fr/`. The workflow checks search assets and deployment
+disk space, and updates only this language's clean review worktree with an
+explicit fast-forward-only pull. It never advances `original` or initializes
+workflow databases. Services and authentication are configured separately on ISQ.
 
 Initialize a separate workflow database using the manifest-aware
 `initialize_content_review.py` in `50ohm-review-workflow-tool`. Its normal
