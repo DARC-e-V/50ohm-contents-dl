@@ -12,22 +12,22 @@
         domain = 10:100,
         xtick = {10,30,50,77,100},
         grid=both,
-        xlabel = {Wellenwiderstand $Z_0$ in $\unit{\ohm}$ (log)},
-        ylabel = {normierter Wert},
+        xlabel = {impédance $Z_0$ caractéristique $\unit{\ohm}$en (log)},
+        ylabel = {valeur normalisée},
         thick,
         smooth,
         no markers,
         legend pos=north east,
     ]
 
-        % Normierte Leistungsübertragung / Leistungsbelastbarkeit
+        % Normierte puissancesübertragung / Leistungsbelastbarkeit
         % Maximum bei ca. 30 Ohm
         \addplot+[ultra thick, DARCred] {
             (x/30) * exp(1 - x/30)
         };
         \addlegendentry{Leistung}
 
-        % Normierte Dämpfung
+        % Normierte atténuation
         % Näherungsweise Minimum bei ca. 77 Ohm
         \addplot+[ultra thick, DARCblue] {
             ((exp(x/60) + 1)/x) / ((exp(77/60) + 1)/77)

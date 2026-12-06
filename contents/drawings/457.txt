@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Schaltplan mit einem horizontalen Leiter und drei Kondensatoren „C_1“, „C_2“ und „C_3“, von denen die beiden ersten in Reihe geschaltet sind und parallel zu „C_3“ liegen.
+1) Description courte : Schéma électrique avec un conducteur horizontal et trois condensateurs « C_1 », « C_2 » et « C_3 », dont les deux premiers sont montés en série et en parallèle avec « C_3 ».
 
-2) Ausführliche Beschreibung: Der Schaltplan besteht aus einem horizontalen Leiter, der an beiden Enden jeweils einen Anschlusspunkt besitzt. Oben sind zwei in Reihe geschaltete Kondensatoren „C_1“ und „C_2“ eingezeichnet, dazu ist unten ein dritter Kondensator „C_3“ parallel geschaltet.
+2) Description détaillée : Le schéma électrique se compose d'un conducteur horizontal qui possède des points de connexion aux deux extrémités. En haut sont dessinés deux condensateurs en série « C_1 » et « C_2 », et en bas un troisième condensateur « C_3 » est monté en parallèle.

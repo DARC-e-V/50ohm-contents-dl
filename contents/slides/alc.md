@@ -1,23 +1,23 @@
-* *Automatic-Level-Control (ALC)* regelt die Aussteuerung der Senderendstufe
-* Reduziert bei Übersteuerung die Amplitude im Sendezweig
-* Nicht verwechseln mit der AGC (Automatic-Gain-Control) im Empfängerzweig
+* Le *contrôle automatique de niveau (ALC)* régule l'excitation du dernier étage de l'émetteur
+* Réduit l'amplitude dans la branche d'émission en cas de surmodulation
+* Ne pas confondre avec l'AGC (Automatic Gain Control) dans la branche de réception
 
 ---
-### Funktionsweise
-* Erfassung der Ausgangsleistung und Vergleich mit vorgegebenen maximalen Wert
-* Bei Überschreiten wird eine Regelspannung an vorgelagerte HF-Verstärkerstufe gegeben
-* Amplitude des Sendesignals wird reduziert
+### Fonctionnement
+* Détection de la puissance de sortie et comparaison avec une valeur maximale prédéfinie
+* En cas de dépassement, une tension de régulation est appliquée à l'étage amplificateur HF en amont
+* L'amplitude du signal d'émission est réduite
 
 ---
-* Wenn ALC-Anzeige anspricht, ist Sender durch zu starkes NF-Signal übersteuert
-* Bei SSB ist ein geringfügiges Übersteuern erwünscht
-* Gleicht Lautstärkeschwankungen in der Stimme aus
-* ALC-Anzeige ist deshalb oft ein Balken
+* Lorsque l'affichage ALC réagit, l'émetteur est surmodulé par un signal BF trop fort
+* En SSB, une légère surmodulation est souhaitable
+* Compense les variations de volume dans la voix
+* L'affichage ALC est souvent représenté par une barre
 
 ---
-* Bei Digimodes sollte die ALC nicht ansprechen
-* Verzerrung des Sendesignals
-* NF-Signal so weit aussteuern, dass ALC gerade nicht anspricht
+* En modes numériques, l'ALC ne doit pas réagir
+* Risque de distorsion du signal d'émission
+* Régler le signal BF de manière à ce que l'ALC ne réagisse pas
 
 ---
 [question:EF305]

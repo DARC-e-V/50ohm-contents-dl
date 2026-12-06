@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Cette description alternative n'a pas encore été vérifiée.
 
-Zusammenfassung: Blockdiagramm mit einem rechteckigen Block „Kanalcodierer“ auf einer durchgehenden horizontalen Leitung mit Pfeilen, darunter die Ziffernfolge „0101“.
+Résumé : Diagramme en blocs avec un bloc rectangulaire intitulé « Codeur de canal » sur une ligne horizontale continue avec des flèches, et en dessous la séquence de chiffres « 0101 ».
 
-Detaillierte Beschreibung: Eine dünne horizontale Linie verläuft von links nach rechts; links zeigt ein Pfeil nach rechts auf einen mittig platzierten rechteckigen Block, rechts setzt sich die Linie mit einem weiteren Pfeil nach rechts fort. Über dem Block steht der Text „Kanalcodierer“. Im Inneren des Blocks verläuft eine diagonale Linie von der linken unteren Ecke zur rechten oberen Ecke. Unter dem Block, mittig, steht die Ziffernfolge „0101“. Weitere Beschriftungen oder Skalen sind nicht vorhanden.
+Description détaillée : Une fine ligne horizontale s'étend de gauche à droite ; à gauche, une flèche orientée vers la droite pointe vers un bloc rectangulaire centré, et à droite, la ligne se poursuit avec une autre flèche orientée vers la droite. Au-dessus du bloc figure le texte « Codeur de canal ». À l'intérieur du bloc, une ligne diagonale relie le coin inférieur gauche au coin supérieur droit. Sous le bloc, centrée, se trouve la séquence de chiffres « 0101 ». Aucune autre étiquette ou échelle n'est présente.

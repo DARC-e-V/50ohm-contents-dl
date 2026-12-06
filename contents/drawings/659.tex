@@ -3,8 +3,8 @@
 \begin{circuitikz}
     %\tikzstyle{help lines}=[blue!50];
     %\draw[style=help lines] (0,-2) grid (10,4);
-    \draw (0,0) to [TL, bipoles/tline/width=1.75, l={Koaxialkabel~~~}, name={foo}] ++(3.1,0) coordinate(tlend);
+    \draw (0,0) to [TL, bipoles/tline/width=1.75, l={câble coaxial}, name={foo}] ++(3.1,0) coordinate(tlend);
     %\draw (1.4,-0.5) node()[]{\textit{z.~B.~RG213}};
-    \draw [ultra thick] (tlend) to [short, *-, l={Strahler}] ++(0,3);
+    \draw [ultra thick] (tlend) to [short, *-, l={radiateur}] ++(0,3);
     \draw [ultra thick] (foo.bottom right) to [short, *-, l_={Radial}] ++(3,0);
 \end{circuitikz}

@@ -1,34 +1,30 @@
-## Rufzeichen
+## Indicatifs d’appel
 
 <left>
-[photo:1006:rufzeichen_flugzeug:Flugzeug mit dem Rufzeichen HB-PBW]
+[photo:167:rufzeichen_flugzeug:Avion avec l’indicatif d’appel DEBPF]
 </left>
 <right>
-* Funkstationen verwenden Rufzeichen, um sich zu identifizieren
-* Folge von Buchstaben und Ziffern
-* Jedes mit Funk ausgerüstete Flugzeug und Schiff hat ein Rufzeichen
+* Les stations radio utilisent des indicatifs d’appel pour s’identifier
+* Séquence de lettres et de chiffres
+* Chaque avion ou navire équipé de radio possède un indicatif d’appel
 </right>
 <note>
-Rufzeichen HB-PBW im Bild zeigen
+Montrer l’indicatif d’appel DEBPF sur l’image
 </note>
 
 ---
 
-### Amateurfunkrufzeichen
+### Indicatifs d’appel de radioamateur
 
-* Persönliches Rufzeichen wird zugeteilt
-* Weltweit eindeutig
-* Muss am Anfang jeder Verbindung genannt werden
-* Und alle 10 Minuten bei längeren Verbindungen
-
-<note>
-VVNF Art. 2, Abs. 1. In Liechtenstein, Deutschland und Österreich zusätzlich am Ende der Verbindung.
-</note>
+* Un indicatif personnel est attribué
+* Unique à l’échelle mondiale
+* Doit être mentionné au début et à la fin de chaque communication
+* Et toutes les 10 minutes lors de communications prolongées
 
 ---
 
-[question:VO003]
+[question:VD207]
 
 ---
 
-[question:VO002]
+[question:VD205]

@@ -1,39 +1,33 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
-
-### Slow-Scan-Television (SSTV)
+### Télévision à balayage lent (SSTV)
 
 <left>
-* Übertragung stehender Bilder mit geringer Auflösung
-* Erstmals 1958 von amerikanischen Funkamateuren praktiziert
-* Meist Fotos vom eigenen Shack, der Antenne oder der Landschaft
+* Transmission d’images fixes à faible résolution
+* Pratiquée pour la première fois en 1958 par des radioamateurs américains
+* Généralement des photos du shack, de l’antenne ou du paysage
 </left>
 
 <right>
-[photo:84:n_sstv:Ein per SSTV übertragenes Bild]
-* Rufzeichen und Rapport werden direkt ins Bild geschrieben
+[photo:84:n_sstv:Image transmise en SSTV]
+* L’indicatif d’appel et le rapport sont directement intégrés dans l’image
 </right>
 
 ---
 
-## Rapportsystem RSV
+## Système de rapports RSV
 
-* R und S wie bei Telefonie und Telegrafie: Lesbarkeit und Signalstärke
-* V für die Video- bzw. Bild-Qualität (1 bis 5)
 
-| l: Wert | X: Bedeutung |
-| 1 | Nur Synchronisation zu sehen |
-| 2 | Großes Call lesbar |
-| 3 | Große Details zu erkennen |
-| 4 | Kleine Details zu erkennen |
-| 5 | Rauschfreies Bild |
-[table:n_sstv_rsv:Rapportsystem RSV]
+* R et S, comme en téléphonie et en télégraphie : lisibilité et intensité du signal
+* V pour la qualité vidéo ou image (de 1 à 5)
+
+
+| l: Valeur | X: Signification |
+| 1 | Seule la synchronisation est visible |
+| 2 | L’indicatif d’appel est lisible |
+| 3 | Les grands détails sont reconnaissables |
+| 4 | Les petits détails sont reconnaissables |
+| 5 | Image sans bruit |
+[table:n_sstv_rsv:Système de rapports RSV]
+
 
 ---
 [question:BE210]
----
-[question:VN012]
----
-[question:VN013]
----
-[question:VN024]
-

@@ -1,18 +1,18 @@
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 <left>
-* Spannung durch Ladungstrennung in elektrochemischen Vorgängen
-* Beim Akku ist der Vorgang umkehrbar, Batterien sind nur einmal verwendbar
-* Plus- oder Minuspol gekennzeichnet
-* In Handfunkgeräten meist Akkus, manchmal Batterien
-* Für unabhängigen Betrieb, z. B. auf einem Fieldday, oft Akkus
+* Tension par séparation de charges dans des processus électrochimiques
+* Dans un accumulateur, le processus est réversible, les batteries ne sont utilisables qu’une seule fois
+* Pôle positif ou négatif marqué
+* Dans les talkies-walkies, on utilise surtout des accumulateurs, parfois des batteries
+* Pour une utilisation autonome, par exemple lors d’un Fieldday, on utilise souvent des accumulateurs
 </left>
 <right>
-[photo:89:n_Bat_AA:Eine Batterie mit Kennzeichnung der Pole und Warnhinweisen]
-[picture:517:n_schaltzeichen_batt:Schaltzeichen einer Batterie]
+[photo:89:n_Bat_AA:Une batterie avec marquage des pôles et avertissements]
+[picture:517:n_schaltzeichen_batt:Symbole de circuit d’une batterie]
 </right>
 <note>
-* Im Schaltzeichen ist der lange Strich Plus, der kurze Minus
-* Eselsbrücke: Ein Plus-Zeichen braucht 2 Striche, ein Minus-Zeichen nur einen
+* Dans le symbole de circuit, la longue barre représente le pôle positif, la courte barre le pôle négatif
+* Moyen mnémotechnique : un signe plus nécessite deux traits, un signe moins n’en nécessite qu’un
 </note>
 
 ---
@@ -23,57 +23,57 @@
 
 [question:NB203]
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-## Serienschaltung
+## Montage en série
 
-* Batterien lassen sich hintereinander schalten
-* Pluspol auf Minuspol der vorhergehenden Batterie
-* Die Gesamtspannung ist die Summe der Einzelspannungen
-* Bei gleicher Batteriespannung:
+* Les batteries peuvent être montées en série
+* Pôle positif sur le pôle négatif de la batterie précédente
+* La tension totale est la somme des tensions individuelles
+* Si les batteries ont la même tension :
 
-$\text{Gesamtspannung} = \text{Anzahl Batterien} \cdot \text{Batteriespannung}$
+$\text{Tension totale} = \text{Nombre de batteries} \cdot \text{Tension de la batterie}$
 
 ---
 
 [question:NB204]
 
 ---
-## Unterschiedlichste Batterien und Akkus
+## Différentes batteries et accumulateurs
 
 <left>
-* Häufige Spannungen: $\qty{1,5}{\volt}$ oder $\qty{9}{\volt}$
-  * Auch andere Spannungen möglich, z. B. $\qty{7,2}{\volt}$ bei ferngesteuerten Modellautos oder $\qty{18}{\volt}$ bis $\qty{40}{\volt}$ bei akkubetriebenen Werkzeugen
+* Tensions fréquentes : $\qty{1,5}{\volt}$ ou $\qty{9}{\volt}$
+  * D’autres tensions sont possibles, par exemple $\qty{7,2}{\volt}$ pour les voitures télécommandées ou $\qty{18}{\volt}$ à $\qty{40}{\volt}$ pour les outils à batterie
 </left>
 <right>
-[photo:209:batterien_und_akkus_sammlung:Verschiedene Batterien und Akkus]
+[photo:209:batterien_und_akkus_sammlung:Différentes batteries et accumulateurs]
 </right>
 
 ---
 
-* Kapazität wird in Amperestunden ($\unit{\ampere\hour}$) angegeben
-  * Batterien: oft keine Angabe, meist unter $\qty{5}{\ampere\hour}$
-  * Akkus: fast immer angegeben, große Akkus auch $\qty{100}{\ampere\hour}$ oder mehr
-* Bauformen: bekannt sind zylindrische AA- und AAA-Zellen, bei Akkus gibt es aber auch viele geräte-spezifische Sonderformen
+* La capacité est indiquée en ampère-heures ($\unit{\ampere\hour}$)
+  * Batteries : souvent non indiquée, généralement inférieure à $\qty{5}{\ampere\hour}$
+  * Accumulateurs : presque toujours indiquée, les grands accumulateurs peuvent atteindre $\qty{100}{\ampere\hour}$ ou plus
+* Formes : les piles cylindriques AA et AAA sont bien connues, mais pour les accumulateurs, il existe aussi de nombreuses formes spécifiques aux appareils
 
 ---
 
-## Kurzschluss
+## Court-circuit
 
-* Vermeiden!
-* Bei Akkus Gefahr der Überhitzung
-* Brandgefahr
-* Anders als bei Netzgeräten fehlt meist eine Sicherung
+* À éviter !
+* Risque de surchauffe pour les accumulateurs
+* Danger d’incendie
+* Contrairement aux alimentations secteur, il n’y a généralement pas de fusible
 
 ---
 
 <left>
-* Hochkapazitive Akkus wie Autobatterien können kurzzeitig $\qty{1000}{\ampere}$ und mehr liefern
-* Bei externen, hochkapazitiven Akkus zusätzliche Sicherung vorsehen
-* Akkus nie komplett entladen (Tiefentladung) - kann den Akku beschädigen
+* Les accumulateurs à haute capacité, comme les batteries de voiture, peuvent fournir temporairement $\qty{1000}{\ampere}$ ou plus
+* Pour les accumulateurs externes à haute capacité, prévoir un fusible supplémentaire
+* Ne jamais décharger complètement les accumulateurs (décharge profonde) – cela peut les endommager
 </left>
 <right>
-[photo:90:n_Bat_Sicherung:Anschlussbox mit Kfz-Sicherungen und verpolungsgeschützten Ausgängen zum Schutz von leistungsstarken Akkus]
+[photo:90:n_Bat_Sicherung:Boîte de connexion avec fusibles automobiles et sorties protégées contre l’inversion de polarité pour protéger les accumulateurs puissants]
 </right>
 ---
 
@@ -81,15 +81,15 @@ $\text{Gesamtspannung} = \text{Anzahl Batterien} \cdot \text{Batteriespannung}$
 
 ---
 
-## Unsachgemäßer Umgang
+## Manipulation incorrecte
 
-* In Akkus sind verschiedene chemische Technologien im Einsatz
-* Beim Aufladen angepasste Ladegeräte verwenden
-* Gefahr von Überhitzung, Explosion oder Brand
-* Dadurch kann es zu Verbrennungen, Verätzungen und Vergiftungen kommen
+* Les accumulateurs utilisent différentes technologies chimiques
+* Utiliser des chargeurs adaptés pour la recharge
+* Risque de surchauffe, d’explosion ou d’incendie
+* Cela peut entraîner des brûlures, des brûlures chimiques et des intoxications
 
 <note>
-Batterien und Akkus gehören nicht in den Hausmüll, sondern sind sachgerecht zu entsorgen (durchgestrichenes Mülltonnensymbol)
+Les batteries et accumulateurs ne doivent pas être jetés dans les ordures ménagères, mais doivent être éliminés correctement (symbole de la poubelle barrée)
 </note>
 
 ---

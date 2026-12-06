@@ -1,65 +1,67 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
-* Antennen haben einen Speise- oder Fußpunktwiderstand, abhängig von der genauen Anordnung der Antennenelemente
-* Passt dieser nicht zum Wellenwiderstand der Zuleitung, kommt es zu einer *Reflexion*
-* Sendeleistung wird zum Funkgerät zurück reflektiert $\rightarrow$ kann nicht an der Antenne abgestrahlt werden
-* Stimmen Speisewiderstand der Antenne und Wellenwiderstand der Speiseleitung überein, liegt *Anpassung* vor
+* Les antennes possèdent une impédance au point d’alimentation (ou impédance de pied), qui dépend de la configuration exacte des éléments de l’antenne.
+* Si celle-ci ne correspond pas à l’impédance caractéristique de la ligne d’alimentation, il se produit une *réflexion*.
+* La puissance d’émission est renvoyée vers l’émetteur-récepteur $\rightarrow$ elle ne peut pas être rayonnée par l’antenne.
+* Si l’impédance d’alimentation de l’antenne et l’impédance caractéristique de la ligne d’alimentation coïncident, on parle d’*adaptation*.
 
 ---
 
-## Stehwellenverhältnis (SWR)
+## Rapport d’ondes stationnaires (ROS)
 
-* Messwert für die Güte der Antennenanpassung
-* Gibt vereinfacht an, wie viel Sendeleistung von der Antenne reflektiert wird
-* Abkürzung SWR vom englischen "standing wave ratio"
-* Gemessen mit einem *Stehwellenmessgerät*, kurz *SWR-Meter*
+* Valeur de mesure de la qualité de l’adaptation de l’antenne.
+* Indique, de manière simplifiée, quelle part de la puissance d’émission est réfléchie par l’antenne.
+* Abréviation ROS, issue de l’anglais standing wave ratio.
+* Mesuré à l’aide d’un *ROS-mètre*.
 
 <note>
-Genaue Berechnung: $\text{SWR} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$ mit $P_\text{V}$ vorlaufender und $P_\text{R}$ rücklaufender Leistung -- für die Prüfung der Klasse N nicht erforderlich
+Calcul précis : $\text{ROS} = \frac {\sqrt{P_\text{incidente}}+\sqrt{P_\text{réfléchi}}} { \sqrt{P_\text{incidente}}-\sqrt{P_\text{réfléchi}}}$ avec $P_\text{incidente}$ puissance incidente et $P_\text{réfléchi}$ puissance réfléchie — non requis pour l’examen de classe N.
 </note>
 
 ---
 
-## SWR-Meter
+## ROS-mètre
 
-Misst gleichzeitig die Sendeleistung zur Antenne und die reflektierte, rücklaufende Leistung
+
+Mesure simultanément la puissance d’émission envoyée vers l’antenne et la puissance réfléchie renvoyée en retour.
 
 <left>
-[photo:144:swr_meter:Ein einfaches SWR-Meter zum Bestimmen des Stehwellenverhältnisses]
+[photo:144:swr_meter:Un ROS-mètre simple pour déterminer le rapport d’ondes stationnaires]
 </left>
 <right>
-[photo:143:swr_meter_kreuzzeiger:SWR-Meter mit Kreuzzeiger, linker Zeiger für die vorlaufende und rechter Zeiger für die rücklaufende Leistung; um das SWR abzulesen wird der grünen Linie am Schnittpunkt beider Zeiger nach unten gefolgt]
+[photo:143:swr_meter_kreuzzeiger:ROS-mètre à aiguilles croisées : l’aiguille de gauche indique la puissance incidente, celle de droite la puissance réfléchie ; pour lire le ROS, suivre la ligne verte au point d’intersection des deux aiguilles vers le bas.]
 </right>
+
 ---
-Wird zwischen Transceiver und Antenne eingeschleift oder ist bereits im Transceiver eingebaut
+
+Il est inséré entre l’émetteur-récepteur et l’antenne ou intégré directement dans l’émetteur-récepteur.
+
 
 <left>
-[picture:670:n_trx_kabel_swr_antenne:Prinzipbild SWR-Meter zwischen Transceiver  und Antenne]
+[picture:670:n_trx_kabel_swr_antenne:Schéma de principe d’un ROS-mètre entre l’émetteur-récepteur et l’antenne]
 </left>
 <right>
-[photo:67:n_swr_display:Display eines Transceivers]
+[photo:67:n_swr_display:Écran d’un émetteur-récepteur]
 </right>
 <note>
-SWR-Meter und S-Meter klingen ähnlich, sind aber verschieden: Das SWR-Meter misst das Stehwellenverhältnis beim Senden, das S-Meter die Signalstärke beim Empfang
+ROS-mètre et S-mètre se ressemblent à l’oreille, mais désignent des fonctions différentes : le ROS-mètre mesure le rapport d’ondes stationnaires à l’émission, le S-mètre mesure l’intensité du signal à la réception.
 </note>
 
 ---
 [question:NI201]
 
 ---
-
 [question:NF101]
 
 ---
 [question:NI202]
 
 ---
-## Gute Anpassung
+## Bonne adaptation
 
-* Bei perfekter Anpassung wird der Wert $\num{1}$ angezeigt
-* Der beste erreichbare Wert
-* Die gesamte Leistung wird von der Antenne aufgenommen
-* Keine Leistung wird zurück in den Sender reflektiert
+
+* En cas d’adaptation parfaite, la valeur $\num{1}$ s’affiche.
+* C’est la meilleure valeur possible.
+* Toute la puissance est absorbée par l’antenne.
+* Aucune puissance n’est renvoyée vers l’émetteur.
 
 ---
 [question:NG301]
@@ -68,18 +70,19 @@ SWR-Meter und S-Meter klingen ähnlich, sind aber verschieden: Das SWR-Meter mis
 [question:NI203]
 
 ---
-## Schlechte Anpassung
+## Mauvaise adaptation
 
-* Bei schlechter Anpassung wird nahe unendlich ($\infty$) angezeigt
-* Keine Antenne angeschlossen, Übertragungsleitung unterbrochen oder kurzgeschlossen
-* Schlechte Anpassung der Antenne oder beschädigte Übertragungsleitung
-* Kann im schlimmsten Fall den Sender zerstören
+
+* En cas de mauvaise adaptation, une valeur proche de l’infini ($\infty$) s’affiche.
+* Aucune antenne n’est connectée, la ligne de transmission est coupée ou en court-circuit.
+* Mauvaise adaptation de l’antenne ou ligne de transmission endommagée.
+* Dans le pire des cas, cela peut endommager l’émetteur.
 
 ---
 
-* Bei SWR $\num{2}$ werden $\qty{11}{\percent}$ der Sendeleistung reflektiert
-* Bei SWR $\num{3}$ werden $\qty{25}{\percent}$ der Sendeleistung reflektiert
-* Moderne Transceiver reduzieren die Sendeleistung automatisch, um den Sender zu schützen
+* Pour un ROS de $\num{2}$, $\qty{11}{\percent}$ de la puissance d’émission est réfléchie.
+* Pour un ROS de $\num{3}$, $\qty{25}{\percent}$ de la puissance d’émission est réfléchie.
+* Les émetteurs modernes réduisent automatiquement la puissance d’émission pour protéger l’émetteur.
 
 ---
 [question:NG302]
@@ -89,16 +92,18 @@ SWR-Meter und S-Meter klingen ähnlich, sind aber verschieden: Das SWR-Meter mis
 [question:NG303]
 
 ---
-## Hohe Kabeldämpfung
+## Forte atténuation du câble
 
-* Verringert das reflektierte Signal
-* Führt zur Verfälschung der Messung
-* Beispielsweise bei langem Kabel
-* Signal wird auf dem Hin- und Rückweg verringert
+
+* Réduit le signal réfléchi.
+* Fausse la mesure.
+* Par exemple, dans le cas d’un câble long.
+* Le signal est atténué à l’aller comme au retour.
 
 ---
 [question:NG208]
 
+
 <note>
-* SWR wird scheinbar besser, aber nur die reflektierte Leistung wird gedämpft
+* Le ROS semble s’améliorer, mais seule la puissance réfléchie est atténuée.
 </note>

@@ -1,21 +1,21 @@
-In der Frequenz steuerbare Oszillatoren lassen sich auf verschiedene Weisen realisieren. Eine Möglichkeit ist der sog. *spannungsgesteuerte Oszillator VCO - Voltage controlled oscillator*.
+Les oscillateurs commandés en fréquence peuvent être réalisés de différentes manières. Une possibilité est l’*oscillateur commandé en tension (VCO - Voltage Controlled Oscillator)*.
 
 [question:AD601]
 
 <margin>
-[picture:752:a_vco_schaltung:VCO-Schaltung mit Kapazitätsdiode]
+[picture:752:a_vco_schaltung:Schéma d’un VCO avec diode à capacité variable]
 </margin>
 
 ---
 
-Damit die Frequenz des Oszillators veränderbar wird, kann man in dessen Schwingkreis eine Kapazitätsdiode einfügen, deren Kapazität über eine Gleichspannung beeinflusst werden kann (vgl. Abbildung [ref:a_vco_schaltung]). Eine Änderung dieser Gleichspannung führt dann zu einer entsprechenden Änderung der Oszillatorfrequenz. Hierdurch wird der Oszillator mittels einer Steuerspannung abstimmbar. 
+Pour rendre la fréquence de l’oscillateur variable, on peut insérer dans son circuit oscillant une diode à capacité variable dont la capacité peut être influencée par une tension continue (cf. figure [ref:a_vco_schaltung]). Une modification de cette tension continue entraîne alors une variation correspondante de la fréquence de l’oscillateur. L’oscillateur devient ainsi accordable au moyen d’une tension de commande.
 
-Die Kapazitätsdiode wird in Sperrrichtung betrieben. Je höher die Gegenspannung der Diode wird, desto geringer wird deren Kapazität, welche durch die Größe der Grenzschicht (P-N-Übergang) bestimmt wird. Die Grenzschicht vergrößert sich bei Erhöhung der angelegten Sperrspannung, wodurch sich die Kapazität verringert und damit die Frequenz des Schwingkreises gemäß der Thomsonschen Schwingungsformel steigt.
+La diode à capacité variable fonctionne en polarisation inverse. Plus la tension inverse appliquée à la diode est élevée, plus sa capacité diminue, celle-ci étant déterminée par l’épaisseur de la jonction (jonction P-N). La jonction s’élargit lorsque la tension inverse appliquée augmente, ce qui réduit la capacité et, par conséquent, augmente la fréquence du circuit oscillant selon la formule de Thomson.
 
-Umgekehrt verkleinert sich die Grenzschicht der Kapazitätsdiode bei Verringerung der angelegten Sperrspannung, wodurch sich die Kapazität erhöht und damit die Frequenz des Schwingkreises kleiner wird. Die Sperrspannung kann z. B. durch ein Potentiometer oder einen Steuerkreis erzeugt werden.
+Inversement, lorsque la tension inverse appliquée diminue, la jonction de la diode à capacité variable se rétrécit, ce qui augmente la capacité et réduit ainsi la fréquence du circuit oscillant. La tension inverse peut être générée, par exemple, par un potentiomètre ou un circuit de commande.
 
 <tip>
-Je höher die Spannung an der Kapazitätsdiode wird, desto größer wird der Abstand der "Platten" ($d$). Der Blick in die Formelsammlung ist immer ratsam, um diese Wirkketten zu verstehen.
+Plus la tension aux bornes de la diode à capacité variable est élevée, plus la distance entre les « plaques » ($d$) augmente. Il est toujours judicieux de consulter le recueil de formules pour comprendre ces chaînes d’effets.
 
 $C = \epsilon_0 \cdot \epsilon_r \cdot \frac{A}{d}$
 
@@ -26,8 +26,8 @@ $U \uparrow \quad\rightarrow\quad C \downarrow \quad\rightarrow\quad f \uparrow$
 $U \downarrow \quad\rightarrow\quad C \uparrow \quad\rightarrow\quad f \downarrow$
 </tip>
 
-[question:AD218] 
+[question:AD218]
 
-Für alle Oszillatorschaltungen, unabhängig von ihrer Ausführung, gilt, dass unerwünschte Rückkopplungen zu Frequenzinstabilitäten führen können. Dies gilt für VCOs als auch für VFOs (z.B. mit Drehkondensatoren) sowie andere Oszillatoren.
+Pour toutes les configurations d’oscillateurs, quelle que soit leur réalisation, il est important de noter que des couplages parasites indésirables peuvent entraîner des instabilités de fréquence. Cela s’applique aussi bien aux VCO qu’aux VFO (par exemple avec des condensateurs variables) et à d’autres types d’oscillateurs.
 
 [question:AD611]

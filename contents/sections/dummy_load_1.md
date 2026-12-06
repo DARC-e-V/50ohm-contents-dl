@@ -1,28 +1,28 @@
-Möchte man die Sendeleistung eines Senders überprüfen, schließt man anstelle der Antenne eine sogenannte *Dummy Load* an (Abbildung [ref:n_antennenanpassung_dummy_load]). Eine Dummy Load wird auch als *Abschlusswiderstand* oder künstliche Antenne bezeichnet. Sie besteht aus einem Lastwiderstand (vgl. Kapitel Bauteile und Schaltkreise) und einem Kühlkörper.
+Pour vérifier la puissance d’émission d’un émetteur, on branche à la place de l’antenne une *charge fictive* (figure [ref:n_antennenanpassung_dummy_load]). Une charge fictive est aussi appelée *résistance de terminaison* ou antenne artificielle. Elle est composée d’une résistance de charge (cf. chapitre Composants et circuits) et d’un radiateur.
 
 <margin>
-[photo:68:n_antennenanpassung_dummy_load:Dummy Load]
+[photo:68:n_antennenanpassung_dummy_load:Charge fictive]
 </margin>
 
-Eine Dummy Load wird bei Abgleicharbeiten und Messungen an Sendern genutzt. Die Sendeleistung wird im Gegensatz zu einer echten Antenne fast vollständig in Wärme umgesetzt. Somit wird verhindert, dass Signale abgestrahlt werden. Unnötige Aussendungen und eventuelle Störungen bei anderen Funkverbindungen werden dadurch vermieden.
+Une charge fictive est utilisée lors des réglages et des mesures sur les émetteurs. Contrairement à une antenne réelle, la puissance d’émission est presque entièrement convertie en chaleur. Ainsi, on évite l’émission de signaux. Cela permet de prévenir les émissions inutiles et d’éventuelles perturbations sur d’autres liaisons radio.
 
-Es ist wichtig, dass in jedem Fall entweder eine möglichst angepasste Antenne oder eine Dummy Load am Transceiver angeschlossen ist, wenn mit diesem gesendet wird. Ansonsten wird die gesamte Sendeleistung am Antennenanschluss reflektiert und kann z. B. den Hochfrequenzverstärker (Endstufe) beschädigen.
+Il est important de toujours brancher soit une antenne bien adaptée, soit une charge fictive sur l’émetteur-récepteur lors de l’émission. Sinon, la puissance d’émission entière est réfléchie au niveau du connecteur d’antenne et peut, par exemple, endommager l’amplificateur haute fréquence (étage final).
 
 <indepth>
-Aus Sicht des Senders ist eine Dummy Load nicht von einer gut angepassten Antenne zu unterscheiden, da die Sendeleistung nicht reflektiert wird.
+D’un point de vue de l’émetteur, une charge fictive ne peut pas être distinguée d’une antenne bien adaptée, car la puissance d’émission n’est pas réfléchie.
 </indepth>
 
-% [question:VD111] 
+% [question:VD111]
 [question:VU004]
 [question:NJ202]
 [question:NF107]
 
 ---
 
-Ganz vermeiden lassen sich Aussendungen zum Abstimmen nicht, beispielsweise bei der Benutzung von automatischen Antennenanpassgeräten. Wenn diese Art von Aussendungen allerdings so kurz wie möglich erfolgen, sind sie zulässig, auch wenn nur ein Träger ohne Modulation gesendet wird.
+Il est impossible d’éviter totalement les émissions lors des réglages, par exemple lors de l’utilisation d’un appareil d’adaptation automatique d’antenne. Cependant, si ces émissions sont aussi brèves que possible, elles sont autorisées, même si seul un signal porteur non modulé est émis.
 
 <attention>
-Wenn man sein Antennenanpassgerät abstimmt, sollte dies nur auf freien Frequenzen erfolgen. Ansonsten kann man andere Verbindungen stören.
+Lors du réglage de son appareil d’adaptation d’antenne, cela ne doit être fait que sur des fréquences libres. Sinon, on risque de perturber d’autres liaisons.
 </attention>
 
 % [question:VD112]

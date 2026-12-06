@@ -1,27 +1,27 @@
-Zur Verbindung von Koaxialkabeln kommen spezielle *Koaxialsteckverbinder* zum Einsatz. Sie bestehen genauso wie Koaxialkabel aus einem Innen- und Außenleiter. Man unterscheidet die Steckverbinder in zwei Teile, den männlichen Stecker und die weibliche Kupplung:
-* Stecker (männlich), bei dem ein Kontaktstift nach außen weist
-* Kupplung (weiblich) mit einer nach innen weisenden Kontaktöffnung
+Pour relier des câbles coaxiaux, on utilise des *connecteurs coaxiaux* spécifiques. Comme les câbles coaxiaux, ils sont composés d’un conducteur intérieur et d’un conducteur extérieur. On distingue deux parties dans les connecteurs :
+* Fiche (mâle), dont une broche de contact dépasse vers l’extérieur
+* Douille (femelle) avec une ouverture de contact orientée vers l’intérieur
 
 <indepth>
-Eine in ein Gerät eingebaute Kupplung wird als *Buchse* und ein eingebauter Stecker als *Einbaustecker* bezeichnet.
+Une douille intégrée dans un appareil est appelée *embase* et une fiche intégrée est appelée *fiche encastrée*.
 </indepth>
 
 <attention>
-Koaxialsteckverbinder sind empfindlich und dürfen nicht beschädigt sein. Es sollte darauf geachtet werden, Koaxialstecker immer sorgfältig und fest anzuschrauben!
+Les connecteurs coaxiaux sont fragiles et ne doivent pas être endommagés. Il faut veiller à toujours visser soigneusement et fermement les fiches coaxiales !
 </attention>
 
-Das metallische Außengehäuse des Koaxialsteckers bzw. der Koaxialkupplung wird mit dem Außenleiter des Koaxialkabels (Abschirmgeflecht, -folie) verbunden. Ebenso werden die Innenleiter von Steckverbinder und Koaxialkabel miteinander verbunden. Die Verbindungen werden gut leitend hergestellt, meist durch Löten oder Crimpen (Verpressen).
+Le boîtier métallique extérieur du connecteur coaxial ou de la douille coaxiale est relié au conducteur extérieur du câble coaxial (tresse de blindage, feuille de blindage). De même, les conducteurs intérieurs du connecteur et du câble coaxial sont reliés entre eux. Les connexions sont réalisées avec une bonne conductivité, généralement par soudure ou sertissage.
 
 ---
 
-Einige im Amateurfunk häufiger anzutreffende Koaxialsteckverbinder müssen für die Prüfung an ihrer Bauform erkannt werden. Daher gehen wir in den nächsten Abschnitten auf folgende vier Steckverbinder näher ein:
+Certains connecteurs coaxiaux fréquemment utilisés en radioamateurisme doivent être reconnus à leur forme pour l’examen. C’est pourquoi nous abordons dans les sections suivantes les quatre connecteurs suivants :
 * PL
 * N
 * BNC
 * SMA
 
 <indepth>
-Da Koaxialkabel *unterschiedliche Kabeldurchmesser* aufweisen, muss drauf geachtet werden, einen zum Kabeldurchmesser passenden Steckverbinder zu verwenden. Nicht jeder Steckverbinder passt zu allen Kabelstärken und einige Steckverbinder sind in unterschiedlichen Ausführungen für verschiedene Kabeldurchmesser erhältlich. 
+Comme les câbles coaxiaux ont *des diamètres différents*, il faut veiller à utiliser un connecteur adapté au diamètre du câble. Tous les connecteurs ne conviennent pas à tous les diamètres de câble et certains connecteurs existent en différentes versions pour différents diamètres de câble.
 </indepth>
 
-Welcher Steckverbinder für einen bestimmten Einsatzzweck gewählt wird, hängt insbesondere vom genutzten Frequenzbereich und der Sendeleistung, aber auch vom verwendeten Kabeltyp ab. Steckverbinder sollten den gleichen *Wellenwiderstand* wie das Koaxialkabel haben, um unerwünschte Reflexionen zu vermeiden.
+Le choix d’un connecteur pour une application spécifique dépend notamment de la bande de fréquences utilisée, de la puissance d’émission, mais aussi du type de câble utilisé. Les connecteurs doivent avoir la même *impédance caractéristique* que le câble coaxial afin d’éviter les réflexions indésirables.

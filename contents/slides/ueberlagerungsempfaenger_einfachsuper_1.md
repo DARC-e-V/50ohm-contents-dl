@@ -1,30 +1,28 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
 <left>
-* Mischprozess mit einer Oszillatorfrequenz
-* Konstante *Zwischenfrequenz*
-* Bessere *Selektivität* des Empfangssignals
-* Filter müssen nicht veränderlich sein
-* Höhere *Trennschärfe*
+* Processus de mélange avec une fréquence de l’oscillateur
+* *Fréquence intermédiaire* constante
+* Meilleure *sélectivité* du signal reçu
+* Les filtres n’ont pas besoin d’être variables
+* Meilleure *sélectivité*
 </left>
 <right>
-[picture:803:ueberlagerungsempfaenger_einfachsuper:Überlagerungsempfänger (Einfachsuper); die notwendigen Filter sind der Übersichtlichkeit halber in den Verstärkerstufen enthalten]
+[picture:803:ueberlagerungsempfaenger_einfachsuper:Récepteur superhétérodyne (Einfachsuper) ; les filtres nécessaires sont inclus dans les étages amplificateurs pour plus de clarté]
 </right>
 <note>
-* Nicht veränderliche Filter können besser konstruiert werden
-* Das "super" im Namen stammt vom Lateinischen "über"
+* Des filtres non variables peuvent être mieux conçus
+* Le terme « super » dans le nom provient du latin « super »
 </note>
 
 ---
 [question:EF102]
 ---
 
-## Zwischenfrequenz
+## Fréquence intermédiaire
 
-* Eine Frequenz, auf die für die weitere Verarbeitung gemischt wird
-* Im einfachsten Fall die NF $\rightarrow$ Direktüberlagerungsempfänger
-* Bei NF muss die Oszillatorfrequenz nahe der Empfangsfrequenz sein
-* Der HB9-Kurs behandelt Mehrfachsuper-Empfänger mit mehreren Zwischenfrequenzen
+* Une fréquence sur laquelle le signal est transposé pour le traitement ultérieur
+* Dans le cas le plus simple, la BF $\rightarrow$ récepteur à conversion directe
+* Pour la BF, la fréquence de l’oscillateur doit être proche de la fréquence de réception
+* La section A traite des récepteurs superhétérodynes multiples avec plusieurs fréquences intermédiaires
 
 ---
 [question:EF208]

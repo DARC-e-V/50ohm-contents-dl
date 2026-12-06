@@ -13,14 +13,14 @@
 \def\b{3}
 \def\c{4}
 
-% Erde im Brennpunkt
+% Terre im Brennpunkt
 \coordinate (Earth) at (-\c,0);
 
 % Ellipse
 \draw[thick] (0,0) ellipse (\a cm and \b cm);
 
 % ============================================================
-% Erde
+% Terre
 % ============================================================
 
 \filldraw[
@@ -31,16 +31,16 @@
 (Earth) circle (0.42cm);
 
 \node[below left=4pt] at (Earth)
-    {\textbf{Erde}};
+    {\textbf{Terre}};
 
 % ============================================================
 % Zwei Satellitenpositionen
 % ============================================================
 
-% Position 1: weit von der Erde entfernt
+% Position 1: weit von der Terre entfernt
 \coordinate (S1) at (4.0,2.0);
 
-% Position 2: näher bei der Erde
+% Position 2: näher bei der Terre
 \coordinate (S2) at (-1.0,-2.83);
 
 % Satellit an Position 1
@@ -105,15 +105,15 @@ arc[
 % Geschwindigkeiten
 % ============================================================
 
-% Geschwindigkeitsvektor nahe Erde
+% Geschwindigkeitsvektor nahe Terre
 \draw[very thick,->]
     (S2) -- ++(-1.1,0.25)
-    node[below left] {\textbf{schneller}};
+    node[below left] {\textbf{plus rapide}};
 
 % Geschwindigkeitsvektor weit entfernt
 \draw[very thick,->]
     (S1) -- ++(-0.45,0.35)
-    node[above right] {\textbf{langsamer}};
+    node[above right] {\textbf{plus lent}};
 
 % ============================================================
 % Beschriftung der beiden Flächen
@@ -127,7 +127,7 @@ arc[
 
 \node[align=center] at (1.0,-3.9)
     {$A_1=A_2$\\
-     gleiche Zeit};
+     même durée};
 
 % ============================================================
 % Grosse Halbachse
@@ -135,7 +135,7 @@ arc[
 
 \draw[<->,thin]
     (-5.46,-1.99) -- (4.54,-1.99)
-    node[midway,below] {grosse Halbachse $a$};
+    node[midway,below] {grand axe $a$};
 
 % ============================================================
 % Keplersche Gesetze
@@ -146,9 +146,9 @@ arc[
     anchor=west
 ] at (-5.2,4.15)
 {
-\textbf{1. Keplersches Gesetz}\\
-Der Satellit bewegt sich auf einer Ellipse.\\
-Die Erde befindet sich in einem Brennpunkt.
+\textbf{1. Première loi de Kepler}\\
+Le satellite se déplace sur une ellipse.\\
+La Terre se trouve dans un foyer.
 };
 
 \node[
@@ -156,8 +156,8 @@ Die Erde befindet sich in einem Brennpunkt.
     anchor=west
 ] at (-5.2,-4.35)
 {
-\textbf{2. Keplersches Gesetz}\\
-In gleichen Zeiten werden gleiche Flächen überstrichen.
+\textbf{2. Deuxième loi de Kepler}\\
+Des surfaces égales sont balayées pendant des durées égales.
 };
 
 \node[
@@ -165,7 +165,7 @@ In gleichen Zeiten werden gleiche Flächen überstrichen.
     anchor=west
 ] at (1.4,-4.35)
 {
-\textbf{3. Keplersches Gesetz}\\
+\textbf{3. Troisième loi de Kepler}\\
 $\displaystyle \frac{T^2}{a^3}=\mathrm{konstant}$
 };
 

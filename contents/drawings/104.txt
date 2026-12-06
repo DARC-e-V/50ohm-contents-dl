@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Anzeigefeld eines Frequenzzählers mit der Anzeige „145.00137 MHz“ und einem „X“ über der 7.
+1) Description courte : Champ d'affichage d'un compteur de fréquence avec l'affichage « 145.00137 MHz » et un « X » au-dessus du 7.
 
-2) Ausführliche Beschreibung: Gezeigt ist das Anzeigefeld eines Frequenzzählers mit der Anzeige „145.00137“. Rechts vom Anzeigefeld steht die Einheit „MHz“. Oberhalb der 7 steht ein „X“.
+2) Description détaillée : Le champ d'affichage d'un compteur de fréquence est montré avec l'affichage « 145.00137 ». À droite du champ d'affichage, l'unité « MHz » est indiquée. Au-dessus du 7, un « X » est visible.

@@ -1,21 +1,22 @@
-Wir hatten bereits
+Nous avions déjà
 
 $\lambda = \dfrac{c_0}{f}$
 
-Doch wie kommt man zu
+Mais comment obtient-on
 $c_0 = f \cdot \lambda$
-und
+et
 $f = \dfrac{c_0}{\lambda}$
 ?
 
 ---
-## Mathematischer Ansatz
+## Approche mathématique
 
-$\lambda = \dfrac{c_0}{f}$ soll nach $f$ umgestellt werden.
+On souhaite isoler $f$ dans l’équation
+$\lambda = \dfrac{c_0}{f}$.
 
 ---
-#### 1. Schritt
-Multiplikation auf beiden Seiten mit $f$, um es nach links zu bekommen.
+#### 1<sup>re</sup> étape
+Multiplier les deux côtés par $f$ pour faire passer ce terme à gauche.
 
 <fragment>
 $\lambda = \dfrac{c_0}{f} \quad\quad\quad | \cdot f$
@@ -24,18 +25,18 @@ $\lambda = \dfrac{c_0}{f} \quad\quad\quad | \cdot f$
 $\lambda\cdot f = \dfrac{c_0 \cdot f}{f}$
 </fragment>
 <fragment>
-Nach Kürzen
+Après simplification
 $\lambda \cdot f = c_0$
 </fragment>
 
 <note>
-* $|~\cdot f$ bedeutet, die Operation wird auf beiden Seiten durchgeführt
-* $f$ geteilt durch $f$ ergibt 1, weshalb gekürzt werden darf
+* $|~\cdot f$ signifie que l’opération est appliquée des deux côtés
+* $f$ divisé par $f$ donne 1, ce qui permet la simplification
 </note>
 
 ---
-#### 2. Schritt
-Dividieren auf beiden Seiten mit $\lambda$, um es nach rechts zu bekommen.
+#### 2<sup>e</sup> étape
+Diviser les deux côtés par $\lambda$ pour isoler $f$ à droite.
 
 <fragment>
 $\lambda \cdot f = c_0 \quad\quad\quad |: \lambda$

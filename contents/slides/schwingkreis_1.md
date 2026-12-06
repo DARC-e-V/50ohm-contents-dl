@@ -1,22 +1,22 @@
-* Kondensatoren und Spulen haben frequenzabhängige Widerstände
-* Damit sind passive Filterschaltungen möglich, um nur bestimmte Frequenzen passieren zu lassen
+* Les condensateurs et les bobines présentent des impédances dépendantes de la fréquence
+* Ainsi, des circuits de filtrage passifs permettent de laisser passer uniquement certaines fréquences
 
 <fragment>
-*Zur Erinnerung*
-* Kondensator blockiert niedrige Frequenzen und  lässt hohe Frequenzen durch
-* Spule blockiert hohe Frequenzen und lässt niedrige Frequenzen durch
+*Pour rappel*
+* Un condensateur bloque les basses fréquences et laisse passer les hautes fréquences
+* Une bobine bloque les hautes fréquences et laisse passer les basses fréquences
 </fragment>
 
 ---
-## Hochpass
+## Passe-haut
 <left>
-* Bei niedrigen Frequenzen hat der Kondensator einen sehr hohen Widerstand
-* Schaltung wirkt wie ein frequenzabhängiger Spannungsteiler
-* $U_\text{A}$ ist dadurch sehr klein
+* Aux basses fréquences, le condensateur présente une impédance très élevée
+* Le circuit se comporte comme un diviseur de tension dépendant de la fréquence
+* $U_\text{A}$ est donc très faible
 </left>
 <right>
-[picture:592:e_hochpass:Filtercharakteristik eines Hochpass]
-[picture:195:e_hochpass_rc:Hochpass aus Kondensator und Widerstand]
+[picture:592:e_hochpass:Caractéristique de filtrage d'un passe-haut]
+[picture:195:e_hochpass_rc:Passe-haut composé d'un condensateur et d'une résistance]
 </right>
 
 ---
@@ -26,25 +26,24 @@
 ---
 [question:ED212]
 <note>
-* Auch mit Kondensator und Spule möglich
+* Possible également avec un condensateur et une bobine
 </note>
 ---
 [question:ED213]
 <note>
-* Bei niedrigen Frequenzen erzeugt die erste Spule fast einen Kurzschluss
+* Aux basses fréquences, la première bobine crée presque un court-circuit
 </note>
 
-
 ---
-## Tiefpass
+## Passe-bas
 <left>
-* Bei niedrigen Frequenzen hat der Kondensator einen sehr hohen Widerstand
-* Schaltung wirkt wie ein frequenzabhängiger Spannungsteiler
-* $U_\text{A}$ ist dadurch sehr groß
+* Aux basses fréquences, le condensateur présente une impédance très élevée
+* Le circuit se comporte comme un diviseur de tension dépendant de la fréquence
+* $U_\text{A}$ est donc très élevée
 </left>
 <right>
-[picture:591:e_hochpass:Filtercharakteristik eines Tiefpass]
-[picture:175:e_tiefpass_rc:Tiefpass aus Kondensator und Widerstand]
+[picture:591:e_hochpass:Caractéristique de filtrage d'un passe-bas]
+[picture:175:e_tiefpass_rc:Passe-bas composé d'un condensateur et d'une résistance]
 </right>
 
 ---
@@ -54,29 +53,29 @@
 ---
 [question:ED209]
 <note>
-* Auch mit Spule und Kondensator möglich
+* Possible également avec une bobine et un condensateur
 </note>
 ---
 [question:ED210]
 <note>
-* Bei hohen Frequenzen erzeugt der erste Kondensator fast einen Kurzschluss
+* Aux hautes fréquences, le premier condensateur crée presque un court-circuit
 </note>
 
 ---
-## Serienschwingkreis
+## Circuit oscillant série
 <left>
-* Es gibt eine Resonanzfrequenz, bei der der Wechselstromwiderstand (Impedanz) sehr gering ist
-* Bandpass, Saugkreis (eine Frequenz wird rausgesaugt)
+* Il existe une fréquence de résonance à laquelle l'impédance est très faible
+* Passe-bande, circuit bouchon (une fréquence est éliminée)
 </left>
 <right>
-%[picture:593:e_serienschwingkreis:Filtercharakteristik eines Serienschwingkreis]
-[picture:189:e_serienschwingkreis_z:Impedanzverlauf eines Serienschwingkreis]
-[picture:757:e_serienschwingkreis_cl:Serienschwingkreis aus Kondensator und Spule]
+%[picture:593:e_serienschwingkreis:Caractéristique de filtrage d'un circuit oscillant série]
+[picture:189:e_serienschwingkreis_z:Évolution de l'impédance d'un circuit oscillant série]
+[picture:757:e_serienschwingkreis_cl:Circuit oscillant série composé d'un condensateur et d'une bobine]
 </right>
 <note>
-* Es wird der Impedanzverlauf gezeigt
-* Die Filtercharakteristik ist in einer der kommenden Fragen
- </note>
+* L'évolution de l'impédance est représentée
+* La caractéristique de filtrage sera abordée dans une des questions suivantes
+</note>
 
 ---
 [question:ED203]
@@ -85,23 +84,22 @@
 ---
 [question:ED215]
 
-
 ---
-## Parallelschwingkreis
+## Circuit oscillant parallèle
 <left>
-* Es gibt eine Resonanzfrequenz, bei der der Wechselstromwiderstand (Impedanz) sehr hoch ist
-* Bandsperre, Sperrkreis
+* Il existe une fréquence de résonance à laquelle l'impédance est très élevée
+* Filtre coupe-bande, circuit bouchon
 </left>
 <right>
-%[picture:594:e_parallelschwingkreis:Filtercharakteristik eines Parallelschwingkreis]
-[picture:190:e_parallelschwingkreis_z:Impedanzverlauf eines Parallelschwingkreis]
-[picture:755:e_parallelschwingkreis_cl:Parallelschwingkreis aus Kondensator und Spule]
+%[picture:594:e_parallelschwingkreis:Caractéristique de filtrage d'un circuit oscillant parallèle]
+[picture:190:e_parallelschwingkreis_z:Évolution de l'impédance d'un circuit oscillant parallèle]
+[picture:755:e_parallelschwingkreis_cl:Circuit oscillant parallèle composé d'un condensateur et d'une bobine]
 </right>
 <note>
-* Es wird der Impedanzverlauf gezeigt
-* Die Filtercharakteristik ist in einer der kommenden Fragen
- </note>
- 
+* L'évolution de l'impédance est représentée
+* La caractéristique de filtrage sera abordée dans une des questions suivantes
+</note>
+
 ---
 [question:ED204]
 ---
@@ -111,11 +109,10 @@
 ---
 [question:ED214]
 
-
 ---
-## Kondensatortyp
-* kein Elektrolyt, da diese nur bei Gleichspannung funktionieren
-* Keramik- oder Luftkondensatoren können für hohe Frequenzen eingesetzt werden
+## Type de condensateur
+* Pas de condensateur électrolytique, car ceux-ci ne fonctionnent qu'en tension continue
+* Les condensateurs céramiques ou à air peuvent être utilisés pour les hautes fréquences
 
 ---
 [question:ED216]

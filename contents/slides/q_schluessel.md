@@ -1,101 +1,112 @@
-## Q-Gruppen
+## Groupes Q
 <left>
-* In Radio Regulations (RR) definiert
-* 3 Zeichen lang
-* Nutzung als Frage, Antwort oder Aufforderung
+* Définis dans le règlement des radiocommunications (RR)
+* Composés de 3 caractères
+* Utilisés comme question, réponse ou instruction
 </left>
 <right>
 <fragment>
-Wird ein Fragezeichen angehangen, wird aus einer Aussage eine Frage:
+L'ajout d'un point d'interrogation transforme une affirmation en question :
   
 QTH Berlin $\rightarrow$ QTH?
 </fragment>
 </right>
 <note>
-* QTH Berlin &rarr; Mein Standort ist Berlin
-* QTH? &rarr; Wo ist Dein Standort?
+* QTH Berlin &rarr; Ma position est Berlin
+* QTH? &rarr; Quelle est votre position ?
 </note>
 
 ---
 [question:VA407]
 
 ---
-* QRV: Ich bin bereit (ich bin *v*orbereitet)
-* QRM: Störung, bzw. als Frage: Werden Sie gestört? &rarr; *M*enschengemachte Störung, z. B. durch eine Photovoltaikanlage oder eine Sendung auf Nachbarfrequenz
-* QTH: Mein Standort ist ..., z. B. "QTH Berlin"
+* QRV : Je suis prêt (je suis *v*准备好)
+* QRM : Perturbation, ou en question : Êtes-vous perturbé ? &rarr; *M*an-made, par exemple une installation photovoltaïque ou une émission sur une fréquence voisine
+* QTH : Ma position est ..., par exemple « QTH Berlin »
 
 ---
 [question:BB204]
 
+
 ---
-* QRT: Stellen Sie die Übermittlung ein (*t*erminate = beenden)
-* QRZ?: Wer hat mich gerufen? (Aufforderung: Rufzeichen ein *z*weites Mal nennen)
-* QSL: Empfangsbestätigung bzw. als Frage: Bitte um Empfangsbestätigung (alles ge*l*oggt?)
+* QRT : Arrêtez la transmission (*t*erminer)
+* QRZ? : Qui m'a appelé ? (Instruction : répéter l'indicatif d’appel une *z*ième fois)
+* QSL : Accusé de réception ou en question : Demande d'accusé de réception (tout est-il *l*oggué ?)
 
 ---
 [question:BB203]
 
+
 ---
-* "QRZ?" wird auf den Amateurfunkbändern oft anstelle von "CQ" verwendet
-* Insbesondere bei einem "Pile Up", wenn viele Stationen eine begehrte Station erreichen wollen
-* Nach dem "Abarbeiten" eines Anrufers sendet die begehrte Station kurz "QRZ?", um weitere Stationen aufzurufen
+* « QRZ? » est souvent utilisé sur les bandes amateur à la place de « CQ »
+* En particulier lors d'un « pile-up », quand de nombreuses stations veulent contacter une station très demandée
+* Après avoir traité un appel, la station très demandée envoie brièvement « QRZ? » pour rappeler d'autres stations
+
 
 ---
 
 [question:BE115]
 
+
 ---
-* QRO: gr*o*ße Leistung, bzw. als Frage: Soll ich die Sendeleistung erhöhen?
-* QSO: umgangssprachlich für Funkverbindung, korrekt als Frage: Können Sie direkt Funkverkehr aufnehmen mit ...?
-* QRX: Ich rufe Sie wieder, bzw. als Frage: Wann werden Sie mich zum Zeitpunkt *X* wieder rufen?
+* QRO : *o*utput élevé, ou en question : Dois-je augmenter la puissance d'émission ?
+* QSO : Terme familier pour liaison radio, correctement en question : Pouvez-vous établir une liaison radio directe avec ... ?
+* QRX : Je vous rappellerai, ou en question : À quel moment *X* me rappellerez-vous ?
 
 ---
 
 [question:BB202]
 
+
 ---
-* QRP: Aufforderung, die Sendeleistung zu verringern
-* Wird auch für Geräte oder Verbindungen mit kleiner Sendeleistung (unter $\qty{5}{\watt}$) verwendet
-* Besonders gut geeignet für CW oder digitale Übertragungsverfahren
+* QRP : Instruction de réduire la puissance d'émission
+* Utilisé également pour les équipements ou les liaisons avec une puissance d'émission faible (moins de $\qty{5}{\watt}$)
+* Particulièrement adapté pour la CW ou les modes de transmission numériques
+
 
 ---
 
 [question:BB205]
 
+
 ---
-* QRN: Atmosphärische Störungen (*n*atürliche Störung, zur Abgrenzung von QRM)
-* QSB: Fading, schwankende Zeichen ("*b*ergauf und *b*ergab")
-* QSY: Frequenzwechsel ("Change Frequenc*y*")
+* QRN : Perturbations atmosphériques (*n*aturelles, pour se différencier de QRM)
+* QSB : Fading, signaux fluctuants (« *b*as et *b*as »)
+* QSY : Changement de fréquence (« Change Frequenc*y* »)
 
 ---
 
 [question:BB201]
 
+
 ---
 [question:BB206]
+
 
 ---
 [question:BE107]
 
---- style="font-size: 0.7em;"
 
-| l: | l: Bedeutung | l: Merkhilfe |
-| QRN | Atmosphärische Störungen | *N*atürliche Störung |
-| QRM | Ich werde gestört | *M*enschengemachte Störung |
-| QRO | Erhöhen Sie die Sendeleistung! | Ein paar Watt *o*bendrauf legen |
-| QRP | Senken Sie die Sendeleistung! | *P*iano (sanft, leise), *P*ssst!|
-| QRT | Stellen Sie die Übermittlung ein! | *T*erminate (Beenden) |
-| QRV | Ich bin bereit | *v*orbereitet |
-[table:n_q_gruppen_1:Alle prüfungsrelevanten Q-Gruppen in der Übersicht mit Merkhilfen]
+--- style=« font-size: 0.7em; »
 
---- style="font-size: 0.7em;"
+| l: | l: Signification | l: Astuce mnémotechnique |
+| QRN | Perturbations atmosphériques | *N*aturelles |
+| QRM | Je suis perturbé | *M*an-made (fait par l'homme) |
+| QRO | Augmentez la puissance d'émission ! | Ajouter quelques watts *o*utput |
+| QRP | Réduisez la puissance d'émission ! | *P*iano (doux, silencieux), *P*ssst ! |
+| QRT | Arrêtez la transmission ! | *T*erminer |
+| QRV | Je suis prêt | *v*准备好 |
+[table:n_q_gruppen_1:Tous les groupes Q pertinents pour l'examen, avec astuces mnémotechniques]
 
-| l: | l: Bedeutung | l: Merkhilfe |
-| QRX? | Wann rufen Sie mich wieder? | Zeitpunkt *X* |
-| QRZ? | Wer hat mich gerufen? | Bitte nenne das Rufzeichen ein *z*weites Mal! |
-| QSB | Fading, Schwankungen | *B*ergauf, *B*ergab |
-| QSL | Ich bestätige den Empfang | Ich habe ge*l*oggt |
-| QSO? | Erreichen Sie Station ... ? |  |
-| QSY | Frequenzwechsel | Change Frequenc*y* |
-| QTH | Mein Standort | *H*ome, *H*eimat |
-[table:n_q_gruppen_2:Alle prüfungsrelevanten Q-Gruppen in der Übersicht mit Merkhilfen]
+
+--- style=« font-size: 0.7em; »
+
+| l: | l: Signification | l: Astuce mnémotechnique |
+| QRX? | Quand me rappellerez-vous ? | Moment *X* |
+| QRZ? | Qui m'a appelé ? | Veuillez répéter l'indicatif d’appel une *z*ième fois ! |
+| QSB | Fading, fluctuations | *B*as et *B*as |
+| QSL | J'accuse réception | J'ai *l*oggué |
+| QSO? | Pouvez-vous contacter la station ... ? |  |
+| QSY | Changement de fréquence | Change Frequenc*y* |
+| QTH | Ma position | *H*ome, *H*eimat |
+[table:n_q_gruppen_2:Tous les groupes Q pertinents pour l'examen, avec astuces mnémotechniques]

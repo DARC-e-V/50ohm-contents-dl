@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Schaltplan zeigt eine rechteckige Schleife mit einer Induktivität links, erkennbar an den gewickelten Linien. Rechts ist ein Kästchen mit vertikalen gelben Pfeilen, die nach unten zeigen.
+Un schéma électrique montre une boucle rectangulaire avec une inductance à gauche, reconnaissable aux lignes enroulées. À droite, un rectangle contient des flèches jaunes verticales pointant vers le bas.

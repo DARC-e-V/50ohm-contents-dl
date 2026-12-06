@@ -1,16 +1,16 @@
-* Einsatz: Dort, wo man wenig Platz hat
-* Auch an Hochfrequenz-Messgeräten
+* Utilisation : là où l’espace est limité
+* Également sur les appareils de mesure haute fréquence
 
-[photo:74:n_koaxsteckverbinder_sma:SMA-Stecker, hier stark vergrößert]
+[photo:74:n_koaxsteckverbinder_sma:Connecteur SMA, ici fortement agrandi]
 
 ---
 
-* Aus dem WLAN-Bereich gibt es "Reverse-SMA-Verbinder"
-* Bezeichnung weicht ab
-  * Reverse-SMA-Stecker ist eine Buchse
-  * Reverse-SMA-Kupplung ist ein Stecker
-* Verwechslungsgefahr hoch
-* Beide Varianten werden im Amateurfunk verwendet
+* Dans le domaine Wi-Fi, il existe des connecteurs « Reverse-SMA »
+* La désignation diffère
+  * Un connecteur Reverse-SMA est une prise femelle
+  * Un coupleur Reverse-SMA est un connecteur mâle
+* Risque élevé de confusion
+* Les deux variantes sont utilisées en radioamateurisme
 
 
 ---
@@ -18,7 +18,7 @@
 
 ---
 
-Für hohe und höchste Frequenzen sind *N*- und *SMA*-Steckverbindungs-Systeme am besten geeignet
+Pour les fréquences élevées et très élevées, les systèmes de connecteurs *N* et *SMA* sont les plus adaptés
 
 ---
 [question:NG206]

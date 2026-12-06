@@ -1,25 +1,25 @@
-Nicht jede technisch empfangbare Aussendung darf auch abgehört werden. Das Abhörverbot steht heute in § 5 des *Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes* (TDDDG). 
+Toute émission techniquement recevable ne peut pas être écoutée. L’interdiction d’écoute est aujourd’hui stipulée à l’article 5 de la *loi sur les services de télécommunication, les services numériques et la protection des données* (TDDDG).
 
-Mit einer Funkanlage dürfen Nachrichten abgehört werden, die für
+Avec une installation radio, il est permis d’écouter les messages destinés
 
-* den Betreiber der Funkanlage,
-* Funkamateure,
-* die Allgemeinheit oder
-* einen unbestimmten Personenkreis
+* à l’exploitant de l’installation radio,
+* aux radioamateurs,
+* au public ou
+* à un cercle indéterminé de personnes.
 
-bestimmt sind. Amateurfunkverkehr darf ein SWL daher hören. Das absichtliche Abhören des nicht öffentlich gesprochenen Wortes ist dagegen unzulässig und kann strafbar sein.
+Un SWL peut donc écouter les communications radioamateurs. En revanche, l’écoute intentionnelle de paroles non destinées au public est interdite et peut être passible de sanctions.
 
 [question:SWL001]
 [question:SWL002]
 
-Wird eine nicht für den Hörer bestimmte Nachricht unbeabsichtigt empfangen, dürfen weder ihr Inhalt noch die Tatsache des Empfangs anderen mitgeteilt werden. Gesetzlich vorgesehene Ausnahmen und besondere Ermächtigungen bleiben unberührt. In Not- und Katastrophenfällen kann außerdem der Schutz wichtiger Rechtsgüter Vorrang haben.
+Si un message non destiné à l’auditeur est reçu par inadvertance, ni son contenu ni le fait de sa réception ne doivent être communiqués à des tiers. Les exceptions prévues par la loi et les autorisations spéciales restent inchangées. En cas d’urgence ou de catastrophe, la protection de droits importants peut également primer.
 
 [question:SWL003]
 
 <attention>
-Eine frei zugängliche Frequenz oder ein technisch geeigneter Empfänger bedeutet nicht automatisch, dass der Inhalt legal abgehört oder weitergegeben werden darf.
+Le fait qu’une fréquence soit librement accessible ou qu’un récepteur soit techniquement adapté ne signifie pas automatiquement que son contenu peut être écouté ou diffusé légalement.
 </attention>
 
 <tip>
-Für die Praxis gilt: auf Amateurfunkbändern, Rundfunk und ausdrücklich für die Allgemeinheit bestimmten Aussendungen bleiben. Zufällig empfangene fremde Nachrichten werden weder aufgezeichnet noch weitererzählt.
+En pratique, cela signifie : rester sur les bandes radioamateurs, les émissions de radiodiffusion et les émissions explicitement destinées au public. Les messages étrangers reçus par hasard ne sont ni enregistrés ni répétés.
 </tip>

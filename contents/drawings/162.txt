@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Schaltplan in rechteckiger Leitungsführung mit einem horizontalen Leiter und jeweils einem Anschlusspunkt links und rechts; im horizontalen Leiter ein Widerstand mit einem parallel geschalteten Kondensator.
+1) Description courte : <em>Schéma électrique</em> en forme de ligne rectangulaire avec un conducteur horizontal et un point de connexion à gauche et à droite ; dans le conducteur horizontal, une <em>résistance</em> avec un <em>condensateur</em> monté en parallèle.
 
-2) Ausführliche Beschreibung: Die Abbildung besteht aus einem Schaltplan in rechteckiger Leitungsführung mit einem horizontalen Leiter und jeweils einem Anschlusspunkt links und rechts. Im horizontalen Leiter gibt es einen Widerstand mit einem parallel geschalteten Kondensator.
+2) Description détaillée : L'illustration montre un <em>schéma électrique</em> en forme de ligne rectangulaire avec un conducteur horizontal et un point de connexion à gauche et à droite. Dans le conducteur horizontal se trouve une <em>résistance</em> avec un <em>condensateur</em> monté en parallèle.

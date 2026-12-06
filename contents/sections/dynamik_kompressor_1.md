@@ -1,11 +1,11 @@
-Bei Aussteuerung eines amplitudenmodulierten Senders durch Sprachmodulation, der in Telefonie betrieben wird (z.B. SSB oder AM), entstehen aufgrund der Charakteristik der menschlichen Sprache starke Schwankungen der Amplitude des Ausgangssignals des Senders. Hierdurch entstehen im Sendesignal Zeitabschnitte niedriger bzw. leiser Aussteuerung, die die Verständlichkeit des Signals beim Empfänger verringern können.
+Lors de la modulation d'un émetteur à modulation d'amplitude par un signal vocal utilisé en téléphonie (par exemple BLU ou MA), les caractéristiques de la voix humaine entraînent de fortes variations de l'amplitude du signal de sortie de l'émetteur. Cela crée des périodes de faible niveau ou de faible intensité dans le signal émis, qui peuvent réduire l'intelligibilité du signal à la réception.
 
-Um die Aussteuerung des Senders und die Verständlichkeit der Modulation in diesen Zeitabschnitten zu verbessern, wird das Signal zunächst hinsichtlich seiner Amplitudenschwankungen komprimiert, wie in Abbildung [ref:e_kompressor] dargestellt. Laute Signalanteile werden dabei durch die nichtlineare Kennlinie gezielt abgeschwächt. In einem zweiten Schritt wird das gesamte Signal wieder verstärkt. Dadurch werden auch die zuvor leisen Signalanteile angehoben, sodass insgesamt ein höherer und gleichmäßigerer durchschnittlicher Sendepegel am Ausgang des Senders erreicht wird.
+Pour améliorer le niveau de modulation de l'émetteur et l'intelligibilité du signal pendant ces périodes, le signal est d'abord comprimé en fonction de ses variations d'amplitude, comme illustré dans la figure [ref:e_kompressor]. Les composantes fortes du signal sont ainsi atténuées de manière ciblée par la caractéristique non linéaire. Dans un deuxième temps, l'ensemble du signal est à nouveau amplifié. Cela permet également d'augmenter les composantes du signal initialement faibles, de sorte qu'un niveau d'émission moyen plus élevé et plus uniforme est obtenu à la sortie de l'émetteur.
 
-Hierdurch wird das Signal beim Empfänger prägnanter und durchdringender bei angemessener Einstellung der Komprimierung. Bei den meisten Geräten wird diese Funktion *Kompressor* oder auch *Dynamic Compressor* genannt.
+Cela rend le signal plus percutant et plus intelligible à la réception, à condition que la compression soit réglée de manière appropriée. Dans la plupart des appareils, cette fonction est appelée *compresseur* ou *Dynamic Compressor*.
 
 <margin>
-[picture:1043:e_kompressor:Funktionsweise eines Kompressors]
+[picture:1043:e_kompressor:Fonctionnement d'un compresseur]
 </margin>
 
 [question:EF306]

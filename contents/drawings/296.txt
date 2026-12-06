@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Diagramm mit einer horizontalen Achse, die mit "t" beschriftet ist, und einer vertikalen Achse, die mit "U_A" beschriftet ist. Die vertikale Achse hat Markierungen bei -2 V, -1 V, 0 V, 1 V und 2 V. Eine wellenförmige Linie verläuft zwischen den Punkten 2 V und -2 V entlang der Zeitachse.
+Un diagramme avec un axe horizontal étiqueté « t » et un axe vertical étiqueté « U_A ». L'axe vertical a des repères à -2 V, -1 V, 0 V, 1 V et 2 V. Une ligne ondulée passe entre les points 2 V et -2 V le long de l'axe temporel.

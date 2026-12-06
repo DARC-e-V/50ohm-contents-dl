@@ -1,55 +1,53 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+### Concours
 
-### Contest
-
-* Im Amateurfunk finden auch Wettbewerbe statt, die als Contest bezeichnet werden.
-* Ziel: möglichst viele Funkverbindungen in einer begrenzten Zeit herstellen
-* Conteste dienen dem sportlichen Wettkampf, aber auch dazu, die eigene Amateurfunkstation und Betriebsabwicklung zu verbessern.
-* Regeln legt der Veranstalter in einer *Ausschreibung* fest
+* En radioamateurisme, des compétitions appelées concours sont également organisées.
+* Objectif : établir le plus grand nombre de liaisons radio en un temps limité.
+* Les concours servent à la fois de compétition sportive et à améliorer sa station radioamateur et sa gestion des opérations.
+* Les règles sont définies par l’organisateur dans un *appel à participation*.
 
 ---
 [question:BE301]
 
 ---
-### Erkennungsmerkmale von Conteststationen
+### Caractéristiques des stations en concours
 
-* Oft erkennt man Conteststationen daran, dass der Namen des Wettbewerbes oder einfach nur "CONTEST" in den CQ-Ruf integriert wird.
-* Zum Beispiel: "CQ FD" oder "CQ Ruhrgebietscontest" oder "CQ Contest".
-* In Telegrafie dann CQ TEST.
-* Beispiel: HB9HQ nimmt portabel am Fieldday-Contest in Telegrafie teil $\rightarrow$ "CQ FD HB9HQ/P TEST"
+* On reconnaît souvent les stations en concours au fait que le nom du concours ou simplement le mot « CONTEST » est intégré dans l’appel CQ.
+* Par exemple : « CQ FD » ou « CQ Ruhrgebietscontest » ou « CQ Contest ».
+* En télégraphie, on utilise CQ TEST.
+* Exemple : DD4UQ participe en portable au Fieldday-Contest en télégraphie → « CQ FD DD4UQ/P TEST »
 
 <note>
-Bei CQ Test handelt es sich nicht um die Durchführung eines Versuchs, beispielsweise zum testen der Antenne
+L’appel CQ TEST ne signifie pas qu’un essai est en cours, par exemple pour tester une antenne.
 </note>
 
 ---
 [question:BE116]
 
 ---
-### Ausschreibung
+### Appel à participation
 
-* Legt Zeitraum und zu nutzende Frequenzbereiche fest
-* Legt fest, welche Informationen in jeder Verbindung ausgetauscht werden müssen, z.B. Rufzeichen, Rapport und Maidenhead-Locator
-* Legt die Bewertungsregeln fest
-* Werden Regeln nicht eingehalten $\rightarrow$ Verbindung wird nicht gewertet oder es kommt zum Punktabzug
+* Définit la période et les bandes de fréquences à utiliser.
+* Précise les informations à échanger lors de chaque liaison, par exemple : indicatif d’appel, rapport et locator Maidenhead.
+* Établit les règles d’évaluation.
+* Si les règles ne sont pas respectées → la liaison n’est pas comptabilisée ou des points sont retirés.
 
 ---
 [question:BE303]
 
 ---
-### Contestverbindungen
+### Liaisons en concours
 
-* Die Verbindungen sind besonders kurz, weil man in der vorgegebenen Zeitdauer möglichst viele Verbindungen herstellen möchte.
+* Les liaisons sont particulièrement courtes, car l’objectif est d’établir le plus grand nombre de contacts dans le temps imparti.
 
 ---
 [question:BE302]
 
 ---
-### Sprint Contest
+### Concours en sprint
 
-* Nach jeder Verbindung muss die CQ-rufende Station die Frequenz der Gegenstation überlassen
-* Man sucht sich dann selbst eine neue freie Frequenz, um wieder CQ zu rufen, oder antwortet auf andere Stationen
-* Ein Blick in die Ausschreibung ist angeraten
+* Après chaque liaison, la station appelant CQ doit libérer la fréquence de la station correspondante.
+* On cherche ensuite une nouvelle fréquence libre pour rappeler CQ ou répondre à d’autres stations.
+* Il est conseillé de consulter l’appel à participation.
 
 ---
-%[question:BE304]
+[question:BE304]

@@ -1,3 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Schaltplan zeigt eine Spannungsquelle mit +13,8 V und 0 V. Ein Widerstand \( R_V \) ist in Reihe geschaltet. Ein Zener-Diode ist parallel zu einem anderen Widerstand \( R_L \) verbunden. Die Ströme \( I_Z \) durch die Diode und \( I_L \) durch den Widerstand \( R_L \) sind mit Pfeilen markiert.
+Schéma électrique montrant une source de tension avec +13,8 V et 0 V. Une résistance \( R_V \) est connectée en série. Une diode Zener est branchée en parallèle avec une autre résistance \( R_L \). Les courants \( I_Z \) traversant la diode et \( I_L \) traversant la résistance \( R_L \) sont indiqués par des flèches.

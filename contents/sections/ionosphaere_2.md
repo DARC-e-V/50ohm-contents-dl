@@ -1,76 +1,75 @@
-Mit den Grundlagen zur Ionosphäre, Sonnenfleckenaktivität und der sogenannten „Toten Zone“ haben wir uns bereits in den Prüfungsfragen in den Abschnitten [sec:ionosphaere] und [sec:tote_zone_1] beschäftigt. Hier werden diese Themen nun weiter vertieft und um zusätzliche Aspekte der Wellenausbreitung ergänzt.
+Nous avons déjà abordé les bases de l'ionosphère, de l'activité des taches solaires et de la soi-disant « zone morte » dans les questions d'examen des sections [sec:ionosphaere] et [sec:tote_zone_1]. Ici, ces sujets seront approfondis et complétés par des aspects supplémentaires de la propagation des ondes.
 
-Die von der Sonne kommende Strahlung schlägt Elektronen aus den Sauerstoff- und Stickstoff-Atomen und -Molekülen der Hochatmosphäre (*Ionisation*). Diese freien Elektronen werden von Funkwellen geeigneter Frequenz zum Schwingen angeregt; das führt letztlich dazu, dass diese Wellen in Richtung Erdoberfläche gebrochen werden. Wie in Abbildung [ref:e_wellenausbreitung_refraktion] zu erkennen ist, erweckt die durch Refraktion – also Brechung – verursachte Richtungsänderung der Funkwellen den Eindruck, sie würden reflektiert.
+Le rayonnement provenant du soleil arrache des électrons aux atomes et molécules d'oxygène et d'azote de la haute atmosphère (*ionisation*). Ces électrons libres sont excités pour osciller par des ondes radio de fréquence appropriée ; cela conduit finalement à ce que ces ondes soient réfractées vers la surface de la terre. Comme on peut le voir sur la figure [ref:e_wellenausbreitung_refraktion], le changement de direction des ondes radio causé par la réfraction donne l'impression qu'elles sont réfléchies.
 
 [question:EH101]
 
-Dieser Prozess verleiht insbesondere der Kurzwelle ihre einzigartigen Fähigkeiten. Dabei bestimmt die Dichte dieser freien Elektronen, welche Frequenzen noch gebrochen werden können: Je höher die Dichte, desto höher die Frequenz. Daher brauchen wir für die oberen Kurzwellenbänder hohe Ionisation und damit ein hohes Maß an der dafür notwendigen Sonnenstrahlung. Deshalb ist insbesondere während des Sonnenfleckenmaximums das $\qty{10}{\meter}$-Band ($\qtyrange{28,0}{29,7}{\mega\hertz}$) tagsüber besonders gut nutzbar – und das selbst bei geringer Sendeleistung.
+Ce processus confère notamment à l'onde courte ses capacités uniques. La densité de ces électrons libres détermine quelles fréquences peuvent encore être réfractées : plus la densité est élevée, plus la fréquence est élevée. C'est pourquoi nous avons besoin d'une ionisation élevée pour les bandes d'ondes courtes supérieures, et donc d'un niveau élevé de rayonnement solaire nécessaire à cela. C'est pourquoi, en particulier pendant le maximum des taches solaires, la bande des $\qty{10}{\meter}$ ($\qtyrange{28,0}{29,7}{\mega\hertz}$) est particulièrement bien utilisable pendant la journée – et cela même avec une faible puissance d'émission.
 
 <margin>
-[picture:865:e_wellenausbreitung_refraktion:Refraktion an Schichten der Ionosphäre]
+[picture:865:e_wellenausbreitung_refraktion:Réfraction sur les couches de l'ionosphère]
 </margin>
 
 [question:EH219]
 
-Andererseits wollen diese freien Elektronen sich sofort wieder mit den Atomrümpfen zu neutralen Atomen verbinden (*Rekombination*) und verlieren dadurch die brechende Wirkung. Nachdem im Sonnenlicht ständig ionisiert und dann wieder rekombiniert wird, stellt sich in bestimmten Höhen ein Gleichgewicht zwischen diesen beiden Vorgängen ein. Diese Gebiete werden als *Regionen* bezeichnet (manchmal auch als "Schichten"). 
+D'autre part, ces électrons libres veulent immédiatement se recombiner avec les noyaux atomiques pour former des atomes neutres (*recombinaison*) et perdent ainsi leur effet réfractant. Comme l'ionisation et la recombinaison se produisent constamment dans la lumière solaire, un équilibre s'établit à certaines hauteurs entre ces deux processus. Ces zones sont appelées *régions* (parfois aussi « couches »).
 
 ---
 
-Für den Kurzwellenbereich sind insbesondere drei Regionen der Ionosphäre von Bedeutung: die D-, E- und F-Region, wie in den Abbildungen [ref:e_wellenausbreitung_refraktion] und [ref:e_schichten_jahreszeiten] dargestellt. Für die Prüfungsfragen der Klasse HB3 ist lediglich ein grundlegendes, qualitatives Verständnis dieser Regionen erforderlich. Dabei sollte man wissen, dass sich die für die Kurzwellen-Fernausbreitung (DX) besonders wichtigen F-Regionen der Ionosphäre in einer Höhe von etwa 130 bis 450 Kilometern befinden. In der Klasse HB9 müssen auch die genauen Höhenlagen der einzelnen Regionen für Tag und Nacht benannt werden können.
+Pour la gamme des ondes courtes, trois régions de l'ionosphère sont particulièrement importantes : les régions D, E et F, comme illustré dans les figures [ref:e_wellenausbreitung_refraktion] et [ref:e_schichten_jahreszeiten]. Pour les questions d'examen de la classe HB3, seule une compréhension fondamentale et qualitative de ces régions est requise. Il faut savoir que les régions F de l'ionosphère, particulièrement importantes pour la propagation à grande distance (DX) en ondes courtes, se situent à une hauteur d'environ 130 à 450 kilomètres. En classe HB9, il faut également pouvoir indiquer les hauteurs exactes des différentes régions pour le jour et la nuit.
 
 [question:EH102]
 
 <margin>
-[picture:874:e_schichten_jahreszeiten:Regionen in Abhängigkeit von der Jahres- und Tageszeit]
+[picture:874:e_schichten_jahreszeiten:Régions en fonction de la saison et de l'heure de la journée]
 </margin>
 
-**D-Region**
+**Région D**
 
-Die niedrigste der Drei ist die *D-Region* in etwa $\num{50}$ bis $\qty{90}{\kilo\meter}$ Höhe. Hier ist allerdings die Gasdichte noch so hoch, dass die zum Schwingen angeregten Elektronen schnell mit anderen Teilchen kollidieren. Dadurch verliert die Funkwelle Energie. Die D-Region *dämpft* also diese Wellen, bis hin zur völligen Auslöschung. Dieser Effekt wird mit steigender Frequenz geringer und ist oberhalb etwa $\qty{10}{\mega\hertz}$ nicht mehr bedeutend.
+La plus basse des trois est la *région D* à environ $\num{50}$ à $\qty{90}{\kilo\meter}$ de hauteur. Cependant, la densité du gaz y est encore si élevée que les électrons excités pour osciller entrent rapidement en collision avec d'autres particules. Cela fait perdre de l'énergie à l'onde radio. La région D *atténue* donc ces ondes, jusqu'à leur extinction complète. Cet effet diminue avec l'augmentation de la fréquence et n'est plus significatif au-dessus d'environ $\qty{10}{\mega\hertz}$.
 
-Wenn nach Sonnenuntergang keine Strahlung von der Sonne mehr kommt, rekombinieren die Elektronen unmittelbar und die D-Region löst sich praktisch auf. Deswegen sind die unteren Kurzwellenbänder, z.B. $\qty{80}{\meter}$ oder $\qty{160}{\meter}$, (genauso wie die Lang- und Mittelwelle) tagsüber weitgehend leer, denn dann können sich die Funkwellen nur über die Bodenwelle ausbreiten, weil die Raumwelle von der D-Region quasi verschluckt wird.
+Lorsqu'après le coucher du soleil, il n'y a plus de rayonnement solaire, les électrons se recombinent immédiatement et la région D se dissout pratiquement. C'est pourquoi les bandes d'ondes courtes inférieures, par exemple $\qty{80}{\meter}$ ou $\qty{160}{\meter}$, (tout comme les ondes longues et moyennes) sont largement vides pendant la journée, car alors les ondes radio ne peuvent se propager que par l'onde de sol, car l'onde spatiale est quasiment absorbée par la région D.
 
 [question:EH210]
 [question:EH105]
 
 ---
 
-**E-Region**
+**Région E**
 
-In $\num{90}$ bis $\qty{130}{\kilo\meter}$ Höhe schließt sich die *E-Region* an, welche wir schon in den Prüfungsfragen im Abschnitt [sec:ionosphaere] kennen gelernt haben. Sie bricht unter normalen Umständen schräg einfallende Funkwellen bis etwa $\qty{10}{\mega\hertz}$, mit einem Sprung können dabei etwas mehr als $\qty{2000}{\kilo\meter}$ überbrückt werde. Auch die E-Region löst sich nach Sonnenuntergang binnen weniger Minuten auf.
+À une hauteur de $\num{90}$ à $\qty{130}{\kilo\meter}$ se trouve la *région E*, que nous avons déjà rencontrée dans les questions d'examen de la classe N. Dans des circonstances normales, elle réfracte les ondes radio incidentes obliquement jusqu'à environ $\qty{10}{\mega\hertz}$, avec un saut pouvant couvrir un peu plus de $\qty{2000}{\kilo\meter}$. La région E se dissout également quelques minutes après le coucher du soleil.
 
-In dieser Region findet sich in den gemäßigten Breiten vor allem in den Sommermonaten ein besonderes Phänomen, die *sporadische E-Schicht* (kurz *Es*). Sie besteht aus meist kleinräumigen, sehr stark ionosierten Bereichen und ist in der Lage, Funkwellen viel höherer Frequenz zu brechen, bis hinauf in das $\qty{2}{\meter}$-Band.
+Dans cette région, on trouve surtout dans les latitudes tempérées pendant les mois d'été un phénomène particulier, la *couche E sporadique* (abrégé *Es*). Elle est constituée de zones généralement de petite taille, très fortement ionisées, et est capable de réfracter des ondes radio de fréquences beaucoup plus élevées, jusqu'à la bande des $\qty{2}{\meter}$.
 
 <margin>
-[picture:733:e_sporadic_e:Refraktion (Brechung) von Funkwellen an stark ionisierten Bereichen der E-Schicht]
+[picture:733:e_sporadic_e:Réfraction d'ondes radio sur des zones fortement ionisées de la couche E]
 </margin>
 
 [question:EH106]
 
 ---
 
-**F-Region**
+**Région F**
 
-Darüber findet sich schließlich die *F-Region*, die sich tagsüber zudem in die F1- und die darüberliegende F2 Region aufspaltet. Letztere kann sich bis in eine Höhe von $\qty{450}{\kilo\meter}$ ausdehnen und ist für die Kurzwellenausbreitung am bedeutsamsten. Denn zum einen erlaubt es ihre größere Höhe, mit einem Sprung Distanzen von bis zu $\qty{4000}{\kilo\meter}$ zu überbrücken. Zum anderen sorgt die geringe Gasdichte in diesen Höhen dafür, dass es sehr lange dauert, bis freie Elektronen wieder ein Ion finden, mit dem sie zu einem neutralen Atom bzw. Molekül rekombinieren können. Deswegen gibt es dort immer genügend freie Elektronen, um Kurzwellen zu brechen. Ihre Anzahl und damit Dichte nimmt aber bei zurückgehender Sonneneintrahlung ab und damit auch die gerade noch zurückgebrochene Frequenz. Daher schließen die oberen Bänder als erstes.
+Au-dessus se trouve enfin la *région F*, qui se divise en outre pendant la journée en région F1 et région F2 sus-jacente. Cette dernière peut s'étendre jusqu'à une hauteur de $\qty{450}{\kilo\meter}$ et est la plus importante pour la propagation en ondes courtes. D'une part, sa plus grande hauteur permet de couvrir des distances allant jusqu'à $\qty{4000}{\kilo\meter}$ avec un saut. D'autre part, la faible densité du gaz à ces hauteurs fait qu'il faut très longtemps avant que les électrons libres ne retrouvent un ion avec lequel ils peuvent se recombiner pour former un atome ou une molécule neutre. C'est pourquoi il y a toujours suffisamment d'électrons libres pour réfracter les ondes courtes. Leur nombre, et donc leur densité, diminue cependant avec la diminution du rayonnement solaire, et avec elle la fréquence qui peut encore être réfractée. C'est pourquoi les bandes supérieures se ferment en premier.
 
 [question:EH103]
 
-Nachdem die E-Region nachts nicht mehr vorhanden ist, verläuft dann der gesamte Langstrecken-Funkverkehr über die F-Region.
+Comme la région E n'est plus présente la nuit, toute la communication radio à longue distance se fait alors via la région F.
 
 [question:EH104]
 
 ---
 
-Zur Ionisation wird Strahlung im extremen Ultraviolett- sowie im Röntgenbereich benötigt. Die Intensität dieser Strahlung, die von der Sonne erzeugt wird, unterliegt mehreren Zyklen. Der bedeutendste davon — wie wir bereits in den Prüfungsfragen im Abschnitt [sec:ionosphaere] gelernt haben — ist der etwa elfjährige Sonnenzyklus (vgl. Abbildung [ref:e_ionosphaere_sonnenflecken]). 
+Pour l'ionisation, un rayonnement dans l'ultraviolet extrême ainsi que dans la gamme des rayons X est nécessaire. L'intensité de ce rayonnement, produit par le soleil, est soumise à plusieurs cycles. Le plus important d'entre eux — comme nous l'avons déjà appris dans les questions d'examen de la classe N — est le cycle solaire d'environ onze ans (cf. figure [ref:e_ionosphaere_sonnenflecken]).
 
 <webmargin>
-[picture:729:e_ionosphaere_sonnenflecken:Die Anzahl der Sonnenflecken, die über den elfjährigen Sonnenzyklus schwankt]
+[picture:729:e_ionosphaere_sonnenflecken:Le nombre de taches solaires, qui fluctue sur le cycle solaire de onze ans]
 </webmargin>
 
 [question:EH107]
 
-Während des Aktivitätsmaximums erreicht die Sonnenaktivität ein besonders hohes Niveau und führt zu einer ausgeprägten Ionisation der F-Region. Deshalb können dann alle oberen Kurzwellenbänder und teilweise sogar das $\qty{6}{\meter}$-Band für DX-Verbindungen genutzt werden, währenddessen im Aktivitätsminimum die Frequenzbänder oberhalb des $\qty{20}{\meter}$-Bandes (z.B. $\qty{10}{\meter}$) meist nicht nutzbar sind.
+Pendant le maximum d'activité, l'activité solaire atteint un niveau particulièrement élevé et conduit à une ionisation marquée de la région F. C'est pourquoi toutes les bandes d'ondes courtes supérieures et parfois même la bande des $\qty{6}{\meter}$ peuvent alors être utilisées pour les liaisons DX, tandis que pendant le minimum d'activité, les bandes de fréquences au-dessus de la bande des $\qty{20}{\meter}$ (par exemple $\qty{10}{\meter}$) ne sont généralement pas utilisables.
 
 [question:EH205]
-Im Abschnitt [sec:ionosphaere_3] werden wir noch mehr über die für unsere Kurzwellenausbreitung so wichtige Ionosphäre lernen.
-
+Dans la section [sec:ionosphaere_3], nous en apprendrons encore plus sur l'ionosphère, si importante pour notre propagation en ondes courtes.

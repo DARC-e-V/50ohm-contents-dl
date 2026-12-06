@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Weltkarte mit hellblauen Ozeanen und weißen Landflächen, überlagert von einem gleichmäßigen blauen Raster, dessen Felder jeweils mit einem Code aus zwei Buchstaben beschriftet sind.
+1) Description courte : Carte du monde avec océans bleu clair et terres blanches, recouverte d'une grille bleue uniforme dont chaque case est étiquetée avec un code de deux lettres.
 
-2) Ausführliche Beschreibung: Die Abbildung zeigt eine Weltkarte mit hellblauen Ozeanen und weißen Landflächen. Die Karte ist überlagert von einem gleichmäßigen Raster aus dunkelblauen Linien, dessen Felder jeweils mit einem Code aus zwei Buchstaben beschriftet sind.
+2) Description détaillée : L'illustration montre une carte du monde avec des océans bleu clair et des terres blanches. La carte est recouverte d'une grille régulière de lignes bleu foncé, dont chaque case est étiquetée avec un code de deux lettres.

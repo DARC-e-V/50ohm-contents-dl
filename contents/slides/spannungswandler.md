@@ -1,46 +1,46 @@
 <left>
-[photo:299:StepUpDownWandler: Abwärts- (Buck) Aufwärts- (Boost) Wandler]
+[photo:299:StepUpDownWandler: Convertisseur abaisseur (Buck) / élévateur (Boost)]
 </left>
 <right>
-* Wandelt Gleichspannungen um $\rightarrow$ DC/DC-Wandler
-* z.B. von $\qty{13,8}{\volt}$ auf $\qty{5}{\volt}\rightarrow$ Step-DOWN (Tiefsetzsteller)
-* z.B. von $\qty{12}{\volt}$ auf $\qty{19}{\volt}\rightarrow$ Step-UP (Hochsetzsteller)
+* Convertit les tensions continues → convertisseur DC/DC
+* Par exemple, de $\qty{13,8}{\volt}$ à $\qty{5}{\volt}$ → abaisseur (Buck)
+* Par exemple, de $\qty{12}{\volt}$ à $\qty{19}{\volt}$ → élévateur (Boost)
 </right>
 <note>
-Der Buck-Boost Converter im Bild kann von 0,5V bis 25V am Ausgang eingestellt werden. Die maximale Leistung beträgt 25W.
+Le convertisseur Buck-Boost de l’image permet de régler la tension de sortie entre 0,5 V et 25 V. La puissance maximale est de 25 W.
 </note>
 ---
-### Wirkungsgrad
+### Rendement
 
-* Es entstehen Verluste durch die Bauteile in der Schaltung
-* Wirkungsgrad $\eta$, meistens in $\%$ angegeben
+* Des pertes surviennent en raison des composants du circuit
+* Rendement $\eta$, généralement exprimé en $\%$
 
 <fragment>
-$\eta = \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}}$
+$\eta = \frac{P_{\mathrm{sortie}}}{P_{\mathrm{entrée}}}$
 </fragment>
 
 ---
 [question:AB213]
 ---
-#### Lösungsweg
-* gegeben: $U_{\textrm{in}} = \qty{12}{\volt}$
-* gegeben: $U_{\textrm{out}} = \qty{5}{\volt}$
-* gegeben: $I_{\textrm{in}} = \qty{2}{\ampere}$
-* gegeben: $I_{\textrm{out}} = \qty{3}{\ampere}$
-* gesucht: $\eta$
+#### Méthode de résolution
+* donné : $U_{\mathrm{entrée}} = \qty{12}{\volt}$
+* donné : $U_{\mathrm{sortie}} = \qty{5}{\volt}$
+* donné : $I_{\textrm{entrée}} = \qty{2}{\ampere}$
+* donné : $I_{\mathrm{sortie}} = \qty{3}{\ampere}$
+* recherché : $\eta$
 
 <fragment>
-$\begin{split} \eta &= \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}} = \frac{U_{\mathrm{out}} \cdot I_{\mathrm{out}}}{U_{\mathrm{in}} \cdot I_{\mathrm{in}}}\\ &= \frac{\qty{5}{\volt} \cdot \qty{3}{\ampere}}{\qty{12}{\volt} \cdot \qty{2}{\ampere}} = \frac{\qty{15}{\watt}}{\qty{24}{\watt}} = \num{0,625} = \qty{62,5}{\percent} \end{split}$
+$\begin{split} \eta &= \frac{P_{\mathrm{sortie}}}{P_{\mathrm{entrée}}} = \frac{U_{\mathrm{sortie}} \cdot I_{\mathrm{sortie}}}{U_{\mathrm{entrée}} \cdot I_{\mathrm{entrée}}}\\ &= \frac{\qty{5}{\volt} \cdot \qty{3}{\ampere}}{\qty{12}{\volt} \cdot \qty{2}{\ampere}} = \frac{\qty{15}{\watt}}{\qty{24}{\watt}} = \num{0,625} = \qty{62,5}{\percent} \end{split}$
 </fragment>
 ---
 [question:AB214]
 ---
-* gegeben: $U_{\mathrm{in}} = \qty{5}{\volt}$
-* gegeben: $U_{\mathrm{out}} = \qty{12}{\volt}$
-* gegeben: $I_{\mathrm{in}} = \qty{3}{\ampere}$
-* gegeben: $I_{\mathrm{out}} = \qty{1}{\ampere}$
-* gesucht: $\eta$
+* donné : $U_{\mathrm{entrée}} = \qty{5}{\volt}$
+* donné : $U_{\mathrm{sortie}} = \qty{12}{\volt}$
+* donné : $I_{\mathrm{entrée}} = \qty{3}{\ampere}$
+* donné : $I_{\mathrm{sortie}} = \qty{1}{\ampere}$
+* recherché : $\eta$
 
 <fragment>
-$\begin{split} \eta &= \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}} = \frac{U_{\mathrm{out}} \cdot I_{\mathrm{out}}}{U_{\mathrm{in}} \cdot I_{\mathrm{in}}}\\ &= \frac{\qty{12}{\volt} \cdot \qty{1}{\ampere}}{\qty{5}{\volt} \cdot \qty{3}{\ampere}} = \frac{\qty{12}{\watt}}{\qty{15}{\watt}} = \num{0,8} = \qty{80}{\percent} \end{split}$
+$\begin{split} \eta &= \frac{P_{\mathrm{sortie}}}{P_{\mathrm{entrée}}} = \frac{U_{\mathrm{sortie}} \cdot I_{\mathrm{sortie}}}{U_{\mathrm{entrée}} \cdot I_{\mathrm{entrée}}}\\ &= \frac{\qty{12}{\volt} \cdot \qty{1}{\ampere}}{\qty{5}{\volt} \cdot \qty{3}{\ampere}} = \frac{\qty{12}{\watt}}{\qty{15}{\watt}} = \num{0,8} = \qty{80}{\percent} \end{split}$
 </fragment>

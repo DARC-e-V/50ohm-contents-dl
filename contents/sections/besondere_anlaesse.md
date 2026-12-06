@@ -1,40 +1,38 @@
-Für besondere Anlässe, die von allgemeiner Bedeutung sind, wie z. B. historische Ereignisse, Stadtfeste und Sportereignisse, können Amateurfunkvereine in der Schweiz Sonderrufzeichen mit vier- bis siebenstelligem Suffix beantragen. So kann die ganze Amateurfunkwelt an einem Ereignis teilhaben.
+Pour des événements particuliers d’importance générale, comme des événements historiques, des fêtes de ville ou des compétitions sportives, les associations de radioamateurisme en Suisse peuvent demander des indicatifs d’appel spéciaux avec un suffixe de quatre à sept caractères. Ainsi, l’ensemble de la communauté radioamateur peut participer à un événement.
 
-Diese speziellen Rufzeichen werden vom BAKOM für maximal ein Jahr zugeteilt. Eine Verlängerung ist nicht möglich. Das Suffix kann, im Gegensatz zu den bisher erwähnten Rufzeichen, aus Ziffern und Buchstaben bestehen. Das letzte Zeichen muss immer ein Buchstabe sein. So sind zum Beispiel auch Kombinationen wie HB100USKA möglich.
+Ces indicatifs spéciaux sont attribués par l’OFCOM pour une durée maximale d’un an. Un renouvellement n’est pas possible. Contrairement aux indicatifs d’appel mentionnés précédemment, le suffixe peut être composé de chiffres et de lettres. Le dernier caractère doit toujours être une lettre. Par exemple, des combinaisons comme HB100USKA sont possibles.
 
 %TODO Bild ändern.
 <margin>
-[photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:QSL-Karte der Klubstation mit dem Sonderrufzeichen DA200TF anlässlich des 200. Geburtstags von Theodor Fontane]
+[photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:QSL de la station de club avec l’indicatif spécial DA200TF à l’occasion du 200e anniversaire de Theodor Fontane]
 </margin>
 
-Funkamateure haben national und international die Möglichkeit, Sonderstationen zu betreiben. Im Ausland können diese Vorgaben jedoch abweichen, so sind beispielsweise in anderen Ländern auch noch längere Rufzeichen möglich. 
-
-% EXR/EVT: gibt es Beschränkungen? kommen die aus den grundsätzlichen Rufzeichenaufbau-Vorgaben?
+Les radioamateurs ont la possibilité, au niveau national et international, d’exploiter des stations spéciales. À l’étranger, les règles peuvent cependant différer, par exemple, des indicatifs d’appel plus longs sont possibles dans certains pays.
 
 <law>
-Direktlink ins [eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Sonderrufzeichens.
-  
-Direktlink zum [Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) wo das unter 1.1.4 beschrieben ist.
+Lien direct vers l’[eGov](https://www.egov.swiss/fr/amateurfunk/rufzeichen-vereine-beschreibung) pour la demande d’un indicatif d’appel spécial.
+
+Lien direct vers la [fiche d’information sur le radioamateurisme](https://www.bakom.admin.ch/fr/amateurfunk#Merkblatt-Amateurfunk) où cela est décrit au point 1.1.4.
 </law>
 
 ---
 
-Aus der Tabelle [ref:n_besondere_anlaesse] kann man erkennen, dass es eine Vielzahl von Möglichkeiten gibt, Funkaktivitäten durchzuführen. Die Aktivierung einer Sonderstation kann sowohl den Aktivierenden als auch den Sammlern sehr viel Freude bereiten. Der Aktivierende ist der Bediener einer Sonderstation. Der Sammler versucht, möglichst viele solche Sonderstationen zu erreichen.
+Le tableau [ref:n_besondere_anlaesse] montre qu’il existe de nombreuses possibilités d’organiser des activités radio. L’activation d’une station spéciale peut apporter beaucoup de joie tant à l’opérateur qu’aux collectionneurs. L’opérateur est la personne qui exploite une station spéciale. Le collectionneur essaie de contacter le plus grand nombre possible de ces stations spéciales.
 
 
-%TODO: HB Sonderrufzeichen zusammensuchen. per Mail bei sekr@uska angefragt ob Liste vorhanden (17.8.26).
+%TODO: Rechercher des indicatifs d’appel spéciaux HB. Demande par e-mail à sekr@uska si une liste existe (17.8.26).
 <webmargin>
-| l: Rufzeichen | l: Zuteilung | X: Ereignis |
-| HB100USKA | 2017 | 1250 Jahre Stadt Bretten |
-| HB9ESAF | 2025 | Eidgenössisches Schwing- und Älplerfest 2025 |
-| DF13DEJU | 2019 | Erstflug der Junkers F 13 |
-| DL73AFUG | 2022 | 73. Geburtstag des Amateurfunkgesetzes |
-| DB50AFZ | 2022 | 50 Jahre Amateurfunkzentrum |
-| DP44N44T | 2022 | 44 Jahre Ortsverband N44 |
+| l: Indicatif d’appel | l: Attribution | X: Événement |
+| HB100USKA | 2017 | 1250 ans de la ville de Bretten |
+| HB9ESAF | 2025 | Fête fédérale des lutteurs et des alpagistes 2025 |
+| DF13DEJU | 2019 | Premier vol du Junkers F 13 |
+| DL73AFUG | 2022 | 73e anniversaire de la loi sur le radioamateurisme |
+| DB50AFZ | 2022 | 50 ans du centre du radioamateurisme |
+| DP44N44T | 2022 | 44 ans de l’association locale N44 |
 | DC0YOTA | 2021 | Youngsters On The Air |
-| DL22MAUS | 2022 | Türen auf mit der Maus! |
-| DL0ELEFANT | 2022 | Türen auf mit der Maus! |
-[table:n_besondere_anlaesse:Beispiele für Sonderstationen]
+| DL22MAUS | 2022 | Portes ouvertes avec la Souris ! |
+| DL0ELEFANT | 2022 | Portes ouvertes avec la Souris ! |
+[table:n_besondere_anlaesse:Exemples de stations spéciales]
 </webmargin>
 
 [question:BD114]

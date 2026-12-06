@@ -1,22 +1,22 @@
-## Hohe Spannungen an Sendeantennen
+## Tensions élevées sur les antennes d'émission
 
 <left>
-[picture:851:a_spannungsbauch:Wie beim klassischen Dipol bilden sich bei der endgespeisten Halbwellenantenne an beiden Enden Spannungsbäuche. Dort ist eine Berührung besonders gefährlich]
+[picture:851:a_spannungsbauch:Comme pour un dipôle classique, une antenne demi-onde alimentée en bout présente des ventres de tension aux deux extrémités. Le contact y est particulièrement dangereux]
 </left>
 <right>
-* Die Spannungen sind ungleich verteilt
-* Beim klassischen Dipol bilden sich an beiden Enden Spannungsbäuche mit hohen Spannungen, die selbst bei geringen Sendeleistungen (wenige Watt) eine erhebliche Verletzungsgefahr darstellen
+* Les tensions sont inégalement réparties
+* Pour un dipôle classique, des ventres de tension apparaissent aux deux extrémités avec des tensions élevées, représentant un danger important même pour de faibles puissances d'émission (quelques watts)
 </right>
 
 ---
-## Abhängigkeit von Antennentyp und Sicherheit
+## Dépendance du type d'antenne et sécurité
 
 <left>
-[picture:852:a_spannungsbauch_multiband:Eine endgespeiste Halbwellenantenne für das $\qty{80}{\meter}$-Band kann ohne Probleme auch für das $\qty{20}{\meter}$-Band genutzt werden. In diesem Fall bilden sich mehrere Spannungsbäuche aus. Deshalb ist Verletzungsgefahr nicht nur an den Antennenenden besonders hoch, das ist sie auch bei den Spannungsbäuchen dazwischen.]
+[picture:852:a_spannungsbauch_multiband:Une antenne demi-onde alimentée en bout pour la bande des $\qty{80}{\meter}$ peut être utilisée sans problème pour la bande des $\qty{20}{\meter}$. Dans ce cas, plusieurs ventres de tension se forment. Le risque de blessure n'est donc pas seulement élevé aux extrémités de l'antenne, mais aussi aux ventres de tension intermédiaires]
 </left>
 <right>
-* Der Ort der Spannungsbäuche hängt vom Antennentyp ab (z. B. Monobandantenne, Mehrbandantenne).
-* *Eine Sendeantenne in Betrieb berührt man nicht!*
+* L'emplacement des ventres de tension dépend du type d'antenne (par exemple, antenne monobande, antenne multibande)
+* *Ne touchez jamais une antenne d'émission en fonctionnement !*
 </right>
 
 ---

@@ -1,29 +1,29 @@
-## Elektrische Sicherheit
+## Sécurité électrique
 
-* Netzgeräte, Steckdosenleisten und Zuleitungen müssen unbeschädigt sein
-* Leitungen und Netzgeräte müssen für den vorgesehenen Strom geeignet sein
-* Reparaturen an netzspannungsführenden Geräten gehören in fachkundige Hände
-* Vor Arbeiten das Gerät ausschalten und von der Stromversorgung trennen
+* Les alimentations, multiprises et câbles doivent être intacts
+* Les câbles et alimentations doivent être adaptés au courant prévu
+* Les réparations sur des appareils sous tension doivent être effectuées par des personnes compétentes
+* Avant toute intervention, éteindre l’appareil et le déconnecter de l’alimentation électrique
 
 ---
 
-### Feinsicherungen
+### Fusibles miniatures
 
 <left>
-* schützen bei Kurzschluss oder Überlastung
-* unterbrechen im Fehlerfall den Stromfluss
-* dürfen niemals überbrückt werden
+* Protègent en cas de court-circuit ou de surcharge
+* Interrompent le courant en cas de défaut
+* Ne doivent jamais être shuntés
 </left>
 <right>
-[photo:88:swl_elektrische_sicherheit_feinsicherungen:Feinsicherungen]
+[photo:88:swl_elektrische_sicherheit_feinsicherungen:Fusibles miniatures]
 </right>
 
 <fragment>
-Ersatz nur mit gleichem Nennstrom und gleicher Auslösecharakteristik.
+Remplacer uniquement par des fusibles de même courant nominal et de même caractéristique de déclenchement.
 </fragment>
 
 <note>
-Löst eine neue Sicherung erneut aus, muss die Ursache gesucht werden. Ein höherer Sicherungswert kann Leitungen und Bauteile überhitzen lassen.
+Si un nouveau fusible déclenche à nouveau, il faut rechercher la cause. Une valeur de fusible plus élevée peut surchauffer les câbles et les composants.
 </note>
 
 ---
@@ -32,13 +32,13 @@ Löst eine neue Sicherung erneut aus, muss die Ursache gesucht werden. Ein höhe
 
 ---
 
-### Akkus, Kabel und Gewitter
+### Accumulateurs, câbles et foudre
 
-* Akkus nur mit einem geeigneten Ladegerät laden
-* beschädigte oder aufgeblähte Akkus nicht weiter benutzen
-* Kabel stolperfrei und ohne mechanische Belastung verlegen
-* Außenantennen bei Gewitter nicht benutzen
+* Charger les accumulateurs uniquement avec un chargeur adapté
+* Ne pas utiliser d’accumulateurs endommagés ou gonflés
+* Poser les câbles sans risque de trébucher et sans contrainte mécanique
+* Ne pas utiliser les antennes extérieures par temps d’orage
 
 <note>
-Antennenleitungen nur rechtzeitig vor einem Gewitter und nur dann trennen, wenn dies gefahrlos möglich ist.
+Débrancher les lignes d’antenne uniquement à temps avant un orage et uniquement si cela peut se faire sans danger.
 </note>

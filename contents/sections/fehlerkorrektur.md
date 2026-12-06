@@ -1,42 +1,42 @@
-Erkennt der Empfänger einen Übertragungsfehler, zum Beispiel mithilfe von Prüfbits, kann er den Sender um eine erneute Übertragung der Daten bitten. Bei der *Vorwärtsfehlerkorrektur* ist dagegen häufig keine Neuübertragung erforderlich. Dazu werden den Nutzdaten zusätzliche Informationen hinzugefügt, zum Beispiel mehrere Prüfbits. Damit kann der Empfänger unter bestimmten Voraussetzungen nicht nur erkennen, dass ein Fehler aufgetreten ist, sondern auch bestimmen, welches Bit fehlerhaft ist, und dieses korrigieren. Im Englischen wird dieses Verfahren als *Forward Error Correction* (FEC) bezeichnet.
+Si le récepteur détecte une erreur de transmission, par exemple à l’aide de bits de contrôle, il peut demander à l’émetteur de retransmettre les données. Avec la *correction d’erreur directe*, une nouvelle transmission n’est souvent pas nécessaire. Pour cela, des informations supplémentaires, par exemple plusieurs bits de contrôle, sont ajoutées aux données utiles. Ainsi, dans certaines conditions, le récepteur peut non seulement détecter qu’une erreur s’est produite, mais aussi déterminer quel bit est erroné et le corriger. En anglais, cette méthode est appelée *Forward Error Correction* (FEC).
 
-Wie das im Detail funktionieren kann, zeigt die nebenstehende Vertiefung am Beispiel eines Hamming-Codes. Das genaue Verfahren ist nicht prüfungsrelevant.
+Le détail du fonctionnement est expliqué dans l’approfondissement ci-contre, à l’aide d’un code de Hamming. La procédure exacte n’est pas pertinente pour l’examen.
 
 [question:AE413]
 [question:AE414]
 
 <indepth>
-Der Hamming-Code ist ein Fehlerkorrekturverfahren, das mehrere Paritätsbits verwendet. Nehmen wir an, wir wollen die folgenden $\num{11}$ Datenbits übertragen:
+Le code de Hamming est une méthode de correction d’erreurs qui utilise plusieurs bits de parité. Supposons que nous voulons transmettre les $\num{11}$ bits de données suivants :
 
-[picture:683:hamming1: ]
+[picture:683:hamming1:]
 
-Damit ein einzelner Bitfehler nicht nur erkannt, sondern auch korrigiert werden kann, müssen wir feststellen können, an welcher Stelle der Fehler aufgetreten ist. Dazu betrachten wir zunächst die Positionen der einzelnen Bits und benennen sie alphabetisch:
+Pour qu’une erreur sur un seul bit puisse non seulement être détectée, mais aussi corrigée, il faut pouvoir déterminer à quel endroit l’erreur s’est produite. Pour cela, nous commençons par examiner les positions des différents bits et les nommons alphabétiquement :
 
-[picture:682:hamming2: ]
+[picture:682:hamming2:]
 
-Nun ordnen wir die Datenbits etwas anders an und fügen vier zusätzliche Paritätsbits $p_1$ bis $p_4$ hinzu:
+Nous réorganisons ensuite les bits de données et ajoutons quatre bits de parité supplémentaires $p_1$ à $p_4$ :
 
-[picture:684:hamming3: ]
+[picture:684:hamming3:]
 
-Die vier Paritätsbits überprüfen unterschiedliche, sich überlappende Gruppen von Bits:
+Les quatre bits de parité contrôlent différents groupes de bits qui se chevauchent :
 
-[picture:685:hamming4: ]
+[picture:685:hamming4:]
 
-Jedes Paritätsbit sichert dabei eine bestimmte Gruppe ab:
+Chaque bit de parité protège un groupe spécifique :
 
-[picture:686:hamming5: ]
+[picture:686:hamming5:]
 
-Für jede dieser Gruppen berechnen wir nun das zugehörige Paritätsbit mit *Even Parity*:
+Nous calculons ensuite le bit de parité correspondant pour chacun de ces groupes en utilisant la *parité paire* :
 
-[picture:687:hamming6: ]
+[picture:687:hamming6:]
 
-Tritt bei der Übertragung ein einzelner Bitfehler auf, schlagen bestimmte Paritätsprüfungen fehl. Aus der Kombination der fehlgeschlagenen Prüfungen lässt sich bestimmen, an welcher Position der Fehler aufgetreten ist. Das fehlerhafte Bit kann anschließend umgekehrt und damit korrigiert werden.
+Si une erreur sur un seul bit survient pendant la transmission, certaines vérifications de parité échouent. La combinaison des vérifications échouées permet de déterminer à quelle position l’erreur s’est produite. Le bit erroné peut ensuite être inversé et ainsi corrigé.
 
-Wird zum Beispiel das Bit $k$ bei der Übertragung zu einer $\num{0}$, schlagen alle vier Paritätsprüfungen $p_1$ bis $p_4$ fehl. Nur Bit $k$ gehört zu allen vier überprüften Gruppen. Der Fehler muss daher bei Bit $k$ liegen.
+Par exemple, si le bit $k$ est transmis comme un $\num{0}$, les quatre vérifications de parité $p_1$ à $p_4$ échouent. Seul le bit $k$ appartient aux quatre groupes vérifiés. L’erreur doit donc se situer au niveau du bit $k$.
 
-Tritt dagegen ein Fehler im Bit $a$ auf, schlagen nur die Paritätsprüfungen von $p_1$ und $p_2$ fehl, während die Prüfungen von $p_3$ und $p_4$ erfolgreich sind. Aus diesem Muster kann der Empfänger erkennen, dass Bit $a$ fehlerhaft ist.
+Si une erreur survient dans le bit $a$, seules les vérifications de parité de $p_1$ et $p_2$ échouent, tandis que celles de $p_3$ et $p_4$ réussissent. À partir de ce motif, le récepteur peut déterminer que le bit $a$ est erroné.
 
-Auch ein Fehler in einem Paritätsbit selbst kann erkannt und korrigiert werden. Ist beispielsweise $p_1$ fehlerhaft, schlägt nur die zu $p_1$ gehörende Paritätsprüfung fehl, während die Prüfungen von $p_2$, $p_3$ und $p_4$ erfolgreich sind. Der Fehler muss daher bei $p_1$ liegen.
+Une erreur dans un bit de parité lui-même peut également être détectée et corrigée. Par exemple, si $p_1$ est erroné, seule la vérification de parité associée à $p_1$ échoue, tandis que celles de $p_2$, $p_3$ et $p_4$ réussissent. L’erreur doit donc se situer au niveau de $p_1$.
 
-Der hier gezeigte Hamming-Code ist für die Korrektur eines einzelnen Bitfehlers ausgelegt. Treten mehrere Bitfehler gleichzeitig auf, kann aus den Paritätsprüfungen nicht mehr zuverlässig auf die tatsächliche Fehlerposition geschlossen werden. Erweiterte Hamming-Codes können zusätzlich beispielsweise zwei gleichzeitig auftretende Bitfehler sicher erkennen.
+Le code de Hamming présenté ici est conçu pour corriger une seule erreur de bit. Si plusieurs erreurs de bits surviennent simultanément, il n’est plus possible de déterminer de manière fiable la position réelle de l’erreur à partir des vérifications de parité. Des codes de Hamming étendus permettent en outre de détecter de manière sûre, par exemple, deux erreurs de bits simultanées.
 </indepth>

@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Schaltplan eines Brückengleichrichters mit zwei Anschlüssen „~“ links und rechts sowie einem „+“-Anschluss oben und einem „−“-Anschluss unten.
+1) Description courte : schéma électrique d'un redresseur en pont avec deux bornes « ~ » à gauche et à droite, une borne « + » en haut et une borne « – » en bas.
 
-2) Ausführliche Beschreibung: Der Schaltplan zeigt einen Brückengleichrichter aus vier Dioden. Die beiden Wechselstromeingänge („~“) liegen links und rechts, die beiden Gleichstromausgänge oben („+“) und unten („–“). Die Spitzen der Dreiecke in den Schaltzeichen der Dioden zeigen alle nach rechts oben bzw. rechts unten.
+2) Description détaillée : Le schéma montre un redresseur en pont composé de quatre diodes. Les deux entrées en courant alternatif (« ~ ») sont placées à gauche et à droite, tandis que les deux sorties en courant continu sont en haut (« + ») et en bas (« – »). Les pointes des triangles dans les symboles des diodes sont toutes orientées vers le haut à droite ou vers le bas à droite.

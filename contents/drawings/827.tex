@@ -10,13 +10,13 @@
     %
     \draw[-Triangle](0,-0.25) -- ++(0,2) node[anchor=north east](){$U_\text{HF}$};
     %
-    \draw[thick](2,0) node[anchor=north](ff){$f_\text{T}$} -- ++(0,1) coordinate(ft);
+    \draw[thick](2,0) node[anchor=north](ff){$f_\mathrm{c}$} -- ++(0,1) coordinate(ft);
     %
     \DARCmeasure{ft}{up}{0,0.25}{0}{\textDelta $f$}
     %
     \DARCmeasure{down}{ft}{0,0.25}{0}{\textDelta $f$}
     %
-    \draw[-Triangle](1,-0.50) --  ++(2.25,0) node[anchor=west](){$U_\text{NF}$};
+    \draw[-Triangle](1,-0.50) --  ++(2.25,0) node[anchor=west](){$U_\text{BF}$};
     \draw[-Triangle](ff.south) -- ++(0,-0.25) coordinate(start) -- ++(0,-1.75) node[anchor=west](){$t$};
     %
     \draw[DARCblue,thick, rotate=90](start)

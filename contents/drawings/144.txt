@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Diagramm eines Hüllkurvendemodulators mit einer horizontalen Achse „t“ und einer vertikalen Achse „U“; Kurve besteht aus einer um die Nulllinie oszillierenden Linie, deren Hüllform einer Kurve mit Maxima und Minima folgt.
+1) Description succincte : diagramme d’un démodulateur d’enveloppe avec un axe horizontal « t » et un axe vertical « U » ; la courbe est composée d’une ligne oscillant autour de la ligne zéro, dont la forme d’enveloppe suit une courbe avec des maxima et des minima.
 
-2) Ausführliche Beschreibung: Die Abbildung zeigt das Diagramm eines Hüllkurvendemodulators mit einer horizontalen Achse „t“ und einer vertikalen Achse „U“. Die Kurve besteht aus einer um die Nulllinie oszillierenden Linie, deren Hüllform einer Kurve mit Maxima und Minima folgt.
+2) Description détaillée : La figure montre le diagramme d’un démodulateur d’enveloppe avec un axe horizontal « t » et un axe vertical « U ». La courbe est composée d’une ligne oscillant autour de la ligne zéro, dont la forme d’enveloppe suit une courbe avec des maxima et des minima.

@@ -1,11 +1,11 @@
-Auch die Frequenzanzeige eines Empfängers kann überprüft werden. Anders als bei einem Sender lässt sich die eingestellte Empfangsfrequenz jedoch normalerweise nicht einfach an einem Ausgang des Funkgeräts mit einem Frequenzzähler messen. Das empfangene HF-Signal wird im Empfänger bereits früh weiterverarbeitet und beispielsweise auf eine Zwischenfrequenz umgesetzt.
+On peut également vérifier l’affichage de la fréquence d’un récepteur. Contrairement à un émetteur, la fréquence de réception réglée ne peut généralement pas être mesurée simplement à une sortie de l’appareil radio à l’aide d’un fréquencemètre. Le signal HF reçu est déjà traité tôt dans le récepteur, par exemple converti en une fréquence intermédiaire.
 
-Zur Überprüfung der Frequenzanzeige verwendet man deshalb ein möglichst genaues Referenzsignal. Dazu wird ein Frequenzgenerator oder ein genauer Referenzoszillator mit bekannter Frequenz an den Antenneneingang des Empfängers angeschlossen. Anschließend wird der Empfänger auf dieses Signal abgestimmt und seine Frequenzanzeige mit der bekannten Frequenz des Referenzsignals verglichen.
+Pour vérifier l’affichage de la fréquence, on utilise donc un signal de référence aussi précis que possible. Pour cela, un générateur de fréquence ou un oscillateur de référence précis, dont la fréquence est connue, est connecté à l’entrée antenne du récepteur. Ensuite, le récepteur est accordé sur ce signal et son affichage de fréquence est comparé à la fréquence connue du signal de référence.
 
-Je genauer die verwendete Referenz ist, desto genauer kann auch die Frequenzanzeige des Empfängers überprüft beziehungsweise kalibriert werden. Besonders gut eignen sich beispielsweise GPS-synchronisierte Oszillatoren oder hochwertige temperaturstabilisierte Quarzoszillatoren (OCXO).
+Plus la référence utilisée est précise, plus l’affichage de la fréquence du récepteur peut être vérifié ou calibré avec précision. Les oscillateurs synchronisés par GPS ou les oscillateurs à quartz stabilisés en température (OCXO) de haute qualité sont particulièrement adaptés.
 
 <attention>
-Ein direkt angeschlossener Frequenzgenerator kann einen Empfängereingang leicht beschädigen. Im Zweifelsfall sollte die Messung mit der niedrigsten Spannung des Generators und einem Dämpfungsglied begonnen werden.
+Un générateur de fréquence directement connecté peut facilement endommager l’entrée du récepteur. En cas de doute, la mesure doit commencer avec la tension la plus faible du générateur et un atténuateur.
 </attention>
 
 [question:AI511]
@@ -13,37 +13,37 @@ Ein direkt angeschlossener Frequenzgenerator kann einen Empfängereingang leicht
 
 ---
 
-Bei Sendern ist die Frequenzmessung einfacher. Ein Frequenzzähler wird über ein Dämpfungsglied an die Antennenbuchse angeschlossen. Sinnvoll ist diese Messung natürlich nur bei einem unmodulierten Träger, also einem möglichst reinen Sinus.
+Pour les émetteurs, la mesure de fréquence est plus simple. Un fréquencemètre est connecté à la prise antenne via un atténuateur. Cette mesure n’a bien sûr de sens que pour une porteuse non modulée, c’est-à-dire un sinus aussi pur que possible.
 
 <indepth>
-SSB-Sender erzeugen ohne Modulation kein Signal. Um ihre Sendefrequenz zu messen, kann man ein Audiosignal mit bekannter Frequenz in die Mikrofonbuchse einspeisen. Vom Messwert des Frequenzzählers am Senderausgang wird bei USB die Audiofrequenz abgezogen, um die Frequenz des nicht ausgesendeten Trägers zu erhalten. Bei LSB wird sie addiert.
+Les émetteurs BLU ne produisent pas de signal sans modulation. Pour mesurer leur fréquence d’émission, on peut injecter un signal audio de fréquence connue dans la prise micro. Pour un USB, la fréquence audio est soustraite de la valeur mesurée par le fréquencemètre à la sortie de l’émetteur afin d’obtenir la fréquence de la porteuse non émise. Pour un LSB, elle est ajoutée.
 </indepth>
 
 [question:AI502]
 [question:AI501]
 
-Eine Frequenz kann auch mit einem Oszilloskop bestimmt werden. Für genaue Frequenzmessungen ist ein Oszilloskop jedoch meist weniger geeignet als ein dedizierter Frequenzzähler, da dessen Zeitbasis und Messverfahren speziell auf eine hohe Frequenzgenauigkeit und -auflösung ausgelegt sind.
+Une fréquence peut également être déterminée à l’aide d’un oscilloscope. Pour des mesures de fréquence précises, un oscilloscope est généralement moins adapté qu’un fréquencemètre dédié, car sa base de temps et ses méthodes de mesure sont spécialement conçues pour une haute précision et une résolution élevée de la fréquence.
 
 [question:AI503]
 
 ---
 
-Einfache Frequenzzähler arbeiten häufig mit einer sogenannten *Torzeit*. Während dieser Zeit zählt das Gerät die Perioden beziehungsweise Flanken oder Nulldurchgänge des Eingangssignals. Aus der Anzahl der gezählten Schwingungen und der bekannten Torzeit wird anschließend die Frequenz berechnet. Beispiel: Bei einer Torzeit von einer Sekunde ist die Frequenzbestimmung besonders einfach: Werden beispielsweise $\num{1000}$ Perioden gezählt, beträgt die gemessene Frequenz $\qty{1000}{\hertz}$.
+Les fréquencemètres simples fonctionnent souvent avec un *temps de porte* appelé. Pendant cette durée, l’appareil compte les périodes, les flancs ou les passages par zéro du signal d’entrée. La fréquence est ensuite calculée à partir du nombre d’oscillations comptées et du temps de porte connu. Exemple : avec un temps de porte d’une seconde, la détermination de la fréquence est particulièrement simple : si l’on compte par exemple 1000 périodes, la fréquence mesurée est de 1000 Hz.
 
 <margin>
-[picture:1126:a_frequenzmessung_torzeit:Zählung eines Signals mit einer Frequenz von $\qty{1,1}{\kilo\hertz}$ bei sehr kleinen Torzeiten]
+[picture:1126:a_frequenzmessung_torzeit:Comptage d’un signal de fréquence 1,1 kHz avec des temps de porte très courts]
 </margin>
 
-Die *Frequenzauflösung* $\Delta f$ gibt an, wie klein der Frequenzunterschied zwischen zwei Messwerten sein kann, den der Frequenzzähler noch unterscheiden beziehungsweise anzeigen kann. Bei einem einfachen direkt zählenden Frequenzzähler wird die Frequenzauflösung durch die Torzeit $T_\mathrm{G}$ bestimmt:
+La *résolution en fréquence* Δf indique la plus petite différence de fréquence entre deux valeurs mesurées que le fréquencemètre peut encore distinguer ou afficher. Pour un fréquencemètre simple à comptage direct, la résolution en fréquence est déterminée par le temps de porte TG :
 
-$\Delta f = \frac{1}{T_\mathrm{G}}$
+Δf = 1/TG
 
-Welche Auswirkung die Torzeit beziehungsweise die Frequenzauflösung auf das Messergebnis hat, zeigt die Abbildung [ref:a_frequenzmessung_torzeit]. In beiden Fällen wird dasselbe Signal mit einer tatsächlichen Frequenz von $\qty{1,1}{\kilo\hertz}$ gemessen.
+L’impact du temps de porte, et donc de la résolution en fréquence, sur le résultat de la mesure est illustré dans l’illustration [ref:a_frequenzmessung_torzeit]. Dans les deux cas, le même signal de fréquence réelle 1,1 kHz est mesuré.
 
-Bei einer Torzeit von nur $\qty{1}{\milli\second}$ wird lediglich eine Periode gezählt. Der Frequenzzähler ermittelt daraus einen Messwert von $\qty{1}{\kilo\hertz}$. Die kurze Torzeit erlaubt hier also nur eine Frequenzauflösung von $\qty{1}{\kilo\hertz}$.
+Avec un temps de porte de seulement 1 ms, une seule période est comptée. Le fréquencemètre en déduit une valeur mesurée de 1 kHz. Le court temps de porte ne permet ici qu’une résolution en fréquence de 1 kHz.
 
-Wird die Torzeit auf $\qty{10}{\milli\second}$ verlängert, können bereits $\num{11}$ Perioden gezählt werden. Daraus ergibt sich ein Messwert von $\qty{1,1}{\kilo\hertz}$. Die Frequenzauflösung beträgt nun $\qty{100}{\hertz}$, sodass auch die zusätzliche Stelle der Frequenz angezeigt werden kann.
+Si le temps de porte est porté à 10 ms, 11 périodes peuvent déjà être comptées. Cela donne une valeur mesurée de 1,1 kHz. La résolution en fréquence est désormais de 100 Hz, ce qui permet d’afficher le chiffre supplémentaire de la fréquence.
 
-Je länger die Torzeit ist, desto mehr Perioden werden gezählt und desto feiner wird die Frequenzauflösung. Eine kurze Torzeit hat dagegen den Vorteil, dass die Anzeige häufiger aktualisiert werden kann. Bei der Wahl der Torzeit besteht somit ein Kompromiss zwischen schneller Aktualisierung und hoher Frequenzauflösung. Die Genauigkeit der Frequenzmessung ist von der Auflösung zu unterscheiden. Sie hängt insbesondere von der Genauigkeit der Zeitbasis des Frequenzzählers ab.
+Plus le temps de porte est long, plus le nombre de périodes comptées est élevé et plus la résolution en fréquence est fine. Un temps de porte court présente en revanche l’avantage de permettre une mise à jour plus fréquente de l’affichage. Le choix du temps de porte implique donc un compromis entre une mise à jour rapide et une haute résolution en fréquence. La précision de la mesure de fréquence ne doit pas être confondue avec la résolution. Elle dépend en particulier de la précision de la base de temps du fréquencemètre.
 
 [question:AI505]

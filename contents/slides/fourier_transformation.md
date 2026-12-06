@@ -1,46 +1,46 @@
-## Fourier-Transformation und Signalzerlegung
+## Transformée de Fourier et décomposition des signaux
 
-* Signale können sowohl im Zeit- als auch im Frequenzbereich dargestellt werden  
-* Im Zeitbereich: X-Achse $\rightarrow$ Zeit, Y-Achse $\rightarrow$ Spannung oder Leistung  
-* Im Frequenzbereich: X-Achse $\rightarrow$ Frequenz, Y-Achse $\rightarrow$ Amplitude oder Leistung
-
----
-
-### Zerlegung von Signalen
-
-* Jedes Signal lässt sich als Überlagerung von Sinusschwingungen darstellen  
-* Jede Sinusschwingung hat eine bestimmte Amplitude und Phase  
-* Dieses Prinzip ermöglicht es, komplexe Signale in ihre Bestandteile zu zerlegen
+* Les signaux peuvent être représentés dans le domaine temporel ou dans le domaine des fréquences  
+* Dans le domaine temporel : axe X → temps, axe Y → tension ou puissance  
+* Dans le domaine des fréquences : axe X → fréquence, axe Y → amplitude ou puissance
 
 ---
 
-### Fourier-Transformation
+### Décomposition des signaux
 
-* Mathematisch komplexes Verfahren, das ein zeitliches Signal analysiert  
-* Zeigt an, welche Sinus-Schwingungen (Frequenzen) im Signal enthalten sind  
-* Das Ergebnis wird als Frequenzspektrum dargestellt (X-Achse: Frequenz, Y-Achse: Amplitude/Leistung)
+* Tout signal peut être représenté comme une superposition d'oscillations sinusoïdales  
+* Chaque oscillation sinusoïdale possède une amplitude et une phase déterminées  
+* Ce principe permet de décomposer des signaux complexes en leurs composantes
 
 ---
 
-### Fast Fourier Transformation (FFT)
+### Transformée de Fourier (FT)
 
-* Effiziente Berechnung der diskreten Fourier-Transformation (DFT)  
-* Reduziert den Rechenaufwand erheblich  
-* Weit verbreitet in Soft- und Hardware zur Signalverarbeitung
+* Procédé mathématique complexe qui analyse un signal temporel  
+* Montre quelles oscillations sinusoïdales (fréquences) sont présentes dans le signal  
+* Le résultat est représenté sous forme de spectre de fréquences (axe X : fréquence, axe Y : amplitude/puissance)
 
---- style="font-size: smaller;"
+---
 
-## Spektren typischer Signalformen
+### Fast Fourier Transform (FFT)
 
-* *Sinus*: nur eine Frequenz: $f$
-* *Rechteck*: nur ungeradzahlige Vielfache: $f$, $3f$, $5f$, $7f$, ...
-* *Sägezahn*: alle ganzzahligen Vielfachen: $f$, $2f$, $3f$, $4f$, ...
-* *Dreieck*: nur ungeradzahlige Vielfache: $f$, $3f$, $5f$, $7f$, ... (hohe Oberwellen fallen schneller ab als beim Rechteck)
+* Calcul efficace de la transformée de Fourier discrète (TFD)  
+* Réduit considérablement la charge de calcul  
+* Très répandu dans les logiciels et matériels pour le traitement des signaux
 
-In der Prüfung muss man nur Sinus und Rechteck unterscheiden können. 
+--- style=« font-size: smaller; »
+
+## Spectres de formes d'onde typiques
+
+* *Sinusoïdal* : une seule fréquence : $f$
+* *Carré* : seulement des multiples impairs : $f$, $3f$, $5f$, $7f$, ...
+* *Dent de scie* : tous les multiples entiers : $f$, $2f$, $3f$, $4f$, ...
+* *Triangulaire* : seulement des multiples impairs : $f$, $3f$, $5f$, $7f$, ... (les harmoniques décroissent plus rapidement que pour le signal carré)
+
+À l'examen, il faut uniquement savoir distinguer le signal sinusoïdal et le signal carré.
 
 <note>
-Rechteck- und Dreiecksignal enthalten beide nur ungeradzahlige Oberwellen. Der Unterschied liegt im Abfall der Amplituden: Beim Dreiecksignal werden die höheren Oberwellen deutlich schneller kleiner.
+Les signaux carré et triangulaire contiennent tous deux uniquement des harmoniques impaires. La différence réside dans la décroissance des amplitudes : pour le signal triangulaire, les harmoniques supérieures diminuent beaucoup plus rapidement.
 </note>
 
 ---

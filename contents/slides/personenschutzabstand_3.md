@@ -1,50 +1,50 @@
-## Feldwellenwiderstand und Feldstärken
-* Feldwellenwiderstand im Vakuum:
+## Impédance d’onde et intensité de champ
+* Impédance d’onde dans le vide :
 * $Z_{F0} = \sqrt{\dfrac{\mu_0}{\varepsilon_0}}$
-* $\mu_0$ ist die magnetische Feldkonstante, $\varepsilon_0$ die elektrische Feldkonstante  
-* Magnetische Feldstärke wird über $\mu_0$, magnetische Flussdichte und Magnetisierung berechnet  
+* $\mu_0$ est la perméabilité du vide, $\varepsilon_0$ la permittivité du vide
+* L’intensité de champ magnétique se calcule à partir de $\mu_0$, de la densité de flux magnétique et de l’aimantation
 
 ---
 
-* In einem Medium (z. B. Luft) gilt:
+* Dans un milieu (par ex. l’air) :
 * $Z_{F} = \sqrt{\dfrac{\mu}{\varepsilon}}$
-* Elektrische und magnetische Feldstärke hängen vom Wellenwiderstand des Mediums ab
+* L’intensité de champ électrique et magnétique dépend de l’impédance caractéristique du milieu
 
 ---
 [question:AK102]
 
 ---
-### Leistung am Einspeisepunkt der Antenne
+### Puissance à l’entrée de l’antenne
 
-* Antenneneingangsleistung ergibt sich aus der Sendeleistung abzüglich der Kabeldämpfung  
-* Kabelverluste werden als Dämpfungsfaktor (z. B. $\qty{10}{\dB}$ → $\num{0,1}$) berücksichtigt  
-* Formel: $P_{Ant} = D \cdot P_{Sender}$
+* La puissance d’entrée de l’antenne résulte de la puissance d’émission moins l’atténuation du câble
+* Les pertes de câble sont prises en compte sous forme de facteur d’atténuation (par ex. $\qty{10}{\dB}$ → $\num{0,1}$)
+* Formule : $P_{Ant} = D \cdot P_{Sender}$
 
 ---
 [question:AK104]
 
 ---
-## Maximale Sendeleistung gemäß BEMFV
+## Puissance d’émission maximale selon la BEMFV
 
-* Sicherheitsabstand muss im Fernfeld liegen:  
+* La distance de sécurité doit se situer dans le champ lointain :
 
 <fragment>
-$d > \dfrac{\lambda}{2\pi}$  
+$d > \dfrac{\lambda}{2\pi}$
 </fragment>
 
 ---
 
 [question:AK107]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=« font-size: smaller; »
+#### Méthode de résolution
 <left>
-* gegeben: $g_d = \qty{6}{\dBd}$
-* gegeben: $E = \qty{28}{\volt\per\meter}$
+* donné : $g_d = \qty{6}{\dBd}$
+* donné : $E = \qty{28}{\volt\per\meter}$
 </left>
 <right>
-* gegeben: $d = \qty{5}{\meter}$
-* gesucht: $P_S$
+* donné : $d = \qty{5}{\meter}$
+* recherché : $P_S$
 </right>
 
 <fragment>
@@ -62,15 +62,15 @@ $\begin{split}P_{EIRP} &= P_S \cdot 10^{\frac{g_d - a + 2,15dB}{\qty{10}{\dB}}}\
 
 [question:AK113]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=« font-size: smaller; »
+#### Méthode de résolution
 <left>
-* gegeben: $g_i = \qty{12,15}{\dBi}$
-* gegeben: $P_A = \qty{250}{\watt}$
+* donné : $g_i = \qty{12,15}{\dBi}$
+* donné : $P_A = \qty{250}{\watt}$
 </left>
 <right>
-* gegeben: $d = \qty{30}{\meter}$
-* gesucht: $E$
+* donné : $d = \qty{30}{\meter}$
+* recherché : $E$
 </right>
 
 <fragment>
@@ -88,11 +88,11 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ &= \fra
 
 [question:AK114]
 
---- style="font-size: smaller;"
-#### Lösungsweg
-* gegeben: $P_{ERP} = \qty{100}{\watt}$
-* gegeben: $d = \qty{100}{\meter}$
-* gesucht: $E$
+--- style=« font-size: smaller; »
+#### Méthode de résolution
+* donné : $P_{ERP} = \qty{100}{\watt}$
+* donné : $d = \qty{100}{\meter}$
+* recherché : $E$
 
 <fragment>
 <left>
@@ -109,11 +109,11 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ &= \frac{\sq
 
 [question:AK115]
 
---- style="font-size: smaller;"
-#### Lösungsweg
-* gegeben: $P_{ERP} = \qty{100}{\watt}$
-* gegeben: $d = \qty{100}{\meter}$
-* gesucht: $E$
+--- style=« font-size: smaller; »
+#### Méthode de résolution
+* donné : $P_{ERP} = \qty{100}{\watt}$
+* donné : $d = \qty{100}{\meter}$
+* recherché : $E$
 
 <fragment>
 <left>

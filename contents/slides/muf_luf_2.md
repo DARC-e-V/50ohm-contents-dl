@@ -1,96 +1,119 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alle Fragen vorhanden, aber in anderer Reihenfolge.
-
-## Höchste brauchbare Frequenz (MUF)
+## Fréquence maximale utilisable (MUF)
 
 <left>
-* HB3: Höchste Frequenz mit der eine Verbindung über die Raumwelle hergestellt werden kann
+* Classe E : Fréquence maximale à laquelle une liaison peut être établie par onde spatiale
 </left>
 <right>
-[picture:997:e_muf_luf2:Simulation der Sprungdistanzen für verschiedene Frequenzen und einer MUF bei ca. $\qty{7,5}{\mega\hertz}$ in einer Augustnacht 2024 bei einem Abstrahlwinkel von $\qty{45}{\degree}$]
+[picture:997:e_muf_luf2:Simulation des distances de saut pour différentes fréquences et une MUF d'environ $\qty{7,5}{\mega\hertz}$ lors d'une nuit d'août 2024 avec un angle de rayonnement de $\qty{45}{\degree}$]
 </right>
+
+
 
 ---
 
-## Höchste brauchbare Frequenz (MUF)
+## Fréquence maximale utilisable (MUF)
 
 <left>
-* HB9: Abhängig vom Abstrahlwinkel $\alpha$
+* Classe A : Dépend de l'angle de rayonnement $\alpha$
 </left>
 <right>
-[picture:870:e_muf_winkel:Die Winkel zur Berechnung der MUF]
+[picture:870:e_muf_winkel:Les angles pour le calcul de la MUF]
 </right>
+
+
 
 ---
 
-## Höchste brauchbare Frequenz (MUF)
+## Fréquence maximale utilisable (MUF)
 
 <left>
-* Strahlt man steil ab (z. B. $\qty{60}{\degree}$), sinkt die MUF und die Funkwelle wird ggf. nicht mehr refraktiert.
-* Strahlt man flach ab (z. B. $\qty{30}{\degree}$), so erhöht sich die MUF. 
+* Si l'on émet avec un angle raide (par ex. $\qty{60}{\degree}$), la MUF diminue et l'onde radio n'est plus réfractée.
+* Si l'on émet avec un angle plat (par ex. $\qty{30}{\degree}$), la MUF augmente.
 </left>
 <right>
-[picture:998:e_muf_winkel2:Sprungdistanz bei 7 MHz im Sommer 2024]
+[picture:998:e_muf_winkel2:Distance de saut à 7 MHz en été 2024]
 </right>
+
+
 
 ---
 
 [question:AH206]
 
+
+
 ---
 
 [question:AH207]
 
+
+
 ---
 
-## Kritische Frequenz
+## Fréquence critique
 
 <left>
-* Bei $\qty{90}{\degree}$ Abstrahlwinkel muss das Signal in der Ionosphäre eine $\qty{180}{\degree}$-Wendung vollziehen
-* Kritische Frequenz $f_c$ bei der das Signal reflektiert wird
-* MUF ist größer als $f_c$, da in der Regel nicht senkrecht nach oben gesendet wird
+* Avec un angle de rayonnement de $\qty{90}{\degree}$, le signal doit effectuer un virage de $\qty{180}{\degree}$ dans l'ionosphère
+* Fréquence critique $f_c$ à laquelle le signal est réfléchi
+* La MUF est supérieure à $f_c$, car en général, l'émission n'est pas verticale
 </left>
 <right>
-[picture:870:e_muf_winkel:Die Winkel zur Berechnung der MUF]
+[picture:870:e_muf_winkel:Les angles pour le calcul de la MUF]
 <fragment>
 $\mathrm{MUF} \approx \frac{f_c}{\sin(\alpha)}$
 </fragment>
 </right>
 
 <note>
-Kritische Frequenz wird auch als $f_k$ oder $f_\mathrm{krit}$ angegeben
+La fréquence critique est aussi indiquée par $f_k$ ou $f_\mathrm{krit}$
 </note>
+
+
 
 ---
 
-## Beispiel Ionosonde Juliusruh
+## Exemple : Ionosonde Juliusruh
 
-[picture:999:e_muf_fof2:MUF 3000 (Flache Abstrahlung) und $f_\text{c}$ am 08.09.2025]
+
+[picture:999:e_muf_fof2:MUF 3000 (Émission plate) et $f_\text{c}$ le 08.09.2025]
+
+
+
 
 ---
 
 [question:AH208]
 
---- style="font-size: smaller;"
-## Optimale Frequenz
 
-* Kommerzielle Frequenzplanung verwendet eine *Frequency of optimal transmition*, optimale Sendefrequenz
-* Frequenz, die auf einem bestimmten Signalweg statistisch an 90% aller Tage eine Funkverbindung erlaubt
-* Liegt 15% unter dem monatlichen Mittel der MUF
+
+
+--- style=« font-size: smaller; »
+
+## Fréquence optimale
+
+
+* La planification des fréquences commerciales utilise une *Frequency of optimal transmition*, fréquence d'émission optimale
+* Fréquence qui permet statistiquement une liaison radio sur un trajet donné 90% des jours
+* Se situe 15% en dessous de la moyenne mensuelle de la MUF
 * $f_{\mathrm{opt}} = \mathrm{MUF}\cdot 0,85$
-* Spielt für Amateurfunk keine große Rolle, da keine dauerhafte Verbindung aufgebaut wird
-* Im Amateurfunk wird bis nahe an der MUF gearbeitet
+* Joue un rôle mineur en radioamateurisme, car aucune liaison permanente n'est établie
+* En radioamateurisme, on travaille jusqu'à proximité de la MUF
+
 
 ---
+
 [question:AH209]
+
 ---
-### Lösungsweg
+
+### Méthode de résolution
 <left>
-* gegeben: $\alpha = \qty{45}{\degree}$
-* gegeben: $f_c = 3MHz$
+* donné : $\alpha = \qty{45}{\degree}$
+* donné : $f_c = 3MHz$
 </left>
 <right>
-* gesucht: $\mathrm{MUF}$
-* gesucht: $f_{\mathrm{opt}}$
+* recherché : $\mathrm{MUF}$
+* recherché : $f_{\mathrm{opt}}$
 </right>
 
 <left>
@@ -104,43 +127,58 @@ $\begin{split} f_{\mathrm{opt}} &= \mathrm{MUF}\cdot 0,85\\ &= \qty{4,2}{\mega\h
 </fragment>
 </right>
 
----
-## Niedrigste brauchbare Frequenz (LUF)
 
-Niedrigste Frequenz mit der eine Verbindung über die Raumwelle hergestellt werden kann
 
 ---
+
+## Fréquence minimale utilisable (LUF)
+
+Fréquence minimale à laquelle une liaison peut être établie par onde spatiale
+
+
+---
+
 [question:AH210]
----
-[question:AH211]
+
 ---
 
-## Kritische Frequenz
+[question:AH211]
+
+
+---
+
+## Fréquence critique
 
 <left>
-[picture:870:e_muf_winkel:Die Winkel zur Berechnung der MUF]
-Wiederholung
+[picture:870:e_muf_winkel:Les angles pour le calcul de la MUF]
+Rappel
 </left>
 <right>
-* Bei $\qty{90}{\degree}$ Abstrahlwinkel muss das Signal in der Ionosphäre eine $\qty{180}{\degree}$-Wendung vollziehen
-* Kritische Frequenz $f_c$ bei der das Signal reflektiert wird
-* MUF liegt höher als $f_c$, da in der Regel nicht senkrecht nach oben gesendet wird
+* Avec un angle de rayonnement de $\qty{90}{\degree}$, le signal doit effectuer un virage de $\qty{180}{\degree}$ dans l'ionosphère
+* Fréquence critique $f_c$ à laquelle le signal est réfléchi
+* La MUF est supérieure à $f_c$, car en général, l'émission n'est pas verticale
 </right>
 
 <note>
-Kritische Frequenz wird auch als $f_k$ oder $f_\mathrm{krit}$ angegeben
+La fréquence critique est aussi indiquée par $f_k$ ou $f_\mathrm{krit}$
 </note>
+
+
 ---
 
-* Kritische Frequenz ist je nach ionosphärische Region, dem Ort und der Zeit unterschiedlich
-* Separate Angaben je nach Ionosphären-Region möglich
-* Formelzeichen: fo
-* Ergänzt durch die Schicht, z.B. foF2
+* La fréquence critique varie selon la région ionosphérique, la position et le temps
+* Des indications séparées sont possibles pour chaque région ionosphérique
+* Symbole : fo
+* Complétée par la couche, par ex. foF2
 
 <note>
-fo mit kleinem "o" für ordinary wave
+fo avec un petit « o » pour l'onde ordinaire
 </note>
+
 ---
+
 [question:AH204]
+
 ---
+
 [question:AH205]

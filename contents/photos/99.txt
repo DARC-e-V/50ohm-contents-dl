@@ -1,3 +1,3 @@
-1) Kurzbeschreibung:  Tabellarische Übersicht über die Nutzungsbedingungen der Frequenzbereiche für den Amateurfunkdienst in Deutschland (Anlage 1 der Verordnung über den Amateurfunk (AfuV)).
+1) Description brève : Tableau récapitulatif des conditions d'utilisation des bandes de fréquences pour le service d'amateur en Allemagne (annexe 1 de l'ordonnance sur le service d'amateur (AfuV)).
 
-2) Ausführliche Beschreibung: Die Tabelle zeigt die Frequenzbereiche für den Amateurfunkdienst in Deutschland mit Angabe der maximalen Leistung, getrennt nach den drei Klassen A, E und N. Die Tabelle ist der Anlage 1 der Verordnung über den Amateurfunk (AfuV) entnommen.
+2) Description détaillée : Le tableau présente les bandes de fréquences pour le service d'amateur en Allemagne avec indication de la puissance maximale, répartie selon les trois classes A, E et N. Le tableau est extrait de l'annexe 1 de l'ordonnance sur le service d'amateur (AfuV).

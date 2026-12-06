@@ -1,9 +1,9 @@
-*Eine Sendeantenne in Betrieb berührt man nicht!*
+*Ne touchez jamais une antenne d'émission en service !*
 
-* Hohe Wechselspannungen
-* Verursachen Herzrhythmusstörungen, Verbrennungen und andere Verletzungen
-* Kann zum Tod führen
-* Auch zu Sekundärunfall wie Sturz von der Leiter durch Erschrecken und Verkrampfen
+* Tensions alternatives élevées
+* Provoquent des troubles du rythme cardiaque, des brûlures et d'autres blessures
+* Peut entraîner la mort
+* Risque d'accidents secondaires comme une chute de l'échelle par surprise ou une contraction musculaire
 
 ---
 [question:EK202]

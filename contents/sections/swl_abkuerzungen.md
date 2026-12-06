@@ -1,21 +1,21 @@
-Im Amateurfunk werden viele international verständliche Abkürzungen benutzt. Sie sparen Zeit und helfen über Sprachgrenzen hinweg.
+En radioamateurisme, on utilise de nombreuses abréviations internationalement reconnues. Elles permettent de gagner du temps et de communiquer au-delà des barrières linguistiques.
 
 <margin>
-| l: Abkürzung | X: Bedeutung                                            |
-| CQ           | allgemeiner Anruf; jede Station darf antworten          |
-| CW           | Continuous Wave; Morsetelegrafie                        |
-| DX           | große Entfernung beziehungsweise weit entfernte Station |
-| RX           | Empfänger                                               |
-| TX           | Sender                                                  |
-| TRX          | Transceiver, also Sendeempfänger                        |
-[table:swl_abkuerzungen_uebersicht:Prüfungsrelevante betriebliche Abkürzungen]
+| l: Abréviation | X: Signification                                            |
+| CQ           | Appel général ; toute station peut répondre              |
+| CW           | Continuous Wave ; télégraphie Morse                     |
+| DX           | Grande distance ou station très éloignée                 |
+| RX           | Récepteur                                                |
+| TX           | Émetteur                                                 |
+| TRX          | Émetteur-récepteur                                       |
+[table:swl_abkuerzungen_uebersicht:Abbréviations opérationnelles pertinentes pour l’examen]
 </margin>
 
-Ein Ruf wie *CQ CQ CQ de DL1ABC* richtet sich nicht an eine bestimmte Gegenstation, sondern ist ein allgemeiner Anruf. Das *de* bedeutet dabei *von*. Für einen SWL ist ein CQ-Ruf eine gute Gelegenheit, das Rufzeichen in Ruhe aufzunehmen und anschließend auf die antwortende Station zu warten.
+Un appel tel que *CQ CQ CQ de F1ABC* ne s’adresse pas à une station correspondante précise, mais constitue un appel général. Le *de* signifie ici *de la part de*. Pour un écouteur, un appel CQ est une bonne occasion d’enregistrer l’indicatif d’appel à son rythme avant d’attendre la réponse de la station.
 
 [question:BB102]
 [question:BB103]
 [question:BB106]
 [question:BB107]
 
-Die Begriffe TX und TRX tauchen auch auf Geräteanzeigen auf. Ein SWL arbeitet im RX-Betrieb. Leuchtet an einem Transceiver versehentlich die TX-Anzeige, sendet das Gerät möglicherweise gerade.
+Les termes TX et TRX apparaissent également sur les affichages des appareils. Un écouteur fonctionne en mode RX. Si l’indicateur TX d’un émetteur-récepteur s’allume par erreur, l’appareil est peut-être en train d’émettre.

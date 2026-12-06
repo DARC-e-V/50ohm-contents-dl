@@ -1,6 +1,6 @@
-Die *Greyline* ist der Bereich der Tag-/Nachtgrenze, also alle Gebiete, die sich zu einer bestimmten Zeit kurz vor oder nach Sonnenauf- und -untergang befinden. Sie stellt einen Ring dar, der um die gesamte Erdkugel führt und in dem besondere Ausbreitungsbedingungen für Kurzwellen herrschen. Denn hier ist die dämpfende Wirkung der D-Region geschwächt oder noch nicht (bei Sonnenaufgang) bzw. nicht mehr (bei Sonnenuntergang) vorhanden, während die brechende Wirkung der E- und F-Regionen noch bzw. schon wirksam ist. 
+La *Greyline* est la zone de la limite jour/nuit, c'est-à-dire toutes les régions qui se trouvent à un moment donné juste avant ou après le lever et le coucher du soleil. Elle forme un anneau qui fait le tour du globe terrestre et où des conditions de propagation particulières pour les ondes courtes prévalent. En effet, ici, l'effet d'atténuation de la couche D est affaibli ou n'est pas encore (au lever du soleil) ou n'est plus (au coucher du soleil) présent, tandis que l'effet de réfraction des couches E et F est encore ou déjà actif.
 
-Damit sind - besonders in der Zeit um die Tag- und Nacht-Gleichen herum - DX-Verbindungen vor allem auf den unteren Kurzwellenbändern und dem $\qty{160}{\meter}$-Band möglich, die von Europa aus bis Australien, Neuseeland und in den Pazifik führen können.
+Ainsi, surtout autour des équinoxes, des liaisons DX sont possibles, principalement sur les bandes d'ondes courtes inférieures et la bande des $\qty{160}{\meter}$, qui peuvent aller de l'Europe jusqu'en Australie, en Nouvelle-Zélande et dans le Pacifique.
 
 [question:EH213]
 

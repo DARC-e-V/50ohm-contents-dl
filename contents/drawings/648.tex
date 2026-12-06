@@ -1,8 +1,18 @@
-% Farben: f1 = Eingabe/RX zum Relais (blau), f2 = Ausgabe/TX vom Relais (orange, wie im Original)
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\usepackage{sansmath}
+\renewcommand{\familydefault}{\sfdefault}
+\sansmath
 
+% Farben: f1 = Eingabe/RX zum Relais (blau), f2 = Ausgabe/TX vom Relais (orange, wie im Original)
+\definecolor{rxblau}{rgb}{0.10,0.35,0.75}
+\definecolor{txorange}{rgb}{0.8823,0.3137,0.1372}
+
+\begin{document}
 \begin{tikzpicture}[yscale=-1,x=1bp,y=1bp]
-  \definecolor{rxblau}{rgb}{0.10,0.35,0.75}
-  \definecolor{txorange}{rgb}{0.8823,0.3137,0.1372}
 
   % --- Grundlinie (Boden) ---
   \draw[line width=0.8bp] (0.70,102.79) -- (254.53,102.79);
@@ -16,7 +26,7 @@
   \draw[line width=0.8bp] (131.57,3.5) -- (137.5,-2.5) -- (143.43,3.5);
   \draw[line width=0.6bp,fill=white] (133.25,10) rectangle (141.75,17.5);
 
-  \node[align=center,font=\scriptsize] at (137.5,-14) {Relais Uetliberg\\HB9UF\\[1pt]Shift: $-7{,}6\,$MHz};
+  \node[align=center,font=\scriptsize] at (137.5,-14) {Relais Uetliberg\\HB9UF\\[1pt]Décalage : $-7{,}6\,$MHz};
 
   % ======================================================================
   % Linker Standort (Sender): Strichmaennchen + Handfunkgeraet
@@ -82,8 +92,8 @@
     (139.5,7) -- (221.129,79.973);
 
   % Beschriftung der Frequenzen
-  \node[align=center,font=\scriptsize,rxblau] at (66,0) {$f_1$ = 438,650 MHz\\(Eingabe) TSQ 71,9\,Hz};
-  \node[align=center,font=\scriptsize,txorange] at (231,0) {$f_2$ = 431,050 MHz\\(Ausgabe)};
+  \node[align=center,font=\scriptsize,rxblau] at (66,0) {$f_1$ = 438,650 MHz\\(entrée) TSQ 71,9\,Hz};
+  \node[align=center,font=\scriptsize,txorange] at (231,0) {$f_2$ = 431,050 MHz\\(sortie)};
 
   % ======================================================================
   % Blockierte Direktverbindung: ohne Relais kein Sichtkontakt zwischen
@@ -95,8 +105,9 @@
 
   % --- Verknuepfung Relais-Sicht (Eingabe/Ausgabe) mit Nutzer-Sicht (TX/RX) ---
   \node[align=center,font=\tiny] at (127.5,124)
-    {Eingabe = Relais empf\"angt (Nutzer sendet) $\cdot$ Ausgabe = Relais sendet (Nutzer empf\"angt)};
+    {Entrée = le relais reçoit (l’utilisateur émet) $\cdot$ sortie = le relais émet (l’utilisateur reçoit)};
   \node[align=center,font=\tiny] at (127.5,134)
-    {Handfunkger\"at: Halbduplex -- sendet \textbf{oder} empf\"angt, gesteuert per Push-to-Talk (PTT)-Taste};
+    {Émetteur-récepteur portatif : semi-duplex -- émet \textbf{ou} reçoit, commandé par la touche Push-to-Talk (PTT)};
 
 \end{tikzpicture}
+\end{document}

@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Kurzfassung: Ein gelber, runder Ringkern mit grüner Aufschrift „T68-6“ liegt auf hellem Hintergrund; darunter steht mehrzeiliger erklärender Text mit Typ, Hersteller und technischen Daten.
+Résumé : Un tore en anneau jaune portant l’inscription verte « T68-6 » repose sur fond clair ; en dessous figure un texte explicatif en plusieurs lignes indiquant le type, le fabricant et les caractéristiques techniques.
 
-Detaillierte Beschreibung: Im Bildzentrum befindet sich ein glänzender, gelb lackierter Ringkern (Toroid) mit gleichmäßigem Querschnitt und kreisförmiger Öffnung; oben auf dem Ring ist mit grünem Filzstift „T68-6“ handschriftlich notiert. Der Hintergrund ist hellgrau bis beige. Unter dem Ring steht zentriert in schwarzer Schrift ein Block Text mit folgenden Zeilen: „Eisenpulverringkern Typ: T 68 – 6“, „Hersteller: Amidon“, „Innendurchmesser: 9,5 mm“, „Außendurchmesser: 18 mm“, „Kernmaterial: Nr. 6 gelb“, „A_L = 4,7 µH“, „Geeignet von 10 MHz bis 50 MHz“.
+Description détaillée : Au centre de l’image se trouve un tore brillant, peint en jaune (toroïde) à section uniforme et ouverture circulaire ; en haut du tore est inscrit à la main, au feutre vert, « T68-6 ». Le fond est gris clair à beige. Sous le tore, centré en écriture noire, figure un bloc de texte avec les lignes suivantes : « Tore en poudre de fer Type : T 68 – 6 », « Fabricant : Amidon », « Diamètre intérieur : 9,5 mm », « Diamètre extérieur : 18 mm », « Matériau du noyau : n° 6 jaune », « A_L = 4,7 µH », « Adapté de 10 MHz à 50 MHz ».

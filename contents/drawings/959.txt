@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Das Bild zeigt oben einen Schaltplan mit einem Transformator, zwei Dioden (D1, D2), einem Widerstand (R) und gekennzeichneten Spannungen (~Ue, ~U1, ~U2, Ua). Unten sind drei wellenförmige Grafiken abgebildet, die die Spannungen U1, U2 und Ua über die Zeit t darstellen. Die Grafiken haben jeweils eine horizontale Zeitachse (t) und eine vertikale Spannungsachse (U1, U2, Ua).
+L'image montre en haut un schéma électrique avec un transformateur, deux diodes (D1, D2), une résistance (R) et des tensions indiquées (~Ue, ~U1, ~U2, Ua). En bas, trois graphiques en forme d'onde représentent les tensions U1, U2 et Ua en fonction du temps t. Chaque graphique possède un axe temporel horizontal (t) et un axe de tension vertical (U1, U2, Ua).

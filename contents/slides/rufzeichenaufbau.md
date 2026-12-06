@@ -1,103 +1,94 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, neue Fragen eingefügt
+## Indicatifs personnels
 
-## Personengebundene Rufzeichen
-
-* Jeder Funkamateur mit Zulassung zum Amateurfunkdienst in der Schweiz
-* Rufzeichen wird durch das BAKOM zugeteilt
-* Weltweit eindeutig
-* Darf nur durch den zugeteilten Funkamateur benutzt werden
+* Tout radioamateur titulaire d’une licence pour le service d’amateur en Allemagne
+* L’indicatif est attribué par l’Agence fédérale des réseaux (BNetzA)
+* Unique à l’échelle mondiale
+* Ne peut être utilisé que par le radioamateur auquel il est attribué
 
 ---
+[question:VC116]
+---
 
-## Aufbau von Rufzeichen
+## Structure des indicatifs
 
 <left>
-[picture:654:n_amateurfunkstrationen_aufbau_rufzeichen:Aufbau Rufzeichen - K4EAX, WZ6Y, DL1FLO]
+[picture:654:n_amateurfunkstrationen_aufbau_rufzeichen:Structure de l’indicatif - K4EAX, WZ6Y, DL1FLO]
 </left>
 <right>
-Drei Teile:
-* Präfix
-* Ziffer
-* Suffix
+Trois parties :
+* Préfixe
+* Chiffre
+* Suffixe
 </right>
 
 <note>
-* Präfix: ein bis zwei Zeichen, z.B. DL, 4U oder K
-* Ziffer: von 0 bis 9
-* Suffix: mindestens ein weiteres Zeichen
+* Préfixe : un ou deux caractères, par ex. DL, 4U ou K
+* Chiffre : de 0 à 9
+* Suffixe : au moins un caractère supplémentaire
 </note>
 ---
-## Präfix
+## Préfixes
 
-* Ist länderspezifisch zugeordnet
-* Zur Lokalisierung von Amateurfunkstationen
-* Werden durch die Internationale Fernmeldeunion (International Telecommunication Union, ITU) festgelegt
-* Stehen in den Radio Regulations (RR)
-* Mitgliedsstaaten sollen diese in nationales Recht umsetzen
+* Spécifique à chaque pays
+* Permet de localiser les stations de radioamateur
+* Définis par l’Union internationale des télécommunications (UIT)
+* Consignés dans le règlement des radiocommunications (RR)
+* Les États membres doivent les intégrer dans leur droit national
 
 ---
 
-## Präfixe Schweiz und Liechtenstein
+## Préfixes pour l’Allemagne
 
-* HB3
-* HB9
-* HB0
+* DA à DR
+* Y2 à Y9
+  * Anciennement attribués à la RDA et très rarement utilisés aujourd’hui
 
 <note>
-* Präfixe laut Radio Regulations: HB und HE
-* HE wird für Höramateure verwendet
-* HB0: Liechtenstein
+* Y8 : Dernière utilisation lors du Championnat du monde de radioamateur WRTC 2018
 </note>
 
 ---
 [question:VA406]
 ---
 
-## Personengebundene Rufzeichen Schweiz
+## Indicatifs personnels en Allemagne
 
 <left>
-* 2 Buchstaben Präfix
-* eine Ziffer
-* in der Regel 2-3 Buchstaben Suffix
+* Préfixe à 2 lettres
+* Un chiffre
+* Suffixe de 2 à 3 lettres
 </left>
 <right>
-Beispiele:
-* HB3YPA
-* HB9ARK
-* HB0ABC
+Exemples :
+* DL1ABC
+* DO5XYZ
+* DA0RC
 </right>
 
 ---
-[question:VA408]
+[question:VD203]
 ---
 
-[question:VA409]
----
+## Autres types d’indicatifs
 
-[question:VA410]
----
-
-[question:VA411]
----
-
-[question:VA412]
----
-
-## Weitere Rufzeichen
-
-* Fernbediente und automatische Stationen
-* Klubstationen
+* Stations de radioamateur télécommandées ou fonctionnant de manière automatique
+* Stations de club
 
 ---
+[question:VD202]
+---
 
-## Rufzeichenplan
+## Plan d’attribution des indicatifs
 
-* In der Schweiz durch das BAKOM
-%* Nach [Rufzeichenplan](https://50ohm.de/rzp)
-%* Verwendungszweck erkennbar anhand von Präfix, Ziffern und Suffix
-%* Steht während der Prüfung zur Verfügung
-%* Nach der Prüfung regelmäßig über Änderungen informieren
+* En Allemagne, géré par l’Agence fédérale des réseaux (BNetzA)
+* Selon le [plan d’attribution des indicatifs](https://50ohm.de/rzp)
+* Le but d’utilisation est identifiable grâce au préfixe, aux chiffres et au suffixe
+* Disponible pendant l’examen
+* Après l’examen, se tenir régulièrement informé des modifications
 
 <note>
-* Mit Dokument vertraut machen, da sehr hilfreich für etliche Fragen
+* Se familiariser avec ce document, car il est très utile pour de nombreuses questions.
 </note>
+
+---
+[question:VD201]

@@ -1,26 +1,26 @@
-Den Abstand zwischen zwei Wellenbergen bzw. zwei Wellentälern nennt man Wellenlänge [index:Wellenlänge]. Die Wellenlänge ist abhängig von der Frequenz. Je größer die Frequenz, desto kleiner die Wellenlänge. Die Wellenlänge wird mit dem griechischen Buchstaben $\lambda$ (Lambda) bezeichnet und üblicherweise in Meter ($\unit{\meter}$) angegeben.
+La distance entre deux crêtes d'onde ou deux creux d'onde s'appelle la longueur d’onde [index:Wellenlänge]. La longueur d’onde dépend de la fréquence. Plus la fréquence est grande, plus la longueur d’onde est petite. La longueur d’onde est désignée par la lettre grecque $\lambda$ (Lambda) et est généralement indiquée en mètres ($\unit{\meter}$).
 
 [question:NB403]
 [question:NA205]
 
-Der Zusammenhang zwischen der Frequenz und der Wellenlänge ergibt sich aus der Lichtgeschwindigkeit von $\qty{300000}{\kilo\meter\per\second}$. Eine Welle mit einer Frequenz von $\qty{1}{\hertz}$ breitet sich $\qty{300000}{\kilo\meter}$ aus, bevor auf einen Wellenberg ein weiterer Wellenberg folgt. Eine Welle mit einer Frequenz von $\qty{1000}{\hertz}$ breitet sich nur $\qty{300}{\kilo\meter}$ aus, bevor auf einen Wellenberg wieder ein Wellenberg folgt. Bei $\qty{1000000}{\hertz}$ also $\qty{1}{\mega\hertz}$ sind es nur noch $\qty{300}{\meter}$.
+La relation entre la fréquence et la longueur d’onde découle de la vitesse de la lumière de $\qty{300000}{\kilo\meter\per\second}$. Une onde d'une fréquence de $\qty{1}{\hertz}$ se propage sur $\qty{300000}{\kilo\meter}$ avant qu'une crête d'onde ne soit suivie d'une autre crête d'onde. Une onde d'une fréquence de $\qty{1000}{\hertz}$ ne se propage que sur $\qty{300}{\kilo\meter}$ avant qu'une crête d'onde ne soit à nouveau suivie d'une crête d'onde. À $\qty{1000000}{\hertz}$, soit $\qty{1}{\mega\hertz}$, ce n'est plus que $\qty{300}{\meter}$.
 
-Daraus ergeben sich folgende Formeln, mit denen sich leicht zwischen Frequenz $f$ (in $\unit{\mega\hertz}$) und Wellenlänge $\lambda$ (in Metern) umrechnen lässt:
+Il en résulte les formules suivantes, qui permettent de convertir facilement entre la fréquence $f$ (en $\unit{\mega\hertz}$) et la longueur d’onde $\lambda$ (en mètres) :
 
 $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad\quad\quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
 
 % Satz nur stehen lassen, wenn FS angepasst. "Die beiden Formeln finden sich auch in der Formelsammlung, die bei der Prüfung als Hilfsmittel vorliegt."
 
-Teilt man also 300 durch die Wellenlänge in Metern, erhält man die Frequenz in $\unit{\mega\hertz}$. Und genauso andersherum: Teilt man 300 durch die Frequenz in $\unit{\mega\hertz}$, erhält man die Wellenlänge in Metern.
+Ainsi, en divisant 300 par la longueur d’onde en mètres, on obtient la fréquence en $\unit{\mega\hertz}$. Et inversement : en divisant 300 par la fréquence en $\unit{\mega\hertz}$, on obtient la longueur d’onde en mètres.
 
 
 
-Genauso funktioniert es andersherum. Setzen wir die Wellenlänge von 2,06 m in die erste Formel ein, dann kommt die ursprüngliche Frequenz heraus:
+Cela fonctionne aussi dans l'autre sens. Si nous insérons la longueur d’onde de 2,06 m dans la première formule, nous retrouvons la fréquence d'origine :
 
 $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} = \dfrac{300}{\qty{2,06}{\meter}} \approx \qty{145,3}{\mega\hertz}$
 
 
-Wollen wir also beispielsweise die Wellenlänge der Frequenz $\qty{145,3}{\mega\hertz}$ berechnen, dann setzen wir diese in die zweite Formel ein und lösen dann:
+Si nous voulons par exemple calculer la longueur d’onde de la fréquence $\qty{145,3}{\mega\hertz}$, nous insérons celle-ci dans la deuxième formule et résolvons :
 
 $\lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]} = \dfrac{300}{\qty{145,3}{\mega\hertz}} \approx \qty{2,06}{\meter}$
 
@@ -30,10 +30,10 @@ $\lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]} = \dfrac{300}{\qty{
 
 ---
 <margin>
-Die gerundete Wellenlänge wird übrigens häufig verwendet, wenn man über Frequenzbereiche spricht. Mehr dazu dann in [sec:amateurfunkbaender].
+La longueur d’onde arrondie est d'ailleurs souvent utilisée lorsqu'on parle de plages de fréquences. Nous en dirons plus à ce sujet dans [sec:amateurfunkbaender].
 </margin>
 
-Die beiden folgenden Fragen lassen sich leicht mit den eben vorgestellten Formeln lösen.
+Les deux questions suivantes peuvent être facilement résolues avec les formules présentées ci-dessus.
 
 [question:NB302]
 [question:NB303]

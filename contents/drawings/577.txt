@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Schaltplan mit einem Eingang links und einem Ausgang rechts. Links ist ein Widerstand mit der Bezeichnung R1 und darüber ein weiterer Pfad mit einem 330 Ohm Widerstand parallel geschaltet. In Serie folgen ein zweiter 330 Ohm Widerstand, eine Diode, und rechts davon parallel geschaltet ein Kondensator mit der Aufschrift „4,7 nF“ sowie ein 10 kOhm Widerstand.
+Schéma électrique avec une entrée à gauche et une sortie à droite. À gauche se trouve une résistance désignée par R1, et au-dessus un autre chemin avec une résistance de 330 ohm en parallèle. En série suivent une deuxième résistance de 330 ohm, une diode, puis en parallèle un condensateur marqué « 4,7 nF » et une résistance de 10 kΩ.

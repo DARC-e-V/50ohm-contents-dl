@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Schaltplan zeigt zwei miteinander verbundene Schaltkreise. Links sind die Klemmen L1, PE und N mit einem Kondensator C1 verbunden. Ein Transformator in der Mitte ist mit den Klemmen 1 und 2 auf der linken Seite und 3 und 4 auf der rechten Seite verbunden. Rechts befinden sich die Klemmen L1' und N', die über die Kondensatoren C2 und C3 miteinander verbunden sind.
+Un schéma électrique montre deux circuits électriques interconnectés. À gauche, les bornes L1, PE et N sont reliées à un condensateur C1. Un transformateur au centre est connecté aux bornes 1 et 2 du côté gauche et 3 et 4 du côté droit. À droite se trouvent les bornes L1' et N', qui sont reliées entre elles par les condensateurs C2 et C3.

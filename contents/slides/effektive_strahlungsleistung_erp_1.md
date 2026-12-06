@@ -1,40 +1,38 @@
-%ARK: Grundhelvetisierung durchgeführt
+Rappel rapide sur les antennes :
 
-Kurze Wiederholung zu Antennen:
-
-* Groundplane-Antenne strahlt in alle Himmelsrichtungen nahezu gleichmäßig ab, aber nicht nach oben oder unten
-* Yagi-Uda-Antenne bündelt die Funkstrahlen nach vorn und reduziert in alle anderen Richtungen
+* Une antenne groundplane émet de manière presque uniforme dans toutes les directions horizontales, mais pas vers le haut ou vers le bas.
+* Une antenne Yagi-Uda concentre les ondes radio vers l’avant et réduit l’émission dans les autres directions.
 
 ---
 
-* Grenzwerte zum Personenschutz müssen in jede Richtung eingehalten werden
-* Werden sie in der Richtung der stärksten Abstrahlung eingehalten, gilt das im gleichen Abstand auch für alle anderen Richtungen
-* Richtung der stärksten Abstrahlung wird als *Hauptstrahlrichtung* bezeichnet
+* Les limites de sécurité pour la protection des personnes doivent être respectées dans toutes les directions.
+* Si elles sont respectées dans la direction de rayonnement maximal, cela s’applique également, à la même distance, dans toutes les autres directions.
+* La direction de rayonnement maximal est appelée *direction principale de rayonnement*.
 
 ---
-## Gewinnfaktor
+## Facteur de gain
 
-* Wie viel besser eine Antenne in Hauptstrahlrichtung im Vergleich zu einem Halbwellendipol abstrahlt
-* Gewinnfaktor $\num{2}$: Antenne strahlt in Hauptstrahlrichtung doppelt so stark wie ein Halbwellendipol in seine Hauptstrahlrichtung
+* Indique dans quelle mesure une antenne rayonne plus fortement dans sa direction principale de rayonnement qu’un dipôle demi-onde.
+* Facteur de gain de $\num{2}$ : l’antenne rayonne dans sa direction principale de rayonnement deux fois plus fortement qu’un dipôle demi-onde dans sa direction principale de rayonnement.
 
 <note>
-* Anstelle von Gewinnfaktor wird oft "Gewinn in Dezibel ($\unit{dB}$)" angegeben
-* Das ist Stoff für die HB3-Prüfung
+* Au lieu du facteur de gain, on indique souvent le « gain en décibels ($\unit{dB}$) ».
+* Ce sujet est abordé dans le cadre de la classe E.
 </note>
 
 ---
-## Effektive Strahlungsleistung (ERP)
+## Puissance rayonnée effective (ERP)
 
 *Effective radiated power*
 
-* Sendeleistung zur Antenne multipliziert mit dem auf den Halbwellendipol bezogenen Gewinnfaktor
-* Entspricht der Leistung, die man in einen Halbwellendipol einspeisen müsste, damit dieser genauso stark wie die betrachtete Antenne abstrahlt
+* Puissance d’émission fournie à l’antenne multipliée par le facteur de gain par rapport au dipôle demi-onde.
+* Correspond à la puissance qu’il faudrait injecter dans un dipôle demi-onde pour obtenir le même rayonnement que l’antenne considérée.
 
 ---
-Beispiel: $\qty{5}{\watt}$ auf eine Antenne mit Gewinnfaktor $\num{2}$ ergibt die effektive Strahlungsleistung von $\qty{10}{\watt}$
+Exemple : $\qty{5}{\watt}$ sur une antenne avec un facteur de gain de $\num{2}$ donne une puissance rayonnée effective de $\qty{10}{\watt}$.
 
 <note>
-9-Element Yagi-Uda kann einen Gewinnfaktor von 10 haben, also $\qty{100}{\watt}$ Eingangsleistung sind $\qty{1000}{\watt}$ ERP
+Une antenne Yagi-Uda à 9 éléments peut avoir un facteur de gain de 10, donc $\qty{100}{\watt}$ de puissance d’entrée correspondent à $\qty{1000}{\watt}$ d’ERP.
 </note>
 
 ---

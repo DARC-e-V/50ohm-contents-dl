@@ -1,14 +1,14 @@
-## Der RST-Rapport
+## Le rapport RST
 
-Mit einem Rapport beschreibt die empfangende Station die Qualität eines Signals.
+Avec un rapport, la station réceptrice décrit la qualité d’un signal.
 
-| c: Buchstabe | l: Bedeutung | c: Werte |
-| R | Lesbarkeit – Readability | 1 bis 5 |
-| S | Signalstärke – Signal Strength | 1 bis 9 |
-| T | Tonqualität – Tone | 1 bis 9 |
+| c: Lettre | l: Signification | c: Valeurs |
+| R | Lisibilité – Readability | 1 à 5 |
+| S | Intensité du signal – Signal Strength | 1 à 9 |
+| T | Qualité du ton – Tone | 1 à 9 |
 
 <note>
-Der T-Wert wird nur bei Telegrafie verwendet. Bei SSB-Telefonie besteht der Rapport daher nur aus R und S.
+La valeur T n’est utilisée qu’en télégraphie. En téléphonie BLU, le rapport ne comprend donc que R et S.
 </note>
 
 ---
@@ -25,17 +25,17 @@ Der T-Wert wird nur bei Telegrafie verwendet. Bei SSB-Telefonie besteht der Rapp
 
 ---
 
-### Lesbarkeit und Signalstärke
+### Lisibilité et intensité du signal
 
 <left>
-* R1: nicht lesbar
-* R5: einwandfrei lesbar
-* Lesbarkeit wird subjektiv beurteilt
+* R1 : illisible
+* R5 : parfaitement lisible
+* La lisibilité est évaluée subjectivement
 </left>
 <right>
-[photo:123:swl_rst_s_meter:S-Meter eines Transceivers]
+[photo:123:swl_rst_s_meter:S-mètre d’un transceiver]
 
-* Signalstärke am S-Meter ablesen
+* Lire l’intensité du signal sur le S-mètre
 </right>
 
 ---
@@ -44,15 +44,15 @@ Der T-Wert wird nur bei Telegrafie verwendet. Bei SSB-Telefonie besteht der Rapp
 
 ---
 
-### Rapporte in SSB-Telefonie
+### Rapports en téléphonie BLU
 
-* einwandfrei lesbar und S7 $\rightarrow$ *57*
-* einwandfrei lesbar und S9 $\rightarrow$ *59*
-* einwandfrei lesbar und S9 + $\qty{20}{\decibel}$ $\rightarrow$ *59 plus 20 dB*
-* der T-Wert entfällt
+* parfaitement lisible et S7 $\rightarrow$ *57*
+* parfaitement lisible et S9 $\rightarrow$ *59*
+* parfaitement lisible et S9 + $\qty{20}{\decibel}$ $\rightarrow$ *59 plus 20 dB*
+* la valeur T est omise
 
 <note>
-In den folgenden Fragen ist die Lesbarkeit jeweils einwandfrei. Der R-Wert ist also 5; anschließend muss nur das S-Meter richtig abgelesen werden.
+Dans les questions suivantes, la lisibilité est toujours parfaite. La valeur R est donc 5 ; il suffit ensuite de lire correctement l’intensité du signal sur le S-mètre.
 </note>
 
 ---

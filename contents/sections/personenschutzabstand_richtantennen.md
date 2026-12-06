@@ -1,21 +1,21 @@
-Bei der Berechnung von Sicherheitsabständen spielt die Winkeldämpfung bei Richtantennen eine wichtige Rolle. Die größte Strahlungsleistung wird in der Mitte der Strahlungskeule abgestrahlt. In den anderen Richtungen ist sie geringer. Ist die Antenne ausreichend hoch, strahlt die Antenne zum großen Teil über den <u>nicht</u> kontrollierbaren Bereich hinweg, also dem Bereich, in dem die Grenzwerte unbedingt eingehalten werden müssen. 
+Lors du calcul des distances de sécurité, l’atténuation angulaire des antennes directives joue un rôle important. La puissance rayonnée maximale est émise au centre du lobe de rayonnement. Dans les autres directions, elle est plus faible. Si l’antenne est suffisamment haute, une grande partie du rayonnement passe au-dessus de la zone <u>non</u> contrôlable, c’est-à-dire la zone où les valeurs limites doivent impérativement être respectées.
 
 <margin>
-[picture:950:a_richtantenne_personenschutz:In einem Winkel von $\qty{40}{\degree}$ unterhalb der Achse der Hauptstrahlungskeule ist die Strahlungsleistung $\qty{6}{\decibel}$ geringer als bei dem Winkel $\qty{0}{\degree}$.]
+[picture:950:a_richtantenne_personenschutz:À un angle de $\qty{40}{\degree}$ sous l’axe du lobe principal de rayonnement, la puissance rayonnée est $\qty{6}{\decibel}$ plus faible qu’à l’angle $\qty{0}{\degree}$.]
 </margin>
 
-In der Abbildung [ref:a_richtantenne_personenschutz] ist im kritischen Winkel von $\qty{40}{\degree}$ unterhalb der Antenne ein nicht kontrollierbarer Bereich dargestellt, in dem sich Personen aufhalten können. Die Strahlungsleistung ist dort um $\qty{6}{\dB}$ niedriger als in der Mitte des Strahlungsdiagramms. Die direkte Folge ist, dass dort der Sicherheitsabstand entsprechend geringer sein kann.
+Dans l’illustration [ref:a_richtantenne_personenschutz], une zone non contrôlable est représentée à un angle critique de $\qty{40}{\degree}$ sous l’antenne, où des personnes peuvent se trouver. La puissance rayonnée y est inférieure de $\qty{6}{\dB}$ à celle au centre du diagramme de rayonnement. Il en résulte que la distance de sécurité peut être réduite en conséquence.
 
-$\qty{6}{\dB}$ entsprechen einem Faktor von $\num{0,25}$ oder $\dfrac{1}{4}$ (Formelsammlung).
+$\qty{6}{\dB}$ correspondent à un facteur de $\num{0,25}$ ou $\dfrac{1}{4}$ (recueil de formules).
 
 $ E = \dfrac{\sqrt{\qty{30}{\ohm}\cdot P_\textrm{EIRP}}}{d}$
-Umstellen der Formel nach $d$ (Sicherheitsabstand).
+Réarrangement de la formule pour obtenir $d$ (distance de sécurité).
 $ d = \dfrac{\sqrt{\qty{30}{\ohm}\cdot P_\textrm{EIRP}}}{E}$
 
-Die Strahlungsleistung $P_\textrm{EIRP}$ ist nicht bekannt. Allerdings wissen wir, dass wir bei dieser Rechnung nur ein Viertel der Strahlungsleistung im Vergleich zur maximalen Strahlungsleistung ansetzen müssen.
+La puissance rayonnée $P_\textrm{EIRP}$ n’est pas connue. Cependant, nous savons que, dans ce calcul, il faut prendre en compte seulement un quart de la puissance rayonnée maximale.
 
 $\begin{split} d &= \dfrac{\sqrt{\qty{30}{\ohm}\cdot P_\textrm{EIRP}\cdot \dfrac{1}{4}}}{E}\\ d &= \dfrac{\sqrt{\qty{30}{\ohm}\cdot P_\textrm{EIRP}}}{E}\cdot \sqrt{\dfrac{1}{4}}\\ d &= \dfrac{\sqrt{\qty{30}{\ohm}\cdot P_\textrm{EIRP}}}{E}\cdot \mathbf{\dfrac{1}{2}}\end{split}$
 
-Wird die Strahlungsleistung auf $\dfrac{1}{4}$ reduziert, halbiert sich der Sicherheitsabstand von $\qty{20}{\meter}$ auf die Hälfte. Er verringert sich im konkreten Beispiel auf $\qty{10}{\meter}$.
+Si la puissance rayonnée est réduite à $\dfrac{1}{4}$, la distance de sécurité de $\qty{20}{\meter}$ est divisée par deux. Elle passe dans cet exemple concret à $\qty{10}{\meter}$.
 
 [question:AK105]

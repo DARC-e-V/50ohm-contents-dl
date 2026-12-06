@@ -1,10 +1,10 @@
-Im Abschnitt [sec:bfo_1] haben wir bereits den BFO kennen gelernt. Im Demodulator wird beim Empfang von Signalen mit unterdrücktem Träger oder CW-Signalen das Empfangssignal mit dem BFO, auch Hilfsträgeroszillator genannt, gemischt. Der BFO muss sich bei SSB-Empfang genau auf der Frequenz des unterdrückten Trägers befinden. Beim Empfang von CW-Signalen muss der BFO in einem gewissen Abstand zum CW-Signal liegen. Dieser Abstand bestimmt darüber mit welcher Tonfrequenz das CW-Signal im Empfänger hörbar wird. Für CW Signale werden üblicherweise $\qtyrange{600}{900}{\hertz}$ als angenehme Hörfrequenz empfunden. Daher sollte die Differenz zwischen der BFO-Frequenz und der letzten ZF für den angenehmen Empfang von CW-Signalen ungefähr $\qty{800}{\hertz}$ betragen.
+Dans la section [sec:bfo_1], nous avons déjà fait connaissance avec le BFO. Dans le démodulateur, lors de la réception de signaux à porteuse supprimée ou de signaux CW, le signal reçu est mélangé avec le BFO, également appelé oscillateur de porteuse auxiliaire. Pour la réception SSB, le BFO doit être exactement à la fréquence de la porteuse supprimée. Pour la réception de signaux CW, le BFO doit être à une certaine distance du signal CW. Cette distance détermine la fréquence audio à laquelle le signal CW devient audible dans le récepteur. Pour les signaux CW, une fréquence audible agréable est généralement perçue entre $\qtyrange{600}{900}{\hertz}$. Par conséquent, la différence entre la fréquence du BFO et la dernière FI pour une réception agréable des signaux CW devrait être d'environ $\qty{800}{\hertz}$.
 
 <margin>
-[picture:838:e_bfo:BFO im Überlagerungsempfänger]
+[picture:838:e_bfo:BFO dans le récepteur superhétérodyne]
 </margin>
 
-Ein BFO-Oszillator sollte eine möglichst hohe Frequenzstabilität aufweisen, damit empfangene Signale stabil und unverfälscht widergegeben werden können und der Empfänger nicht permanent in der Frequenz nachgeregelt werden muss. Am besten geeignet sind daher quarzgesteuerte Oszillatoren.
+Un oscillateur BFO doit présenter une stabilité de fréquence aussi élevée que possible, afin que les signaux reçus puissent être reproduits de manière stable et non altérée, et que le récepteur n'ait pas besoin d'être constamment réajusté en fréquence. Les oscillateurs à quartz sont donc les mieux adaptés.
 
 [question:AF211]
 [question:AF216]

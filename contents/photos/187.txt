@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Zusammenfassung: Eine rote Siebensegmentanzeige auf schwarzem Hintergrund zeigt die Zahlenfolge 455.000, rechts ist eine weitere, angeschnittene Ziffer zu sehen.
+Résumé : Un afficheur 7 segments rouge sur fond noir affiche la séquence de chiffres 455.000, avec une autre chiffre partiellement visible à droite.
 
-Detailbeschreibung: Das Bild ist ein schmaler, horizontaler Ausschnitt einer digital leuchtenden Anzeige mit roten Siebensegmentziffern vor schwarzem Hintergrund. Von links nach rechts sind deutlich die Ziffern 4, 5, 5 zu sehen, gefolgt von einem leuchtenden Dezimalpunkt und drei Nullen (0 0 0). Die Segmente strahlen leicht über, wodurch ein weicher roter Glanz um die Balken entsteht. Am rechten Bildrand ist der linke Teil einer weiteren Ziffer angeschnitten, deren Form nicht vollständig erkennbar ist.
+Description détaillée : L’image est un extrait horizontal étroit d’un afficheur numérique lumineux à segments rouges sur fond noir. De gauche à droite, les chiffres 4, 5 et 5 sont clairement visibles, suivis d’un point décimal lumineux et de trois zéros (0 0 0). Les segments débordent légèrement, créant une lueur rouge douce autour des barres. Sur le bord droit de l’image, la partie gauche d’un autre chiffre est partiellement visible, sa forme n’étant pas entièrement identifiable.

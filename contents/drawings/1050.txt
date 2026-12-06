@@ -1,9 +1,9 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Kurzfassung: Vier übereinander angeordnete Skizzen eines geraden, mittig unterbrochenen Leiters der Länge „λ/2“ mit darüberliegenden roten Stromkurven „I“ für die Anregungen „f“, „2·f“, „3·f“ und „4·f“, jeweils mit „Ω“ und einem Auf- oder Abwärtspfeil markiert.
+Résumé : Quatre schémas d'un conducteur droit, interrompu en son centre, de longueur « λ/2 », disposés les uns au-dessus des autres, avec des courbes de courant rouges « I » au-dessus pour les excitations « f », « 2·f », « 3·f » et « 4·f », chacune marquée avec « Ω » et une flèche vers le haut ou vers le bas.
 
-Detailbeschreibung: Ganz oben zeigt ein waagerechter Doppelpfeil die Gesamtlänge mit der Beschriftung „λ/2“ in der Mitte. Darunter folgen die mit „a.“, „b.“, „c.“ und „d.“ beschrifteten Reihen:
-- a.: Schwarze horizontale Linie mit schmalem mittigen Spalt; am Spalt steht rechts „f“, daneben „↓ Ω“. Über der Linie verläuft eine durchgehende rote Kurve „I“ (Beschriftung „I“ links oberhalb), als ein breiter Bogen mit maximaler Höhe in der Mitte und Nulldurchgängen an beiden Enden.
-- b.: Gleiche schwarze Linie mit mittigem Spalt; am Spalt steht „2·f“ und „↑ Ω“. Die rote Kurve zeigt zwei gleich hohe Halbwellen, die sich genau im Spalt berühren (Knoten in der Mitte) und an den Enden auf Null gehen.
-- c.: Gleiche Anordnung; am Spalt steht „3·f“ und „↓ Ω“. Die rote Kurve zeigt drei Halbwellen, mit einem Maximum direkt über dem Spalt und zwei weiteren Maxima symmetrisch links und rechts; an den Enden wieder Nulldurchgänge.
-- d.: Gleiche Anordnung; am Spalt steht „4·f“ und „↑ Ω“. Die rote Kurve zeigt vier Halbwellen, mit einem Knoten im Spalt und weiteren Knoten gleichmäßig verteilt; die Enden liegen auf Null.
+Description détaillée : En haut, une double flèche horizontale indique la longueur totale avec l'inscription « λ/2 » au centre. En dessous, quatre rangées étiquetées « a. », « b. », « c. » et « d. » :
+- a. : Ligne horizontale noire avec une fine interruption centrale ; à droite de l'interruption figure « f » et « ↓ Ω ». Au-dessus de la ligne, une courbe rouge continue « I » (inscription « I » en haut à gauche) forme un large arc avec un maximum au centre et des passages par zéro aux extrémités.
+- b. : Même ligne noire avec interruption centrale ; à l'interruption figure « 2·f » et « ↑ Ω ». La courbe rouge montre deux demi-ondes de même amplitude qui se touchent exactement au niveau de l'interruption (nœud au centre) et s'annulent aux extrémités.
+- c. : Même disposition ; à l'interruption figure « 3·f » et « ↓ Ω ». La courbe rouge montre trois demi-ondes, avec un maximum directement au-dessus de l'interruption et deux autres maxima symétriques à gauche et à droite ; les extrémités passent par zéro.
+- d. : Même disposition ; à l'interruption figure « 4·f » et « ↑ Ω ». La courbe rouge montre quatre demi-ondes, avec un nœud au niveau de l'interruption et d'autres nœuds répartis uniformément ; les extrémités sont à zéro.

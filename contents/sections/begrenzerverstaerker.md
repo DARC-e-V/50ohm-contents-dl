@@ -1,7 +1,7 @@
 <margin>
-[picture:828:begrenzverstärker:Wirkungsweise eine Begrenzverstärkers]
+[picture:828:begrenzverstärker:Fonctionnement d'un amplificateur limiteur]
 </margin>
 
-Beim FM-Empfang ist nur die Änderung der Frequenz des Eingangssignals für die Demodulation von Belang. Daher versucht man Amplitudenschwankungen und Störimpulse beim Empfang von FM-Signalen so gut wie möglich zu unterdrücken. Dies kann mit Hilfe eines Begrenzerverstärkers im ZF-Teil eines FM-Empfängers, der das Eingangssignal zunächst stark verstärkt und danach die Amplituden mit einer geeigneten Schaltung begrenzt erfolgen. Durch die Begrenzung bleibt die Information der Frequenzänderung (FM) erhalten. Amplitudenänderungen werden hierdurch jedoch stark unterdrückt, da der Signalpegel auf ein definiertes Maximum begrenzt wird und somit nur minimale Amplitudenschwankungen des Eingangssignals nach dem Begrenzerverstärker noch vorhanden sind.
+En réception FM, seule la variation de la fréquence du signal d'entrée est pertinente pour la démodulation. C'est pourquoi on cherche à supprimer autant que possible les fluctuations d'amplitude et les impulsions parasites lors de la réception de signaux FM. Cela peut être réalisé à l'aide d'un amplificateur limiteur dans la partie FI d'un récepteur FM, qui amplifie d'abord fortement le signal d'entrée, puis limite les amplitudes à l'aide d'un circuit adapté. Grâce à cette limitation, l'information de variation de fréquence (FM) est préservée. En revanche, les variations d'amplitude sont fortement atténuées, car le niveau du signal est limité à un maximum défini, et seules des fluctuations d'amplitude minimales du signal d'entrée subsistent après l'amplificateur limiteur.
 
 [question:AF226]

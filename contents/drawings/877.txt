@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Das Bild zeigt ein Blockdiagramm mit drei Verstärkerblöcken. Der erste Block hat die Beschriftung "+10 dB" und "·10". Der zweite Block ist mit "+20 dB" und "·100" beschriftet. Der dritte Block zeigt "+30 dB" und "·1000". Links steht "1 mW" und "0 dBm", rechts "1000 W" und "60 dBm". Pfeile verbinden die Blöcke in einer linearen Folge.
+L’image montre un diagramme en blocs avec trois blocs amplificateurs. Le premier bloc porte la légende « +10 dB » et « ·10 ». Le deuxième bloc est marqué « +20 dB » et « ·100 ». Le troisième bloc indique « +30 dB » et « ·1000 ». À gauche se trouve « 1 mW » et « 0 dBm », à droite « 1000 W » et « 60 dBm ». Des flèches relient les blocs dans un ordre linéaire.

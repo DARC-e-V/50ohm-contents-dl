@@ -1,1 +1,1 @@
-Bringe dir das nötige Wissen für die Amateurfunkprüfung einfach selber bei. Unser Lernmaterial hilft dir auf deinem Weg!
+Acquiers toi-même les connaissances nécessaires pour l'examen d'amateur radio. Notre matériel d'apprentissage t'accompagne sur ton chemin !

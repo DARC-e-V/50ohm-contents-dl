@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Horizontale Linie mit dem Schaltzeichen für eine Diode (nach links zeigendes Dreieck mit einer vertikalen Linie an der Dreiecksspitze). Links der horizontalen Linie steht „3,9 V“, rechts davon „3,2 V“.
+1) Description courte : Ligne horizontale avec le symbole de circuit d’une diode (triangle pointant vers la gauche avec une ligne verticale à la pointe du triangle). À gauche de la ligne horizontale figure « 3,9 V », à droite « 3,2 V ».
 
-2) Ausführliche Beschreibung: Eine horizontale Linie ist in der Mitte durch das Schaltzeichen für eine Diode mit einem nach links zeigenden Dreieck und einer vertikalen Linie an der Dreiecksspitze unterbrochen. Links der horizontalen Linie steht der Wert „3,9 V“, rechts davon „3,2 V“.
+2) Description détaillée : Une ligne horizontale est interrompue au centre par le symbole de circuit d’une diode, représenté par un triangle pointant vers la gauche avec une ligne verticale à la pointe du triangle. À gauche de la ligne horizontale figure la valeur « 3,9 V », à droite « 3,2 V ».

@@ -1,41 +1,41 @@
-## Was ist ein SWL?
+## Qu’est-ce qu’un écouteur d’ondes courtes ?
 
-* *SWL* steht für *Short Wave Listener*
-* deutsche Bezeichnung: Kurzwellenhörer oder Höramateur
-* hört Funkübertragungen und identifiziert die empfangenen Stationen
-* dokumentiert gehörte Funkverbindungen
+* *SWL* signifie *Short Wave Listener*
+* en français : écouteur d’ondes courtes ou radioamateur écouteur
+* écoute les transmissions radio et identifie les stations reçues
+* documente les liaisons radio entendues
 
 <note>
-Ein SWL ist ohne Amateurfunkzeugnis noch kein Funkamateur im gesetzlichen Sinn. Er kann sich trotzdem aktiv am Amateurfunkgeschehen beteiligen.
+Un écouteur d’ondes courtes n’est pas un radioamateur au sens légal du terme s’il ne possède pas de certificat d’opérateur radioamateur. Il peut néanmoins participer activement à l’activité radioamateur.
 </note>
 
 ---
 
-### Nicht nur Kurzwelle
+### Pas seulement les ondes courtes
 
-Interessante Signale gibt es unter anderem
+On trouve des signaux intéressants notamment
 
-* auf den Kurzwellenbändern,
-* auf dem $\qty{2}{\meter}$- und dem $\qty{70}{\centi\meter}$-Band,
-* über Relaisfunkstellen,
-* von Baken und
-* über Amateurfunksatelliten.
+* sur les bandes d’ondes courtes,
+* sur la bande des $\qty{2}{\meter}$ et celle des $\qty{70}{\centi\meter}$,
+* via les relais,
+* depuis les balises,
+* et via les satellites radioamateurs.
 
 ---
 
-### Hören ja – Senden nein
+### Écouter oui – émettre non
 
 <left>
-[photo:117:swl_was_ist_swl_transceiver:Ein Transceiver für den Amateurfunk]
+[photo:117:swl_was_ist_swl_transceiver:Un émetteur-récepteur pour le radioamateurisme]
 </left>
 <right>
-* Funkgeräte dürfen gekauft werden
-* Amateurfunkaussendungen dürfen ohne Zulassung empfangen werden
-* Zum Senden auf den Amateurfunkbändern sind Amateurfunkprüfung, Zulassung und Rufzeichen erforderlich
+* Les appareils radio peuvent être achetés
+* Les émissions radioamateurs peuvent être reçues sans autorisation
+* Pour émettre sur les bandes radioamateurs, il faut réussir l’examen, obtenir une autorisation et un indicatif d’appel
 </right>
 
 <note>
-Ein Transceiver vereint Sender und Empfänger. Ohne Zulassung darf er zum Empfang verwendet werden; die PTT-Taste bleibt unbenutzt.
+Un émetteur-récepteur combine un émetteur et un récepteur. Sans autorisation, il peut être utilisé en réception ; la touche PTT reste inutilisée.
 </note>
 
 ---
@@ -44,32 +44,32 @@ Ein Transceiver vereint Sender und Empfänger. Ohne Zulassung darf er zum Empfan
 
 ---
 
-### Aus Zuhören wird Beobachten
+### De l’écoute à l’observation
 
-Für einen Hörbericht werden notiert:
+Pour un rapport d’écoute, on note :
 
-* beide Rufzeichen der Funkverbindung
-* Datum und Uhrzeit in UTC
-* Frequenz oder Band
-* Übertragungsverfahren und Empfangsrapport
+* les deux indicatifs d’appel de la liaison radio
+* la date et l’heure en UTC
+* la fréquence ou la bande
+* le mode de transmission et le rapport de réception
 
 <fragment>
-Eine Funkverbindung heißt *QSO*, ihre Empfangsbestätigung *QSL*.
+Une liaison radio s’appelle un *QSO*, sa confirmation de réception une *QSL*.
 </fragment>
 
 ---
 
-### Kennzeichen und Gemeinschaft
+### Identification et communauté
 
-* DARC-Mitglieder können zunächst eine SWL-Nummer verwenden
-* DARC- und VFDB-Mitglieder können nach bestandener DE-Prüfung ein persönliches DE-Kennzeichen beantragen
-* QSL-Karten können über die QSL-Vermittlung ausgetauscht werden
-* Der örtliche Amateurfunkverein hilft beim Einstieg
+* Les membres du DARC peuvent d’abord utiliser un numéro d’écouteur d’ondes courtes
+* Les membres du DARC et du VFDB peuvent, après avoir réussi l’examen DE, demander un indicatif DE personnel
+* Les cartes QSL peuvent être échangées via le service de distribution QSL
+* Le radio-club local aide à démarrer
 
 <fragment>
-Ein DE-Kennzeichen ist keine Sendegenehmigung und kein Amateurfunkrufzeichen.
+Un indicatif DE n’est ni une autorisation d’émission ni un indicatif d’appel de radioamateur.
 </fragment>
 
 <note>
-Beispiel für eine SWL-Nummer: DL-B17/1234567. Beispiel für ein DE-Kennzeichen: DE1SWL.
+Exemple de numéro d’écouteur d’ondes courtes : DL-B17/1234567. Exemple d’indicatif DE : DE1SWL.
 </note>

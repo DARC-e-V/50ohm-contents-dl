@@ -1,15 +1,15 @@
-Im HB3-Kurs haben wir im Abschnitt [sec:fading] bereits *Fading* (*QSB*) kennen gelernt. Das wird hier im HB9-Kurs noch etwas vertieft. Wenn ein Funksignal auf mehr als einem Weg vom Sender zum Empfänger gelangt, dann spricht man von *Mehrwegeausbreitung*. Eine wichtige Ursache ist die Reflexion des Signals an Flächen (z.B. Gebäude, Topografie, Flugzeuge) [ref:a_mehrwegeausbreitung_reflexion]. Auf Kurzwelle kommt hinzu, dass das Signal in der Ionosphäre häufig an mehreren Stellen gebrochen wird. Fast jede Funkverbindung ist von Mehrwegeausbreitung betroffen.
+Dans le cours HB3, nous avons déjà appris à connaître le *fading* (*QSB*) dans la section [sec:fading]. Cela sera approfondi un peu plus ici dans le cours HB9. Lorsqu'un signal radio atteint le récepteur par plus d'un chemin depuis l'émetteur, on parle de *propagation par trajets multiples*. Une cause importante est la réflexion du signal sur des surfaces (par exemple, bâtiments, topographie, avions) [ref:a_mehrwegeausbreitung_reflexion]. Sur les ondes courtes, s'ajoute le fait que le signal est souvent réfracté en plusieurs endroits dans l'ionosphère. Presque chaque liaison radio est affectée par la propagation par trajets multiples.
 
 <margin>
-[picture:1064:a_mehrwegeausbreitung_reflexion:Mehrwegeausbreitung durch Reflexion. Durch die Phasenverschiebung bei der Reflexion kann es zu Verstärkung oder Abschwächung des empfangenen Signals kommen]
+[picture:1064:a_mehrwegeausbreitung_reflexion:Propagation par trajets multiples due à la réflexion. En raison du déphasage lors de la réflexion, le signal reçu peut être amplifié ou atténué]
 </margin>
 
 ---
 
-Der Empfänger erhält also gleichzeitig *mehrere* Signale, die aufgrund unterschiedlicher Wegstrecken mit abweichenden Laufzeiten und damit verschiedenen Phasen eintreffen. Diese Signale werden im Empfänger addiert und nennt sich in der Fachsprache *Interferenz*. Abhängig vom Phasenunterschied kann das resultierende Summensignal entweder verstärkt oder abgeschwächt werden – im Extremfall sogar bis zur vollständigen Auslöschung.
+Le récepteur reçoit donc simultanément *plusieurs* signaux qui, en raison de trajets différents, arrivent avec des temps de propagation et donc des phases différents. Ces signaux sont additionnés dans le récepteur et cela s'appelle *interférence* dans le langage technique. Selon la différence de phase, le signal résultant peut être soit amplifié soit atténué – dans les cas extrêmes, jusqu'à une annulation complète.
 
 <indepth>
-Interferenz (von lateinisch inter = „zwischen“ und ferire, über altfranzösisch s’entreferir = „sich gegenseitig schlagen“) bezeichnet allgemein die Veränderung der Amplitude, die bei der Überlagerung von zwei oder mehr Wellen, d. h. addition, entsteht.
+L'interférence (du latin inter = « entre » et ferire, via l'ancien français s'entreferir = « se frapper mutuellement ») désigne généralement la modification de l'amplitude qui se produit lors de la superposition de deux ondes ou plus, c'est-à-dire lors de leur addition.
 </indepth>
 
 [question:AH222]
@@ -18,5 +18,4 @@ Interferenz (von lateinisch inter = „zwischen“ und ferire, über altfranzös
 [include:applet_interferenz]
 </webmargin>
 
-Wenn sich eines der beteiligten Medien bewegt (z.B. Funkbetrieb aus einem fahrenden Auto, ein Flugzeug als Reflektor für Funksignale oder grundsätzlich die brechenden Bereiche in der Ionosphäre, vor allem während der Dämmerung), dann verändert sich damit auch fortlaufend das Summensignal im Empfänger. Dies führt zu ständig zu QSB sowie je nach Modulationsart zu mehr oder weniger starken Verzerrungen und damit schlechterer Verständlichkeit.
-
+Si l'un des milieux impliqués se déplace (par exemple, une opération radio depuis une voiture en mouvement, un avion comme réflecteur pour les signaux radio ou, fondamentalement, les zones de réfraction dans l'ionosphère, surtout pendant le crépuscule), alors le signal résultant dans le récepteur change également continuellement. Cela conduit constamment à du QSB et, selon le type de modulation, à des distorsions plus ou moins importantes et donc à une intelligibilité réduite.

@@ -1,43 +1,43 @@
-## Dezibel
+## Décibel
 
-* Logarithmische Angabe von Verhältnissen, insbesondere bei Leistungen
-* Macht das Arbeiten mit kleinen und großen Leistungen einfacher
-* Verstärkungen und Dämpfungen lassen sich einfacher berechnen
+* Représentation logarithmique de rapports, notamment pour les puissances
+* Facilite le travail avec des puissances petites et grandes
+* Les amplifications et atténuations se calculent plus simplement
 
 ---
 
-## Warum Dezibel?
+## Pourquoi le décibel ?
 
-[picture:877:e_signalkette:Signalkette mit drei Verstärken]
+[picture:877:e_signalkette:Chaîne de signal avec trois amplificateurs]
 
-[picture:1053:e_signalkette_2:Signalkette mit zwei Verstärken und einem Dämpfungsglied]
+[picture:1053:e_signalkette_2:Chaîne de signal avec deux amplificateurs et un atténuateur]
 
---- style="font-size: 0.7em;"
-## Leistungspegel
+--- style=« font-size: 0.7em; »
+## Niveau de puissance
 
-Faktor 10
+Facteur 10
 
-*Leistung bezogen auf $\qty{1}{\milli\watt}$*
+*Niveau de puissance par rapport à $\qty{1}{\milli\watt}$*
 $p = 10\cdot \log_{10}\left(\frac{P}{\qty{1}{\milli\watt}}\right)\unit{\dBm}$
 <fragment>
-$\rightarrow\qty{0}{\dBm}$ liegt bei $P = \qty{1}{\milli\watt}$ vor
+$\rightarrow\qty{0}{\dBm}$ correspond à $P = \qty{1}{\milli\watt}$
 </fragment>
 
 <fragment>
-*Leistung bezogen auf $\qty{1}{\watt}$*
+*Niveau de puissance par rapport à $\qty{1}{\watt}$*
 $p = 10\cdot \log_{10}\left(\frac{P}{\qty{1}{\watt}}\right)\unit{\dBW}$
 </fragment>
 <fragment>
-$\rightarrow\qty{0}{\dBW}$ liegt bei $P = \qty{1}{\watt}$ vor
+$\rightarrow\qty{0}{\dBW}$ correspond à $P = \qty{1}{\watt}$
 </fragment>
 
 ---
 [question:AD428]
 ---
-#### Lösungsweg
-* gegeben: $P_1 = \qty{38}{\watt}$
-* gegeben: $P_2 = \qty{2,5}{\watt}$
-* gesucht: $g$
+#### Méthode de résolution
+* donné : $P_1 = \qty{38}{\watt}$
+* donné : $P_2 = \qty{2,5}{\watt}$
+* recherché : $g$
 
 <fragment>
 $\begin{split} g &= \qty{10\cdot \log_{10}{\left(\frac{P_2}{P_1}\right)}}{\dB}\\ &= \qty{10\cdot \log_{10}{\left(\frac{\qty{38}{\watt}}{\qty{2,5}{\watt}}\right)}}{\dB} = \qty{11,8}{\dB} \end{split}$
@@ -46,34 +46,34 @@ $\begin{split} g &= \qty{10\cdot \log_{10}{\left(\frac{P_2}{P_1}\right)}}{\dB}\\
 ---
 [question:AA110]
 <note>
-Nur einsetzen
+Seulement à insérer
 </note>
 ---
 [question:AA105]
 
---- style="font-size: 0.7em;"
+--- style=« font-size: 0.7em; »
 
-## Spannungspegel
+## Niveau de tension
 
-Faktor $20$
+Facteur $20$
 
 $u = 20\cdot \log_{10}\left(\frac{U}{\qty{0,775}{\volt}}\right)\unit{\dBu}$
 
 <fragment>
-*Spannung bezogen auf $\qty{0,775}{\volt}$*
-$\rightarrow\qty{0}{\dBu}$ liegt bei $U = \qty{0,775}{\volt}$ vor
+*Niveau de tension par rapport à $\qty{0,775}{\volt}$*
+$\rightarrow\qty{0}{\dBu}$ correspond à $U = \qty{0,775}{\volt}$
 </fragment>
 <fragment>
-*Spannung bezogen auf $\qty{1}{\volt}$*
-$\rightarrow\qty{0}{\dBV}$ liegt bei $U = \qty{1}{\volt}$ vor
+*Niveau de tension par rapport à $\qty{1}{\volt}$*
+$\rightarrow\qty{0}{\dBV}$ correspond à $U = \qty{1}{\volt}$
 </fragment>
 <fragment>
-*Spannung bezogen auf $\qty{1}{\micro\volt}$*
-$\rightarrow\qty{0}{\dBuV}$ liegt bei $U = \qty{1}{\micro\volt}$ vor
+*Niveau de tension par rapport à $\qty{1}{\micro\volt}$*
+$\rightarrow\qty{0}{\dBuV}$ correspond à $U = \qty{1}{\micro\volt}$
 </fragment>
 
 <note>
-Details zur Berechnung des Faktor 20 sind im Online-Kurs. Kurzfassung: Im Spannungsverhältnis wird mit Quadraten gerechnet, was als Faktor vor den Logarithmus gezogen werden kann.
+Les détails du calcul du facteur 20 sont abordés dans le cours en ligne. Résumé : dans le rapport de tension, on travaille avec des carrés, ce qui peut être extrait comme facteur devant le logarithme.
 </note>
 
 ---
@@ -82,10 +82,10 @@ Details zur Berechnung des Faktor 20 sind im Online-Kurs. Kurzfassung: Im Spannu
 
 ---
 
-#### Lösungsweg
-* gegeben: $U_1 = \qty{1}{\milli\volt}$
-* gegeben: $U_2 = \qty{4}{\milli\volt}$
-* gesucht: $g$
+#### Méthode de résolution
+* donné : $U_1 = \qty{1}{\milli\volt}$
+* donné : $U_2 = \qty{4}{\milli\volt}$
+* recherché : $g$
 
 <fragment>
 $\begin{split} g &= \qty{20\cdot \log_{10}{\left(\frac{U_2}{U_1}\right)}}{\dB}\\ &= \qty{20\cdot \log_{10}{\left(\frac{\qty{4}{\milli\volt}}{\qty{1}{\milli\volt}}\right)}}{\dB} = \qty{12}{\dB} \end{split}$
@@ -101,9 +101,9 @@ $\begin{split} g &= \qty{20\cdot \log_{10}{\left(\frac{U_2}{U_1}\right)}}{\dB}\\
 
 ---
 
-### Lösungsweg
-* gegeben: $p = \qty{20}{\dBW}$
-* gesucht: $P$
+### Méthode de résolution
+* donné : $p = \qty{20}{\dBW}$
+* recherché : $P$
 
 <fragment>
 $\begin{split} p &= 10\cdot \log_{10}\left(\frac{P}{\qty{1}{\watt}}\right)\unit{\dBW}\\ \Rightarrow P &= 10^{\frac{p}{10}} \cdot \qty{1}{\watt} = 10^{\frac{\qty{20}{\dBW}}{10}} \cdot \qty{1}{\watt} = \qty{10^2}{\watt} \end{split}$
@@ -113,29 +113,29 @@ $\begin{split} p &= 10\cdot \log_{10}\left(\frac{P}{\qty{1}{\watt}}\right)\unit{
 ---
 [question:AA109]
 ---
-### Lösungsweg
+### Méthode de résolution
 
 $\qty{1}{\watt} = \qty{1000}{\milli\watt}$
-$\qty{10}{\dB} = \text{Faktor 10}$
+$\qty{10}{\dB} = \text{Facteur 10}$
 $\qty{1000}{\milli\watt} \cdot 10 = \qty{10000}{\milli\watt} = \qty{40}{\dBm}$
 ---
 [question:AA106]
 ---
-## Lösungsweg
+## Méthode de résolution
 * $\qty{16}{\dB} = \qty{10}{\dB} + \qty{6}{\dB} = 10 \cdot 4 = 40$
 * $\qty{1}{\watt} \cdot 40 = \qty{40}{\watt}$
 
 <note>
-Aus der Tabelle in der Formelsammlung
+D'après le tableau du recueil de formules
 </note>
 
 ---
 [question:AD426]
 ---
-#### Lösungsweg
-* gegeben: $g = \qty{16}{\dB}$
-* gegeben: $P_1 = \qty{1}{\watt}$
-* gesucht: $P_2$
+#### Méthode de résolution
+* donné : $g = \qty{16}{\dB}$
+* donné : $P_1 = \qty{1}{\watt}$
+* recherché : $P_2$
 
 <fragment>
 $g = \qty{16}{\dB} = \qty{10}{\dB} + \qty{6}{\dB} = 10 \cdot 4 = 40$
@@ -147,13 +147,13 @@ $P_2 = P_1 \cdot g = \qty{1}{\watt} \cdot 40 = \qty{40}{\watt}$
 ---
 [question:AA112]
 ---
-### Lösungsweg
-* gegeben: $u = \qty{120}{\dBuV\per\meter}$
-* gesucht: $U$
+### Méthode de résolution
+* donné : $u = \qty{120}{\dBuV\per\meter}$
+* recherché : $U$
 
 <fragment>
 $\begin{split} u &= 20\cdot \log_{10}\left(\frac{U}{\qty{1}{\micro\volt}}\right)\unit{\dBuV}\\ \Rightarrow U &= 10^{\frac{u}{20}} \cdot \qty{1}{\micro\volt} = 10^{\frac{\qty{120}{\dBuV\per\meter}}{20}} \cdot \qty{1}{\micro\volt} = \qty{1}{\volt\per\meter} \end{split}$
 </fragment>
 <fragment>
-In der Literatur ist oft zu finden: $\qty{120}{\dBuV} = \qty{1}{\volt}$
+Dans la littérature, on trouve souvent : $\qty{120}{\dBuV} = \qty{1}{\volt}$
 </fragment>

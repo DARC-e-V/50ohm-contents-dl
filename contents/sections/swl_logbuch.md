@@ -1,22 +1,22 @@
-Das *SWL-Logbuch* [index:Logbuch] ist das Gedächtnis der Empfangsstation. Es kann auf Papier, in einer Tabellenkalkulation oder mit einer speziellen Logbuchsoftware geführt werden.
+Le *cahier de réception* [index:Logbuch] est la mémoire de la station de réception. Il peut être tenu sur papier, dans un tableur ou à l’aide d’un logiciel spécialisé.
 
-Mindestens folgende Angaben sind sinnvoll:
+Il est recommandé d’y noter au minimum les informations suivantes :
 
-* Datum und Uhrzeit in UTC
-* Rufzeichen der gehörten Station
-* Rufzeichen der Gegenstation
-* Frequenz oder Band
-* Übertragungsverfahren
-* Empfangsrapport
+* Date et heure en UTC
+* Indicatif de la station entendue
+* Indicatif de la station correspondante 
+* Fréquence ou bande
+* Mode de transmission
+* Rapport de réception
 
-Zusätzlich können Empfänger, Antenne, eigener Standort, Störungen und besondere Ausbreitungsbedingungen notiert werden.
+On peut également y ajouter des informations sur le récepteur, l’antenne, la position de l’opérateur, les perturbations et les conditions de propagation particulières.
 
 <attention>
-Für einen SWL-Bericht genügt nicht nur das Rufzeichen einer Station. Auch die Gegenstation muss eindeutig gehört und eingetragen werden, damit der Empfänger der QSL-Karte den Bericht in seinem Logbuch prüfen kann.
+Pour un rapport SWL, il ne suffit pas de noter uniquement l’indicatif d’une station. La station correspondante doit également être clairement entendue et enregistrée, afin que le destinataire de la carte QSL puisse vérifier le rapport dans son propre cahier de réception.
 </attention>
 
-Alle Zeiten werden in *UTC* geführt. In Deutschland gilt im Winter UTC = MEZ minus 1 Stunde, im Sommer UTC = MESZ minus 2 Stunden.
+Toutes les heures sont indiquées en *UTC*. En Allemagne, en hiver, UTC = CET moins 1 heure, et en été, UTC = CEST moins 2 heures.
 
 <tip>
-Notiere die Daten während des QSOs. Nachträgliches Ergänzen aus dem Gedächtnis führt leicht zu falschen Rufzeichen oder Uhrzeiten.
+Notez les données pendant la communication. Compléter a posteriori de mémoire conduit souvent à des indicatifs ou des heures erronés.
 </tip>

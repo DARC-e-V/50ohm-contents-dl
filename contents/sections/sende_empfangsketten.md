@@ -1,35 +1,30 @@
-Im folgenden Abschnitt werden die einzelnen Schritte einer Sende- und Empfangskette beschrieben. Die Abbildung [ref:a_sdr_sender] zeigt beispielhaft einen SDR-Sender für die Sprachkommunikation. Im ersten Schritt wird das Mikrofonsignal durch einen A/D-Umsetzer digitalisiert. Das digitale Signal wird anschließend durch einen Quellencodierer komprimiert, um die benötigte Bandbreite zu reduzieren. Im darauffolgenden Schritt versieht ein Kanalcodierer das komprimierte Signal gezielt mit Redundanz, sodass Übertragungsfehler erkannt und korrigiert werden können. Die codierten Daten werden schließlich durch einen Mapper in Symbole umgewandelt und anschließend durch einen I/Q-Modulator moduliert. Den Abschluss der Sendekette bilden ein Leistungsverstärker sowie die Antenne, über die das Signal abgestrahlt wird.
+Dans la section suivante, les différentes étapes d’une chaîne d’émission et de réception sont décrites. L’illustration [ref:a_sdr_sender] montre par exemple un émetteur SDR pour la communication vocale. Dans un premier temps, le signal du microphone est numérisé par un convertisseur analogique-numérique (A/N). Le signal numérique est ensuite compressé par un codeur de source afin de réduire la bande passante nécessaire. L’étape suivante consiste à ajouter de la redondance au signal compressé à l’aide d’un codeur de canal, permettant ainsi de détecter et corriger les erreurs de transmission. Les données codées sont enfin converties en symboles par un mappeur, puis modulées par un modulateur I/Q. La chaîne d’émission se termine par un amplificateur de puissance et une antenne qui rayonne le signal.
 
 <margin>
-[picture:1062:a_sdr_sender:SDR Sender für Sprachkommunikation]
+[picture:1062:a_sdr_sender:Émetteur SDR pour communication vocale]
 </margin>
 
-<indepth>
-**FPGA**
-bezeichnet eine integrierte Schaltung mit dem Namen **F**ield **P**rogrammable **G**ate **A**rray. Es handelt sich dabei um eine programmierbare Harwdwarekomponente.
-</indepth>
+Les blocs mis en évidence en bleu dans l’illustration [ref:a_sdr_sender] représentent les étapes de traitement du signal qui peuvent être implémentées, par exemple, de manière purement logicielle ou à l’aide d’un FPGA. L’ordre de ces étapes de traitement est toujours le même pour un émetteur et doit être bien mémorisé pour les questions d’examen :
 
-Die in blau hervorgehobenen Blöcke in Abbildung [ref:a_sdr_sender] repräsentieren die Signalverarbeitungsschritte, die beispielsweise rein softwarebasiert oder mithilfe eines FPGAs implementiert werden können. Die Reihenfolge dieser Verarbeitungsschritte ist für einen Sender stets wie folgt und sollte für Prüfungsfragen gut eingeprägt werden:
-
-1. Quellencodierer: Daten komprimieren
-2. Kanalcodierer: Hinzufügen von Redundanz zur Fehlererkennung und -korrektur
-3. Mapper: Abbilden binärer Daten auf Symbole z. B. Amplitude und Phase für QAM
+1. Codeur de source : compression des données
+2. Codeur de canal : ajout de redondance pour la détection et correction d’erreurs
+3. Mappeur : conversion des données binaires en symboles, par exemple amplitude et phase pour la QAM
 
 [question:AF626]
 [question:AF627]
 
 ---
 
-Für einen Empfänger funktioniert das Ganze rückwärts: Die Antenne empfängt das Signal, das durch einen Leistungsverstärker verstärkt wird. Anschließend erfolgt die Demodulation durch einen I/Q-Demodulator, um die Symbole zu extrahieren. Der De-Mapper ordnet diese Symbole wieder den ursprünglichen binären Daten zu. Danach übernimmt der Kanaldecodierer die Aufgabe, Fehler zu erkennen und zu korrigieren, die während der Übertragung entstanden sein könnten. Abschließend dekomprimiert der Quellendecodierer die Daten, um das ursprüngliche Signal wiederherzustellen, welches dann über einen D/A-Umsetzer in ein analoges Signal zurückverwandelt und beispielsweise über einen Verstärker an einem Lautsprecher ausgegeben werden kann.
+Pour un récepteur, le processus fonctionne à l’envers : l’antenne reçoit le signal, qui est amplifié par un amplificateur de puissance. Ensuite, la démodulation est effectuée par un démodulateur I/Q pour extraire les symboles. Le démappeur associe ces symboles aux données binaires d’origine. Le décodeur de canal détecte et corrige ensuite les erreurs éventuellement survenues pendant la transmission. Enfin, le décodeur de source décompresse les données pour restituer le signal d’origine, qui est ensuite converti en signal analogique par un convertisseur numérique-analogique (N/A) et, par exemple, transmis à un haut-parleur via un amplificateur.
 
-Wir fassen die digitale Signalverarbeitung im Empfänger in den folgenden drei Schritten zusammen:
+Nous résumons le traitement numérique du signal (DSP) dans le récepteur en trois étapes :
 
-1. De-Mapper: Abbilden der Symbole auf binäre Daten
-2. Kanaldecodierer: Erkennen und korrigieren von Fehlern
-3. Quellendecodierer: Daten dekomprimieren
+1. Démappeur : conversion des symboles en données binaires
+2. Décodeur de canal : détection et correction des erreurs
+3. Décodeur de source : décompression des données
 
 <margin>
-[picture:1063:a_sdr_empfänger:SDR Empfänger für Sprachkommunikation]
+[picture:1063:a_sdr_empfänger:Récepteur SDR pour communication vocale]
 </margin>
 
 [question:AF628]

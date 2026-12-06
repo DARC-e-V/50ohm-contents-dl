@@ -1,47 +1,47 @@
-Eine Phasenregelschleife (PLL) kann beispielsweise einen variablen und potenziell instabilen VCO mit einem stabilen Referenzoszillator (G) synchronisieren. Dazu vergleicht sie die Phasen beider Signale und regelt den VCO so nach, dass eine stabile Ausgangsfrequenz entsteht. Im Amateurfunk werden PLLs vor allem zur stabilen und präzisen Frequenzaufbereitung in Sendern und Empfängern eingesetzt, etwa zur Kanalwahl, zur Erzeugung von Mischfrequenzen und zur Synchronisation von Oszillatoren.
+Une boucle à verrouillage de phase (PLL) peut par exemple synchroniser un oscillateur contrôlé en tension (VCO) variable et potentiellement instable avec un oscillateur de référence stable (G). Pour cela, elle compare les phases des deux signaux et régule le VCO de manière à obtenir une fréquence de sortie stable. Dans le radioamateurisme, les PLL sont principalement utilisées pour une génération de fréquence stable et précise dans les émetteurs et récepteurs, par exemple pour la sélection de canaux, la génération de fréquences de mélange et la synchronisation d’oscillateurs.
 
-Eine PLL besteht im Wesentlichen aus folgenden Komponenten:
+Une PLL est composée principalement des éléments suivants :
 
-* *Phasenvergleicher*: Vergleicht die Phasen der Signale vom VCO und vom Referenzoszillator.
-* *Tiefpassfilter*: Wandelt die vom Phasenvergleicher erzeugten Impulse in eine Gleichspannung um.
-* *VCO*: Erzeugt das Ausgangssignal, dessen Frequenz durch die vom Tiefpassfilter ausgegebene Gleichspannung gesteuert wird.
+* *Comparateur de phase* : compare les phases des signaux du VCO et de l’oscillateur de référence.
+* *Filtre passe-bas* : convertit les impulsions générées par le comparateur de phase en une tension continue.
+* *VCO* : génère le signal de sortie dont la fréquence est contrôlée par la tension continue fournie par le filtre passe-bas.
 
 [question:AD701]
 
-Optional kann die PLL durch einen *Frequenzteiler* ergänzt werden, um die Frequenz des VCOs auf Vielfache der Referenzfrequenz zu synchronisieren.
+Optionnellement, la PLL peut être complétée par un *diviseur de fréquence* pour synchroniser la fréquence du VCO sur des multiples de la fréquence de référence.
 
 <margin>
-[picture:45:a_oszillator_pll:Darstellung einer Phasenregelschleife (PLL)]  
+[picture:45:a_oszillator_pll:Schéma d’une boucle à verrouillage de phase (PLL)]
 </margin>
 
 ---
 
-Der Phasenvergleicher misst die Phasendifferenz zwischen den Signalen des VCO ($f_\mathrm{out}$) und des Referenzoszillators ($f_\mathrm{ref}$). Bei einer Phasenabweichung gibt er Impulse aus, die dem Fehler entsprechen. Diese Impulse werden durch den Tiefpassfilter geglättet und in eine proportionale Gleichspannung umgewandelt. Die erzeugte Gleichspannung dient als Steuersignal für den VCO, das dessen Frequenz nachreguliert, sodass sich die Phasendifferenz schrittweise auf null reduziert. Ist dieser Zustand erreicht, sagt man, die PLL ist „eingerastet“ (locked) also in einem *stabilen Zustand*. Im stabilen Zustand der PLL sind die Frequenzen und Phasenlagen der beiden Signale identisch. Es gilt:
+Le comparateur de phase mesure la différence de phase entre les signaux du VCO ($f_\mathrm{out}$) et de l’oscillateur de référence ($f_\mathrm{ref}$). En cas d’écart de phase, il émet des impulsions correspondant à l’erreur. Ces impulsions sont lissées par le filtre passe-bas et converties en une tension continue proportionnelle. La tension continue générée sert de signal de commande pour le VCO, qui régule sa fréquence de manière à réduire progressivement l’écart de phase jusqu’à zéro. Lorsque cet état est atteint, on dit que la PLL est « verrouillée » (locked), c’est-à-dire dans un *état stable*. Dans l’état stable de la PLL, les fréquences et les phases des deux signaux sont identiques. On a alors :
 
 $f_\mathrm{ref}=\frac{f_\mathrm{out}}{n}$
 
-Die Ausgangsfrequenz ist stabil und entspricht im Wesentlichen der Referenzfrequenz oder deren Vielfachen (je nach gewähltem Teilverhältnis des Frequenzteilers).
+La fréquence de sortie est stable et correspond essentiellement à la fréquence de référence ou à ses multiples (selon le rapport de division choisi du diviseur de fréquence).
 
-Das Funktionsprinzip wird an einem einfachen Beispiel an Abbildung [ref:a_oszillator_pll] deutlich: Der Referenzoszillator liefert am Punkt A eine Frequenz von $f_\mathrm{ref}=\qty{10}{\mega\hertz}$. Die Ausgangsfrequenz des VCO wird am Punkt C durch den Frequenzteiler mit dem Teilerverhältnis $n=100$ geteilt. Ist die PLL eingerastet, also im *stabilen Zustand*, sind die Frequenzen an den Punkten A und B gleich. Daraus ergibt sich für die Ausgangsfrequenz:
+Le principe de fonctionnement est illustré par un exemple simple dans la figure [ref:a_oszillator_pll] : l’oscillateur de référence fournit en point A une fréquence de $f_\mathrm{ref}=\qty{10}{\mega\hertz}$. La fréquence de sortie du VCO est divisée en point C par le diviseur de fréquence avec un rapport de division $n=100$. Lorsque la PLL est verrouillée, c’est-à-dire dans l’*état stable*, les fréquences aux points A et B sont égales. On obtient ainsi pour la fréquence de sortie :
 
 $f_\mathrm{out}=n\cdot f_\mathrm{ref}=100\cdot\qty{10}{\mega\hertz}=\qty{1}{\giga\hertz}$
 
-Der VCO erzeugt somit eine Frequenz von $\qty{1}{\giga\hertz}$, die durch den Frequenzteiler auf $\qty{10}{\mega\hertz}$ heruntergeteilt und mit der Referenzfrequenz verglichen wird.
+Le VCO génère donc une fréquence de $\qty{1}{\giga\hertz}$, qui est divisée par le diviseur de fréquence à $\qty{10}{\mega\hertz}$ et comparée à la fréquence de référence.
 
 <indepth>
-Eine PLL kann analog, digital oder als Mischform aus beiden Techniken aufgebaut werden. In Funkgeräten werden häufig digitale Phasenvergleicher und Frequenzteiler mit einem analogen Schleifenfilter und VCO kombiniert.
+Une PLL peut être conçue de manière analogique, numérique ou hybride. Dans les appareils radio, on combine souvent des comparateurs de phase et des diviseurs de fréquence numériques avec un filtre de boucle analogique et un VCO.
 </indepth>
 
 [question:AD702]
 
-Die Genauigkeit und Stabilität der PLL-Ausgangsfrequenz hängt in erster Linie von der Qualität des Referenzoszillators ab, welcher üblicherweise ein Quarzoszillator ist.
+La précision et la stabilité de la fréquence de sortie de la PLL dépendent en premier lieu de la qualité de l’oscillateur de référence, qui est généralement un oscillateur à quartz.
 
 [question:AD705]
 
-Um eine PLL auf unterschiedliche Frequenzen einzustellen, kann dies durch den Frequenzteiler erfolgen. Dadurch wird es möglich, die Ausgangsfrequenz als ein ganzzahliges Vielfaches der Referenzfrequenz zu erzeugen. Das kleinste wählbare Frequenzintervall entspricht dabei der Frequenz des Referenzoszillators, da die Teilung nur in ganzzahligen Schritten erfolgen kann. Bei einem FM-Funkgerät mit einem Kanalraster von $\qty{12,5}{\kilo\hertz}$ kann daher eine Vergleichsfrequenz von $\qty{12,5}{\kilo\hertz}$ verwendet werden. Wird das Teilerverhältnis $n$ um eins erhöht oder verringert, ändert sich die Ausgangsfrequenz entsprechend um $\qty{12,5}{\kilo\hertz}$. Auf diese Weise kann die PLL auf die einzelnen Funkkanäle eingestellt werden.
+Pour régler une PLL sur différentes fréquences, cela peut être réalisé par le diviseur de fréquence. Cela permet de générer la fréquence de sortie comme un multiple entier de la fréquence de référence. Le plus petit intervalle de fréquence sélectionnable correspond alors à la fréquence de l’oscillateur de référence, car la division ne peut se faire que par pas entiers. Pour un appareil radio FM avec une grille de canaux de $\qty{12,5}{\kilo\hertz}$, on peut donc utiliser une fréquence de comparaison de $\qty{12,5}{\kilo\hertz}$. Si le rapport de division $n$ est augmenté ou diminué de un, la fréquence de sortie change alors de $\qty{12,5}{\kilo\hertz}$. De cette manière, la PLL peut être réglée sur les différents canaux radio.
 
 [question:AD703]
 
-Um bei gegebener Referenzfrequenz eine bestimmte Ausgangsfrequenz zu erreichen, wird der Teilfaktor so gewählt, dass an den Eingängen des Phasenvergleichers dieselbe Frequenz anliegt. Dadurch lässt sich das benötigte Teilverhältnis für die gewünschte Ausgangsfrequenz berechnen.
+Pour obtenir une fréquence de sortie donnée avec une fréquence de référence donnée, le facteur de division est choisi de manière à ce que la même fréquence soit présente aux entrées du comparateur de phase. Cela permet de calculer le rapport de division nécessaire pour la fréquence de sortie souhaitée.
 
 [question:AD704]

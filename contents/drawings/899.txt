@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Schaltbild einer geschlossenen Schleife mit einer aufgeschnittenen Spule auf der linken Seite, dargestellt durch eine spiralförmige Linie und ein umschließendes ovales Feld. Der Buchstabe "H" befindet sich neben der Spule. Auf der rechten Seite ist ein paralleles Plattenpaar mit positiven Ladungen auf der oberen und negativen Ladungen auf der unteren Platte zu sehen, mit vertikalen Pfeilen und der Beschriftung "E". Ein Pfeil zeigt in der Schleife von links nach rechts mit der Beschriftung "I".
+Schéma d’une boucle fermée avec une bobine sectionnée à gauche, représentée par une ligne en spirale et un champ ovale l’entourant. La lettre « H » se trouve à côté de la bobine. À droite, un couple de plaques parallèles présente des charges positives sur la plaque supérieure et des charges négatives sur la plaque inférieure, avec des flèches verticales et l’étiquette « E ». Une flèche montre le courant « I » circulant dans la boucle de gauche à droite.

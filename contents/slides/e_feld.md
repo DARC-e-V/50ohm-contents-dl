@@ -1,28 +1,26 @@
-%ARK: Grundhelvetisierung ausgeführt 
-
-## Homogenes elektrisches Feld
+## Champ électrique homogène
 
 <left>
-* In einem Kondensator wird elektrische Energie gespeichert
-* Die einfachste Art eines Kondensators ist der *Plattenkondensator*
+* Dans un condensateur, de l'énergie électrique est stockée
+* Le type de condensateur le plus simple est le *condensateur à plaques*
 </left>
 <right>
-[picture:881:e_kondensator_homogenes_feld:Homogenes Feld in einem Plattenkondensator]
+[picture:881:e_kondensator_homogenes_feld:Champ homogène dans un condensateur à plaques]
 </right>
 
 ---
 <left>
-* An zwei elektrisch leitenden Platten wird jeweils der Plus- und Minus-Pol angeschlossen
-* Zwischen den Platten baut sich ein homogenes elektrisches Feld (*E-Feld*) auf
-* Elektrische Feldstärke: $E = \dfrac{U}{d}$ in $\unit{\volt\per\meter}$
-* Mit $d$ als Abstand der Platten
+* Deux plaques conductrices sont reliées chacune au pôle positif et négatif
+* Entre les plaques se forme un champ électrique homogène (*champ E*)
+* Intensité du champ électrique : $E = \dfrac{U}{d}$ en $\unit{\volt\per\meter}$
+* Avec $d$ comme distance entre les plaques
 </left>
 <right>
-[picture:881:e_kondensator_homogenes_feld:Homogenes Feld in einem Plattenkondensator]
+[picture:881:e_kondensator_homogenes_feld:Champ homogène dans un condensateur à plaques]
 </right>
 <note>
-* homogen Feld: gleichgerichtetes Feld, da alle Feldlinien in gleicher Richtung verlaufen
-* Die Kapazität wird erst im Kurs für HB9 berechnet
+* Champ homogène : champ orienté dans la même direction, car toutes les lignes de champ sont parallèles
+* La capacité n'est calculée qu'au niveau de la classe A
 </note>
 
 ---
@@ -32,44 +30,44 @@
 ---
 [question:EB102]
 ---
-## Wickelkondensator
+## Condensateur enroulé
 
 <left>
-* Bei einem Wickelkondensator wird zwischen den beiden Platten als Metallbeläge ein Isolator als *Dielektrikum* eingebracht
-* Vorteile: platzsparend und größere Plattenfläche möglich
+* Dans un condensateur enroulé, un isolant appelé *diélectrique / matériau isolant* est placé entre les deux plaques comme revêtements métalliques
+* Avantages : gain de place et surface de plaque plus grande possible
 </left>
 <right>
-[picture:49:e_wickelkondensator:Schematische Darstellung eines Wickelkondensators]
+[picture:49:e_wickelkondensator:Représentation schématique d'un condensateur enroulé]
 </right>
 ---
 [question:EB103]
 ---
 [question:EB104]
---- style="font-size: 0.7em;"
-### Lösungsweg
+--- style=« font-size: 0.7em; »
+### Méthode de résolution
 
-Der Trick ist hier, dass die Durchschlagsfestigkeit die elektrische Feldstärke $E$ ist.
+L'astuce ici est que la rigidité diélectrique correspond à l'intensité du champ électrique $E$.
 
-* Gegeben: $d = \qty{0,15}{\milli\meter}$ und $E = \qty{400}{\kilo\volt\per\centi\meter}$
-* Gesucht: $U$
-* Lösung:
+* Données : $d = \qty{0,15}{\milli\meter}$ et $E = \qty{400}{\kilo\volt\per\centi\meter}$
+* Inconnue : $U$
+* Solution :
 
 $E = \frac{U}{d} \Rightarrow U = E\cdot d$
 $U = 400 \cdot \frac{\qty{10^3}{\volt}}{\qty{10^{-2}}{\meter}}\cdot \qty{0,15e-3}{\meter}$
 $U = \qty{6e3}{\volt} = \qty{6}{\kilo\volt}$
 
 ---
-## Vertikalantenne
+## Antenne verticale
 
 <left>
-* An einer Antenne entstehen ebenso elektrische Feldlinien
-* Die Feldlinien einer Vertikalantenne verlaufen vom "positiven Ende" zur Erde
+* Des lignes de champ électrique se forment également autour d'une antenne
+* Les lignes de champ d'une antenne verticale vont de l'extrémité « positive » à la terre
 </left>
 <right>
-[picture:884:e_feldlinien_vertikalantenne:Feldlinien an einer Vertikalantenne]
+[picture:884:e_feldlinien_vertikalantenne:Lignes de champ sur une antenne verticale]
 </right>
 <note>
-* Für die HB3-Prüfung reicht die Erkennung aus
+* Pour la classe E, la reconnaissance suffit
 </note>
 ---
 [question:EB105]

@@ -1,26 +1,29 @@
-Im weiteren Verlauf beschäftigen wir uns vor allem mit der Modulation von Sprache. Dazu müssen wir zunächst verstehen, was Sprache eigentlich ausmacht. Wenn wir sprechen, entstehen viele verschiedene tiefe und hohe sowie leise und laute Töne als Schallwellen. Wir nennen dies ein *Sprachsignal*.
+Par la suite, nous nous concentrerons surtout sur la modulation de la parole. Pour cela, nous devons d’abord comprendre ce qui constitue la parole. Lorsque nous parlons, de nombreuses ondes sonores de différentes fréquences (graves et aiguës) et d’intensités (faibles et fortes) sont produites. Nous appelons cela un *signal vocal*.
 
-Sprechen wir in ein Mikrofon, dann wandelt es das Sprachsignal um. Aus den tiefen und hohen sowie leisen und lauten Tönen werden langsame und schnelle elektrische Schwingungen mit kleiner und grosse Amplitude. Das Sprachsignal liegt nicht mehr als Schallwelle, sondern als elektrische Schwingung vor und kann im Funkgerät verarbeitet werden.
+
+Lorsque nous parlons dans un microphone, celui-ci convertit le signal vocal. Les sons graves et aigus, ainsi que les sons faibles et forts, deviennent des oscillations électriques lentes et rapides, d’amplitude faible ou grande. Le signal vocal n’est plus une onde sonore, mais une oscillation électrique, qui peut être traitée dans l’appareil radio.
+
 
 <webmargin>
-[picture:742:n_sprachspektrum:Menschliche Sprache im Amplitudenspektrum, links die tiefen und rechts die hohen Töne]
+[picture:742:n_sprachspektrum:Parole humaine dans le spectre d’amplitude, à gauche les sons graves et à droite les sons aigus]
 </webmargin>
 
-In Abbildung [ref:n_sprachspektrum] sehen wir ein typisches Sprachsignal als Amplitudenspektrum. Der Frequenzbereich von $\qtyrange{0}{20}{\kilo\hertz}$ wird gezeigt. Die Kurve stellt die Amplitude für die jeweilige Frequenz dar. Es lässt sich gut erkennen, dass Sprache nicht beliebig hohe Frequenzen enthält. Für Funkübertragungen wird sogar oft ein noch weiter eingeschränkter Frequenzbereich genutzt.
+Dans l’illustration [ref:n_sprachspektrum], nous voyons un signal vocal typique sous forme de spectre d’amplitude. La bande de fréquences de $\qtyrange{0}{20}{\kilo\hertz}$ est représentée. La courbe montre l’amplitude pour chaque fréquence. On peut bien observer que la parole ne contient pas de fréquences arbitrairement élevées. Pour les transmissions radio, une bande de fréquences encore plus restreinte est souvent utilisée.
+
 
 [include:spektrum_sprachsignale]
 
 ---
 
 <margin>
-[picture:730:n_sprachspektrum_symbolisch:Symbolische Darstellung des Audiospektrums]
-[picture:475:n_sprachspektrum_beispiel:Beispiel für ein Audiospektrums]
+[picture:730:n_sprachspektrum_symbolisch:Représentation symbolique du spectre audio]
+[picture:475:n_sprachspektrum_beispiel:Exemple de spectre audio]
 </margin>
 
-In Abbildung [ref:n_sprachspektrum_symbolisch] sehen wir die symbolische Darstellung eines Sprachspektrums. Auf der X-Achse von links nach rechts werden unterschiedliche Frequenzen dargestellt. Tiefe Töne mit kleineren Frequenzen finden sich weiter links als hohe Töne mit höheren Frequenzen, die weiter rechts zu finden sind. Auf der Y-Achse von unten nach oben ist die Lautsärke der jeweiligen Frequenz dargestellt, fachsprachlich nennen wir dies die Amplitude. Je weiter oben, umso lauter ist der Ton.
+Dans l’illustration [ref:n_sprachspektrum_symbolisch], nous voyons une représentation symbolique d’un spectre vocal. Sur l’axe X, de gauche à droite, différentes fréquences sont représentées. Les sons graves, de fréquence plus basse, se trouvent plus à gauche que les sons aigus, de fréquence plus élevée, qui se trouvent plus à droite. Sur l’axe Y, de bas en haut, l’intensité sonore de chaque fréquence est indiquée, que nous appelons en termes techniques l’amplitude. Plus on monte, plus le son est fort.
 
-In der Abbildung [ref:n_sprachspektrum_beispiel] findet sich ein konkretes Beispiel. Es ist ein genutzter Frequenzbereich von $\qtyrange{300}{2700}{\hertz}$ abzulesen. Die "Breite" des Signals wird übrigens als Bandbreite bezeichnet und in Hertz ($\unit{\hertz}$) angegeben. Die Bandbreite beträgt in diesem Falle $\qty{2700}{\hertz}$ - $\qty{300}{\hertz}$ = $\qty{2400}{\hertz}$.
 
-Dieses beispielhafte Sprachsignal werden wir verwenden, um Träger zu modulieren. Ein Signal, mit dem ein Träger moduliert wird, wird als *Modulationssignal* bezeichnet.lisch] sehen wir die symbolische Darstellung eines Sprachspektrums. Auf der X-Achse von links nach rechts werden unterschiedliche Frequenzen dargestellt. Tiefe Töne mit kleineren Frequenzen finden sich weiter links als hohe Töne mit höheren Frequenzen, die weiter rechts zu finden sind. Auf der Y-Achse von unten nach oben ist die Lautsärke der jeweiligen Frequenz dargestellt, fachsprachlich nennen wir dies die Amplitude. Je weiter oben, umso lauter ist der Ton.
+Dans l’illustration [ref:n_sprachspektrum_beispiel], un exemple concret est présenté. On peut y lire une bande de fréquences utilisée de $\qtyrange{300}{2700}{\hertz}$. La « largeur » du signal est appelée bande passante et s’exprime en hertz ($\unit{\hertz}$). Dans ce cas, la bande passante est de $\qty{2700}{\hertz}$ - $\qty{300}{\hertz}$ = $\qty{2400}{\hertz}$.
 
-In der Abbildung [ref:n_sprachspektrum_beispiel] findet sich ein konkretes Beispiel. Es ist ein genutzter Frequenzberei
+
+Ce signal vocal servira de base pour moduler une porteuse. Un signal utilisé pour moduler une porteuse est appelé *signal de modulation*.

@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Blockschaltbild aus einer Baugruppe mit Signalfluss von links nach rechts: Mischer mit zwei Eingängen und einem Ausgang.
+1) Description succincte : Schéma bloc d'un module avec flux de signal de gauche à droite : mélangeur avec deux entrées et une sortie.
 
-2) Ausführliche Beschreibung: Gezeigt ist ein Blockschaltbild aus einer einzigen Baugruppe und einem Signalfluss von links nach rechts. In der Mitte steht ein Block mit einem diagonalen Kreuz im Kreis (Mischer). Ein Pfeil von links ist mit „21 MHz“ beschriftet, ein Pfeil von unten mit „31,7 MHz“. Ein aus dem Mischer nach rechts zeigender Pfeil ist mit „? MHz“ beschriftet.
+2) Description détaillée : Le schéma bloc montre un seul module avec un flux de signal allant de gauche à droite. Au centre se trouve un bloc avec une croix diagonale dans un cercle (mélangeur). Une flèche partant de la gauche est étiquetée « 21 MHz », une flèche partant du bas est étiquetée « 31,7 MHz ». Une flèche partant du mélangeur vers la droite est étiquetée « ? MHz ».

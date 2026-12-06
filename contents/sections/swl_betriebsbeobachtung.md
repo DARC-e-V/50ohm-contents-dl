@@ -1,17 +1,17 @@
-Ein allgemeiner Anruf beginnt, wie wir schon gelernt haben, mit *CQ*. Danach folgen Rufzeichen und eine Hörpause. Antwortet eine Station, beginnt ein QSO. Für einen verwertbaren SWL-Bericht werden nun beide Rufzeichen und der weitere Ablauf aufmerksam verfolgt.
+Un appel général commence, comme nous l’avons déjà appris, par *CQ*. Viennent ensuite l’indicatif d’appel et une pause d’écoute. Si une station répond, une communication QSO s’engage. Pour établir un rapport SWL valable, il faut suivre attentivement les deux indicatifs d’appel et la suite des échanges.
 
-Bei einem *Contest* versuchen Stationen, in begrenzter Zeit möglichst viele wertbare Verbindungen zu führen. Häufig antworten viele Stationen gleichzeitig auf eine besonders interessante Station. Diese Situation heißt *Pile-up*.
+Lors d’un *concours*, les stations tentent d’établir le plus grand nombre possible de liaisons valables dans un temps limité. Souvent, de nombreuses stations répondent simultanément à une station particulièrement recherchée. Cette situation est appelée *pile-up* (affluence).
 
-Bei einer DX-Pedition oder einem großen Pile-up arbeitet die gesuchte Station oft im *Split-Verkehr*: Sie sendet und empfängt auf unterschiedlichen Frequenzen. Hinweise wie `up 5` bedeuten, dass Antworten oberhalb der Sendefrequenz erwartet werden.
+Lors d’une expédition DX ou d’un grand pile-up, la station recherchée fonctionne souvent en *split* : elle émet et reçoit sur des fréquences différentes. Des indications comme `up 5` signifient que les réponses sont attendues au-dessus de la fréquence d’émission.
 
 [question:BE308]
 
-Für den SWL ist Split eine besondere Hörübung. Man muss darauf vertrauen, dass die DX-Station das Rufzeichen der Gegenstation korrekt nennt. Nur wenn beide Rufzeichen eindeutig feststehen, ist der Hörbericht vollständig. 
+Pour le SWL, le split représente un exercice d’écoute particulier. Il faut faire confiance à la station DX pour qu’elle prononce correctement l’indicatif de la station correspondante. Seuls les deux indicatifs clairement identifiés permettent d’établir un rapport d’écoute complet.
 
-Falls das Funkgerät zwei VFOs hat, kann die DX-Station auf einem VFO und die Gegenstation auf dem anderen VFO eingestellt werden. Durch umschalten von VFO A auf VFO B kann der Gegenstation auch zugehört werden.
+Si l’appareil radio dispose de deux VFO, la station DX peut être réglée sur un VFO et la station correspondante sur l’autre. En commutant du VFO A au VFO B, il est possible d’écouter également la station correspondante.
 
 <tip>
-Im Contest werden Rufzeichen sehr schnell genannt. Notiere zunächst das sicher verstandene Fragment und bestätige es beim nächsten Durchgang.
+En concours, les indicatifs d’appel sont énoncés très rapidement. Notez d’abord le fragment clairement compris et confirmez-le lors du passage suivant.
 </tip>
 
-Die Abkürzung DX bezeichnet übrigens allgemein große Entfernungen. Welche Entfernung als DX empfunden wird, hängt vom Band und von den Ausbreitungsbedingungen ab.
+L’abréviation DX désigne en général de longues distances. La distance considérée comme DX dépend de la bande et des conditions de propagation.

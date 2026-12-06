@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Zusammenfassung: Zwei nebeneinander angeordnete Schaltsymbole zeigen einen PTC und einen NTC in einer jeweils horizontalen Leitung, mit dem Text „ϑ“ und Richtungs­pfeilen darunter.
+Résumé : Deux <i>symboles de circuit</i> disposés côte à côte montrent un PTC et un NTC dans une ligne horizontale respective, avec le texte « ϑ » et des flèches directionnelles en dessous.
 
-Detaillierte Beschreibung: Links verläuft eine waagerechte Leiterlinie durch ein rechteckiges Bauteilsymbol; im Rechteck liegt eine Diagonale von links unten nach rechts oben. Unter dem Rechteck steht „ϑ“ mit mehreren kleinen Pfeilen nach oben, darunter die Beschriftung „PTC“. Rechts ist das gleiche rechteckige Bauteilsymbol in einer waagerechten Leiterlinie dargestellt, ebenfalls mit einer Diagonalen von links unten nach rechts oben. Unter diesem Rechteck steht „ϑ“ mit einem Pfeil nach unten, darunter die Beschriftung „NTC“. Beide Symbole sind durch freien Raum getrennt.
+Description détaillée : À gauche, une ligne conductrice horizontale traverse un symbole de composant rectangulaire ; dans le rectangle se trouve une diagonale allant de bas gauche à haut droit. Sous le rectangle est écrit « ϑ » avec plusieurs petites flèches vers le haut, suivi de l'étiquette « PTC ». À droite, le même symbole de composant rectangulaire est représenté dans une ligne conductrice horizontale, également avec une diagonale allant de bas gauche à haut droit. Sous ce rectangle est écrit « ϑ » avec une flèche vers le bas, suivi de l'étiquette « NTC ». Les deux symboles sont séparés par un espace libre.

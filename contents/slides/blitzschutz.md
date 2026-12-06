@@ -1,23 +1,23 @@
-## Potentialausgleich und Erdung
+## Équipotentialité et mise à la terre
 
-* Durch *Potentialausgleich* wird eine gefährliche Berührungsspannung zwischen den Geräten vermieden
-* Mittels *Erdung* werden unerwünschte elektrische Ströme (z.B. bei Defekt) vom Gehäuse in die Erde abgeleitet
+* L’*équipotentialité* permet d’éviter une tension de contact dangereuse entre les appareils
+* La *mise à la terre* permet d’évacuer les courants électriques indésirables (par exemple en cas de défaut) du boîtier vers la terre
 
 ---
 
 <left>
-* Metallgehäuse der Geräte mittels kurzer Leitungen zusammenführen
-* Mit Haupterdungsschiene des Gebäudes verbinden
-* VDE 0855-300 für Erdung von Funkanlagen
+* Relier les boîtiers métalliques des appareils à l’aide de conducteurs courts
+* Les connecter à la barre principale de terre du bâtiment
+* VDE 0855-300 pour la mise à la terre des installations radio
 </left>
 <right>
-[photo:81:n_Schraubanschluss_GND:Schraubanschluss Ground (GND) am TRX]
+[photo:81:n_Schraubanschluss_GND:Borne de connexion à la masse (GND) sur l’émetteur-récepteur]
 </right>
 
 ---
-## Achtung
+## Attention
 
-Der Anschluss von Potentialausgleich und Erdung sollte nur vorgenommen werden, wenn man genau weiß, was man tut. Im Zweifel sollte man sich von einem erfahreneren Funkamateur oder einer Elektrofachkraft helfen lassen.
+Le raccordement de l’équipotentialité et de la mise à la terre ne doit être effectué que si l’on sait exactement ce que l’on fait. En cas de doute, il est conseillé de demander l’aide d’un radioamateur plus expérimenté ou d’un électricien qualifié.
 
 ---
 [question:VE604]

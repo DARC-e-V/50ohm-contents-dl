@@ -1,3 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Schaltplan mit drei Kondensatoren. Der Kondensator C1 ist in Reihe zu zwei parallelen Kondensatoren C2 und C3 geschaltet. Verbindungen sind mit Linien dargestellt, die Punkte als Knoten markieren.
+Schéma électrique avec trois condensateurs. Le condensateur C1 est en série avec deux condensateurs C2 et C3 montés en parallèle. Les connexions sont représentées par des lignes avec des points marquant les nœuds.

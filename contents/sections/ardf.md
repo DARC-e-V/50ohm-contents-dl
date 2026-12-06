@@ -1,35 +1,29 @@
-%Es gbt in HB keine Fragen dazu. Die Information ist aber trotdem nützlich.
-%Dies entsprechnd im Inhalt erwähnen. ARK: OK
-%Mobilfuchsjagd entfernt, da es kaum noch gemacht wird. 
+Un autre type de compétition radioamateur est le *Amateur Radio Direction Finding (ARDF)*. Il s’agit de courses d’orientation par radiogoniométrie, souvent appelées *chasse au renard* dans l’espace germanophone. Les « renards » sont de petits émetteurs cachés que les participants doivent localiser à l’aide de récepteurs de radiogoniométrie et rejoindre à pied. Le gagnant est le premier à atteindre le point d’arrivée après avoir trouvé tous les renards.
 
-Eine weitere Art von Wettbewerb ist das *Amateur Radio Direction Finding (ARDF)*. Es handelt sich dabei um Peilwettbewerbe, die im deutschsprachigen Raum meist als *Fuchsjagd* bezeichnet werden. Die "Füchse" sind kleine versteckte Sender, die von den Teilnehmern mittels Peilempfängern gefunden und zu Fuß angelaufen werden müssen. Gewonnen hat der Erste, der den Zielpunkt erreicht, nachdem er alle Füchse gefunden hat.
-
-Die Füchse senden in zeitlichem Wechsel - beispielsweise für eine Minute - jeweils ein anderes, spezielles Rufzeichen in CW-Morsetelegrafie aus. In der Tabelle [ref:ardf_morse_code] sind alle sechs Rufzeichen aufgeführt, die speziell für Fuchsjagdsender zugeteilt sind.
+Les renards émettent à tour de rôle – par exemple pendant une minute – un indicatif d’appel spécial différent en télégraphie Morse CW. Le tableau [ref:ardf_morse_code] présente les six indicatifs d’appel attribués par la Bundesnetzagentur spécifiquement aux émetteurs de chasse au renard.
 
 <margin>
-[photo:190:n_ardf_fuchs:ARDF-Fuchs im Wald mit Wimpel und Zeitnehmer]
+[photo:190:n_ardf_fuchs:Renard ARDF en forêt avec fanion et chronométreur]
 </margin>
 
 <margin>
-| l: Rufzeichen | l: Morse-Code |
+| l: Indicatif d’appel | l: Code Morse |
 | MO | [morse:mo] |
 | MOE | [morse:moe] |
 | MOI | [morse:moi] |
 | MOS | [morse:mos] |
 | MOH | [morse:moh] |
 | MO5 | [morse:mo5] |
-[table:ardf_morse_code:Rufzeichen der Fuchsjagdsender]
+[table:ardf_morse_code:Indicatifs d’appel des émetteurs de chasse au renard]
 </margin>
 
 <tip>
-Um die Rufzeichen der Fuchsjagdsender aufnehmen zu können, braucht man keine Morsetelegrafie zu beherrschen. Es werden ausschließlich Zeichen verwendet, die nur aus langen Tönen (M, O) bzw. nur aus kurzen Tönen (E, I, S, H, 5) bestehen. Diese werden so langsam gesendet, dass man mitzählen kann.
+Pour capter les indicatifs d’appel des émetteurs de chasse au renard, il n’est pas nécessaire de maîtriser la télégraphie Morse. Seuls des caractères composés de tons longs (M, O) ou de tons courts (E, I, S, H, 5) sont utilisés. Ils sont transmis suffisamment lentement pour pouvoir être comptés.
 </tip>
 
-%[question:BE313]
-%[question:BD109]
-Zum Peilen gibt es keine Prüfungsfragen. Dennoch ist es interessant, auch diesen Aspekt des Amateurfunks zu kennen.
-  
-%<indepth>
-%Eine besondere Variante der Fuchsjagd ist die *Mobilfuchsjagd*, bei der die Füchse aus Motorfahrzeugen %heraus gesucht werden.
-%</indepth>
+[question:BE313]
+[question:BD109]
 
+<indepth>
+Une variante particulière de la chasse au renard est la *chasse au renard mobile*, où les renards sont recherchés depuis des véhicules automobiles.
+</indepth>

@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurzfassung: Diagramm mit den Achsen A (vertikal) und f (horizontal); eine Kurve verläuft links auf hohem Niveau, bleibt bis nahe f_A nahezu horizontal und fällt dort steil ab, danach bleibt sie nahe der Nulllinie.
+1) Résumé : Diagramme avec les axes A (vertical) et f (horizontal) ; une courbe commence à un niveau élevé à gauche, reste presque horizontale jusqu'à proximité de f_A, puis chute brutalement et reste ensuite proche de la ligne zéro.
 
-2) Detaillierte Beschreibung: Ein Koordinatensystem mit Pfeilen zeigt die vertikale Achse mit der Beschriftung „A“ und die horizontale Achse mit der Beschriftung „f“. Auf der f-Achse sind drei markierte Positionen mit Text: „1/2 f_A“, „f_A“ und „3/2 f_A“. Links der Marke „f_A“ steht der Text „Durchlassbereich“, rechts davon „Sperrbereich“. Die gezeichnete Kurve beginnt links oberhalb der Nulllinie, verläuft bis kurz vor „f_A“ nahezu waagerecht, knickt dort ab und fällt sehr steil nach unten bis nahe zur f-Achse, um anschließend rechts von „f_A“ flach und nahe der Nulllinie weiterzulaufen.
+2) Description détaillée : Un système de coordonnées avec des flèches montre l'axe vertical étiqueté « A » et l'axe horizontal étiqueté « f ». Sur l'axe f, trois positions marquées sont annotées : « 1/2 f_A », « f_A » et « 3/2 f_A ». À gauche de la marque « f_A » figure le texte « Bande passante », à droite « Bande de réjection ». La courbe commence à gauche au-dessus de la ligne zéro, reste presque horizontale jusqu'à peu avant « f_A », puis chute brutalement vers le bas jusqu'à proximité de l'axe f, et continue ensuite à droite de « f_A » de manière plate et proche de la ligne zéro.

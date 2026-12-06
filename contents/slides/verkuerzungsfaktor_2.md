@@ -1,33 +1,34 @@
-## Antennenlänge und Verkürzungsfaktor
+## Longueur d’antenne et facteur de vélocité
 
-* Antennenlänge hängt vom Verkürzungsfaktor ab  
-* Halbwellendipol: Hälfte der Wellenlänge $\times$ Verkürzungsfaktor  
-* Viertelwellenstrahler: Viertel der Wellenlänge $\times$ Verkürzungsfaktor  
-* Typischer Wert: $\num{0,95}$  
+* La longueur d’antenne dépend du facteur de vélocité
+* Dipôle demi-onde : moitié de la longueur d’onde $\times$ facteur de vélocité
+* Radiateur quart d’onde : quart de la longueur d’onde $\times$ facteur de vélocité
+* Valeur typique : $\num{0,95}$
 
 ---
 
 [question:AG101]
 
 ---
-#### Lösungsweg
+
+#### Méthode de résolution
 <left>
-* gegeben: $f = \qty{14,2}{\mega\hertz}$
-* gegeben: $k_v = 0,95$
+* donné : $f = \qty{14,2}{\mega\hertz}$
+* donné : $k_v = 0,95$
 </left>
 <right>
-* gegeben: $\frac{\lambda}{2}$-Dipol
-* gesucht: $l_G$
+* donné : dipôle demi-onde
+* cherché : $l_G$
 </right>
 
 <left>
 <fragment>
-$\begin{split}l_E &= \frac{1}{2} \cdot \frac{\lambda}{2}\\ &= \frac{1}{4} \cdot \frac{c}{f}\\ &\approx \frac{1}{4} \cdot \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{14,2}{\mega\hertz}}\\ &\approx \frac{1}{4} \cdot \qty{21,13}{\meter}\\ &\approx \qty{5,28}{\meter}\end{split}$
+$\begin{split}l_E &= \frac{1}{2} \cdot \frac{\lambda}{2}\\n&= \frac{1}{4} \cdot \frac{c}{f}\\n&\approx \frac{1}{4} \cdot \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{14,2}{\mega\hertz}}\\n&\approx \frac{1}{4} \cdot \qty{21,13}{\meter}\\n&\approx \qty{5,28}{\meter}\end{split}$
 </fragment>
 </left>
 <right>
 <fragment>
-$\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,95 \cdot \qty{5,28}{\meter}\\ &\approx \qty{5,02}{\meter}\end{split}$
+$\begin{split}k_v &= \frac{l_G}{l_E}\\n\Rightarrow l_G &= k_v \cdot l_E\\ &= 0,95 \cdot \qty{5,28}{\meter}\\n&\approx \qty{5,02}{\meter}\end{split}$
 </fragment>
 </right>
 
@@ -37,24 +38,24 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 
 ---
 
-#### Lösungsweg
+#### Méthode de résolution
 <left>
-* gegeben: $f = \qty{7,1}{\mega\hertz}$
-* gegeben: $k_v = 0,95$
+* donné : $f = \qty{7,1}{\mega\hertz}$
+* donné : $k_v = 0,95$
 </left>
 <right>
-* gegeben: $\frac{\lambda}{2}$-Dipol
-* gesucht: $l_G$
+* donné : dipôle demi-onde
+* cherché : $l_G$
 </right>
 
 <left>
 <fragment>
-$\begin{split}l_E &= \frac{1}{2} \cdot \frac{\lambda}{2}\\ &= \frac{1}{4} \cdot \frac{c}{f}\\ &\approx \frac{1}{4} \cdot \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{7,1}{\mega\hertz}}\\ &\approx \frac{1}{4} \cdot \qty{42,25}{\meter}\\ &\approx \qty{10,56}{\meter}\end{split}$
+$\begin{split}l_E &= \frac{1}{2} \cdot \frac{\lambda}{2}\\n&= \frac{1}{4} \cdot \frac{c}{f}\\n&\approx \frac{1}{4} \cdot \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{7,1}{\mega\hertz}}\\n&\approx \frac{1}{4} \cdot \qty{42,25}{\meter}\\n&\approx \qty{10,56}{\meter}\end{split}$
 </fragment>
 </left>
 <right>
 <fragment>
-$\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,95 \cdot \qty{10,56}{\meter}\\ &\approx \qty{10,04}{\meter}\end{split}$
+$\begin{split}k_v &= \frac{l_G}{l_E}\\n\Rightarrow l_G &= k_v \cdot l_E\\ &= 0,95 \cdot \qty{10,56}{\meter}\\n&\approx \qty{10,04}{\meter}\end{split}$
 </fragment>
 </right>
 
@@ -63,24 +64,26 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 [question:AG103]
 
 ---
-#### Lösungsweg
+
+#### Méthode de résolution
 <left>
-* gegeben: $l_G = \qty{20}{\meter}$
-* gegeben: $k_v = 0,95$
+* donné : $l_G = \qty{20}{\meter}$
+* donné : $k_v = 0,95$
 </left>
 <right>
-* gegeben: Dipol
-* gesucht: $f$
+* donné : dipôle
+* cherché : $f$
 </right>
 
 <left>
 <fragment>
-$\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_E &= \frac{l_G}{k_v}\\ &= \frac{\qty{20}{\meter}}{0,95}\\ &\approx \qty{21,05}{\meter}\end{split}$
+$\begin{split}k_v &= \frac{l_G}{l_E}\\n\Rightarrow l_E &= \frac{l_G}{k_v}\\n&= \frac{\qty{20}{\meter}}{0,95}\\n&\approx \qty{21,05}{\meter}\end{split}$
 </fragment>
 </left>
 <right>
 <fragment>
-$\begin{split}l_E &= \frac{\lambda}{2}\\ &= \frac{1}{2} \cdot \frac{c}{f}\\ \Rightarrow f &= \frac{1}{2} \cdot \frac{c}{l_E}\\ &\approx \frac{1}{2} \cdot \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{21,05}{\meter}}\\&\approx \qty{7,125}{\mega\hertz}\end{split}$
+$\begin{split}l_E &= \frac{\lambda}{2}\\n&= \frac{1}{2} \cdot \frac{c}{f}\\n\Rightarrow f &= \frac{1}{2} \cdot \frac{c}{l_E}\\n&\approx \frac{1}{2} \cdot \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{21,05}{\meter}}\\
+&\approx \qty{7,125}{\mega\hertz}\end{split}$
 </fragment>
 </right>
 
@@ -90,24 +93,24 @@ $\begin{split}l_E &= \frac{\lambda}{2}\\ &= \frac{1}{2} \cdot \frac{c}{f}\\ \Rig
 
 ---
 
-#### Lösungsweg
+#### Méthode de résolution
 <left>
-* gegeben: $f = \qty{7,1}{\mega\hertz}$
-* gegeben: $k_v = 0,95$
+* donné : $f = \qty{7,1}{\mega\hertz}$
+* donné : $k_v = 0,95$
 </left>
 <right>
-* gegeben: $\frac{\lambda}{4}$-Groundplane
-* gesucht: $l_G$
+* donné : groundplane quart d’onde
+* cherché : $l_G$
 </right>
 
 <left>
 <fragment>
-$\begin{split}l_E &= \frac{\lambda}{4}\\ &= \frac{1}{4} \cdot \frac{c}{f}\\ &\approx \frac{1}{4} \cdot \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{7,1}{\mega\hertz}}\\ &\approx \frac{1}{4} \cdot \qty{42,25}{\meter}\\ &\approx \qty{10,56}{\meter}\end{split}$
+$\begin{split}l_E &= \frac{\lambda}{4}\\n&= \frac{1}{4} \cdot \frac{c}{f}\\n&\approx \frac{1}{4} \cdot \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{7,1}{\mega\hertz}}\\n&\approx \frac{1}{4} \cdot \qty{42,25}{\meter}\\n&\approx \qty{10,56}{\meter}\end{split}$
 </fragment>
 </left>
 <right>
 <fragment>
-$\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,95 \cdot \qty{10,56}{\meter}\\ &\approx \qty{10,04}{\meter}\end{split}$
+$\begin{split}k_v &= \frac{l_G}{l_E}\\n\Rightarrow l_G &= k_v \cdot l_E\\ &= 0,95 \cdot \qty{10,56}{\meter}\\n&\approx \qty{10,04}{\meter}\end{split}$
 </fragment>
 </right>
 
@@ -117,34 +120,34 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 
 ---
 
-#### Lösungsweg
+#### Méthode de résolution
 <left>
-* gegeben: $f = \qty{14,2}{\mega\hertz}$
-* gegeben: $k_v = 0,97$
+* donné : $f = \qty{14,2}{\mega\hertz}$
+* donné : $k_v = 0,97$
 </left>
 <right>
-* gegeben: $\frac{5}{8}\lambda$-Vertikalantenne
-* gesucht: $l_G$
+* donné : antenne verticale $\frac{5}{8}\lambda$
+* cherché : $l_G$
 </right>
 
 <left>
 <fragment>
-$\begin{split}l_E &= \frac{5}{8}\lambda\\ &= \frac{5}{8} \cdot \frac{c}{f}\\ &\approx \frac{5}{8} \cdot \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{14,2}{\mega\hertz}}\\ &\approx \frac{5}{8} \cdot \qty{21,13}{\meter}\\ &\approx \qty{13,20}{\meter}\end{split}$
+$\begin{split}l_E &= \frac{5}{8}\lambda\\ &= \frac{5}{8} \cdot \frac{c}{f}\\n&\approx \frac{5}{8} \cdot \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{14,2}{\mega\hertz}}\\n&\approx \frac{5}{8} \cdot \qty{21,13}{\meter}\\n&\approx \qty{13,20}{\meter}\end{split}$
 </fragment>
 </left>
 <right>
 <fragment>
-$\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,97 \cdot \qty{13,20}{\meter}\\ &\approx \qty{12,80}{\meter}\end{split}$
+$\begin{split}k_v &= \frac{l_G}{l_E}\\n\Rightarrow l_G &= k_v \cdot l_E\\ &= 0,97 \cdot \qty{13,20}{\meter}\\n&\approx \qty{12,80}{\meter}\end{split}$
 </fragment>
 </right>
 
 ---
 
-### Ursache des Verkürzungsfaktors
+### Cause du facteur de vélocité
 
-* Leiter sind nicht unendlich dünn  
-* Zusätzliche Kapazität zwischen Leiter und Umgebung  
-* Beeinflusst die effektive elektrische Länge der Antenne  
+* Les conducteurs ne sont pas infiniment fins
+* Capacité supplémentaire entre le conducteur et l’environnement
+* Influence la longueur électrique effective de l’antenne
 
 ---
 
@@ -152,13 +155,13 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 
 ---
 
-### Verlängerungsfaktor bei Schleifenantennen
+### Facteur d’allongement pour les antennes en boucle
 
-* Unterschied zum Verkürzungsfaktor  
-* Führt zu einer scheinbaren Verlängerung der Antenne  
+* Différence avec le facteur de vélocité
+* Conduit à un allongement apparent de l’antenne
 
 <note>
-Ein Verlängerungsfaktor bedeutet <u>nicht</u>, dass sich die Welle mit *Überlichtgeschwindigkeit* ausbreitet. Es handelt sich um die Phasengeschwindigkeit, nicht um die Gruppengeschwindigkeit.
+Un facteur d’allongement n’implique <u>pas</u> que l’onde se propage à une vitesse *supérieure à celle de la lumière*. Il s’agit de la vitesse de phase, et non de la vitesse de groupe.
 </note>
 
 ---
@@ -167,34 +170,35 @@ Ein Verlängerungsfaktor bedeutet <u>nicht</u>, dass sich die Welle mit *Überli
 
 ---
 
-#### Lösungsweg
+#### Méthode de résolution
 <left>
-* gegeben: $f = \qty{7,1}{\mega\hertz}$
-* gegeben: $k_v = 1,02$
+* donné : $f = \qty{7,1}{\mega\hertz}$
+* donné : $k_v = 1,02$
 </left>
 <right>
-* gegeben: Delta-Loop
-* gesucht: $l_G$
+* donné : Delta-Loop
+* cherché : $l_G$
 </right>
 
 <left>
 <fragment>
-$\begin{split}l_E &= \lambda\\ &= \frac{c}{f}\\ &= \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{7,1}{\mega\hertz}}\\ &\approx \qty{42,23}{\meter}\end{split}$
+$\begin{split}l_E &= \lambda\\ &= \frac{c}{f}\\n&= \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{7,1}{\mega\hertz}}\\n&\approx \qty{42,23}{\meter}\end{split}$
 </fragment>
 </left>
 <right>
 <fragment>
-$\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 1,02 \cdot \qty{42,23}{\meter}\\ &\approx \qty{43,10}{\meter}\end{split}$
+$\begin{split}k_v &= \frac{l_G}{l_E}\\n\Rightarrow l_G &= k_v \cdot l_E\\ &= 1,02 \cdot \qty{42,23}{\meter}\\n&\approx \qty{43,10}{\meter}\end{split}$
 </fragment>
 </right>
 
 ---
 
-### Verkürzungsfaktor bei Paralleldrahtleitungen
+### Facteur de vélocité pour les lignes bifilaires
 
-* Welle befindet sich zwischen den Leitern  
-* Skineffekt verhindert tiefes Eindringen ins Metall  
-* Verkürzungsfaktor annähernd $1$ (wie Freiraumausbreitung)  
+* L’onde se propage entre les conducteurs
+* L’effet de peau empêche une pénétration profonde dans le métal
+* Facteur de vélocité proche de $1$ (comme en propagation en espace libre)
+
 
 ---
 
@@ -202,13 +206,13 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 1,0
 
 ---
 
-### Verkürzungsfaktor bei Koaxialkabeln
+### Facteur de vélocité pour les câbles coaxiaux
 
-* Welle befindet sich im Dielektrikum zwischen den Leitern
-* Beispiel für Polyäthylen: $\epsilon_\mathrm{r} = 2,29$  
-* Skineffekt verhindert tiefes Eindringen ins Metall  
-* Geometrie des Kabels hat kaum Einfluss  
-* Berechnung des Verkürzungsfaktors:  
+* L’onde se propage dans le diélectrique entre les conducteurs
+* Exemple pour le polyéthylène : $\epsilon_\mathrm{r} = 2,29$
+* L’effet de peau empêche une pénétration profonde dans le métal
+* La géométrie du câble a peu d’influence
+* Calcul du facteur de vélocité :
 
 <fragment>
 $v_\mathrm{k} = \dfrac{1}{\sqrt{\epsilon_\mathrm{r}}}$
@@ -223,18 +227,19 @@ $v_\mathrm{k} = \dfrac{1}{\sqrt{\epsilon_\mathrm{r}}}$
 [question:AG316]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{145}{\mega\hertz}$
-* gegeben: $k_v = 0,66$
-* gesucht: $l_G$
+#### Méthode de résolution
+* donné : $f = \qty{145}{\mega\hertz}$
+* donné : $k_v = 0,66$
+* cherché : $l_G$
+
 
 <left>
 <fragment>
-$\begin{split}l_E &= \lambda\\ &= \frac{c}{f}\\ &\approx \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{145}{\mega\hertz}}\\ &\approx \qty{2,07}{\meter}\end{split}$
+$\begin{split}l_E &= \lambda\\ &= \frac{c}{f}\\n&\approx \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{145}{\mega\hertz}}\\n&\approx \qty{2,07}{\meter}\end{split}$
 </fragment>
 </left>
 <right>
 <fragment>
-$\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,66 \cdot \qty{2,07}{\meter}\\ &\approx \qty{1,37}{\meter}\end{split}$
+$\begin{split}k_v &= \frac{l_G}{l_E}\\n\Rightarrow l_G &= k_v \cdot l_E\\ &= 0,66 \cdot \qty{2,07}{\meter}\\n&\approx \qty{1,37}{\meter}\end{split}$
 </fragment>
 </right>

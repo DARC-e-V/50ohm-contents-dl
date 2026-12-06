@@ -1,19 +1,19 @@
-Im Abschnitt [sec:remote_stationen] haben wir bereits die formalen Voraussetzungen für die Inbetriebname und Verwendung einer fernbedienten Amateurfunkanlage kennengelernt. In diesem Abschnitt wollen wir einige technische Aspekte des Remotebetriebs betrachten, welche für das Betreiben und Benutzen einer Remote-Station relevant sind. 
+Dans la section [sec:remote_stationen], nous avons déjà appris les conditions formelles pour la mise en service et l'utilisation d'une installation de radioamateur télécommandée. Dans cette section, nous allons examiner quelques aspects techniques de l'exploitation à distance, qui sont pertinents pour l'exploitation et l'utilisation d'une station à distance.
 
-Eine Station für Remote-Betrieb besteht aus mehreren voneinander logisch trennbaren Funktionsblöcken. Hierbei können bei modernen Geräten auch Teile dieser Funktionsblöcke in einem Gerät integriert sein (z.B. Transceiver mit Netzwerkanschluss und Remote-Interface).
+Une station pour exploitation à distance se compose de plusieurs blocs fonctionnels logiquement séparables les uns des autres. Dans les appareils modernes, certaines parties de ces blocs fonctionnels peuvent être intégrées dans un seul appareil (par exemple, un émetteur-récepteur avec connexion réseau et interface distante).
 
-Eine Anordnung für Remote-Betrieb kann mit folgenden Funktionsblöcken logisch dargestellt werden.
+Une configuration pour exploitation à distance peut être représentée logiquement avec les blocs fonctionnels suivants.
 
 ---
 
 <margin>
-[picture:501:a_remotebetrieb:Blockschaltbild Remote Betrieb]
+[picture:501:a_remotebetrieb:schéma bloc exploitation à distance]
 </margin>
 
-* *Computer und Bedienteil des Operators (Block 1)*: Dieses dient zur Steuerung der Remote-Station. Hierbei werden lokal Audiosignale sowie Steuersignale in Netzwerkpakete umgewandelt und an die Remote-Station übertragen. Empfangene Steuer- und Audiosignale der Remote-Station (welche über Netzwerk übertragen werden) werden durch den Computer/das Bedienteil wieder hör- und sichtbar gemacht.
-* *Netzwerk*: Verbindungsnetzwerk oder Verbindungsnetzwerke zwischen Standort des Operators und der Remote-Station. Hierbei kann auch das Internet als Netzwerk zwischen den Standorten dienen.
-* *Computer oder Remoteinterface am Remote-Standort (Block 2)*: Dieses setzt empfangene Netzwerkpakete des Operators in Steuersignale und Audiosignale für die weitere Steuerung des Transceivers am Remote-Standort um und überträgt im Rückweg die empfangenen Audiosignale des Transceivers über das Netzwerk zum Operator. Auch Einstellungen des Transceivers sowie rücklaufende Steuersignale werden über das Netzwerk zum Operator übertragen.
-* *Transceiver/Verstärker/Tuner/Antennenrotor (Block 3)*: Diese Geräte werden durch das Remote-Interface oder einen Computer am Remote-Standort angesteuert/rückgemeldet durch Signale, die der Operator über das Netzwerk an das Remote-Interface überträgt.
+* *Ordinateur et partie de commande de l'opérateur (bloc 1)* : Celui-ci sert à commander la station à distance. Localement, les signaux audio ainsi que les signaux de commande sont convertis en paquets de données réseau et transmis à la station à distance. Les signaux de commande et audio reçus de la station à distance (qui sont transmis via le réseau) sont rendus audibles et visibles à nouveau par l'ordinateur/la partie de commande.
+* *Réseau* : Réseau de connexion ou réseaux de connexion entre l'emplacement de l'opérateur et la station à distance. Ici, Internet peut également servir de réseau entre les emplacements.
+* *Ordinateur ou interface distante à l'emplacement distant (bloc 2)* : Celui-ci convertit les paquets de données réseau reçus de l'opérateur en signaux de commande et signaux audio pour la commande ultérieure de l'émetteur-récepteur à l'emplacement distant et transmet en retour les signaux audio reçus de l'émetteur-récepteur via le réseau vers l'opérateur. Les réglages de l'émetteur-récepteur ainsi que les signaux de commande de retour sont également transmis via le réseau vers l'opérateur.
+* *Émetteur-récepteur/amplificateur/tuner/rotor d’antenne (bloc 3)* : Ces appareils sont commandés/asservis par l'interface distante ou un ordinateur à l'emplacement distant via des signaux que l'opérateur transmet via le réseau à l'interface distante.
 
 [question:AF701]
 [question:AF702]
@@ -23,40 +23,40 @@ Eine Anordnung für Remote-Betrieb kann mit folgenden Funktionsblöcken logisch 
 
 ---
 
-Bei Remote-Betrieb kommt es durch Laufzeiten im Netzwerk und Verarbeitungszeiten bei der Codierung und Decodierung von Audio-Signalen zu zeitlichen Verzögerungen. Dies ist beim Funkbetrieb über Remote-Stationen zu berücksichtigen.
+Avec l'exploitation à distance, des retards temporels se produisent en raison des temps de propagation dans le réseau et des temps de traitement lors du codage et du décodage des signaux audio. Ceci doit être pris en compte lors de l'exploitation radio via des stations à distance.
 
 <indepth>
-Besonderheiten bei Remote-Betrieb
-  
-- Bei Sprachverbindungen sind die Verzögerungen eher unproblematisch.
-  
-- Bei Telegrafieverbindungen (Morsen) können die Verzögerungen - insbesondere im Kontestbetrieb - je nach Tastkonzept störend in Erscheinung treten.
+Particularités de l'exploitation à distance
 
-- Bei digitalen Betriebsarten, die auf dem Aussenden von Tönen beruhen, ist zu beachten, dass der Sprache-Codec unter Umständen die Signale störend beeinflussen kann.
+- Pour les liaisons vocales, les retards sont plutôt peu problématiques.
+
+- Pour les liaisons télégraphiques (Morse), les retards - notamment en exploitation de concours - peuvent apparaître comme gênants selon le concept de manipulation.
+
+- Pour les modes de fonctionnement numériques basés sur l'émission de tons, il faut noter que le codec vocal peut, dans certaines circonstances, influencer les signaux de manière perturbatrice.
 
 </indepth>
 
 <tip>
-Remote-Stationen werden manchmal von [USKA-Sektionen](https://uska.ch/de/funkamateure/die-uska/sektionen/) oder von Vereinen für ihre Mitglieder angeboten. Andere Remote-Station gehören geschlossenen Benutzergruppen. Idealerweise stehen Remote-Stationen an vorteilhaften Antennenstandorten.
+Les stations à distance sont parfois proposées par [les sections USKA](https://uska.ch/de/funkamateure/die-uska/sektionen/) ou par des clubs pour leurs membres. D'autres stations à distance appartiennent à des groupes d'utilisateurs fermés. Idéalement, les stations à distance sont situées à des emplacements d'antenne avantageux.
 
-[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+[Devenez membre de l'USKA maintenant !](https://uska.ch/de/uska-beitreten/)
 </tip>
 
 [question:AF709]
 [question:AF710]
 
-Um sicherzustellen, dass eine Remote-Station bei Abbruch oder Störung der Datenverbindung zwischen Benutzer/Bedienteil und Remote-Interface nicht in einen unkontrollierten Zustand/Betrieb fällt, ist eine permanente Überwachung und Rückmeldung zwischen Operator und Remote-Station mittels eines sog. Watchdogs erforderlich. Hierbei werden z.B. in zeitlichen Abständen von wenigen Sekunden Datenpakete von der Remote-Station an den Computer des Operators gesendet, die in einer bestimmten Zeit durch Rückantwort quittiert werden müssen. Erfolgt diese Rückantwort nicht, so weiß die Remote-Station, dass die Verbindung zum Operator unterbrochen ist und kann den Transceiver selbsttätig in einen definierten sicheren Zustand (z.B. Empfangsmodus) bringen und eine laufende Sendung unterbrechen.
+Pour garantir qu'une station à distance ne tombe pas dans un état/une exploitation incontrôlé(e) en cas d'interruption ou de perturbation de la connexion de données entre l'utilisateur/la partie de commande et l'interface distante, une surveillance permanente et un retour d'information entre l'opérateur et la station à distance via un soi-disant watchdog sont nécessaires. Ici, par exemple, à des intervalles de quelques secondes, des paquets de données sont envoyés de la station à distance à l'ordinateur de l'opérateur, qui doivent être acquittés par une réponse de retour dans un certain temps. Si cette réponse de retour n'a pas lieu, la station à distance sait que la connexion avec l'opérateur est interrompue et peut mettre automatiquement l'émetteur-récepteur dans un état sûr défini (par exemple, mode réception) et interrompre une émission en cours.
 
 [question:AF708]
 
-Da auch der Transceiver selbst in einen undefinierten Zustand kommen kann (z.B. durch Software- oder Hardware-Fehler im Gerät) sollte die Versorgungsspannung des Transceivers aus der Ferne abschaltbar sein. Dies kann z.B. durch eine IP-Steckdose, welche sich durch den Operator über das Netzwerk steuern lässt, erfolgen.
+Puisque l'émetteur-récepteur lui-même peut également entrer dans un état indéfini (par exemple, en raison d'erreurs logicielles ou matérielles dans l'appareil), la tension d'alimentation de l'émetteur-récepteur devrait pouvoir être coupée à distance. Cela peut se faire, par exemple, via une prise IP, qui peut être commandée par l'opérateur via le réseau.
 
 <tip>
-Manche Transceiver haben eine Funktion "Transmit Timeout Timer" (TOT), mit dem die maximale, ununterbrochene Sendedauer auf eine einstellbare Zeitdauer begrenzt werden kann. Das stellt einen zusätzlichen Schutz vor Dauersenden dar.
+Certains émetteurs-récepteurs ont une fonction « Transmit Timeout Timer » (TOT), avec laquelle la durée d'émission maximale ininterrompue peut être limitée à une durée réglable. Cela constitue une protection supplémentaire contre l'émission continue.
 </tip>
 
 [question:AF707]
 
-Beim Betrieb einer Remote-Station ist ebenfalls zu berücksichtigen und damit zu rechnen, dass Komponenten der Remote-Station durch den Transceiver am Standort der Remote-Station gestört werden können.
+Lors de l'exploitation d'une station à distance, il faut également prendre en compte et s'attendre à ce que des composants de la station à distance puissent être perturbés par l'émetteur-récepteur à l'emplacement de la station à distance.
 
 [question:AF706]

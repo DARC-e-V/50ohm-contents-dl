@@ -22,7 +22,7 @@
         to [short, name={l1}] ++(2,0) node[inputarrow](){}
         node [mixer, boxed, anchor=west](mix1){};
     \draw(amp1.north) node[anchor=south](){HF};
-    \draw(mix1.north) node[anchor=south](){RX-Mischer};
+    \draw(mix1.north) node[anchor=south](){Mélangeur RX};
 
     %TX Path:
     \draw(sw1.out 2)
@@ -32,8 +32,8 @@
         node[inputarrow, rotate=180](){}
         to [amp, boxed, invert, >, name=amp3] ++(2,0) 
         node [mixer, boxed, anchor=west](mix2){};
-    \draw(mix2.south) node[anchor=north](){TX-Mischer};
-    \draw(amp3.north) node[anchor=south](){Treiber};
+    \draw(mix2.south) node[anchor=north](){Mélangeur TX};
+    \draw(amp3.north) node[anchor=south](){amplificateur};
     \draw(amp2.north) node[anchor=north](){PA};
 
     % Help Coordinate:

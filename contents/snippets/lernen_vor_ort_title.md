@@ -1,1 +1,1 @@
-Kurse vor Ort und Online
+Cours en présentiel et en ligne

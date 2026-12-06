@@ -1,16 +1,16 @@
-## Konverter
+## Convertisseur
 
-* Signale auf einem Frequenzband werden in ein anderes Frequenzband umgesetzt
-* z.B. wird ein $\qty{2}{\meter}$-Signal im Empfang als ein $\qty{70}{\centi\meter}$-Signal ausgesendet
-* Signal wird nur in eine Richtung umgewandelt
-* Im Grunde ein einfacher Mischer
+* Les signaux d'une bande de fréquences sont transposés vers une autre bande de fréquences
+* Par exemple, un signal de la bande $\qty{2}{\meter}$ est émis en réception sur la bande $\qty{70}{\centi\meter}$
+* La conversion ne s'effectue que dans un seul sens
+* En réalité, il s'agit d'un simple mélangeur
 
 ---
 [question:EF504]
 
 <note>
-* TCXO und PLL kommen später dran
-* Aber die Mischung kann berechnet werden
+* Les TCXO et PLL seront abordés plus tard
+* Mais le mélange peut déjà être calculé
 </note>
 
 ---
@@ -18,8 +18,8 @@
 ---
 ## Transverter
 
-* Beim Transverter funktioniert die Umsetzung in beide Richtungen
-* Die Umsetzung erfolgt auch hier durch Mischung
+* Le transverter permet une conversion dans les deux sens
+* La transposition s'effectue également par mélange
 
 ---
 [question:EF501]
@@ -28,48 +28,48 @@
 ---
 [question:EF503]
 <note>
-* Lösungsweg auf der kommenden Folie
+* La méthode de résolution sera présentée sur la diapositive suivante
 </note>
 ---
-### Lösungsweg
+### Méthode de résolution
 
-Frequenz des Generators wird ver-3-facht: $\qty{38,666}{\mega\hertz} \cdot 3 = \qty{116}{\mega\hertz}$
+La fréquence de l'oscillateur est triplée : $\qty{38,666}{\mega\hertz} \cdot 3 = \qty{116}{\mega\hertz}$
 
 <left>
-*TX Weg*
-* Die $\qtyrange{28}{30}{\mega\hertz}$ vom TRX werden mit $\qty{116}{\mega\hertz}$ gemischt
-* Das Signal kann $\qtyrange{86}{88}{\mega\hertz}$ oder $\qtyrange{144}{146}{\mega\hertz}$ sein
+*Voie TX*
+* Les $\qtyrange{28}{30}{\mega\hertz}$ du TRX sont mélangées avec $\qty{116}{\mega\hertz}$
+* Le signal peut être $\qtyrange{86}{88}{\mega\hertz}$ ou $\qtyrange{144}{146}{\mega\hertz}$
 </left>
 <right>
-[picture:843:e_transverter_tx:Transverter im TX-Pfad]
+[picture:843:e_transverter_tx:Transverter en voie TX]
 </right>
 
 ---
 
 <left>
-*RX Weg*
-* Das Antennensignal wird mit $\qty{116}{\mega\hertz}$ gemischt und es kommen $\qtyrange{28}{30}{\mega\hertz}$ raus
-* Das Antennensignal liegt somit u.a. bei $\qtyrange{144}{146}{\mega\hertz}$
-* $\rightarrow$ Es ist nur die Antwort mit $\qty{2}{\meter}$ und der Transverter richtig
+*Voie RX*
+* Le signal de l'antenne est mélangé avec $\qty{116}{\mega\hertz}$ et produit $\qtyrange{28}{30}{\mega\hertz}$
+* Le signal de l'antenne se situe donc notamment sur $\qtyrange{144}{146}{\mega\hertz}$
+* $\rightarrow$ Seule la réponse avec $\qty{2}{\meter}$ et le transverter est correcte
 </left>
 <right>
-[picture:842:e_transverter_rx:Transverter im RX-Pfad]
+[picture:842:e_transverter_rx:Transverter en voie RX]
 </right>
 
 ---
-## Frequenzstabilität
+## Stabilité de fréquence
 
-* Konverter und Transverter sollten mit frequenzstabilen Oszillatoren gebaut werden
-* Weicht die Frequenz ab, ist die Ausgangsfrequenz auch abweichend
+* Les convertisseurs et transverters doivent être construits avec des oscillateurs stables en fréquence
+* Si la fréquence dérive, la fréquence de sortie dérive également
 
 ---
 <left>
-* Grafik aus vorheriger Frage
-* Aus $\qty{10}{\mega\hertz}$ werden $\qty{2,256}{\giga\hertz}$, also $\num{225,6}$ Vervielfachung
-* Statt $\qty{10}{\mega\hertz}$ erzeugt der Oszillator aufgrund eines Fehlers $\qty{10,01}{\mega\hertz}$
+* Graphique issu de la question précédente
+* À partir de $\qty{10}{\mega\hertz}$, on obtient $\qty{2,256}{\giga\hertz}$, soit une multiplication par $\num{225,6}$
+* Au lieu de $\qty{10}{\mega\hertz}$, l'oscillateur génère $\qty{10,01}{\mega\hertz}$ en raison d'une erreur
 * $\qty{10,01}{\mega\hertz} \cdot 225,6 = \qty{2,258256}{\giga\hertz}$
-* Mischer: $\qty{144}{\mega\hertz} + \qty{2,258256}{\giga\hertz} = \qty{2,402256}{\giga\hertz} \rightarrow \qty{2,256}{\mega\hertz}$ daneben
+* Mélangeur : $\qty{144}{\mega\hertz} + \qty{2,258256}{\giga\hertz} = \qty{2,402256}{\giga\hertz} \rightarrow \qty{2,256}{\mega\hertz}$ décalé
 </left>
 <right>
-[picture:651:e_konverter_13cm:Konverter für das $\qty{13}{\centi\meter}$-Band]
+[picture:651:e_konverter_13cm:Convertisseur pour la bande $\qty{13}{\centi\meter}$]
 </right>

@@ -1,23 +1,20 @@
-%ARK: Grundhelvetisierung durchgeführt
-%ARK: Alle Fragen der Webseite sind vorhanden, aber nicht in derselben Reihenfolge.
-
-* Materialen, die nur unter bestimmten Umständen leiten können
-* Weisen Eigenschaften von Leitern als auch von Nichtleitern auf
-* Häufige Halbleiterelemente: Silizium oder Germanium
+* Matériaux qui ne conduisent que dans certaines conditions
+* Présentent des propriétés de conducteurs et de non-conducteurs
+* Éléments semi-conducteurs fréquents : silicium ou germanium
 
 <note>
-Viel mehr dazu im HB9-Kurs
+Beaucoup plus d'informations dans les classes E et A
 </note>
 
 ---
 ## Diode
 
 <left>
-* Einfachstes Halbleiter-Bauteil: Diode
-* Strom kann nur in einer Richtung durch sie hindurchfließen
+* Composant semi-conducteur le plus simple : la diode
+* Le courant ne peut circuler que dans un sens à travers celle-ci
 </left>
 <right>
-[photo:204:n_halbleiter_dioden:Schaltzeichen und Bauformen von Dioden]
+[photo:204:n_halbleiter_dioden:Symboles de circuit et formes de construction des diodes]
 </right>
 
 ---
@@ -25,15 +22,15 @@ Viel mehr dazu im HB9-Kurs
 [question:NC401]
 
 ---
-## Anschlüsse einer Diode
+## Bornes d'une diode
 
 <left>
-* Anode und Kathode
-* Plus-Pol an Anode und Minus-Pol an Kathode: *Diode leitet*
-* Plus-Pol an Kathode und Minus-Pol an Anode: *Diode sperrt*
+* Anode et cathode
+* Pôle positif sur l'anode et pôle négatif sur la cathode : *la diode conduit*
+* Pôle positif sur la cathode et pôle négatif sur l'anode : *la diode bloque*
 </left>
 <right>
-[picture:666:n_halbleiter_diode_merkhilfe:Merkhilfe Diode]
+[picture:666:n_halbleiter_diode_merkhilfe:Aide-mémoire diode]
 </right>
 
 ---
@@ -46,16 +43,16 @@ Viel mehr dazu im HB9-Kurs
 
 ---
 
-## LED
+## DEL
 
 <left>
-* Leuchtdiode, "light-emitting diode"
-* Leuchtet, sobald Strom durch sie hindurchfließt
-* Schaltbild: Diode mit zwei zusätzlichen Pfeilen nach außen
-* Verhält sich wie Diode, aber leuchtet
+* Diode électroluminescente, « light-emitting diode »
+* S'illumine dès qu'un courant la traverse
+* Schéma : diode avec deux flèches supplémentaires vers l'extérieur
+* Se comporte comme une diode, mais émet de la lumière
 </left>
 <right>
-[photo:205:n_halbleiter_led:Schaltzeichen und Bauformen von LEDs]
+[photo:205:n_halbleiter_led:Symboles de circuit et formes de construction des DEL]
 </right>
 
 ---

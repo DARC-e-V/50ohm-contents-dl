@@ -1,15 +1,13 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
-* Das im vorigen Kapitel vorgestellte Netzteil hat den Nachteil eines hohen Gewichts durch den Transformator und einen schlechten Wirkungsgrad aufgrund von Verlusten bei der Konstanthaltung der Ausgangsspannung.
-* Schaltnetzteile bringen die Eingangsspannung auf eine höhere Frequenz, wodurch kleinere Transformatoren eingesetzt werden können und bieten effizientere Wege die Ausgangsspannung konstant zu halten.
+* L’alimentation présentée dans le chapitre précédent présente l’inconvénient d’être lourde à cause du transformateur et d’avoir un mauvais rendement en raison des pertes lors de la stabilisation de la tension de sortie.
+* Les alimentations à découpage élèvent la tension d’entrée à une fréquence plus élevée, ce qui permet d’utiliser des transformateurs plus petits et offre des moyens plus efficaces pour maintenir la tension de sortie constante.
 
 ---
 
-Details folgen im HB9-Kurs, wir konzentrieren uns auf die positiven Eigenschaften:
+Des détails sont également abordés dans le cours de classe A, mais concentrons-nous sur les propriétés positives :
 
-* *Hoher Wirkungsgrad*
-* *Geringes Gewicht*
-* *Geringes Volumen*
+* *Rendement élevé*
+* *Poids réduit*
+* *Volume réduit*
 
 ---
 
@@ -17,10 +15,10 @@ Details folgen im HB9-Kurs, wir konzentrieren uns auf die positiven Eigenschafte
 
 ---
 
-Aber: Wo Licht ist, ist auch Schatten.
+Mais : où il y a de la lumière, il y a aussi de l’ombre.
 
-* Durch die hohen Frequenzen kann es zu *hochfrequenten Störungen* kommen, die besonders im Kurzwellenbereich stören.
-* Bei für den Amateurfunk konzipierten Netzgeräten ist das inzwischen kein Problem mehr, bei Netzgeräten in der Unterhaltungselektronik schon.
+* Les fréquences élevées peuvent provoquer des *perturbations à haute fréquence*, qui gênent particulièrement dans la bande des ondes courtes.
+* Pour les blocs d’alimentation conçus pour le radioamateurisme, ce n’est plus un problème, mais cela peut l’être pour les alimentations utilisées en électronique grand public.
 
 ---
 

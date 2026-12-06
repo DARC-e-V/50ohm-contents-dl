@@ -2,10 +2,10 @@
 [picture:399:a_Bias T:BIAS - T]
 </left>
 <right>
-* Englisch: BIAS-T
-* Gleichspannungsübertragung auf einem Koaxialkabel gleichzeitig zum HF-Signal
-* Spannungsversorgung von Baugruppen an der Antenne (z.B. LNA)
-* Besteht aus nur drei Bauteilen
+* En anglais : BIAS-T
+* Transmission de tension continue sur un câble coaxial simultanément au signal HF
+* Alimentation électrique de modules à l'antenne (par ex. amplificateur faible bruit)
+* Composé de seulement trois composants
 </right>
 ---
 [question:AD322]
@@ -16,10 +16,10 @@
 [picture:399:a_Bias T:BIAS - T]
 </left>
 <right>
-* $C_1$ hält das Gleichspannungssignal vom RX fern
-* Fehlt $C_1$ wird die Gleichspannung gegen Masse kurzgeschlossen
-* Gleichspannung wird über die Induktivität auf den Innenleiter geführt und koppelt HF ab
-* Induktivität muss für den Strom passend gewählt sein
+* $C_1$ empêche le signal de tension continue de parvenir au récepteur
+* Sans $C_1$, la tension continue est court-circuitée à la masse
+* La tension continue est transmise par l'inductance sur le conducteur intérieur et le signal HF est couplé
+* L'inductance doit être choisie en fonction du courant
 </right>
 ---
 [question:AD324]

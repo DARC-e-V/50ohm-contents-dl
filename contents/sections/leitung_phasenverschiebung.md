@@ -1,21 +1,21 @@
-Die Ausbreitung einer elektromagnetischen Welle erfolgt, wie wir gelernt haben, mit Lichtgeschwindigkeit. Im Freiraum ist dies die Vakuumlichtgeschwindigkeit; im Leiter müssen wir den Verkürzungsfaktor berücksichtigen.
+La propagation d’une onde électromagnétique s’effectue, comme nous l’avons appris, à la vitesse de la lumière. Dans l’espace libre, il s’agit de la vitesse de la lumière dans le vide ; dans un conducteur, il faut tenir compte du facteur de vélocité.
 
 <margin>
-[picture:442:a_kabel_phasenverschiebung:Koaxialkabel mit definierter Länge]
+[picture:442:a_kabel_phasenverschiebung:Câble coaxial de longueur définie]
 
-| X: Leitungslänge  | X: Phasenverschiebung |
+| X: X : Longueur de ligne | X: X : Décalage de phase |
 | $\lambda/4$       | $\qty{90}{\degree}$   |
 | $\lambda/2$       | $\qty{180}{\degree}$  |
 | $3/4\cdot\lambda$ | $\qty{270}{\degree}$  |
 | $\lambda$         | $\qty{360}{\degree}$  |
-[table:a_kabel_phasenverschiebung_table:Phasenverschiebung in Abhängigkeit von der Leitungslänge]
+[table:a_kabel_phasenverschiebung_table:Décalage de phase en fonction de la longueur de la ligne]
 </margin>
 
-Innerhalb eines Leiters kommt es daher zwischen Anfang und Ende der Leitung zu einer Zeitverzögerung, da die Ausbreitungsgeschwindigkeit nicht unendlich ist: Wenn bei der Übertragung einer Sinusschwingung zu einem Zeitpunkt die positive Spitzenspannung an einem Ende anliegt, dann liegt diese erst ein wenig später am anderen Ende an. Da sich Sinusschwingungen wiederholen, geben wir diese Verzögerung als Phasenverschiebung von $\qty{0}{\degree}$ bis $\qty{360}{\degree}$ an, wobei $\qty{360}{\degree}$ einer Schwingungsperiode entspricht. Aufgrund der Wiederholung der Welle entspricht $\qty{360}{\degree}$ daher wieder $\qty{0}{\degree}$.
+Dans un conducteur, il y a donc un retard entre le début et la fin de la ligne, car la vitesse de propagation n’est pas infinie : si, lors de la transmission d’une oscillation sinusoïdale, la tension de crête positive est présente à un instant donné à une extrémité, elle n’apparaît qu’un peu plus tard à l’autre extrémité. Comme les oscillations sinusoïdales se répètent, on exprime ce retard sous forme de décalage de phase de $\qty{0}{\degree}$ à $\qty{360}{\degree}$, où $\qty{360}{\degree}$ correspond à une période d’oscillation. En raison de la périodicité de l’onde, $\qty{360}{\degree}$ équivaut à nouveau à $\qty{0}{\degree}$.
 
-Bei den folgenden Prüfungsfragen wurde der Verkürzungsfaktor bereits berücksichtigt, da von der *elektrischen Länge* eines Koaxialkabels die Rede ist, weshalb das Kabel mechanisch länger sein kann. Wir können daher die Länge direkt in die Phasenverschiebung in Grad umrechnen: Eine Wellenlänge ($\lambda$) entspricht genau $\qty{360}{\degree}$, und Bruchteile davon entsprechend einer proportional kleineren Phasenverschiebung. So entspricht beispielsweise $\lambda / 2$ genau $\frac{\qty{360}{\degree}}{2} = \qty{180}{\degree}$ oder $\lambda / 4$ genau $\frac{\qty{360}{\degree}}{4} = \qty{90}{\degree}$. Die Tabelle [ref:a_kabel_phasenverschiebung_table] zeigt die Phasenverschiebung in Abhängigkeit von der Leitungslänge.
+Dans les questions d’examen suivantes, le facteur de vélocité a déjà été pris en compte, car il est question de la *longueur électrique* d’un câble coaxial, ce qui signifie que le câble peut être mécaniquement plus long. Nous pouvons donc convertir directement la longueur en décalage de phase en degrés : une longueur d’onde ($\lambda$) correspond exactement à $\qty{360}{\degree}$, et ses fractions correspondent à un décalage de phase proportionnellement plus petit. Par exemple, $\lambda / 2$ correspond exactement à $\frac{\qty{360}{\degree}}{2} = \qty{180}{\degree}$, ou $\lambda / 4$ à $\frac{\qty{360}{\degree}}{4} = \qty{90}{\degree}$. Le tableau [ref:a_kabel_phasenverschiebung_table] montre le décalage de phase en fonction de la longueur de la ligne.
 
 [question:AG407]
 [question:AG408]
 
-In den folgenden Abschnitten werden wir anschauen, wie diese Phasenverschiebung in der Praxis ausgenutzt werden kann.
+Dans les sections suivantes, nous verrons comment ce décalage de phase peut être exploité en pratique.

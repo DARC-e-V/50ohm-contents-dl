@@ -1,1 +1,1 @@
-Auszug Digitaltechnik (E und A)
+Extrait de la technique numérique (E et A)

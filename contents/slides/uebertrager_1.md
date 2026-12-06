@@ -1,26 +1,26 @@
 <left>
-* Zwei Spulen auf gemeinsamen Kern magnetisch gekoppelt
-* Energie wird darüber übertragen
-* Ändern von Spannungen und Strömen ist möglich
-* *Übertrager* oder *Transformator* kurz Trafo
+* Deux bobines couplées magnétiquement sur un noyau commun
+* L’énergie est transmise par ce moyen
+* Il est possible de modifier les tensions et les courants
+* *Transformateur*, ou plus brièvement *trafo*
 </left>
 <right>
-[picture:197:e_uebertrager:Schemazeichnung eines Übertragers]
+[picture:197:e_uebertrager:Schéma d’un transformateur]
 </right>
 
 ---
-## Übersetzungverhältnis
+## Rapport de transformation
 
 <left>
-* Spannungen an den Anschlüssen des Übertragers verhalten sich wie zur Anzahl der Wicklungen
+* Les tensions aux bornes du transformateur sont proportionnelles au nombre de spires
 
-$ü = \dfrac{N_P}{N_S} = \dfrac{U_P}{U_S}$
+$r = \dfrac{N_P}{N_S} = \dfrac{U_P}{U_S}$
 </left>
 <right>
-* $N_P$: Wicklungen auf der Primärseite
-* $N_S$: Wicklungen auf der Sekundärseite
-* $U_P$: Spannung an der Primärseite
-* $U_S$: Spannung an der Sekundärseite
+* $N_P$ : nombre de spires du côté primaire
+* $N_S$ : nombre de spires du côté secondaire
+* $U_P$ : tension du côté primaire
+* $U_S$ : tension du côté secondaire
 </right>
 
 ---

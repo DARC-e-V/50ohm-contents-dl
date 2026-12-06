@@ -3,7 +3,7 @@
 \begin{circuitikz}
     % Anpassglied:
     \draw(0,0) node[ground, anchor=north](gnd){};
-    \draw(gnd) node[twoportshape, anchor=south](ag){};
+    \draw(gnd) node[twoportshape, circuitikz/bipoles/twoport/height=0.77, circuitikz/bipoles/twoport/width=0.77, anchor=south](ag){};
     \draw[very thick] (ag.east) coordinate(feed)
         to [short] ++(5/8,0) coordinate(f1)
         to [short] ++(5/8,0) coordinate(f2)
@@ -13,8 +13,8 @@
         to [short] ++(5/8,0) coordinate(e2)
         to [short] ++(5/8,0) coordinate(e1)
         to [short] ++(5/8,0) coordinate(end);
-    \draw (ag) node[above](){\tiny Anpass-};
-    \draw (ag) node[below](){\tiny glied};
+    \draw (ag) node[above](){\tiny circuit};
+    \draw (ag) node[below](){\tiny d’adaptation};
     \draw (ag.west) -- ++(-0.5,0) node[bnc]{};
     %
     \draw[thick, DARCblue](f1) sin ++(-5/8,-0.75);

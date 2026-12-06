@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Schaltplan zeigt eine rechteckige Anordnung von Linien mit einem Symbol für eine Spule auf der linken Seite und mehreren gelben Pfeilen, die nach unten zeigen, auf der rechten Seite. Die Pfeile sind in einer Reihe angeordnet und von einem Rechteck umgeben.
+Un schéma électrique montre un arrangement rectangulaire de lignes avec un symbole de bobine sur le côté gauche et plusieurs flèches jaunes pointant vers le bas sur le côté droit. Les flèches sont disposées en une rangée et entourées d'un rectangle.

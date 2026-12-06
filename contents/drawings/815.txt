@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Das Bild zeigt einen elektrischen Schaltplan mit mehreren Widerständen. Links beginnen die Widerstände R1 und R2, jeweils mit 200 Ohm. R3 (100 Ohm) und R4 (150 Ohm) sind parallel zu diesen geschaltet. Rechts von R2 sind drei weitere Widerstände: R5 und R6, beide mit 100 Ohm, sowie R8 mit 200 Ohm. R7, ebenfalls 100 Ohm, ist parallel zu R5 geschaltet. Alle Widerstände sind mit Linien verbunden.
+L’image montre un schéma électrique avec plusieurs résistances. À gauche, les résistances R1 et R2 commencent, chacune avec 200 ohm. R3 (100 ohm) et R4 (150 ohm) sont branchées en parallèle à celles-ci. À droite de R2 se trouvent trois autres résistances : R5 et R6, toutes deux avec 100 ohm, ainsi que R8 avec 200 ohm. R7, également 100 ohm, est branchée en parallèle à R5. Toutes les résistances sont reliées par des lignes.

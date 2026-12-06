@@ -1,46 +1,54 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
-
-* Mit einem Logbuch (auch *Stationstagebuch* genannt) hat man die Möglichkeit, seine Funkaktivitäten zu dokumentieren
-* Kann elektronisch oder handschriftlich geführt werden
-* Die Führung eines Logbuchs ist freiwillig
+* Un journal de trafic (également appelé *carnet de station*) permet de documenter ses activités radio
+* Peut être tenu sous forme électronique ou manuscrite
+* La tenue d’un journal de trafic est facultative
 
 <note>
-* Für Conteste müssen oft Logbücher eingereicht werden
+* Pour les concours, les journaux de trafic doivent souvent être soumis
 </note>
 
 ---
 
-Folgende Daten werden üblicherweise in einem Logbuch für jede Funkverbindung festgehalten:
-* Rufzeichen der Gegenstation
-* Frequenz oder Band
-* Datum und Uhrzeit
-* Übertragungsverfahren (z. B. SSB, FT8, RTTY, ...)
-* Vergebener und erhaltener Rapport
-* Verwendete Sendeleistung
-* Bemerkungen (z.B. Name des QSO-Partners oder eigene verwendete Station)
+Les données suivantes sont généralement enregistrées dans un journal de trafic pour chaque liaison radio :
+* Indicatif de la station correspondante
+* Fréquence ou bande
+* Date et heure
+* Mode de transmission (par exemple, BLU, FT8, RTTY, etc.)
+* Rapport attribué et reçu
+* Puissance d’émission utilisée
+* Remarques (par exemple, nom du partenaire de QSO ou station utilisée)
 
 ---
 [question:BG101]
 
 ---
-## Verpflichtende Logbuchführung
+## Tenue obligatoire du journal de trafic
 
-Es kann aber auch dazu kommen, dass man eine Aufforderung vom BAKOM erhält, die einen verpflichtet, ein Logbuch zu führen.
+Il peut arriver que l’Agence fédérale des réseaux demande à un radioamateur de tenir un journal de trafic, par exemple :
 
-* Zur Untersuchung von Störungsursachen
-* Zur Klärung frequenztechnischer Fragen
+* Pour enquêter sur les causes de perturbations
+* Pour clarifier des questions techniques liées aux fréquences
+
+---
+[question:VD109]
+
+---
+[question:VD108]
 
 ---
 
-Es gibt verschiedene elektronische, teils webbasierte, Logbücher, z. Bsp. Wavelog, mit Synchronisierung auf eQSL, LoTW und QRZ.
+Chaque membre du DARC peut utiliser un journal de trafic électronique basé sur le web sur [log.darc.de](https://50ohm.de/log) (basé sur Wavelog), incluant la synchronisation avec eQSL, LoTW, QRZ et DCL
+
+<note>
+Ici, promouvoir l’adhésion au DARC
+</note>
 
 ---
-## Aufbewahrung des Logbuchs
+## Conservation du journal de trafic
 
-* Bei angeordneter Logbuchführung muss das Logbuch über eine bestimmte Zeit einsehbar bleiben, unabhängig von der Art der Führung
-* Wechsel Papier $\rightarrow$ elektronisch: altes Papierlogbuch weiter aufbewahren
-* Wechsel elektronisch $\rightarrow$ Papier: alten Computer mit Software weiter vorhalten oder Logbuch ausdrucken
-* Wechsel der Logbuch-Software: alte Software weiter vorhalten oder Daten übertragen, z.B. mit dem ADIF-Dateiformat
+* En cas d’obligation de tenue du journal, celui-ci doit rester consultable pendant une certaine période, quel que soit le support utilisé
+* Passage papier → électronique : conserver l’ancien carnet papier
+* Passage électronique → papier : conserver l’ancien ordinateur avec le logiciel ou imprimer le journal
+* Changement de logiciel de journal : conserver l’ancien logiciel ou transférer les données, par exemple au format ADIF
 
 ---
 
@@ -50,19 +58,10 @@ Es gibt verschiedene elektronische, teils webbasierte, Logbücher, z. Bsp. Wavel
 [question:BG103]
 
 ---
-[question:BG106]
+## Temps universel coordonné
 
----
-[question:BG107]
-
----
-[question:BG108]
-
-## Koordinierte Weltzeit
-
-* Zeiten in UTC (Universal Time Coordinated) führen
-* Uhrzeiten über unterschiedliche Zeitzonen müssen nicht umgerechnet werden
-* Keine Probleme mit Sommer-/Winterzeit
-* Berlin zu Mitteleuropäischer Zeit (MEZ): UTC+1
-* Berlin zu Mitteleuropäischer Sommerzeit (MESZ): UTC+2
-
+* Enregistrer les heures en UTC (Temps universel coordonné)
+* Pas besoin de convertir les heures en fonction des fuseaux horaires
+* Pas de problème avec l’heure d’été/hiver
+* Berlin à l’heure normale d’Europe centrale (CET) : UTC+1
+* Berlin à l’heure d’été d’Europe centrale (CEST) : UTC+2

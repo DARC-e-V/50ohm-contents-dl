@@ -1,2 +1,2 @@
-Einige unserer Ortsverbände bieten Präsenzkurse mit erfahrenen Ausbildern an. Finde heraus, ob es einen für dich passenden Kurs bei dir in der Nähe gibt!
+Certaines de nos sections locales proposent des cours en présentiel animés par des formateurs expérimentés. Découvrez s'il existe un cours adapté près de chez vous !
 

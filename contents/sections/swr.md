@@ -1,22 +1,22 @@
-Wie wir zuvor gelernt haben, verwenden Amateurfunkgeräte und im Amateurfunk gebräuchliche Übertragungsleitungen meist einen Wellenwiderstand von $\qty{50}{\ohm}$. Wir haben auch gelernt, dass es an Verbindungsstellen von Übertragungsleitungen zu unerwünschten Reflexionen kommt, wenn der Wellenwiderstand nicht übereinstimmt.
+Comme nous l’avons appris précédemment, les appareils radioamateurs et les lignes de transmission couramment utilisées en radioamateurisme ont généralement une impédance caractéristique de $\qty{50}{\ohm}$. Nous avons également appris que des réflexions indésirables se produisent aux points de connexion des lignes de transmission si l’impédance caractéristique n’est pas adaptée.
 
-Auch Antennen haben eine dem Wellenwiderstand ähnliche Eigenschaft, die von der genauen Anordnung der Antennenelemente abhängt. Diese Eigenschaft wird als Speise- oder Fußpunktwiderstand bezeichnet. Wie bei der Verbindung von zwei Übertragungsleitungen mit unterschiedlichem Wellenwiderstand gilt auch hier: Wenn der Speisewiderstand der Antennen nicht zum Wellenwiderstand der Zuleitung passt, dann kommt es zu unerwünschten Reflexionen. Ein Teil der Sendeleistung wird zum Funkgerät zurück reflektiert und kann nicht von der Antenne abgestrahlt werden.
+Les antennes possèdent également une propriété similaire à l’impédance caractéristique, qui dépend de la disposition exacte des éléments de l’antenne. Cette propriété est appelée impédance d’alimentation ou impédance au point d’alimentation. Comme pour la connexion de deux lignes de transmission d’impédances caractéristiques différentes, si l’impédance d’alimentation de l’antenne ne correspond pas à l’impédance caractéristique de la ligne d’alimentation, des réflexions indésirables se produisent. Une partie de la puissance d’émission est réfléchie vers l’émetteur et ne peut pas être rayonnée par l’antenne.
 
-Wenn hingegen der Speisewiderstand der Antenne und der Wellenwiderstand der Speiseleitung übereinstimmen und somit eine optimale Übertragung der Sendeleistung in die Antenne gewährleistet ist, spricht man davon, dass *Anpassung* vorliegt.
+En revanche, si l’impédance d’alimentation de l’antenne et l’impédance caractéristique de la ligne d’alimentation sont adaptées, garantissant ainsi une transmission optimale de la puissance d’émission vers l’antenne, on parle alors d’*adaptation*.
 
 <margin>
-[photo:144:swr_meter:Ein einfaches SWR-Meter zum Bestimmen des Stehwellenverhältnisses]
+[photo:144:swr_meter:Un ROS-mètre simple pour déterminer le rapport d’ondes stationnaires]
 </margin>
 
-Wie gut die Antennenanpassung ist, lässt sich messen. Vereinfacht gesagt wird dafür ermittelt, wieviel Sendeleistung von der Antenne reflektiert wird. Der vom Messgerät angezeigte Messwert nennt sich *Stehwellenverhältnis*. Meist wird die vom englischen Begriff "standing wave ratio" abgeleitete Abkürzung SWR verwendet. Zur Bestimmung des SWR benutzt man ein *Stehwellenmessgerät*, kurz *SWR-Meter* genannt.
+On peut mesurer la qualité de l’adaptation de l’antenne. En termes simplifiés, on détermine la quantité de puissance d’émission réfléchie par l’antenne. La valeur mesurée affichée par l’appareil s’appelle le *rapport d’ondes stationnaires*. On utilise généralement l’abréviation SWR, dérivée de l’anglais *standing wave ratio*. Pour déterminer le SWR, on utilise un *ROS-mètre*, appelé aussi *SWR-Meter*.
 
-% TODO: Editionsspezifisch machen
+% TODO: À adapter selon l’édition
 <indepth>
-Ein SWR-Meter misst gleichzeitig die vorlaufende Sendeleistung, die der Sender zur Antenne schickt, und die rücklaufende Leistung, die reflektiert wurde. Dies lässt sich gut am SWR-Meter in Abbildung [ref:swr_meter_kreuzzeiger] erkennen, das vor- und rücklaufende Leistung getrennt anzeigt. Das SWR gibt allerdings nicht direkt das Verhältnis dieser beiden Messwerte an, sondern wird etwas komplizierter als $\text{SWR} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$ ermittelt, wobei $P_\text{V}$ die vorlaufende und $P_\text{R}$ die rücklaufende Leistung ist.
+Un ROS-mètre mesure simultanément la puissance d’émission incidente envoyée par l’émetteur vers l’antenne et la puissance réfléchie renvoyée. Cela peut être clairement observé sur le ROS-mètre de la figure [ref:swr_meter_kreuzzeiger], qui affiche séparément la puissance incidente et la puissance réfléchie. Le SWR n’indique cependant pas directement le rapport de ces deux valeurs mesurées, mais est calculé de manière un peu plus complexe selon la formule $\text{SWR} = \frac {\sqrt{P_\text{inc}}+\sqrt{P_\text{réfl}}} { \sqrt{P_\text{inc}}-\sqrt{P_\text{réfl}}}$, où $P_\text{inc}$ est la puissance incidente et $P_\text{réfl}$ la puissance réfléchie.
 </indepth>
 
 <margin>
-[photo:143:swr_meter_kreuzzeiger:SWR-Meter mit Kreuzzeiger, linker Zeiger für die vorlaufende und rechter Zeiger für die rücklaufende Leistung; um das SWR abzulesen, wird der grünen Linie am Schnittpunkt beider Zeiger nach unten gefolgt]
+[photo:143:swr_meter_kreuzzeiger:ROS-mètre à aiguilles croisées, l’aiguille de gauche pour la puissance incidente et celle de droite pour la puissance réfléchie ; pour lire le SWR, on suit la ligne verte au point d’intersection des deux aiguilles vers le bas]
 </margin>
 
 [question:NI201]
@@ -24,28 +24,28 @@ Ein SWR-Meter misst gleichzeitig die vorlaufende Sendeleistung, die der Sender z
 ---
 
 <margin>
-[photo:67:n_swr_display:Display eines Transceivers]
+[photo:67:n_swr_display:Écran d’un émetteur-récepteur]
 </margin>
 
-Moderne Transceiver haben bereits ein SWR-Meter eingebaut. Die Anzeige ist meistens im Display zu finden, siehe [ref:n_swr_display].
+Les émetteurs-récepteurs modernes intègrent déjà un ROS-mètre. L’affichage se trouve généralement dans l’écran, voir [ref:n_swr_display].
 
 <attention>
-SWR-Meter und S-Meter klingen ähnlich, sind aber verschieden: Das SWR-Meter misst das Stehwellenverhältnis beim Senden und das S-Meter misst die Signalstärke beim Empfang.
+ROS-mètre et S-mètre se ressemblent, mais ils sont différents : le ROS-mètre mesure le rapport d’ondes stationnaires lors de l’émission, tandis que le S-mètre mesure l’intensité du signal lors de la réception.
 </attention>
 
-% TODO Big Picture: Im Bild Trx_Display "SWR" kennzeichnen
-[question:NF101] 
+% TODO Big Picture : Dans l’image Trx_Display, indiquer "SWR"
+[question:NF101]
 
 ---
 
-Wenn im Transceiver kein SWR-Meter eingebaut ist, kann man auch ein externes SWR-Meter verwenden. Es wird dazu wie in Abbildung [ref:n_trx_kabel_swr_antenne] zwischen Funkgerät und Antenne angeschlossen. Man sagt auch: "Das SWR-Meter wird zwischen Transceiver und Antenne eingeschleift".
+Si l’émetteur-récepteur ne dispose pas d’un ROS-mètre intégré, on peut utiliser un ROS-mètre externe. Celui-ci est alors connecté entre l’appareil radio et l’antenne, comme illustré dans la figure [ref:n_trx_kabel_swr_antenne]. On dit aussi : « Le ROS-mètre est inséré entre l’émetteur-récepteur et l’antenne ».
 
 [question:NI202]
 
-Ist eine Antenne perfekt an die Zuleitung (z. B. das Koaxialkabel) angepasst, so zeigt das SWR-Meter einen Wert von $\num{1}$ an. Dies ist der beste erreichbare Wert. Dann wird die gesamte Leistung von der Antenne aufgenommen. Es wird keine Leistung zurück in den Sender reflektiert.
+Si une antenne est parfaitement adaptée à la ligne d’alimentation (par exemple, le câble coaxial), le ROS-mètre affiche une valeur de $\num{1}$. Il s’agit de la meilleure valeur possible. Dans ce cas, toute la puissance est absorbée par l’antenne. Aucune puissance n’est réfléchie vers l’émetteur.
 
 <margin>
-[picture:670:n_trx_kabel_swr_antenne:Prinzipbild SWR-Meter zwischen Transceiver  und Antenne]
+[picture:670:n_trx_kabel_swr_antenne:Schéma de principe d’un ROS-mètre inséré entre l’émetteur-récepteur et l’antenne]
 </margin>
 
 [question:NG301]
@@ -53,17 +53,17 @@ Ist eine Antenne perfekt an die Zuleitung (z. B. das Koaxialkabel) angepasst, so
 
 ---
 
-Ist am Transceiver gar keine Antenne angeschlossen oder ist die Übertragungsleitung entweder unterbrochen oder kurzgeschlossen, so ist der SWR-Wert nahezu unendlich ($\infty$). Ein offenes bzw. kurzgeschlossenes Kabel reflektiert nämlich die Sendeleistung komplett. Das kann im schlimmsten Fall sogar den Sender im Funkgerät zerstören.
+Si aucune antenne n’est connectée à l’émetteur-récepteur, ou si la ligne de transmission est soit coupée, soit en court-circuit, la valeur du SWR est quasi infinie ($\infty$). En effet, un câble ouvert ou en court-circuit réfléchit intégralement la puissance d’émission. Dans le pire des cas, cela peut même endommager l’émetteur de l’appareil radio.
 
 <indepth>
-Neben den beiden *SWR*-Werten $\num{1}$ und unendlich ($\infty$) sind noch die Werte $\num{2}$ und $\num{3}$ rechts markant. Bei einem SWR-Wert von $\num{2}$ werden $\qty{11}{\percent}$, bei einem SWR-Wert von $\num{3}$ werden $\qty{25}{\percent}$ der Sendeleistung zurück in den Sender reflektiert. Bei modernen Transceivern wird einer Beschädigung des Senders dadurch vorgebeugt, dass die Sendeleistung im Funkgerät automatisch reduziert wird.
+En plus des deux valeurs de SWR $\num{1}$ et infinie ($\infty$), les valeurs $\num{2}$ et $\num{3}$ sont également marquantes. Pour un SWR de $\num{2}$, $\qty{11}{\percent}$ de la puissance d’émission sont réfléchis vers l’émetteur, et pour un SWR de $\num{3}$, $\qty{25}{\percent}$ le sont. Dans les émetteurs-récepteurs modernes, une puissance d’émission trop élevée est évitée en réduisant automatiquement la puissance de l’émetteur.
 </indepth>
 
-Ein sehr schlechtes SWR, beispielsweise nahe unendlich, kann man auch erhalten, wenn eine sehr schlechte Anpassung der Antennen vorliegt oder die Übertragungsleitung beschädigt ist.
+Un SWR très élevé, par exemple proche de l’infini, peut également indiquer une adaptation très médiocre de l’antenne ou un endommagement de la ligne de transmission.
 
 [question:NG302]
 [question:NG303]
 
-Ist an einem Funkgerät mit SWR-Meter eine Antenne mit schlechter Anpassung über ein langes Koaxialkabel angeschlossen, so kann der angezeigte SWR-Wert deutlich besser sein als es aufgrund der schlechten Anpassung zu erwarten wäre. Ursache hierfür ist eine hohe Kabeldämpfung, die nicht nur das zur Antenne laufende, sondern auch das reflektierte Signal verringert.
+Si une antenne mal adaptée est connectée à un appareil radio équipé d’un ROS-mètre via un long câble coaxial, la valeur de SWR affichée peut être nettement meilleure que ce à quoi on pourrait s’attendre en raison de la mauvaise adaptation. La cause en est l’atténuation élevée du câble, qui réduit non seulement le signal allant vers l’antenne, mais aussi le signal réfléchi.
 
 [question:NG208]

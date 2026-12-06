@@ -1,20 +1,20 @@
 <left>
-Bei der Informationsübertragung unterscheidet man grundsätzlich zwischen analogen und digitalen Verfahren.
+Pour la transmission d'informations, on distingue fondamentalement les procédés analogiques et numériques.
 
-* *Digital*: in Stufen, nur bestimmte Werte, keine Werte dazwischen
-* *Analog*: kontinuierlich, beliebige Zwischenwerte
+* *Numérique* : par paliers, valeurs discrètes, pas de valeurs intermédiaires
+* *Analogique* : continu, valeurs intermédiaires possibles
 </left>
 <right>
-[picture:411:n_digital_einleitung_digitales_signal:Digitales Signal (abgestuft)]
-[picture:408:n_digital_einleitung_analoges_signal:Analoges Signal (kontinuierlich)]
+[picture:411:n_digital_einleitung_digitales_signal:Signal numérique (par paliers)]
+[picture:408:n_digital_einleitung_analoges_signal:Signal analogique (continu)]
 </right>
 <note>
-Digitus (lateinisch): Finger
-analogos (altgriechisch): entsprechend, gleichartig, verhältnismäßig, passend, ähnlich
+Digitus (latin) : doigt
+analogos (grec ancien) : correspondant, analogue, proportionnel, adapté, similaire
 </note>
 
 ---
 
-* Im Funk z.B. durch feste Amplitudenstufen (25 %, 50 %, 75 %, 100 %) erreichbar
-* Viele Übertragungsverfahren im Alltag arbeiten mittlerweile digital
-  * z.B. WLAN, LTE oder DVB
+* En radio, cela peut être réalisé par des paliers d'amplitude fixes (25 %, 50 %, 75 %, 100 %)
+* De nombreux procédés de transmission courants fonctionnent désormais en numérique
+  * Par exemple : WLAN, LTE ou DVB

@@ -1,7 +1,7 @@
-* Eigenschwingungen entstehen, wenn die Leistung innerhalb von Stufen oder vom Ausgang zurück auf den Eingang eines Verstärkers geführt wird
-* Eingangs- und Ausgangsschaltungen möglichst gut voneinander entkoppeln
-* Einzelne Stufen gut abschirmen
-* Je höher der Verstärkungsfaktor, umso mehr Eigenschwingungen und Rückkopplungen treten auf
+* Les oscillations propres se produisent lorsque la puissance est renvoyée à l'intérieur des étages ou de la sortie vers l'entrée d'un amplificateur
+* Découpler au mieux les circuits d'entrée et de sortie
+* Bien blinder chaque étage
+* Plus le facteur d'amplification est élevé, plus les oscillations propres et les rétroactions apparaissent
 
 ---
 [question:AD432]

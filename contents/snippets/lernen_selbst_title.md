@@ -1,1 +1,1 @@
-Selbst-Studium
+Auto-apprentissage

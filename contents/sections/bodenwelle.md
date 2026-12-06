@@ -1,16 +1,16 @@
-Wir haben ja bereits verschiedene Ausbreitungsmöglichkeiten kennen gelernt:
-- direkte Welle: geradlinige Ausbreitung vom Sender zum Empfänger (z.B. bei Sichtverbindung)
-- Raumwelle: Ausbreitung über Brechung an Gebieten mit freien Elektronen in der Ionosphäre
-- Bodenwelle: Ausbreitung entlang der Erdoberfläche
+Nous avons déjà appris différentes possibilités de propagation :
+- onde directe : propagation en ligne droite de l'émetteur au récepteur (par exemple en visibilité directe)
+- onde spatiale : propagation par réfraction dans des régions avec des électrons libres dans l'ionosphère
+- onde de sol : propagation le long de la surface de la terre
 
-Die Bodenwelle wechselwirkt mit dem Erdboden und ist dadurch in der Lage, parallel zur Erdoberfläche zu verlaufen, das heißt der Krümmung der Erde zu folgen. Das klappt umso besser, je niedriger die Frequenz  und je leitfähiger der Boden ist; außerdem muss die Welle vertikal polarisiert sein. Das heißt, die Bodenwelle folgt der Erdkrümmung und geht über den geografischen Horizont hinaus. Sie wird in höheren Frequenzbereichen stärker gedämpft als in niedrigeren Frequenzbereichen.
+L'onde de sol interagit avec le sol et est ainsi capable de se propager parallèlement à la surface de la terre, c'est-à-dire de suivre la courbure de la terre. Cela fonctionne d'autant mieux que la fréquence est basse et que le sol est conducteur ; de plus, l'onde doit être polarisée verticalement. Cela signifie que l'onde de sol suit la courbure terrestre et dépasse l'horizon géographique. Elle est plus atténuée dans les bandes de fréquences élevées que dans les bandes de fréquences basses.
 
 [question:EH212]
 
-Daher ist diese Ausbreitungsform vor allem auf Lang und Mittelwelle relevant, wo die Reichweite der Bodenwelle mehrere Hundert Kilometer beträgt - jeden Sender, denn man dort tagsüber hört, empfängt man über die Bodenwelle. Zu höheren Frequenzen hin reicht sie zwar immer noch über den geografischen Horizont hinaus, aber ihre Reichweite nimmt rasch ab, weswegen sie auf Kurzwelle nur auf den unteren Bändern, z.B. auf $\qty{160}{\meter}$, noch eine gewisse Bedeutung hat.
+Cette forme de propagation est donc principalement pertinente en ondes longues et moyennes, où la portée de l'onde de sol atteint plusieurs centaines de kilomètres - chaque émetteur que l'on y entend le jour est reçu via l'onde de sol. Vers les fréquences plus élevées, elle dépasse encore l'horizon géographique, mais sa portée diminue rapidement, c'est pourquoi elle n'a encore qu'une certaine importance en ondes courtes uniquement sur les bandes inférieures, par exemple sur $\qty{160}{\meter}$.
 
 <margin>
-[picture:866:e_reichweite_bodenwelle:Reichweite der Bodenwelle je nach Band]
+[picture:866:e_reichweite_bodenwelle:Portée de l'onde de sol selon la bande]
 </margin>
 
 [question:EH211]

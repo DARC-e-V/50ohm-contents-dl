@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung: Farbiges Vektordiagramm mit Pfeilen und Beschriftungen zu I, R = 100 Ω, X_L = 628 Ω, Z = 636 Ω, U und φ.
+1) Résumé court : Diagramme vectoriel en couleur avec des flèches et des annotations pour I, R = 100 Ω, X_L = 628 Ω, Z = 636 Ω, U et φ.
 
-2) Detaillierte Beschreibung: Auf weißem Hintergrund starten mehrere Pfeile an einem gemeinsamen Punkt links unten. Ein roter Pfeil zeigt waagerecht nach rechts und ist mit I beschriftet; daneben steht in schwarz „R = 100 Ω“. Ein langer schwarzer Pfeil zeigt senkrecht nach oben und ist mit „X_L = 628 Ω“ beschriftet. Ein langer grüner Pfeil verläuft schräg nach oben rechts und trägt die Beschriftung „Z = 636 Ω“. Ein kurzer blauer Pfeil zeigt schräg nach oben, nahe dem Startpunkt, und ist mit „U“ gekennzeichnet. Direkt am Ursprung befindet sich in Magenta der griechische Buchstabe φ. Die Pfeile bilden optisch ein rechtwinkliges Dreieck aus horizontaler, vertikaler und schräger Komponente.
+2) Description détaillée : Sur fond blanc, plusieurs flèches partent d'un point commun en bas à gauche. Une flèche rouge pointe horizontalement vers la droite et est annotée I ; à côté, en noir, est indiqué « R = 100 Ω ». Une longue flèche noire pointe verticalement vers le haut et est annotée « X_L = 628 Ω ». Une longue flèche verte oblique vers le haut à droite porte l'annotation « Z = 636 Ω ». Une courte flèche bleue oblique vers le haut, près du point de départ, est marquée U. À l'origine même, la lettre grecque φ est indiquée en magenta. Les flèches forment visuellement un triangle rectangle composé d'une composante horizontale, verticale et oblique.

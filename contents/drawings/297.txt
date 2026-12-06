@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Cette description alternative n'a pas encore été vérifiée.
 
-Diagramm zeigt einen stufenförmigen Graphen, der sich über eine horizontale Achse erstreckt. Die vertikale Achse ist mit "U_A" beschriftet, und die horizontale Achse mit "t". Die vertikale Achse ist in Schritte von -2 V bis 2 V unterteilt. Der Graph zeigt einen symmetrischen Verlauf um die horizontale Achse, mit schrittweisen Anstiegen und Abfällen.
+Le diagramme montre un graphe en escalier s'étendant sur un axe horizontal. L'axe vertical est étiqueté « U_A », et l'axe horizontal est étiqueté « t ». L'axe vertical est divisé en incréments de -2 V à 2 V. Le graphe présente une évolution symétrique autour de l'axe horizontal, avec des montées et descentes par paliers.

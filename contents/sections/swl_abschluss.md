@@ -1,16 +1,16 @@
-Du kennst nun die Grundlagen, um Amateurfunkverkehr bewusst und sicher zu beobachten. Du kannst einen Empfänger bedienen, Modulationsarten unterscheiden, Rufzeichen aufnehmen, Rapporte vergeben und vollständige Hörberichte schreiben. Ebenso kennst du die rechtlichen Grenzen des Empfangs und den Weg zur DE-Prüfung.
+Tu maîtrises désormais les bases pour observer consciemment et en toute sécurité les communications en radioamateurisme. Tu sais utiliser un récepteur, distinguer les modes de modulation, relever les indicatifs d’appel, attribuer des rapports et rédiger des comptes-rendus d’écoute complets. Tu connais également les limites légales de la réception et la procédure pour passer l’examen DE.
 
-Der beste nächste Schritt ist praktische Erfahrung:
+La prochaine étape consiste à acquérir de l’expérience pratique :
 
-1. Suche einen DARC-Ortsverband und nimm Kontakt zu erfahrenen Funkamateuren auf.
-2. Richte eine einfache, sichere Empfangsstation ein.
-3. Höre regelmäßig auf unterschiedlichen Bändern.
-4. Führe vom ersten Tag an ein Logbuch.
-5. Übe mit dem vollständigen Fragenkatalog und mit Probeprüfungen.
-6. Vereinbare die DE-Prüfung und beantrage anschließend dein DE-Kennzeichen.
+1. Contacte une section locale du DARC et prends contact avec des radioamateurs expérimentés.
+2. Installe une station de réception simple et sûre.
+3. Écoute régulièrement sur différentes bandes.
+4. Tiens un journal de réception dès le premier jour.
+5. Entraîne-toi avec l’ensemble des questions du catalogue et passe des examens blancs.
+6. Inscris-toi à l’examen DE et demande ensuite ton indicatif DE.
 
-Mit bestätigten SWL-QSL-Karten kannst du Diplome sammeln und später den Titel Deutscher Empfangsmeister anstreben. Vielleicht entsteht beim Hören auch der Wunsch, selbst zu senden. Dann ist die Amateurfunkprüfung der Klasse N der passende nächste Lernweg – vieles aus diesem Kurs kennst du bereits.
+Avec des cartes QSL SWL confirmées, tu peux collectionner des diplômes et, plus tard, viser le titre de Maître Récepteur Allemand. Peut-être que l’écoute te donnera envie d’émettre toi-même. Dans ce cas, la classe N de l’examen radioamateur est la prochaine étape adaptée – beaucoup de choses de ce cours te seront déjà familières.
 
-vy 73 und 55!
+vy 73 et 55 !
 
-Wünschen Matthias DL9MJ und Florian DL1FLO
+Matthias DL9MJ et Florian DL1FLO

@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Grafik mit 12 orangefarbenen Kreisen mit „+“-Zeichen und 12 blauen Kreisen mit „–“-Zeichen, unregelmäßig über die Fläche verteilt.
+1) Description courte : Graphique avec 12 cercles orange avec le signe « + » et 12 cercles bleus avec le signe « – », répartis de manière irrégulière sur la surface.
 
-2) Ausführliche Beschreibung: Die Grafik zeigt 12 orangefarbene Kreise mit „+“-Zeichen und 12 blaue Kreise mit „–“-Zeichen, die unregelmäßig über die gesamte Fläche verteilt sind.
+2) Description détaillée : Le graphique montre 12 cercles orange avec le signe « + » et 12 cercles bleus avec le signe « – », répartis de manière irrégulière sur toute la surface.

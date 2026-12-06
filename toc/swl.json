@@ -1,115 +1,295 @@
 {
-  "title": "SWL-Kurs",
-  "abstract": "Der Einstieg in den Amateurfunk als Kurzwellenhörer: Empfangstechnik, Funkbetrieb, QSL-Karten und Vorbereitung auf die DARC DE-Prüfung.",
+  "title": "Cours pour écouteurs d’ondes courtes",
+  "abstract": "L’entrée dans le radioamateurisme en tant qu’écouteur d’ondes courtes : techniques de réception, exploitation radio, cartes QSL et préparation à l’examen DARC DE.",
   "chapters": [
     {
-      "title": "Einstieg in den Amateurfunkempfang",
-      "abstract": "Wir lernen das Hobby der Kurzwellenhörer kennen, grenzen Hören und Senden voneinander ab und stellen eine erste Empfangsstation zusammen.",
+      "title": "Découverte de l’écoute des ondes courtes",
+      "abstract": "Nous découvrons le hobby des écouteurs d’ondes courtes, distinguons l’écoute de l’émission et assemblons une première station de réception.",
       "ident": "swl_einstieg",
       "video_url": null,
       "sections": [
-        {"title": "Vorwort", "ident": "swl_vorwort", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Was ist ein SWL?", "ident": "swl_was_ist_swl", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Die erste Empfangsstation", "ident": "swl_erste_empfangsstation", "status": "alpha", "class": "SWL", "video_url": null}
+        {
+          "title": "Avant-propos",
+          "ident": "swl_vorwort",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Qu’est-ce qu’un SWL ?",
+          "ident": "swl_was_ist_swl",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "La première station de réception",
+          "ident": "swl_erste_empfangsstation",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        }
       ]
     },
     {
-      "title": "Empfänger im Detail: Modulationsarten und Steckverbinder",
-      "abstract": "Wir bedienen einen Empfänger, wählen das passende Übertragungsverfahren und erkennen die gebräuchlichen HF-Steckverbinder.",
+      "title": "Récepteurs en détail : types de modulation et connecteurs",
+      "abstract": "Nous utilisons un récepteur, choisissons le mode de transmission adapté et identifions les connecteurs HF courants.",
       "ident": "swl_empfangstechnik",
       "video_url": null,
       "sections": [
-        {"title": "Modulationsarten", "ident": "swl_modulationsarten", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Display und Bedienung", "ident": "swl_bedienung", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "HF-Steckverbinder", "ident": "swl_steckverbinder", "status": "alpha", "class": "SWL", "video_url": null}
+        {
+          "title": "Types de modulation",
+          "ident": "swl_modulationsarten",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Affichage et commande",
+          "ident": "swl_bedienung",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Connecteurs HF",
+          "ident": "swl_steckverbinder",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        }
       ]
     },
     {
-      "title": "Wellenausbreitung",
-      "abstract": "Die Ionosphäre ermöglicht weltweiten Kurzwellenempfang; besondere Bedingungen erschließen auch auf höheren Frequenzen große Entfernungen.",
+      "title": "Propagation des ondes",
+      "abstract": "L'ionosphère permet la réception mondiale en ondes courtes ; des conditions particulières permettent également d'atteindre de grandes distances sur des fréquences plus élevées.",
       "ident": "swl_wellenausbreitung",
       "video_url": null,
       "sections": [
-        {"title": "Ionosphäre und Kurzwelle", "ident": "swl_ionosphaere", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Sporadic-E", "ident": "swl_sporadic_e", "status": "alpha", "class": "SWL", "video_url": null}
+        {
+          "title": "Ionosphère et ondes courtes",
+          "ident": "swl_ionosphaere",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "E sporadique",
+          "ident": "swl_sporadic_e",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        }
       ]
     },
     {
-      "title": "Sicherheit",
-      "abstract": "Auch eine reine Empfangsstation braucht eine sichere Stromversorgung und eine fachgerecht errichtete Antennenanlage.",
+      "title": "Sécurité",
+      "abstract": "Même une station de réception pure nécessite une alimentation électrique sécurisée et une installation d’antenne réalisée selon les règles de l’art.",
       "ident": "swl_sicherheit",
       "video_url": null,
       "sections": [
-        {"title": "Elektrische Sicherheit", "ident": "swl_elektrische_sicherheit", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Antennensicherheit und Haftung", "ident": "swl_antennensicherheit", "status": "alpha", "class": "SWL", "video_url": null}
+        {
+          "title": "Sécurité électrique",
+          "ident": "swl_elektrische_sicherheit",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Sécurité des antennes et responsabilité",
+          "ident": "swl_antennensicherheit",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        }
       ]
     },
     {
-      "title": "Rufzeichen, Länder und Bänder",
-      "abstract": "Wir lesen Amateurfunkrufzeichen, ordnen wichtige Landeskenner zu und verbinden Frequenzbereiche mit den gebräuchlichen Bandbezeichnungen.",
+      "title": "Indicatifs d’appel, pays et bandes",
+      "abstract": "Nous lisons les indicatifs d’appel de radioamateur, attribuons les principaux préfixes nationaux et associons les plages de fréquences aux désignations de bandes courantes.",
       "ident": "swl_rufzeichen_baender",
       "video_url": null,
       "sections": [
-        {"title": "Amateurfunkrufzeichen", "ident": "swl_rufzeichen", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Internationale Landeskenner", "ident": "swl_landeskenner", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Amateurfunkbänder", "ident": "swl_frequenzbereiche", "status": "alpha", "class": "SWL", "video_url": null}
+        {
+          "title": "Indicatif d’appel de radioamateur",
+          "ident": "swl_rufzeichen",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Préfixes internationaux",
+          "ident": "swl_landeskenner",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Bandes radioamateur",
+          "ident": "swl_frequenzbereiche",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        }
       ]
     },
     {
-      "title": "Sprache auf den Bändern",
-      "abstract": "Buchstabieralphabet, Betriebsabkürzungen und Q-Gruppen helfen dabei, auch schwache oder fremdsprachige Funkverbindungen sicher zu verstehen.",
+      "title": "Langage sur les bandes",
+      "abstract": "L'alphabet phonétique, les abréviations d'exploitation et les groupes Q aident à comprendre même les liaisons radio faibles ou dans une langue étrangère.",
       "ident": "swl_sprache",
       "video_url": null,
       "sections": [
-        {"title": "Internationales Buchstabieralphabet", "ident": "swl_buchstabieralphabet", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Betriebliche Abkürzungen", "ident": "swl_abkuerzungen", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Q-Gruppen", "ident": "swl_q_gruppen", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Das QSO", "ident": "swl_qso", "status": "alpha", "class": "SWL", "video_url": null}
+        {
+          "title": "Alphabet phonétique international",
+          "ident": "swl_buchstabieralphabet",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Abréviations opérationnelles",
+          "ident": "swl_abkuerzungen",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Groupes Q",
+          "ident": "swl_q_gruppen",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Le QSO",
+          "ident": "swl_qso",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        }
       ]
     },
     {
-      "title": "Praktischer Empfangsbetrieb",
-      "abstract": "Wir beurteilen Signale, verfolgen besondere Betriebssituationen und dokumentieren gehörte Funkverbindungen im Logbuch und auf SWL-QSL-Karten.",
+      "title": "Pratique de la réception",
+      "abstract": "Nous évaluons les signaux, suivons des situations de trafic particulières et documentons les liaisons radio entendues dans le journal de bord et sur des cartes SWL-QSL.",
       "ident": "swl_praxis",
       "video_url": null,
       "sections": [
-        {"title": "Der RST-Rapport", "ident": "swl_rst", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "CQ, DX, Contest und Split", "ident": "swl_betriebsbeobachtung", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Relaisfunkstellen", "ident": "swl_relais", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Das SWL-Logbuch", "ident": "swl_logbuch", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "SWL-QSL-Karten", "ident": "swl_qsl", "status": "alpha", "class": "SWL", "video_url": null}
+        {
+          "title": "Le rapport RST",
+          "ident": "swl_rst",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "CQ, DX, concours et split",
+          "ident": "swl_betriebsbeobachtung",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Stations relais radio",
+          "ident": "swl_relais",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Le carnet de réception SWL",
+          "ident": "swl_logbuch",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Cartes QSL pour SWL",
+          "ident": "swl_qsl",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        }
       ]
     },
     {
-      "title": "Rechtliche Aspekte",
-      "abstract": "Hören ist grundsätzlich frei, doch das Abhörverbot und die Geheimhaltungspflicht setzen klare Grenzen. Wir unterscheiden außerdem Höramateur, Funkamateur und Amateurfunkstelle.",
+      "title": "Aspects juridiques",
+      "abstract": "L’écoute est en principe libre, mais l’interdiction d’interception et l’obligation de confidentialité fixent des limites claires. Nous distinguons également l’auditeur radio, le radioamateur et la station radioamateur.",
       "ident": "swl_recht",
       "video_url": null,
       "sections": [
-        {"title": "Rechtsgrundlagen des Amateurfunks", "ident": "swl_rechtsgrundlagen", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Abhörverbot und Geheimhaltung", "ident": "swl_abhoerverbot", "status": "alpha", "class": "SWL", "video_url": null}
+        {
+          "title": "Bases légales du radioamateurisme",
+          "ident": "swl_rechtsgrundlagen",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Interdiction d’écoute et confidentialité",
+          "ident": "swl_abhoerverbot",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        }
       ]
     },
     {
-      "title": "DE-Prüfung und DE-Kennzeichen",
-      "abstract": "Wir betrachten Ablauf und Inhalt der DE-Prüfung, das System der DE-Kennzeichen und den Weg vom Antrag bis zur Urkunde.",
+      "title": "Examen DE et indicatif DE",
+      "abstract": "Nous examinons le déroulement et le contenu de l'examen DE, le système des indicatifs DE et la procédure allant de la demande à l'obtention du certificat.",
       "ident": "swl_de_kennzeichen_kapitel",
       "video_url": null,
       "sections": [
-        {"title": "Die DE-Prüfung", "ident": "swl_de_pruefung", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Das DE-Kennzeichen", "ident": "swl_de_kennzeichen", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Beantragung und QSL-Vermittlung", "ident": "swl_antrag", "status": "alpha", "class": "SWL", "video_url": null}
+        {
+          "title": "L’examen DE",
+          "ident": "swl_de_pruefung",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "L’indicatif DE",
+          "ident": "swl_de_kennzeichen",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Demande et acheminement des QSL",
+          "ident": "swl_antrag",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        }
       ]
     },
     {
-      "title": "Diplome und nächste Ziele",
-      "abstract": "Bestätigte Hörberichte eröffnen den Weg zum DLD-SWL, zum Deutschen Empfangsmeister und vielleicht später zum eigenen Amateurfunkzeugnis.",
+      "title": "Diplômes et prochains objectifs",
+      "abstract": "Les rapports d'écoute confirmés ouvrent la voie au DLD-SWL, au titre de champion suisse de la réception, et peut-être plus tard à l'obtention du certificat de radioamateurisme.",
       "ident": "swl_diplome",
       "video_url": null,
       "sections": [
-        {"title": "Deutschland-Diplom-SWL", "ident": "swl_dld", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Deutscher Empfangsmeister", "ident": "swl_dem", "status": "alpha", "class": "SWL", "video_url": null},
-        {"title": "Kursabschluss", "ident": "swl_abschluss", "status": "alpha", "class": "SWL", "video_url": null}
+        {
+          "title": "Diplôme d’Allemagne pour écouteurs d’ondes courtes (SWL)",
+          "ident": "swl_dld",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Champion allemand de la réception",
+          "ident": "swl_dem",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        },
+        {
+          "title": "Clôture du cours",
+          "ident": "swl_abschluss",
+          "status": "alpha",
+          "class": "SWL",
+          "video_url": null
+        }
       ]
     }
   ],

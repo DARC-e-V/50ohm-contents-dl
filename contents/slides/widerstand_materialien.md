@@ -1,25 +1,25 @@
-## Drahtwiderstände
-* Draht aus einem Leiter mit gutem konstanten Widerstand trotz ändernder Temperatur
-* Dadurch ist eine hohe Last möglich
-* Oftmals gewickelt für mehr Länge
-* Dadurch nur für niedrige Frequenzen geeignet
+## Résistances bobinées
+* Fil conducteur présentant une bonne résistance constante malgré les variations de température
+* Permet une charge élevée
+* Souvent bobiné pour augmenter la longueur
+* Adapté uniquement aux basses fréquences
 
 ---
 [question:EC101]
 ---
-## Metallschichtwiderstand
-* Widerstandsmaterial als dünne Schicht auf einem Träger
-* Hohe Widerstandswerte möglich
-* Sehr präzise
-* Geringe Temperaturabhängigkeit
+## Résistance à couche métallique
+* Matériau résistif sous forme de couche mince sur un support
+* Valeurs de résistance élevées possibles
+* Très précise
+* Faible dépendance à la température
 
 ---
 [question:EC102]
 ---
-## Metalloxidschichtwiderstand
-* Ähnlich wie Metallschichtwiderstand
-* Induktionsarm
-* Für hohe Frequenzen geeignet
+## Résistance à couche d'oxyde métallique
+* Similaire à la résistance à couche métallique
+* Peu d'inductance parasite
+* Adapté aux hautes fréquences
 
 ---
 [question:EC103]
@@ -27,5 +27,5 @@
 [question:EC104]
 
 <note>
-* Erstmal nur merken, denn der Sinn ergibt sich nach der Vorstellung von Kondensatoren und Spulen
+* Pour l'instant, retenez simplement ces informations, leur utilité apparaîtra après la présentation des condensateurs et des bobines.
 </note>

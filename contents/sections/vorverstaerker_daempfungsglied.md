@@ -1,22 +1,22 @@
-Kurzwellenempfänger können durch starke Signale schnell übersteuert werden, insbesondere im Eingangsbereich des Empfängers incl. des 1. Mischers. Dies äußert sich durch eine verzerrte und unverständliche Wiedergabe des gewünschten Signals.
+Les récepteurs d'ondes courtes peuvent être rapidement saturés par des signaux forts, en particulier dans la zone d'entrée du récepteur, y compris le premier mélangeur. Cela se manifeste par une reproduction déformée et inintelligible du signal souhaité.
 
 ---
 
-Um dies zu vermeiden können bei Transceivern sog. Abschwächer (auch *Attenuator* genannt) zugeschaltet werden. Diese dämpfen die Eingangssignale um einen vorgegebenen Wert, so dass der Empfängereingang nicht mehr übersteuert wird. Der Einfluss unerwünschter starker Signale auf schwächere Nutzsignale wird durch den Abschwächer stark verringert. Abbildung [ref:e_daempfungsglied] zeigt ein externes Dämpfungsglied. Die Abbildung [ref:e_att_blockschaltbild] zeigt die Blocksymbole der Dämpfungsglieder. Hier gibt es eine sogenannte T- und $\pi$-Variante. Die genaue Schaltung lernen wir im Abschnitt  [sec:daempfungsglieder] kennen. 
+Pour éviter cela, les transceivers peuvent être équipés de ce qu'on appelle des atténuateurs (également appelés *attenuators*). Ceux-ci atténuent les signaux d'entrée d'une valeur prédéfinie, de sorte que l'entrée du récepteur n'est plus saturée. L'influence des signaux forts indésirables sur les signaux utiles plus faibles est fortement réduite par l'atténuateur. La figure [ref:e_daempfungsglied] montre un atténuateur externe. La figure [ref:e_att_blockschaltbild] montre les symboles en bloc des atténuateurs. Il existe ici une variante dite en T et en $\pi$. Nous apprendrons le circuit exact dans la section [sec:daempfungsglieder].
 
 <margin>
-[photo:199:e_daempfungsglied:Ein Dämpfungsglied]
-[picture:1054:e_att_blockschaltbild:Vorverstärker im Überlagerungsempfänger]
+[photo:199:e_daempfungsglied:Un atténuateur]
+[picture:1054:e_att_blockschaltbild:Préamplificateur dans le récepteur superhétérodyne]
 </margin>
 
 [question:EF217]
 
 ---
 
-Umgekehrt verhält es sich mit Signalen in höheren Frequenzbereichen (VHF und höher). Hier werden Signale oft bereits durch die Antennenzuleitung zum Gerät abgeschwächt und sollten daher ggf. durch einen *Vorverstärker*, der sich möglichst direkt an der Empfangs-/Sendeantenne befinden sollte, verstärkt werden. Hierdurch werden die Kabelverluste durch den Vorverstärker ausgeglichen. Der Vorverstärker muss hierbei im Sendefall abschaltbar sein (PTT-gesteuert) und im Empfangsfall ggf. deaktivierbar sein, damit starke lokale Signale den Empfänger nicht übersteuern können.
+À l'inverse, il en va autrement pour les signaux dans les gammes de fréquences plus élevées (VHF et au-delà). Ici, les signaux sont souvent déjà atténués par le câble d'antenne vers l'appareil et devraient donc, le cas échéant, être amplifiés par un *préamplificateur*, qui devrait idéalement être situé directement à l'antenne de réception/émission. Ainsi, les pertes de câble sont compensées par le préamplificateur. Le préamplificateur doit pouvoir être désactivé en mode émission (contrôlé par PTT) et, le cas échéant, désactivable en mode réception, afin que les signaux locaux forts ne puissent pas saturer le récepteur.
 
 <margin>
-[picture:839:vorverstaerker_daempfungsglied_amp:Vorverstärker im Überlagerungsempfänger]
+[picture:839:vorverstaerker_daempfungsglied_amp:Préamplificateur dans le récepteur superhétérodyne]
 </margin>
 
 [question:EF218]

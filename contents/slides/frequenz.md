@@ -1,20 +1,18 @@
-%ARK: Grundhelvetisierung durchgeführt und Frage VD723 entfernt, da nicht auf der Webseite verwendet
+## Tension alternative
 
-## Wechselspannung
-
-* Die Wechselspannung im Stromnetz schwingt 50 mal in der Sekunde
-* Die Anzahl der Schwingungen pro Sekunde nennt man Frequenz
-* Die Einheit ist Hertz mit der Abkürzung $\unit{\hertz}$
-* $\qty{1}{\hertz}\rightarrow$ 1 Schwingung pro Sekunde
-* Das Stromnetz hat eine Frequenz von $\qty{50}{\hertz}$
+* La tension alternative dans le réseau électrique oscille 50 fois par seconde
+* Le nombre d'oscillations par seconde s'appelle la fréquence
+* L'unité est le hertz, avec l'abréviation $\unit{\hertz}$
+* $\qty{1}{\hertz}\rightarrow$ 1 oscillation par seconde
+* Le réseau électrique a une fréquence de $\qty{50}{\hertz}$
 
 ---
-## Einheit Hertz
+## Unité hertz
 
-* Misst die Frequenz
-* $\qty{1}{\hertz}\rightarrow$ 1 Schwingung pro Sekunde
-* Benannt nach dem deutschen Physiker Heinrich Rudolf Hertz
-* Erzeugte im Jahr 1886 als erster Mensch elektromagnetische Wellen und konnte sie nachweisen
+* Mesure la fréquence
+* $\qty{1}{\hertz}\rightarrow$ 1 oscillation par seconde
+* Nommée d'après le physicien allemand Heinrich Rudolf Hertz
+* Il a produit en 1886 les premières ondes électromagnétiques et a pu les détecter
 
 <fragment>
 $$\qty{1}{\hertz} = \frac{1}{\unit{s}}$$
@@ -27,21 +25,21 @@ $$\qty{1}{\hertz} = \frac{1}{\unit{s}}$$
 [question:NA207]
 ---
 
-## Hohe Schwingungen
+## Oscillations élevées
 
-* Im Funk wird mit viel höheren Schwingungen gearbeitet
-* z.B. $\qty{144000000}{\hertz}$
-* Abkürzung: $\qty{144}{\mega\hertz}$ (Megahertz)
-* Einheitenvorzeichen "$\unit{\mega\,}$" vor "$\unit{\hertz}$" gesetzt
-* Der Wert wird mit einer Million multipliziert
+* En radio, on travaille avec des oscillations bien plus élevées
+* Par exemple $\qty{144000000}{\hertz}$
+* Abréviation : $\qty{144}{\mega\hertz}$ (mégahertz)
+* Le préfixe d'unité « $\unit{\mega\,}$ » est placé devant « $\unit{\hertz}$ »
+* La valeur est multipliée par un million
 
 ---
 
-| l: Bezeichnung | r: Abkürzung | r: Wert |
-| 1 Kilohertz | $\qty{1}{\kilo\hertz}$ | $\qty{1000}{\hertz}$ |
-| 1 Megahertz | $\qty{1}{\mega\hertz}$ | $\qty{1000000}{\hertz}$ |
-| 1 Gigahertz | $\qty{1}{\giga\hertz}$ | $\qty{1000000000}{\hertz}$ |
-[table:n_frequenz_einheitenvorzeichen:Kurzschreibweise für große Frequenzen]
+| l: Désignation | r: Abréviation | r: Valeur |
+| 1 kilohertz | $\qty{1}{\kilo\hertz}$ | $\qty{1000}{\hertz}$ |
+| 1 mégahertz | $\qty{1}{\mega\hertz}$ | $\qty{1000000}{\hertz}$ |
+| 1 gigahertz | $\qty{1}{\giga\hertz}$ | $\qty{1000000000}{\hertz}$ |
+[table:n_frequenz_einheitenvorzeichen:Notation abrégée pour les grandes fréquences]
 
 ---
 
@@ -49,32 +47,30 @@ $$\qty{1}{\hertz} = \frac{1}{\unit{s}}$$
 
 ---
 
-## Frequenzen HB3-Konzession
+## Fréquences classe N
 
-Mit der HB3-Konzession dürfen fünf Frequenzbereiche verwendet werden
-* $\qty{1.81}{\mega\hertz}$ bis $\qty{2.00}{\mega\hertz}$
-* $\qty{3.5}{\mega\hertz}$ bis $\qty{3.8}{\mega\hertz}$
-* $\qty{21.0}{\mega\hertz}$ bis $\qty{21.45}{\mega\hertz}$
-* $\qty{144}{\mega\hertz}$ bis $\qty{146}{\mega\hertz}$
-* $\qty{430}{\mega\hertz}$ bis $\qty{440}{\mega\hertz}$
+En classe N, trois bandes de fréquences sont autorisées :
+* $\qty{28}{\mega\hertz}$ à $\qty{29,7}{\mega\hertz}$
+* $\qty{144}{\mega\hertz}$ à $\qty{146}{\mega\hertz}$
+* $\qty{430}{\mega\hertz}$ à $\qty{440}{\mega\hertz}$
 
 <fragment>
-Für die HB9-Konzession kommen weitere Frequenzbereiche dazu
+En classe E et A, d'autres bandes de fréquences s'ajoutent
 </fragment>
 
 ---
 
-%[question:VD723]
+[question:VD723]
 
 ---
 
-## Oszillator
+## Oscillateur
 
-* Ein Oszillator erzeugt elektrische Schwingungen in einem Funkgerät
-* Beim Senden werden die Schwingungen auf die Antenne geleitet und als Funkwellen abgestrahlt
+* Un oscillateur génère des oscillations électriques dans un appareil radio
+* Lors de l'émission, les oscillations sont transmises à l'antenne et rayonnées sous forme d'ondes radio
 
 <note>
-Lateinisch "oscillare": schaukeln
+Du latin « oscillare » : osciller
 </note>
 
 ---
@@ -83,15 +79,15 @@ Lateinisch "oscillare": schaukeln
 
 ---
 
-## Frequenzmessung
+## Mesure de fréquence
 
 <left>
-[photo:150:frequenz_frequenzzaehler:Frequenzzähler, der $\qty{29,6}{\mega\hertz}$ misst]
+[photo:150:frequenz_frequenzzaehler:Fréquencemètre mesurant $\qty{29,6}{\mega\hertz}$]
 </left>
 <right>
-* Beim Senden soll eine genaue Frequenz verwendet werden
-* Die Messung erfolgt mit einem Frequenzzähler
-* Beim Bau zum Abgleich der Anzeige am Funkgerät
+* Lors de l'émission, une fréquence précise doit être utilisée
+* La mesure s'effectue à l'aide d'un fréquencemètre
+* Lors de la construction, pour l'étalonnage de l'affichage sur l'appareil radio
 </right>
 
 ---

@@ -1,13 +1,17 @@
-Parasitäre Schwingungen entstehen vornehmlich in HF-Leistungsversträrker-Stufen durch unerwünschte Rückkopplungen (Kapazitäten oder induktive Kopplungen zwischen Elementen) und haben normalerweise keinen Bezug zur Betriebsfrequenz des Senders. Sie äußern sich unter anderem durch Schwankungen der Ausgangsleistung des Senders wenn dieser abgestimmt wird (Schwankungen der TX-Anzeige).
+Les oscillations parasites apparaissent principalement dans les étages d’amplification de puissance HF en raison de rétroactions indésirables (capacités ou couplages inductifs entre éléments) et n’ont généralement aucun rapport avec la fréquence de fonctionnement de l’émetteur. Elles se manifestent notamment par des fluctuations de la puissance de sortie de l’émetteur lorsque celui-ci est accordé (variations de l’affichage TX).
+
 
 [question:AJ212]
 [question:AJ213]
 
+
 <margin>
-[photo:351:a_parasitics:Ferrit-Perlen an einem IC]
+[photo:351:a_parasitics:Perles de ferrite sur un circuit intégré]
 </margin>
 
-Um parisitäre Schwingungen zu unterdrücken können in VHF-Sendern beispielsweise Ferrit-Perlen (vgl. Abbildung [ref:a_parasitics]) eingesetzt werden, die am Emitter des Leistungstransistors angebracht werden (möglichst nah am Transistor). Bei breitbandigen Kurzwellen-Endstufen kann ein Parallel-Widerstand am Transformator zu dessen Bedämpfung und somit Verringerung der Schwingneigung des Verstärkers verwendet werden.
+
+Pour supprimer les oscillations parasites, on peut par exemple utiliser des perles de ferrite (cf. illustration [ref:a_parasitics]) montées sur l’émetteur du transistor de puissance (le plus près possible du transistor). Dans le cas d’étages finals à ondes courtes à large bande, une résistance en parallèle sur le transformateur permet d’amortir celui-ci et ainsi de réduire la tendance à l’oscillation de l’amplificateur.
+
 
 [question:AJ217]
 [question:AF416]

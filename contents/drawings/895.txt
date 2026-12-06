@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Schaltplan zeigt eine rechteckige Schleife mit einer Spule links, durch die ein Pfeil mit der Beschriftung "H" führt. Rechts ist ein Bereich mit parallelen Linien, Pfeilen nach oben und der Beschriftung "E". Oben ist ein Pfeil entlang der Schleife, beschriftet mit "I".
+Schéma électrique montrant une boucle rectangulaire avec une bobine à gauche, traversée par une flèche portant l'annotation « H ». À droite se trouve une zone avec des lignes parallèles, des flèches orientées vers le haut et l'annotation « E ». En haut, une flèche suit la boucle, annotée « I ».

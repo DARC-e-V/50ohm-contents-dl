@@ -1,42 +1,42 @@
-%Rechtsgrundlage zum Logbuch VNF Art. 49 Aufzeichnungen über den Funkverkehr, in Lawbox erfassen
+---
 
-Mit einem *Logbuch* hat man die Möglichkeit, seine Funkaktivitäten zu dokumentieren. Ein Logbuch kann man entweder elektronisch oder auch handschriftlich führen. Ähnlich wie bei einem Logbuch auf dem Schiff oder in einem Flugzeug kann man so alle wichtigen Informationen zu den Funkverbindungen festhalten, die man getätigt hat. Seltener wird das Logbuch auch als Stationstagebuch bezeichnet.
-
-<law>
-Gemäss [VNF Art. 49 Aufzeichnungen über den Funkverkehr](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_49) kann das BAKOM die am Amateurfunkdienst beteiligten Personen verpflichten, ihren Funkverkehr aufzuzeichnen, d.h. ein Logbuch zu führen.
-</law>
+Un *journal de trafic* permet de documenter ses activités radio. On peut tenir ce journal soit électroniquement, soit à la main. Comme un journal de bord à bord d'un navire ou d'un avion, il permet de conserver toutes les informations importantes concernant les liaisons radio effectuées. Plus rarement, on parle aussi de journal de station.
 
 <indepth>
-Folgende Daten werden üblicherweise in einem Logbuch für jede Funkverbindung festgehalten:
-* Rufzeichen der Gegenstation
-* Frequenz oder Band
-* Datum und Uhrzeit
-* Übertragungsverfahren (z. B. SSB, FT8, RTTY, ...)
-* Vergebener und erhaltener Rapport
-* Verwendete Sendeleistung
-* Bemerkungen (z.B. Name des QSO-Partners oder eigene verwendete Station)
+Les données suivantes sont généralement enregistrées dans un journal de trafic pour chaque liaison radio :
+* Indicatif d’appel de la station correspondante
+* Fréquence ou bande
+* Date et heure
+* Mode de transmission (par exemple SSB, FT8, RTTY, ...)
+* Rapport attribué et reçu
+* Puissance d'émission utilisée
+* Remarques (par exemple nom du partenaire de QSO ou station utilisée)
 </indepth>
 
 ---
 
-Viele Funkamateure führen freiwillig ein Logbuch. Es kann aber auch dazu kommen, dass man eine Aufforderung vom BAKOM erhält, die einen verpflichtet, ein Logbuch zu führen, beispielsweise um Störungsursachen zu ermitteln oder frequenztechnische Fragen zu klären.
+De nombreux radioamateurs tiennent volontairement un journal de trafic. Il peut cependant arriver que l'on reçoive une demande de l'Agence fédérale des réseaux (Bundesnetzagentur) obligeant à tenir un journal de trafic, par exemple pour déterminer les causes de perturbations ou clarifier des questions techniques de fréquence.
 
 [question:BG101]
+[question:VD109]
+[question:VD108]
 [question:VN022]
 [question:VN023]
 
-Wenn die Logbuchführung angeordnet wurde, dann ist darauf zu achten, das Logbuch so zu führen, dass es auch wirklich später einsehbar ist, und zwar unabhängig davon, wie das Logbuch geführt wird. Das ist vor allem auch dann zu beachten, wenn man die Art und Weise der Logbuchführung ändert.
+Si la tenue du journal de trafic est ordonnée, il faut veiller à le tenir de manière à ce qu'il puisse être consulté ultérieurement, quelle que soit la méthode utilisée. Cela est particulièrement important lorsque l'on change de méthode de tenue du journal.
 
 <tip>
-Ein elektronisches, webbasiertes Logbuch – z. Bsp. auf Basis von [Wavelog](https://www.wavelog.org/) – kann man von überall her nutzen. Elektronische Logbücher umfassen die Möglichkeit, seine QSOs zu loggen, zu analysieren und auch mit Drittanbietern wie eQSL, LoTW und QRZ zu synchronisieren.
+Chaque membre du DARC peut profiter des avantages d'un journal de trafic électronique et basé sur le web – basé sur [Wavelog](https://50ohm.de/wl) – accessible de partout via [log.darc.de](https://50ohm.de/log). Cette offre permet de logger ses QSO, de les analyser et de les synchroniser avec des tiers comme eQSL, LoTW, QRZ et le DCL. Un guide est disponible dans cette [vidéo](https://50ohm.de/wlv).
+
+[Devenez membre du DARC dès maintenant !](https://50ohm.de/mw)
 </tip>
 
 ---
 
-Wechselt man beispielsweise von einem handschriftlich auf Papier geführten Logbuch zu einem elektronisch per Computer geführtem Logbuch, dann muss man das alte Papier-Logbuch trotzdem aufbewahren. Genauso andersherum: Wechselt man vom Computer auf Papier, muss ein Computer mit der entsprechenden Software weiter vorhanden sein oder das Logbuch muss ausgedruckt werden. Entsprechend ist auch beim Wechsel der Logbuch-Software zu verfahren. Die alte Software muss weiter verfügbar sein oder das bestehende Logbuch muss in die neue Software übertragen werden.
+Si l'on passe, par exemple, d'un journal de trafic manuscrit sur papier à un journal électronique tenu sur ordinateur, il faut conserver l'ancien journal papier. Inversement, si l'on passe de l'ordinateur au papier, il faut conserver l'ordinateur avec le logiciel correspondant ou imprimer le journal. Il en va de même lors du changement de logiciel de journal de trafic : l'ancien logiciel doit rester disponible ou le journal existant doit être transféré dans le nouveau logiciel.
 
 <tip>
-*Praxis-Tipp:* Mit dem ADIF-Dateiformat ist es leicht möglich eine Logdatei von einer Logbuch-Software auf eine andere zu übertragen. Genauso kann man so ein Logbuch von einem Computer auf einen anderen überspielen.
+*Conseil pratique :* Le format de fichier ADIF permet de transférer facilement un fichier de journal d'un logiciel de journal de trafic à un autre. Il est également possible de transférer un journal d'un ordinateur à un autre.
 </tip>
 
 [question:BG102]
@@ -44,15 +44,15 @@ Wechselt man beispielsweise von einem handschriftlich auf Papier geführten Logb
 
 ---
 
-Zeiten sollten im Logbuch immer in der koordinierten Weltzeit eingetragen werden, die meist als *UTC* (von Universal Time Coordinated) bezeichnet wird. Das dient dazu, dass die Uhrzeit bei Funkverbindungen über unterschiedliche Zeitzonen hinweg nicht umgerechnet werden muss. Wenn es beispielsweise in Berlin 8:00 Uhr Ortszeit ist, dann ist es in New York erst 2:00 Uhr Ortszeit. Für beide ist es aber 07:00 UTC. Mit der UTC ist überall auf der Welt immer die gleiche Zeit.
+Les heures doivent toujours être indiquées dans le journal de trafic en temps universel coordonné, souvent désigné par *UTC* (de Universal Time Coordinated). Cela permet de ne pas avoir à convertir l'heure lors de liaisons radio traversant différentes zones horaires. Par exemple, s'il est 8h00 à Berlin, il n'est que 2h00 à New York. Pour les deux, il est cependant 7h00 UTC. L'UTC est la même heure partout dans le monde.
 
 <indepth>
-Im Jahre 1972 wurde die UTC als universelle und weltweit einheitliche Uhrzeit eingeführt.
+L'UTC a été introduite en 1972 comme heure universelle et uniformément utilisée dans le monde entier.
 </indepth>
 
-Wie unsere Ortszeit in UTC umgerechnet wird, hängt davon ab, ob gerade Sommerzeit ist. Während der Winterzeit gilt bei uns die *Mitteleuropäische Zeit (MEZ)*. Um diese in UTC umzurechnen, muss man eine Stunde abziehen. Wenn im Sommer die *Mitteleuropäische Sommerzeit (MESZ)* verwendet wird, müssen jedoch 2 Stunden abgezogen werden.
+La conversion de notre heure locale en UTC dépend de l'heure d'été. Pendant l'heure d'hiver, nous utilisons l'*heure normale d'Europe centrale (CET)*. Pour la convertir en UTC, il faut soustraire une heure. Si l'*heure d'été d'Europe centrale (CEST)* est en vigueur en été, il faut soustraire deux heures.
 
-Ein Beispiel: In Winterthur ist es 9:00 MEZ. Um dies in UTC umzurechnen, muss eine Stunde abgezogen werden. Es ist also 08:00 UTC. Wenn es jedoch 9:00 MESZ in Winterthur ist, dann müssen zwei Stunden abgezogen werden. Es ist dann also 7:00 UTC. Um andersherum die UTC in Ortszeit umzurechnen, muss man eine Stunde (MEZ) bzw. zwei Stunden (MESZ) dazuzählen.
+Exemple : À Berlin, il est 9h00 CET. Pour convertir en UTC, il faut soustraire une heure. Il est donc 8h00 UTC. Si, en revanche, il est 9h00 CEST à Berlin, il faut soustraire deux heures. Il est alors 7h00 UTC. Pour convertir l'UTC en heure locale, il faut ajouter une heure (CET) ou deux heures (CEST).
 
 
 [question:BG106]

@@ -1,35 +1,35 @@
-## Q-Gruppen
+## Groupes Q
 
-* bestehen aus drei Buchstaben und beginnen mit *Q*
-* wurden für die schnelle Telegrafie entwickelt
-* werden heute auch im Sprechfunk verwendet
-* mit Fragezeichen meist eine Frage, ohne Fragezeichen eine Aussage oder Aufforderung
+* composés de trois lettres et commençant par *Q*
+* conçus à l’origine pour la télégraphie rapide
+* utilisés aujourd’hui également en radiotéléphonie
+* avec un point d’interrogation, généralement une question ; sans point d’interrogation, une affirmation ou une demande
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-### Wichtige Q-Gruppen
+### Groupes Q importants
 
-| l: Gruppe | X: Bedeutung |
-| QRM | Ich werde durch andere Stationen gestört |
-| QRN | Ich werde durch atmosphärische Störungen beeinträchtigt |
-| QRO? | Soll ich die Sendeleistung erhöhen? |
-| QRT | Stellen Sie die Übermittlung ein |
-| QRV | Ich bin bereit |
+| l: Groupe | X: Signification |
+| QRM | Je suis brouillé par d’autres stations |
+| QRN | Je suis gêné par des perturbations atmosphériques |
+| QRO? | Dois-je augmenter la puissance d’émission ? |
+| QRT | Arrêtez la transmission |
+| QRV | Je suis prêt |
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-### Weitere wichtige Q-Gruppen
+### Autres groupes Q importants
 
-| l: Gruppe | X: Bedeutung |
-| QRX? | Wann werden Sie mich wieder rufen? |
-| QRZ? | Von wem werde ich gerufen? |
-| QSB? | Schwankt die Stärke meiner Zeichen? |
-| QSL? | Können Sie den Empfang bestätigen? |
-| QSO? | Können Sie mit einer bestimmten Station verkehren? |
-| QTH | Mein Standort ist ... |
+| l: Groupe | X: Signification |
+| QRX? | Quand me rappellerez-vous ? |
+| QRZ? | Qui me demande ? |
+| QSB? | L’intensité de mes signaux varie-t-elle ? |
+| QSL? | Pouvez-vous confirmer la réception ? |
+| QSO? | Pouvez-vous communiquer avec une station déterminée ? |
+| QTH | Ma position est ... |
 
 <note>
-Merkhilfe: QRM ist eine menschengemachte Störung, QRN eine natürliche Störung und bei QSB geht die Signalstärke bergauf und bergab.
+Astuce mnémotechnique : QRM désigne une perturbation d’origine humaine, QRN une perturbation naturelle, et QSB correspond à une variation de l’intensité du signal.
 </note>
 
 ---

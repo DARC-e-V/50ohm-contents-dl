@@ -1,37 +1,37 @@
-* Übergang zwischen Tag- und Nacht
-* Für den Kurzwellenfunk interessant
+* Transition entre le jour et la nuit
+* Intéressant pour la radio en ondes courtes
 
 ---
 [include:greyline]
 
 <note>
-Weltkarte mit aktueller Greyline
+Carte mondiale avec la ligne grise actuelle
 </note>
 
 ---
 
 <left>
-Tag zu Nacht
-* D-Region wird abgebaut
-* E-Region kann noch vorhanden sein
-* $F_1$-Region baut langsam ab
-* $F_2$-Region bleibt geschwächt bestehen
+Jour vers nuit
+* La couche D se désintègre
+* La couche E peut encore être présente
+* La couche $F_1$ se désintègre lentement
+* La couche $F_2$ reste affaiblie mais persiste
 </left>
 <right>
-Nacht zu Tag
-* D-Region baut erst auf, wenn Sonne in unteren Regionen angekommen
-* E-Region baut sich langsam auf
-* $F_1$-Region vor E- und D-Region aufgebaut
-* $F_2$-Region wird wieder stärker
+Nuit vers jour
+* La couche D se forme seulement lorsque le soleil atteint les régions inférieures
+* La couche E se reconstitue lentement
+* La couche $F_1$ se forme avant les couches E et D
+* La couche $F_2$ se renforce à nouveau
 </right>
 
 ---
-## Greyline-DX
+## DX sur la ligne grise
 
-* Kurzwellen werden an der schwachen D-Region flach gebrochen und weniger gedämpft
-* Die gebrochenen Kurzwellen werden in der F-Region flach reflektiert
-* Hohe Skip-Distanz
-* *Greyline-DX* oder *Twilight-DX*
+* Les ondes courtes sont réfractées de manière peu marquée par la couche D affaiblie et subissent moins d'atténuation
+* Les ondes courtes réfractées sont réfléchies de manière peu marquée par la couche F
+* Grande distance de saut
+* *Greyline-DX* ou *Twilight-DX*
 
 ---
 [question:EH213]

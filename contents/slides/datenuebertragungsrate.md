@@ -1,13 +1,11 @@
-%ARK: Grundhelvetisierung durchgeführt 
-
-* Die *Bandbreite* ist der genutzte Frequenzbereich in *$\unit{\hertz}$*
-* Die *Datenübertragungsrate* ist die je Zeiteinheit übertragene Datenmenge in *$\unit{\bit\per\second}$*
+* La *bande passante* est la plage de fréquences utilisée, exprimée en *$\unit{\hertz}$*
+* Le *débit de transmission de données* est la quantité de données transmise par unité de temps, en *$\unit{\bit\per\second}$*
 
 ---
 
-* In der Praxis erreichbare Datenübertragungsraten unterscheiden sich je nach Übertragungsverfahren und Funkbedingungen deutlich.
-* WLAN und 5G unterstützen bei optimalen Bedingungen Datenübertragungsraten bis in den Bereich von Gigabit pro Sekunde.
-* FT8 hingegen kann selbst unter widrigen Bedingungen eingesetzt werden, überträgt aber nur wenige Bit pro Sekunde.
+* En pratique, les débits de transmission de données atteignables diffèrent considérablement selon la méthode de transmission et les conditions radio.
+* Le Wi-Fi et la 5G permettent, dans des conditions optimales, des débits de transmission de données allant jusqu’à plusieurs gigabits par seconde.
+* Le FT8, en revanche, peut être utilisé même dans des conditions difficiles, mais ne transmet que quelques bits par seconde.
 
 ---
 
@@ -16,4 +14,3 @@
 ---
 
 [question:EE401]
-

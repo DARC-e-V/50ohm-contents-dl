@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Diagramm mit einem Koordinatensystem. Die horizontale Achse ist mit "f" beschriftet. Ein blauer, vertikaler Balken ist bei 430 MHz mit der Beschriftung "f_T" dargestellt. Unter dem Balken steht "430 MHz" und darunter eine orange Linie mit der Beschriftung "70 cm Band". Die vertikale Achse ist unbeschriftet.
+Diagramme avec un système de coordonnées. L'axe horizontal est étiqueté « f ». Une barre verticale bleue est représentée à 430 MHz avec l'étiquette « f_T ». Sous la barre est écrit « 430 MHz » et en dessous une ligne orange avec l'étiquette « bande 70 cm ». L'axe vertical n'est pas étiqueté.

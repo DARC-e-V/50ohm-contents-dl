@@ -1,16 +1,15 @@
-Während man BNC-Steckverbinder immer weniger antrifft, kommen immer häufiger SMA-Steckverbinder zum Einsatz. Sie haben nur geringe Abmessungen und sind für sehr hohe Frequenzen geeignet. SMA-Steckverbinder finden sich auch häufig an Hochfrequenz-Messgeräten.
+Alors que les connecteurs BNC se font de plus en plus rares, les connecteurs SMA sont de plus en plus répandus. Ils sont de faible encombrement et adaptés aux très hautes fréquences. On les trouve également souvent sur les appareils de mesure haute fréquence.
 
 <margin>
-[photo:74:n_koaxsteckverbinder_sma:SMA-Stecker, hier stark vergrößert]
+[photo:74:n_koaxsteckverbinder_sma:Connecteur SMA, ici fortement agrandi]
 </margin>
 
 <attention>
-Vom SMA-Steckverbinder gibt es eine besondere Variante, den *Reverse-SMA-Steckverbinder*. Das Besondere daran ist, dass der Mittelstift umgedreht (reverse) ist. Das bedeutet, dort wo im Stecker eigentlich ein Mittelstift ist, befindet sich eine Öffnung. Und dort wo sich in der Kupplung eigentlich die Öffnung befindet, ist der Mittelstift. Es kann leicht zu Verwechselungen zwischen SMA und Reverse-SMA kommen, da beide Varianten im Amateurfunk verwendet werden. Erschwerend kommt noch hinzu, dass bei Reverse-SMA die Bezeichnungen Stecker und Kupplung von der üblichen Norm abweichen: Der Reverse-SMA-Stecker hat keinen Mittelstift, sondern ausnahmsweise die Kupplung!
+Il existe une variante particulière du connecteur SMA : le connecteur SMA inversé (*Reverse-SMA*). Son particularité réside dans le fait que la broche centrale est inversée. Cela signifie que là où se trouve normalement une broche centrale dans le connecteur, il y a une ouverture. Et là où se trouve normalement l'ouverture dans le raccord, se trouve la broche centrale. Il est facile de confondre SMA et Reverse-SMA, car les deux variantes sont utilisées en radioamateurisme. Pour compliquer les choses, les termes de connecteur et de raccord pour le Reverse-SMA diffèrent de la norme habituelle : le connecteur Reverse-SMA n'a pas de broche centrale, mais exceptionnellement le raccord !
 </attention>
 
 [question:NG205]
 
-Für hohe und höchste Frequenzen sind N- und SMA-Steckverbindungs-Systeme am besten geeignet.
+Pour les fréquences élevées et très élevées, les systèmes de connecteurs N et SMA sont les mieux adaptés.
 
 [question:NG206]
-

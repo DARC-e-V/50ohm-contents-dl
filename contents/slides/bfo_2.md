@@ -1,16 +1,16 @@
-### BFO für SSB
+### BFO pour BLU
 
-* Beat-Frequency-Oszillator (BFO) schwingt genau auf der Frequenz des unterdrückten Trägers
-* Mischt den Träger wieder rein
-* Möglichst hohe Frequenzstabilität $\rightarrow$ Quarzgesteuerter Oszillator
+* L’oscillateur à battement (BFO) oscille exactement à la fréquence de la porteuse supprimée
+* Réinjecte la porteuse
+* Stabilité en fréquence élevée $\rightarrow$ oscillateur piloté par quartz
 
 ---
-### BFO für CW
+### BFO pour CW
 
-* BFO muss Abstand zum CW-Signal haben
-* So viel, wie das hörbare CW-Signal sein soll
-* Angenehmer Ton bei $\qtyrange{600}{900}{\hertz}$
-* Meistens bei $\qty{800}{\hertz}$
+* Le BFO doit être décalé par rapport au signal CW
+* Autant que la tonalité audible du signal CW doit l’être
+* Ton agréable à $\qtyrange{600}{900}{\hertz}$
+* Généralement à $\qty{800}{\hertz}$
 
 ---
 [question:AF211]

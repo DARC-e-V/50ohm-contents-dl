@@ -1,20 +1,20 @@
-## Blitzschutz
+## Protection contre la foudre
 
-* Antennen sind durch direkte Blitzeinschläge gefährdet
-* Schutzmaßnahmen nach *anerkannten Regeln der Technik* ergreifen
-* Es gibt vom VDE die Norm VDE 0185-305
+* Les antennes sont exposées aux risques de foudroiement direct
+* Mettre en place des mesures de protection conformes aux *règles de l'art reconnues*
+* La norme VDE 0185-305 existe à cet effet
 
 <note>
-* VDE: Verband der Elektrotechnik Elektronik und Informationstechnik e. V.
-* weltweit tätige Organisation
-* geben VDE-Normen zur Unfallverhütung raus
-* VDE-Normen sind teuer, aber es gibt Literatur, die die Inhalte der Normen beschreiben
+* VDE : Association pour l'électrotechnique, l'électronique et les technologies de l'information
+* Organisation active à l'échelle mondiale
+* Publie des normes VDE pour la prévention des accidents
+* Les normes VDE sont payantes, mais il existe des ouvrages décrivant leur contenu
 </note>
 
---- 
-## Achtung
+---
+## Attention
 
-Arbeiten an einem Blitzschutzsystem sollten ausschließlich durch Blitzschutzfachkräfte vorgenommen werden, die über eine entsprechende Ausbildung verfügen!
+Les travaux sur un système de protection contre la foudre doivent être réalisés exclusivement par des spécialistes en protection contre la foudre disposant d'une formation appropriée !
 
 ---
 [question:VE603]

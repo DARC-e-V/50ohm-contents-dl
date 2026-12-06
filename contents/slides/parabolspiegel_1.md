@@ -1,32 +1,32 @@
-## Mikrowellen
+## Micro-ondes
 
-* Frequenzen zwischen $\qty{1}{\giga\hertz}$ und $\qty{300}{\giga\hertz}$
-* Wellenlänge von Millimetern bis wenigen Dezimetern
-* Können von Metallen reflektiert werden 
+* Fréquences comprises entre $\qty{1}{\giga\hertz}$ et $\qty{300}{\giga\hertz}$
+* Longueurs d’onde de quelques millimètres à quelques décimètres
+* Peuvent être réfléchies par les métaux
 
 <note>
-* Hat also nichts mit dem Einheitenvorsatz "Mikro-" zu tun
+* N’a donc rien à voir avec le préfixe d’unité « micro- »
 </note>
 ---
-## Parabolspiegel
+## Miroir parabolique
 
 <left>
-* Parabolisch geformte Metalloberfläche oder engmaschiges Gitter
-* Parallel einfallende Wellen werden auf einem Punkt vor dem Spiegel gebündelt
+* Surface métallique de forme parabolique ou grille à mailles serrées
+* Les ondes incidentes parallèles sont focalisées en un point situé devant le miroir
 </left>
 <right>
-[picture:850:e_parabolspiegel_funktion:Funktionsweise eines Parabolspiegels]
+[picture:850:e_parabolspiegel_funktion:Fonctionnement d’un miroir parabolique]
 </right>
 ---
 [question:EG113]
 ---
-### Beugungseffekt
+### Effet de diffraction
 
-* Durch die Welleneigenschaften kommt es zu Beugungseffekten
-* Bündelung kommt nicht genau in einem Punkt zustande
-* Abweichung kann durch Größe der Schüssel kompensiert werden
-* Gewinn wird dadurch erhöht
-* Optimal: Einige Wellenlängen oder mehr
+* En raison des propriétés ondulatoires, des effets de diffraction se produisent
+* La focalisation ne se fait pas exactement en un point
+* L’écart peut être compensé par la taille de la parabole
+* Le gain s’en trouve augmenté
+* Optimal : quelques longueurs d’onde ou plus
 
 ---
 [question:EG114]

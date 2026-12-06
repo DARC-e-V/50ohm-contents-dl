@@ -1,14 +1,14 @@
-ERSATZLOS STREICHEN - KEIN ÄQUVALENT IN HB
+À SUPPRIMER SANS ÉQUIVALENT EN SUISSE
 
-Möchte ein Funkamateur das Nachweisverfahren zur Begrenzung elektromagnetischer Felder nicht selbst durchführen, kann er dies - wie jeder andere Betreiber einer Sendeanlage - durch die Bundesnetzagentur durchführen lassen. Dazu muss eine sogenannte "Standortbescheinigung" beantragt werden.
+Si un radioamateur ne souhaite pas effectuer lui-même la procédure de vérification pour la limitation des champs électromagnétiques, il peut, comme tout autre exploitant d'une installation d'émission, la faire réaliser par l'Agence fédérale des réseaux (Bundesnetzagentur). Pour cela, il doit demander un所谓 *« certificat de localisation »* (Standortbescheinigung).
 
 <indepth>
-Die Erstellung der *Standortbescheinigung* ist auch für Funkamateure immer kostenpflichtig. Außerdem muss der Funkamateur alle notwendigen Unterlagen und Informationen für die Berechnungen bereitstellen. Dazu gehören ein Lageplan, eine Bauzeichnung mit dem Montageort der Antennen und Informationen zum Abstrahlverhalten von allen Antennen.
+L'établissement du certificat de localisation est également payant pour les radioamateurs. De plus, le radioamateur doit fournir tous les documents et informations nécessaires aux calculs. Cela inclut un plan de situation, un plan de construction indiquant l'emplacement de montage des antennes ainsi que des informations sur le comportement de rayonnement de toutes les antennes.
 </indepth>
 
 [question:VC121]
 
-Aber auch die Bundesnetzagentur kann unter bestimmten Voraussetzungen eine Standortbescheinigung für eine ortsfeste Amateurfunkstelle verlangen. Dies gilt immer dann, wenn sich am vorgesehenen Standort bereits eine andere ortsfeste Funkanlage befindet, wie z. B. eine Sendeanlage für das Mobilfunknetz, und insgesamt eine Strahlungsleistung von $\qty{10}{\watt}$ EIRP oder höher erreicht wird.
+Cependant, l'Agence fédérale des réseaux peut exiger un certificat de localisation pour une station radioamateur fixe dans certaines conditions. Cela s'applique notamment lorsque d'autres installations radio fixes sont déjà présentes à l'emplacement prévu, par exemple une installation d'émission pour le réseau mobile, et que la puissance rayonnée atteint ou dépasse $\qty{10}{\watt}$ EIRP.
 
 [question:VE519]
 [question:VE518]

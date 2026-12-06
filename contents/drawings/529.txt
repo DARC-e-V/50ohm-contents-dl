@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Perspektivisch gezeichneter, rechteckiger, schwarzer SMD-Widerstand mit der Aufschrift „103“.
+1) Description courte : résistance SMD rectangulaire noire, dessinée en perspective, avec l'inscription « 103 ».
 
-2) Ausführliche Beschreibung: Die perspektivische Abbildung zeigt einen rechteckigen, schwarzen SMD-Widerstand mit weißer Aufschrift „103“. Die Seitenflächen sind grau schattiert.
+2) Description détaillée : L'illustration en perspective montre une résistance SMD rectangulaire noire avec l'inscription blanche « 103 ». Les faces latérales sont ombrées en gris.

@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Ein Diagramm mit der Beschriftung "FT8" oben. Links ist eine vertikale Skala mit den Werten "0 s", "6 s" und "12 s". Unten ist eine horizontale Skala mit den Werten "14074,3 kHz", "14075,25 kHz" und "14076,2 kHz". Das Bild zeigt mehrere vertikale, sich wellenartig bewegende Linien in verschiedenen Blau- und Weißtönen auf einem dunkelblauen Hintergrund.
+Un diagramme portant en haut l’étiquette « FT8 ». À gauche figure une échelle verticale avec les valeurs « 0 s », « 6 s » et « 12 s ». En bas se trouve une échelle horizontale avec les valeurs « 14074,3 kHz », « 14075,25 kHz » et « 14076,2 kHz ». L’image montre plusieurs lignes verticales ondulantes de différentes nuances de bleu et de blanc sur un fond bleu foncé.

@@ -1,22 +1,22 @@
-Einer der ersten und einfachsten Empfänger für den Radioempfang (AM) war der Detektor-Empfänger (vgl. Abbildung [ref:am_detektor]).
+L’un des premiers et plus simples récepteurs pour la réception radio (AM) était le récepteur à détecteur (cf. illustration [ref:am_detektor]).
 
 <margin>
-[photo:193:am_detektor:Detektor-Empfänger]
+[photo:193:am_detektor:Récepteur à détecteur]
 </margin>
 
-Beim Detektor-Empfänger wird ein Parallel-Schwingkreis, bestehend aus Spule und abstimmbarem Kondensator, durch ein empfangenes Radiosignal [ref:am_detektor_antenne], welches über die Antenne zugeführt wird, zum Schwingen angeregt. Voraussetzung hierfür ist, dass der Schwingkreis auf die Frequenz eines Radiosenders abgestimmt wird. Mittels einer Gleichrichter-Diode (Detektor) wird die im Empfangssignal enthaltene AM-Modulation gleichgerichtet (vgl. Abbildung [ref:am_detektor_diode]). Anschließend kann das demodulierte Signal mittels eines hochohmigen Kopfhörers direkt hörbar gemacht werden (vgl. Abbildung [ref:am_detektor_kopfhoerer]). Dies ist möglich, da der Kopfhörer träge ist und den einzelnen Stromstößen nicht folgen kann. Er wirkt quasi wie ein Tiefpass und stellt so die Hüllkurve wieder her, was der gewünschten Niederfrequenz entspricht.
+Dans un récepteur à détecteur, un circuit oscillant parallèle, composé d’une bobine et d’un condensateur accordé, est excité par un signal radio reçu [ref:am_detektor_antenne], acheminé via l’antenne. Pour cela, il faut que le circuit oscillant soit accordé sur la fréquence d’un émetteur radio. À l’aide d’une diode redresseuse (détecteur), la modulation AM contenue dans le signal reçu est redressée (cf. illustration [ref:am_detektor_diode]). Le signal démodulé peut ensuite être rendu audible directement au moyen d’un casque haute impédance (cf. illustration [ref:am_detektor_kopfhoerer]). Cela est possible car le casque est peu réactif et ne peut suivre les impulsions de courant individuelles. Il agit comme un passe-bas et restitue ainsi l’enveloppe, ce qui correspond à la basse fréquence souhaitée.
 
 ---
 
 <margin>
-[picture:799:am_detektor:Schaltbild eines einfachen Detektor-Empfängers]
-[picture:800:am_detektor_antenne:Signal an der Antenne]
-[picture:801:am_detektor_diode:Gleichgerichtetes Signal an der Diode]
-[picture:802:am_detektor_kopfhoerer:Hörbares NF Signal]
+[picture:799:am_detektor:Schéma d’un récepteur à détecteur simple]
+[picture:800:am_detektor_antenne:Signal à l’antenne]
+[picture:801:am_detektor_diode:Signal redressé à la diode]
+[picture:802:am_detektor_kopfhoerer:Signal BF audible]
 </margin>
 
-Ein Detektor-Empfänger verfügt nicht über eine Batterie, sondern bezieht seine Energie direkt aus dem empfangenen Signal. Daher sind Detektor-Empfänger normalerweise für den Empfang von starken Radiosendern im Lokalbereich verwendbar und nur eingeschränkt für den Fernempfang von Sendern im Fernbereich.
+Un récepteur à détecteur ne dispose pas de batterie, mais tire son énergie directement du signal reçu. Par conséquent, les récepteurs à détecteur sont normalement utilisés pour la réception de fortes stations radio locales et ne conviennent que de manière limitée pour la réception à distance de stations lointaines.
 
-Der Kopfhörer muss beim Detektor-Empfänger hochohmig sein, damit dieser den Schwingkreis nicht zu sehr bedämpft und die Selektivität und Empfangsleistung des Empfängers nicht zu sehr beeinträchtigt.
+Le casque doit être haute impédance dans un récepteur à détecteur afin de ne pas trop amortir le circuit oscillant et ainsi préserver la sélectivité et les performances de réception du récepteur.
 
 [question:EF101]

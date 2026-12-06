@@ -1,19 +1,17 @@
-% ARK: Grundhelvetisierung abgeschlossen 
-
-* Im HB3-Kurs haben wir bereits Grundlagen zur Ionosphäre, Sonnenfleckenaktivität, "Tote Zone" und die ionosphärischen Regionen behandelt.
-* Die UV-Strahlung der Sonne ist für die Ionisierung von Molekülen in der Ionosphäre verantwortlich.
+* Dans les classes N et E, les bases concernant l’ionosphère, l’activité des taches solaires, la « zone morte » et les régions ionosphériques ont déjà été abordées
+* Le rayonnement UV du soleil est responsable de l’ionisation des molécules dans l’ionosphère
 
 ---
 [question:AH101]
 ---
 
 <left>
-[picture:874:a_schichten_jahreszeiten:Mögliche höhen der Regionen in Abhängigkeit von der Jahres- und Tageszeit]
+[picture:874:a_schichten_jahreszeiten:Hauteurs possibles des régions en fonction de la saison et de l’heure de la journée]
 </left>
 <right>
-* Die wichtigsten Regionen der Ionosphäre sind die D-, E- und F-Region
-* Für HB9-er, ist es wichtig, die Höhenbereiche der Ionosphäre zu kennen
-* Sie variieren je nach Tageszeit und Jahreszeit
+* Les régions les plus importantes de l’ionosphère sont les couches D, E et F
+* En classe A, il est important de connaître leurs plages de hauteur
+* Elles varient selon l’heure de la journée et la saison
 </right>
 
 ---
@@ -27,28 +25,28 @@
 ---
 [question:AH108]
 ---
-### Sonnenfleckenminimum
+### Minimum d’activité solaire
 
-* Die Abhängigkeit von der Tageszeit beeinflusst die Ausbreitung von Funkwellen
-* Im Sonnenfleckenmaximum funktioniert das $\qty{10}{\meter}$-Band tagsüber gut
-* Im Sonnenfleckenminimum ist das $\qty{10}{\meter}$-Band tagsüber kaum nutzbar
-* Während des Sonnenfleckenminimums wird tagsüber häufig das $\qty{20}{\meter}$-Band für Weitverbindungen verwendet
+* La dépendance à l’heure de la journée influence la propagation des ondes radio
+* Au maximum d’activité solaire, la bande $\qty{10}{\meter}$ fonctionne bien en journée
+* Au minimum d’activité solaire, la bande $\qty{10}{\meter}$ est à peine utilisable en journée
+* Pendant le minimum d’activité solaire, la bande $\qty{20}{\meter}$ est souvent utilisée en journée pour les liaisons à longue distance
 
 ---
 [question:AH202]
 ---
-* Das $\qty{40}{\meter}$-Band ist ein zuverlässiges Band für die Kommunikation
-* Ebenso wie das $\qty{20}{\meter}$-Band HB9 vorbehalten
-* Das $\qty{40}{\meter}$-Band ist besonders für die Kommunikation über große Entfernungen innerhalb Europas geeignet, wie z. B. von Bern nach Kopenhagen 
+* La bande $\qty{40}{\meter}$ est une bande fiable pour les communications
+* Tout comme la bande $\qty{20}{\meter}$, elle est réservée uniquement à la classe A
+* La bande $\qty{40}{\meter}$ est particulièrement adaptée aux communications sur de longues distances en Allemagne, par exemple de Hambourg à Munich
 
 ---
 [question:AH201]
 ---
-### Nachts
+### De nuit
 
-* $\qty{80}{\meter}$ und $\qty{160}{\meter}$-Bänder sind tagsüber aufgrund der D-Schicht kaum nutzbar, aber nachts zuverlässig
-* $\qty{40}{\meter}$-Band ermöglicht nachts größere Reichweiten, da die Ausbreitung über die F2-Schicht erfolgt
-* F1-Schicht: Führt aufgrund geringerer Höhe zu kürzeren Sprungdistanzen und ist meist unerwünscht
+* Les bandes $\qty{80}{\meter}$ et $\qty{160}{\meter}$ sont à peine utilisables en journée en raison de la couche D, mais fiables la nuit
+* La bande $\qty{40}{\meter}$ permet des portées plus grandes la nuit, car la propagation se fait via la couche F2
+* Couche F1 : entraîne des distances de saut plus courtes en raison de sa faible hauteur et est généralement indésirable
 
 ---
 [question:AH203]
@@ -57,17 +55,17 @@
 ---
 [question:AH107]
 ---
-## Solarer Flux
+## Flux solaire
 
 <left>
-[picture:988:a_flux:Solarer Flux und Anzahl der Sonnenflecken von 2005 bis 2025]
+[picture:988:a_flux:Flux solaire et nombre de taches solaires de 2005 à 2025]
 </left>
 <right>
-* Strahlung der Sonne auf $\qty{2,8}{\giga\hertz}$
-* Wird seit Mitte des 20. Jahrhunderts durchgeführt
-* Ist weniger sprunghaft als Zählung der Sonnenflecken
-* Reicht von 65 im Aktivitätsminimum und bis über 300 bei starken Maxima
-* Werte über 100 führen zu höherer Ionisierung und verbesserten Ausbreitungsbedingungen im KW-Bereich
+* Rayonnement du soleil à $\qty{2,8}{\giga\hertz}$
+* Mesuré depuis le milieu du XXe siècle
+* Moins sujet aux variations brutales que le comptage des taches solaires
+* Varie entre 65 au minimum d’activité et plus de 300 lors des maxima intenses
+* Des valeurs supérieures à 100 entraînent une ionisation plus élevée et améliorent les conditions de propagation dans la bande OC
 </right>
 
 ---
@@ -75,9 +73,9 @@
 ---
 ## Polarisation
 
-* Die Polarisation einer elektromagnetischen Welle ändert sich bei der Raumwellenausbreitung
-* Dies ist auf die Faraday-Rotation, Reflexionsphänomene in der Ionosphäre und Multipath-Effekte zurückzuführen
-* Die empfangene Polarisation kann nicht mehr der ursprünglich gesendeten entsprechen
+* La polarisation d’une onde électromagnétique change lors de la propagation par onde spatiale
+* Cela est dû à la rotation de Faraday, aux phénomènes de réflexion dans l’ionosphère et aux effets multipath
+* La polarisation reçue peut ne plus correspondre à celle émise initialement
 
 ---
 [question:AH219]

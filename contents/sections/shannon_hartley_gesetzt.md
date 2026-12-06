@@ -1,6 +1,6 @@
-In der Praxis erreichbare Datenübertragungsraten unterscheiden sich je nach Übertragungsverfahren und Funkbedingungen deutlich. WLAN und 5G unterstützen bei optimalen Bedingungen Datenübertragungsraten bis in den Bereich von Gigabits pro Sekunde. FT8 hingegen kann selbst unter widrigen Bedingungen eingesetzt werden, überträgt aber nur wenige Bits pro Sekunde.
+En pratique, les débits de transmission de données atteignables varient considérablement selon la méthode de transmission et les conditions radio. Le Wi-Fi et la 5G permettent, dans des conditions optimales, des débits de transmission de données allant jusqu’à plusieurs gigabits par seconde. Le FT8, en revanche, peut être utilisé même dans des conditions difficiles, mais ne transmet que quelques bits par seconde.
 
-Welche Datenübertragungsrate erreichbar ist, hängt von der nutzbaren Bandbreite und dem Signal-Rausch-Verhältnis ($P_\text{S}/P_\text{N}$) ab. Aus diesen beiden Größen kann mit dem Shannon-Hartley-Gesetz die theoretisch maximal erreichbare Datenübertragungsrate für einen Übertragungskanal berechnet werden:
+Le débit de transmission de données réalisable dépend de la bande passante disponible et du rapport signal / bruit ($P_\text{S}/P_\text{N}$). À partir de ces deux grandeurs, la loi de Shannon-Hartley permet de calculer le débit de transmission de données théoriquement maximal pour un canal de transmission :
 
 $C=B \cdot \log_2 \left(1+{\dfrac{P_\text{S}}{P_\text{N}}}\right) \unit{\bit\per\second}$
 
@@ -8,27 +8,27 @@ $C=B \cdot \log_2 \left(1+{\dfrac{P_\text{S}}{P_\text{N}}}\right) \unit{\bit\per
 
 ---
 
-Ein leicht zu merkender Wert stellt sich bei einem Signal-Rausch-Verhältnis von $\qty{0}{\dB}$ ein. Hier entspricht die Bandbreite in $\unit{\hertz}$ genau der maximal erreichbaren Datenrate in $\unit{\bit\per\second}$. Schlechtere Signal-Rausch-Verhältnisse ermöglichen entsprechend geringere Datenraten, bessere Signal-Rausch-Verhältnisse größere Datenraten. Mit dieser Merkhilfe lassen sich die entsprechenden Prüfungsfragen auch ohne lange Rechnung schnell beantworten.
+Une valeur facile à retenir s’obtient avec un rapport signal / bruit de $\qty{0}{\dB}$. Dans ce cas, la bande passante en $\unit{\hertz}$ correspond exactement au débit de transmission de données maximal en $\unit{\bit\per\second}$. Des rapports signal / bruit moins bons permettent des débits plus faibles, tandis que des rapports meilleurs autorisent des débits plus élevés. Cette astuce permet de répondre rapidement aux questions d’examen correspondantes sans effectuer de longs calculs.
 
 <margin>
-Setzen wir für $\frac{P_\text{S}}{P_\text{N}} = \qty{0}{\dB}$, also den Faktor $\num{1}$ ein so ergibt sich:
+Si l’on remplace $\frac{P_\text{S}}{P_\text{N}} = \qty{0}{\dB}$, c’est-à-dire le facteur $\num{1}$, on obtient :
   
 $\begin{split} C&=B \cdot \log_2 \left(1+1\right) \unit{\bit\per\second}\\ C&=B \cdot \log_2 \left(2\right) \unit{\bit\per\second}\\C &= \qty{B}{\bit\per\second}\end{split}$
 </margin>
 
 ---
 
-Wenn deutlich mehr Bits pro Sekunde übertragen werden sollen, als Bandbreite in $\unit{\hertz}$ zur Verfügung steht, steigt das benötigte Signal-Rausch-Verhältnis stark an. Über schmalbandige Verbindungen auf der Kurzwelle lassen sich also praktisch keine hohen Datenraten erzielen. So wird das Hamnet als schnelles Datennetz in der Regel im oberen UHF- und unteren SHF-Bereich betrieben, wo höhere Bandbreiten zur Verfügung stehen.
+Si l’on souhaite transmettre nettement plus de bits par seconde que la bande passante disponible en $\unit{\hertz}$, le rapport signal / bruit requis augmente fortement. Il n’est donc pas possible d’obtenir des débits élevés sur des liaisons à bande étroite en ondes courtes. C’est pourquoi le Hamnet, en tant que réseau de données rapide, est généralement exploité dans la partie haute des UHF et la partie basse des SHF, où des bandes passantes plus élevées sont disponibles.
 
 <indepth>
-Hierbei wird nur die Rauschenergie betrachtet, die innerhalb der genutzten Bandbreite liegt. Einige Computerprogramme hingegen verwenden die Rauschenergie eines $\qty{2,4}{\kilo\hertz}$ breiten Kanals, auch wenn das eigentliche Nutzsignal deutlich schmaler ist; dies ist jedoch eine andere Größe, die sich nicht direkt in die Formel für das Shannon-Hartley-Gesetz einsetzen lässt.
+Ici, seule l’énergie de bruit dans la bande passante utilisée est prise en compte. Certains programmes informatiques utilisent cependant l’énergie de bruit d’un canal large de $\qty{2,4}{\kilo\hertz}$, même si le signal utile est bien plus étroit ; il s’agit d’une autre grandeur qui ne peut pas être directement intégrée dans la formule de la loi de Shannon-Hartley.
 </indepth>
 
-Durch Absenken der Datenrate hingegen lassen sich Verfahren entwickeln, die nicht nur eine kleine Bandbreite benötigen, sondern auch noch bei einem extrem schlechten Signal-Rausch-Verhältnis funktionieren.  Beispiele hierfür sind digitale Übertragungsverfahren wie WSPR oder FT8, die nur wenige Zeichen pro Zeit austauschen. Damit ist auch bei schlechten Funkbedingungen zumindest die Übermittlung einer kurzen Nachricht möglich.
+En revanche, en réduisant le débit de transmission de données, on peut développer des méthodes qui nécessitent non seulement une bande passante réduite, mais qui fonctionnent également avec un rapport signal / bruit extrêmement mauvais. Des exemples en sont les procédés de transmission numérique comme le WSPR ou le FT8, qui n’échangent que quelques caractères par unité de temps. Ainsi, même dans de mauvaises conditions radio, il est possible de transmettre au moins un court message.
 
 [question:AE417]
 [question:AE418]
 [question:AE420]
 [question:AE419]
 
-Zu beachten ist, dass das Shannon-Hartley-Gesetz nur eine Obergrenze für die erreichbare Datenübertragungsrate bestimmt. Die tatsächlich erreichbaren Datenraten liegen immer darunter. Nur mittels guter Fehlerkorrekturverfahren, die wir später kennenlernen werden, kann man sich dieser Obergrenze annähern. 
+Il faut noter que la loi de Shannon-Hartley ne détermine qu’une limite supérieure pour le débit de transmission de données atteignable. Les débits réellement atteignables sont toujours inférieurs. Ce n’est qu’avec de bonnes méthodes de correction d’erreurs, que nous apprendrons plus tard, qu’il est possible de s’approcher de cette limite.

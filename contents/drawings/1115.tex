@@ -17,13 +17,13 @@
     samples=500,
     clip=false,
     xlabel={
-        Distanz, normiert:
+        distance normalisée :
         $\displaystyle
         x=\frac{d}{\lambda/(2\pi)}
         $
     },
     ylabel={
-        magnetische Feldstärke, normiert:
+        intensité du champ magnétique, normalisée :
         $\lvert H\rvert/H_0$
     },
     tick label style={
@@ -115,7 +115,7 @@ at (axis cs:0.035,2)
     $\displaystyle |E|\sim\frac{1}{d^2}$
 };
 
-% Grenze des Fernfeldes:
+% Grenze des champ lointaines:
 % r = 4 lambda entspricht x = 8 pi
 \draw[
     black,
@@ -134,7 +134,7 @@ at (axis cs:{8*pi*1.03},200000)
     $\displaystyle d=4\lambda$
 };
 
-% Verhalten im Fernfeld
+% Verhalten im champ lointain
 \node[
     anchor=center,
     fill=white,
@@ -152,21 +152,21 @@ at (axis cs:25,1)
     font=\scriptsize\bfseries
 ]
 at (axis cs:0.1,1300000)
-{Reaktives Nahfeld};
+{champ proche réactif};
 
 \node[
     anchor=south,
     font=\scriptsize\bfseries
 ]
 at (axis cs:5,1300000)
-{Strahlendes Nahfeld};
+{champ proche rayonnant};
 
 \node[
     anchor=south,
     font=\scriptsize\bfseries
 ]
 at (axis cs:50,1300000)
-{Fernfeld};
+{champ lointain};
 
 \end{axis}
 
@@ -185,7 +185,7 @@ at (axis cs:50,1300000)
     axis x line=none,
     axis y line*=right,
     ylabel={
-        elektrische Feldstärke, normiert:
+        intensité du champ électrique, normalisée :
         $\lvert E\rvert/(H_0Z_0)$
     },
     tick label style={

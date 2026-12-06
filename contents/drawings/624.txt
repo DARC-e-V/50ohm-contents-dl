@@ -1,3 +1,3 @@
-1) Kurze Zusammenfassung: Horizontale Linie mit einem in der Mitte eingefügten Kreis mit einem „A“ in der Mitte.
+1) Résumé court : Ligne horizontale avec un cercle centré contenant la lettre « A ».
 
-2) Detaillierte Beschreibung: Eine horizontale Linie verläuft über die gesamte Breite. Etwa in der Mitte ist das folgende Schaltzeichen eingezeichnet: ein Kreis mit einem „A“ in der Mitte. Es sind keine Beschriftungen oder Maße vorhanden.
+2) Description détaillée : Une ligne horizontale traverse toute la largeur. Environ au centre, le symbole de circuit suivant est représenté : un cercle avec la lettre « A » au centre. Aucune étiquette, mesure ou axe n'est présent.

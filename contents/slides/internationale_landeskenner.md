@@ -1,91 +1,91 @@
 <left>
-* Anhand des Präfixes kann man erkennen, aus welchem Land ein Funkpartner kommt
-* Blau markierte Länder kommen im Fragenkatalog vor
+* Grâce au préfixe, on peut identifier le pays d’origine d’un partenaire radio
+* Les pays en bleu apparaissent dans le catalogue de questions
 </left>
 <right>
-[picture:656:n_internationale_landeskenner_eu:Landeskenner in Europa]
+[picture:656:n_internationale_landeskenner_eu:Préfixes nationaux en Europe]
 </right>
 
 ---
 
-## Quellen für Landeskenner
+## Sources pour les préfixes nationaux
 
-* Landeskennerlisten der ITU
-* Amateurfunkhandbücher
+* Listes de préfixes nationaux de l’UIT
+* Manuels de radioamateur
 * Internet
-* diverse Rufzeichenlisten
+* Diverses listes d’indicatifs
 
 <note>
-Für einzelne Präfixe gibt es Eselsbrücken zum leichteren Merken
+Certains préfixes disposent d’astuces mnémotechniques pour faciliter leur mémorisation.
 </note>
 
---- style="font-size: 0.7em;"
+--- style=« font-size: 0.7em; »
 
-| l: Landeskenner | l: Eselsbrücke | X: Land |
-| *CT* | CosTa (Küste) | Portugal |
-| *DA-DR* | | Deutschland |
-| *EA* | EspaniA | Spanien |
-| EI | | Irland |
+| l: Préfixe | l: Astuce mnémotechnique | X: Pays |
+| *CT* | CosTa (côte) | Portugal |
+| *DA-DR* | | Allemagne |
+| *EA* | EspaniA | Espagne |
+| EI | | Irlande |
 | *EM* | | Ukraine |
-| ES | | Estland |
-| EU | | Belarus |
-| F | Frankreich | Frankreich |
-| G | Großbritannien | Vereintes Königreich |
-[table:n_europaeische_landeskenner_eselsbruecken_1:Europäische Landeskenner und Eselsbrücken]
+| ES | | Estonie |
+| EU | | Biélorussie |
+| F | | France |
+| G | | Royaume-Uni |
+[table:n_europaeische_landeskenner_eselsbruecken_1:Préfixes nationaux européens et astuces mnémotechniques]
 
---- style="font-size: 0.7em;"
+--- style=« font-size: 0.7em; »
 
-| l: Landeskenner | l: Eselsbrücke | X: Land |
-| HBØ | Hohe Berge (klein) | Liechtenstein |
-| HB9 | Hohe Berge (groß) | Schweiz |
-| HV | Heiliger Vater | Vatikan |
-| I | | Italien |
-| LA | LAchse (Links Außen) | Norwegen |
-| LX | | Luxemburg |
-| LZ | | Bulgarien |
-| OE | OEsterreich | Österreich |
-| OH | Oben Hinten | Finnland |
-[table:n_europaeische_landeskenner_eselsbruecken_2:Europäische Landeskenner und Eselsbrücken]
+| l: Préfixe | l: Astuce mnémotechnique | X: Pays |
+| HBØ | Hautes montagnes (petit) | Liechtenstein |
+| HB9 | Hautes montagnes (grand) | Suisse |
+| HV | Haut et Vénérable | Vatican |
+| I | | Italie |
+| LA | LAbre (à gauche) | Norvège |
+| LX | | Luxembourg |
+| LZ | | Bulgarie |
+| OE | OEsterreich | Autriche |
+| OH | Haut et Haut | Finlande |
+[table:n_europaeische_landeskenner_eselsbruecken_2:Préfixes nationaux européens et astuces mnémotechniques]
 
---- style="font-size: 0.7em;"
+--- style=« font-size: 0.7em; »
 
-| l: Landeskenner | l: Eselsbrücke | X: Land |
-| OK | | Tschechien |
-| OM | | Slowakei |
-| ON | | Belgien |
-| *OZ* | Oberer Zipfel | Dänemark |
-| PA | | Niederlande |
-| S5 | | Slowenien |
-| *SM* | Schwedische Möbel | Schweden |
-| *SP* | Schönes Polen | Polen |
-| SV | | Griechenland |
-[table:n_europaeische_landeskenner_eselsbruecken_3:Europäische Landeskenner und Eselsbrücken]
+| l: Préfixe | l: Astuce mnémotechnique | X: Pays |
+| OK | | République tchèque |
+| OM | | Slovaquie |
+| ON | | Belgique |
+| *OZ* | Pointe supérieure | Danemark |
+| PA | | Pays-Bas |
+| S5 | | Slovénie |
+| *SM* | Meubles suédois | Suède |
+| *SP* | Super Pologne | Pologne |
+| SV | | Grèce |
+[table:n_europaeische_landeskenner_eselsbruecken_3:Préfixes nationaux européens et astuces mnémotechniques]
 
---- style="font-size: 0.7em;"
+--- style=« font-size: 0.7em; »
 
-| l: Landeskenner | l: Eselsbrücke | X: Land |
-| *BY* | bezahle in Yuan | China |
-| CE | | Chile |
-| DS-DT | | Südkorea |
-| DU-DZ | | Philippinen |
-| EK | | Armenien |
-| *JA* | JApan | Japan |
-| *K*, *W*, N, AA-AL | Keiner Will Nach Amerika | USA |
-| LU | Links Unten | Argentinien |
-[table:n_internationale_landeskenner_eselsbruecken_1:Weitere Landeskenner und Eselsbrücken]
+| l: Préfixe | l: Astuce mnémotechnique | X: Pays |
+| *BY* | payé en Yuan | Chine |
+| CE | | Chili |
+| DS-DT | | Corée du Sud |
+| DU-DZ | | Philippines |
+| EK | | Arménie |
+| *JA* | JApon | Japon |
+| *K*, *W*, N, AA-AL | Personne ne veut aller en Amérique | États-Unis |
+| LU | Bas et à gauche | Argentine |
+[table:n_internationale_landeskenner_eselsbruecken_1:Autres préfixes nationaux et astuces mnémotechniques]
 
---- style="font-size: 0.7em;"
+--- style=« font-size: 0.7em; »
 
-| l: Landeskenner | l: Eselsbrücke | X: Land |
-| *PY* | "Pyranhas" | Brasilien |
-| *VE* | Viele Elche | Kanada |
-| VK | Viele Kängurus | Australien |
-| *VU* | | Indien |
-| *XE* | mEXiko | Mexiko |
-| *ZL* | Zea-Land | Neuseeland |
-| ZS | | Südafrika |
-| 4X | | Israel |
-[table:n_internationale_landeskenner_eselsbruecken_2:Weitere Landeskenner und Eselsbrücken]
+| l: Préfixe | l: Astuce mnémotechnique | X: Pays |
+| *PY* | « Pyranhas » | Brésil |
+| *VE* | Beaucoup d’élans | Canada |
+| VK | Beaucoup de kangourous | Australie |
+| *VU* | | Inde |
+| *XE* | mEXique | Mexique |
+| *ZL* | Terre de Zea | Nouvelle-Zélande |
+| ZS | | Afrique du Sud |
+| 4X | | Israël |
+[table:n_internationale_landeskenner_eselsbruecken_2:Autres préfixes nationaux et astuces mnémotechniques]
 
 ---
 [question:BD301]

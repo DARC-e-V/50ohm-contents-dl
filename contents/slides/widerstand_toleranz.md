@@ -1,5 +1,5 @@
-* Einfache Prozentrechnung
-* Korrektur nach unten und oben vom angegebenen Widerstandswert
+* Calculs de pourcentage simples
+* Correction à la baisse et à la hausse de la valeur de résistance indiquée
 
 ---
 [question:EC112]

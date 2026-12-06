@@ -1,6 +1,6 @@
-Im Abschnitt [sec:sporadic_e_1] haben wir bereits Sporadic-E kennengelernt: Dabei entstehen in etwa $\qtyrange{100}{110}{\kilo\meter}$ Höhe kleinräumige, stark ionisierte Bereiche, die Funkwellen zurück zur Erde brechen und so in den Sommermonaten große Reichweiten ermöglichen, deren Auftreten jedoch nicht vorhersehbar ist.
+Dans la section [sec:sporadic_e_1], nous avons déjà fait connaissance avec l'E sporadique : À une hauteur d'environ $\qtyrange{100}{110}{\kilo\meter}$, se forment des zones de petite taille, fortement ionisées, qui réfractent les ondes radio vers la terre et permettent ainsi de grandes portées pendant les mois d'été, mais dont l'apparition n'est pas prévisible.
 
-Hier wird das Thema noch etwas vertieft: Da die Brechung bei Sporadic E in Bedingungen in der in niedrigerer Höhe befindlichen E-Region erfolgt, ist die maximale Sprungdistanz mit höchstens $\qty{2200}{\kilo\meter}$ geringer als bei Ausbreitung über die F-Region. Dafür ist aber die tote Zone deutlich kleiner, es gelingen daher Funkverbindungen über deutlich kürzere Distanzen. Man spricht daher bei Sporadic E auch von *Short Skip* Bedingungen (engl. *short skip* = "kurzer Sprung").
+Ici, le sujet est approfondi un peu plus : Comme la réfraction lors de l'E sporadique se produit dans la couche E située à une hauteur plus basse, la distance de saut maximale est plus faible, avec au plus $\qty{2200}{\kilo\meter}$, que lors de la propagation via la couche F. En revanche, la zone morte est nettement plus petite, ce qui permet d'établir des liaisons radio sur des distances nettement plus courtes. On parle donc également de conditions *Short Skip* (anglais *short skip* = « saut court ») pour l'E sporadique.
 
 [question:EH218]
 [question:EH304]

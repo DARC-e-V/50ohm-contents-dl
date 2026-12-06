@@ -1,58 +1,38 @@
-* Jede Frequenznutzung bedarf einer vorherigen *Frequenzzuteilung*
-* Verankert im Fernmeldegesetz (FMG)
-* Einzelzuteilung
-  * Einem Unternehmen, z.B. Betriebsfunk
-* Allgemeinzuteilung
-  * Allgemeinheit oder bestimmter Personenkreis, z.B. Funkamateure
-* Dokumentiert im Nationalen Frequenzzuweisungsplan (NaFZ) des BAKOM
+* Toute utilisation de fréquence nécessite une *attribution de fréquence* préalable
+* Ancrée dans la loi sur les télécommunications (TKG)
+* Attribution individuelle
+  * À une entreprise, par exemple pour les radiocommunications professionnelles
+* Attribution générale
+  * Pour le grand public, par exemple pour le radioamateurisme
 
 ---
 
-* Amateurfunk darf nur auf den zugeteilten Frequenzen durchgeführt werden
-* Frequenzbereiche sind zwar international vereinbart
-* *Aber* die nationalen Bestimmungen sind massgebend
+* Le radioamateurisme ne peut être pratiqué que sur les fréquences attribuées
+* Les plages de fréquences sont bien convenues au niveau international
+* *Cependant*, les réglementations nationales font foi
 
 ---
-[question:VO034]
+[question:VE102]
 ---
-[question:VO037]
+[question:VD701]
 ---
-## Frequenzbereiche für den Amateurfunkdienst
-
-* Sind in der Schweiz im Anhang 4 der *VVNF* geregelt
-* Zwei Tabellen: Amateurfunkzulassung (HB9) und NOVICE (HB3)
-* Senden nur auf den der Zulassung zugewiesenen Frequenzen
-
+[question:VC110]
 ---
-## Nutzungsbestimmungen
+## Plages de fréquences pour le service d'amateur
 
-* Z.B. maximale Leistung
-* Teilweise nur sekundäre Nutzung: primären Dienst nicht stören
-* Für einige Frequenzen ist eine Meldung an das BAKOM nötig (elektronisch)
+* En Allemagne, elles sont définies à l'annexe 1 de l'*ordonnance sur le radioamateurisme (AFuV)*
+* Émission uniquement sur les fréquences attribuées à la classe de certificat
+* Autres conditions d'utilisation à respecter
+* Il existe des dispositions et communications contraignantes complémentaires
+* Publiées dans le journal officiel et sur le site web de l'Office fédéral des réseaux (BNetzA)
 
 ---
-[question:VN008]
----
-[question:VN009]
----
-## Hilfstabelle
+[photo:99:n_frequenzbereiche_afuv_anlage_1:Vue d'ensemble tabulaire, annexe 1, AFuV (correction nécessaire dans les puissances pour la classe N)]
 
-<left>
-[photo:1004:hb9_frequenzen:Ausschnitt der Hilfstabelle]
-</left>
-<right>
-* Anhang 4 VVNF = „Hilfstabelle“
-* Wird an der Prüfung abgegeben
-* Nicht auswendig lernen, sondern richtig lesen können
-</right>
-
+<note>
+Pour la classe N, la puissance ERP indiquée dans le tableau officiel est désormais « 6,1 W ERP » sur 2 m et 70 cm. Techniquement équivalent, mais avec une base de calcul différente. Le graphique ici doit encore être mis à jour.
+</note>
 ---
-[photo:1005:Legende_zu_Verweiszeichen:Legende zu den Verweiszeichen]
+[question:VD101]
 ---
-[question:VO004]
----
-[question:VO005]
----
-[question:VO010]
----
-[question:VO019]
+[question:VD702]

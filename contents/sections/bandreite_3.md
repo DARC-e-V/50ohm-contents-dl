@@ -1,21 +1,11 @@
-Bei der Beurteilung der Bandbreite einer Funkaussendung wird unter anderem die belegte Bandbreite betrachtet. Sie ist im internationalen Radioreglement (Radio Regulations) der ITU unter Ziffer 1.153 definiert und bildet auch für den Funkverkehr in der Schweiz die massgebliche technische Grundlage.
-
-Hierbei müssen sich $\qty{99}{\percent}$ der Sendeleistung innerhalb der Grenzen der geforderten Bandbreite befinden. Somit darf maximal $\qty{0,5}{\percent}$ der Sendeleistung auf angrenzende Bandbereiche unter- und oberhalb des Sendesignals entfallen.
-
-Die belegte Bandbreite ist von der notwendigen Bandbreite zu unterscheiden. Letztere bezeichnet den Frequenzbereich, der für die Übertragung der Information mit der erforderlichen Geschwindigkeit und Qualität gerade ausreicht.
-
-Die Einhaltung einer möglichst schmalen belegten Bandbreite ist insbesondere bei FM-Aussendungen wichtig. Eine zu grosse Frequenzhub oder eine zu hohe Modulationsfrequenz kann zu einer Verbreiterung des ausgesendeten Signals führen und dadurch benachbarte Funkkanäle beeinträchtigen.
+Pour évaluer les exigences légales concernant la bande passante d’une émission, la réglementation sur la radio amateur considère la puissance moyenne d’émission dans la plage de fréquences émise. Ainsi, 99 % de la puissance d’émission doivent se situer dans les limites de la bande passante requise. Par conséquent, au maximum 0,5 % de la puissance d’émission peut être répartie sur les plages de fréquences adjacentes en dessous et au-dessus du signal émis. Cela est particulièrement important pour les émissions en modulation de fréquence (FM).
 
 <margin>
-[picture:1121:bandbreite_leistungsverteilung:Leistungsverteilung einer Aussendung]
+[picture:1121:bandbreite_leistungsverteilung:Répartition de la puissance d’une émission]
 </margin>
 
 <tip>
-Für die Messung der Leistungsanteile hinsichtlich einer Aussendung und deren Bandbreite ist ein Spektrumanalysator erforderlich. Hierbei haben moderne Geräte oft integrierte mathematische Funktionen, so dass die mittlere Leistung innerhalb einer bestimmten Bandbreite rechnerisch ermittelt werden kann (Kanalleistungsmessung, Nachbarkanalleistungsmessung). Genauere Informationen hierzu können der Bedienungsanleitung des jeweiligen Gerätes entnommen werden.
+Pour mesurer les parts de puissance relatives à une émission et sa bande passante, un analyseur de spectre est nécessaire. Les appareils modernes disposent souvent de fonctions mathématiques intégrées, permettant de déterminer par calcul la puissance moyenne dans une bande passante donnée (mesure de la puissance de canal, mesure de la puissance adjacente). Pour plus d’informations, veuillez consulter le manuel d’utilisation de l’appareil concerné.
 </tip>
-
-<indepth>
-Für Interessierte ist hier der Link auf das [Radio Reglement](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf ) angegeben. Eine detaillierte Kenntnis des Radio Reglements geht aber weit über das an der Prüfung verlangte Wissen hinaus.
-</indepth>
 
 [question:AE101]

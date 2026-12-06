@@ -1,6 +1,6 @@
 <left>
-* Eine Reihenschaltung von Widerständen nennt man auch Spannungsteiler, weil die Spannungen sich an den Widerständen aufteilen.
-* Je größer der Widerstand, desto größer die Spannung, die an ihm abfällt.
+* Une association de résistances en série est aussi appelée diviseur de tension, car les tensions se répartissent aux bornes des résistances.
+* Plus la résistance est grande, plus la tension à ses bornes est élevée.
 </left>
 <right>
 [picture:819:e_spannungsteiler:Spannungsteiler]
@@ -9,7 +9,7 @@
 ---
 
 <left>
-* Das kann man mathematisch in folgender Formel ausdrücken (Formelsammlung):
+* On peut exprimer cela mathématiquement par la formule suivante (recueil de formules) :
 
 $\dfrac{U_{1}}{U_{2}} = \dfrac{R_{1}}{R_{2}}$
 </left>
@@ -19,13 +19,13 @@ $\dfrac{U_{1}}{U_{2}} = \dfrac{R_{1}}{R_{2}}$
 
 ---
 
-Wie geht man an die Aufgaben ran?
+Comment aborder les exercices ?
 
-* Beispiele:
-* Wenn $R_{1}$ drei mal so groß wie $R_{2}$ ist, ist $U_{1}$ drei mal so groß wie $U_{2}$.
-* Wenn $R_{1}$ $\frac{1}{3}$ so groß wie $R_{2}$ ist, ist $U_{1}$ $\frac{1}{3}$ so groß wie $U_{2}$.
+* Exemples :
+* Si $R_{1}$ est trois fois plus grande que $R_{2}$, alors $U_{1}$ est trois fois plus grande que $U_{2}$.
+* Si $R_{1}$ est $\frac{1}{3}$ fois plus petite que $R_{2}$, alors $U_{1}$ est $\frac{1}{3}$ fois plus petite que $U_{2}$.
 
-Schauen wir uns dazu zwei Aufgaben an.
+Examinons deux exercices à ce sujet.
 
 ---
 
@@ -37,8 +37,8 @@ Schauen wir uns dazu zwei Aufgaben an.
 
 ---
 <left>
-* Die Summe der Spannungsabfälle ist gleich der Spannung, die aus der Spannungsquelle herauskommt.
-* Das kann man mathematisch in folgender Formel ausdrücken (Formelsammlung):
+* La somme des chutes de tension est égale à la tension fournie par la source de tension.
+* On peut l'exprimer mathématiquement par la formule suivante (recueil de formules) :
 
 $U_g = U_{1} + U_{2}$
 </left>
@@ -50,7 +50,7 @@ $U_g = U_{1} + U_{2}$
 ---
 
 <left>
-* Hat man eine Gesamtspannung und muss $U_{2}$ berechnen, können wir ebenfalls auf eine Formel aus der Formelsammlung zurückgreifen:
+* Si l'on dispose d'une tension totale et qu'il faut calculer $U_{2}$, on peut également utiliser une formule du recueil de formules :
 
 $\dfrac{U_{2}}{U_g} = \dfrac{R_{2}}{R_{1} + R_{2}}$
 </left>
@@ -61,11 +61,11 @@ $\dfrac{U_{2}}{U_g} = \dfrac{R_{2}}{R_{1} + R_{2}}$
 ---
 
 <left>
-* Diese muss man noch zu $U_{2}$ umstellen, indem man auf beiden Seiten mit $U_g$ multipliziert, dann erhält man:
+* Il faut encore isoler $U_{2}$ en multipliant les deux côtés par $U_g$, ce qui donne :
   
 $U_{2} = \dfrac{R_{2}}{R_{1} + R_{2}} \cdot U_g$
   
-* Damit kann man sich dann auch an die nächste Aufgabe heranwagen.
+* Cela permet ensuite de résoudre l'exercice suivant.
 </left>
 <right>
 [picture:819:E 63. Spannungsteiler:Spannungsteiler]

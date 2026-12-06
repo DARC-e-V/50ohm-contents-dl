@@ -1,17 +1,17 @@
-* Überreichweiten können im VHF-Bereich durch troposphärische Inversionsschichten auftreten
-* Diese Schichten entstehen an Übergängen zwischen warmen und kalten Luftschichten
-* Funkwellen können von diesen Schichten reflektiert werden und über größere Entfernungen zurück zur Erde geleitet werden
+* Les portées exceptionnelles peuvent survenir dans la bande VHF en raison de couches d'inversion troposphérique
+* Ces couches se forment aux interfaces entre des masses d'air chaudes et froides
+* Les ondes radio peuvent être réfléchies par ces couches et guidées sur de plus longues distances jusqu'à la terre
 
 ---
 ### Ducting
 
 <left>
-[picture:987:a_tropo:Ausbreitung über Ducting]
+[picture:987:a_tropo:Propagation par ducting]
 </left>
 <right>
-* Tritt auf, wenn Funkwellen zwischen zwei Inversionsschichten eingeschlossen werden
-* Diese Inversionsschichten wirken wie ein natürlicher Wellenleiterkanal
-* Ducting kann die Funkwellen über Entfernungen von über 1000 Kilometern tragen
+* Se produit lorsque les ondes radio sont piégées entre deux couches d'inversion
+* Ces couches d'inversion agissent comme un guide d'ondes naturel
+* Le ducting peut transporter les ondes radio sur des distances dépassant 1000 kilomètres
 </right>
 
 ---

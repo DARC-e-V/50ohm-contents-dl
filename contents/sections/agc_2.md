@@ -1,23 +1,23 @@
-Im Abschnitt [sec:agc_1] haben wir die AGC (Automatic Gain Control) bereites kennen gelernt. Bei starken Eingangssignalen wird durch die AGC die Verstärkung von Verstärkerstufen im Empfängerzweig reduziert und bei schwachen Eingangssignalen entsprechend erhöht. Hierdurch wird die Amplitude des demodulierten Signals und damit die Lautstärke des NF-Signals konstant gehalten.
+Dans la section [sec:agc_1], nous avons déjà abordé l'AGC (Automatic Gain Control). Pour les signaux d'entrée forts, l'AGC réduit le gain des étages amplificateurs dans la branche de réception, et pour les signaux d'entrée faibles, il l'augmente en conséquence. Ainsi, l'amplitude du signal démodulé et donc le volume du signal BF sont maintenus constants.
 
-Ohne eine AGC würden starke Signale die NF übersteuern und schwache Signale nur sehr leise in der NF hörbar sein. Die NF-Lautstärke müsste immer von Hand nachgeregelt werden. Die AGC gleicht somit die Dynamik des Empfangssignals aus und passt die Empfindlichkeit des Empfängerzweiges in Abhängigkeit der HF-Eingangssignale dynamisch an.
+Sans AGC, les signaux forts satureraient la BF et les signaux faibles ne seraient audibles en BF qu'à très faible volume. Le volume BF devrait toujours être réglé manuellement. L'AGC compense ainsi la dynamique du signal reçu et ajuste dynamiquement la sensibilité de la branche de réception en fonction des signaux d'entrée HF.
 
 [question:AF224]
 
 <margin>
-[picture:1055:e_agc:AGC im Überlagerungsempfänger]
+[picture:1055:e_agc:AGC dans le récepteur superhétérodyne]
 </margin>
 
 ---
 
-Damit die AGC die Verstärkung automatisch an die Stärke des Empfangssignals anpassen kann, benötigt sie eine Information über dessen Amplitude. Dazu kann ein Teil des ZF-Signals gleichgerichtet und anschließend geglättet werden, wie in Abbildung [ref:e_agc_regelspannung] gezeigt.
+Pour que l'AGC puisse ajuster automatiquement le gain en fonction de l'intensité du signal reçu, il a besoin d'une information sur son amplitude. Pour cela, une partie du signal FI peut être redressée puis lissée, comme illustré dans la figure [ref:e_agc_regelspannung].
 
-Die Diode richtet das hochfrequente ZF-Signal gleich. Ein nachgeschaltetes RC-Glied unterdrückt die schnellen Wechselanteile, sodass eine Gleichspannung entsteht, deren Höhe von der Amplitude des ZF-Signals abhängt. Je stärker das empfangene Signal ist, desto größer ist auch der Betrag dieser Spannung. 
+La diode redresse le signal FI haute fréquence. Un circuit RC en aval supprime les composantes alternatives rapides, de sorte qu'une tension continue est générée, dont la valeur dépend de l'amplitude du signal FI. Plus le signal reçu est fort, plus la valeur absolue de cette tension est grande.
 
-Diese *Regelspannung* wird zu den regelbaren HF- oder ZF-Verstärkerstufen zurückgeführt und dort zur Steuerung ihrer Verstärkung verwendet. Auf diese Weise entsteht ein geschlossener Regelkreis: Ein stärkeres Empfangssignal führt zu einer stärkeren Regelwirkung und damit zu einer geringeren Verstärkung.
+Cette *tension de commande* est renvoyée aux étages amplificateurs HF ou FI réglables et utilisée pour contrôler leur gain. De cette manière, une boucle de régulation fermée est créée : un signal reçu plus fort entraîne une action de régulation plus forte et donc un gain plus faible.
 
 <margin>
-[picture:142:e_agc_regelspannung:AGC-Regelspannung]
+[picture:142:e_agc_regelspannung:Tension de commande AGC]
 </margin>
 
 [question:AD503]

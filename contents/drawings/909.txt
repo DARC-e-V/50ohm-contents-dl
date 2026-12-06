@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Diagramm mit einem zweidimensionalen Koordinatensystem. Der waagerechte Pfeil ist mit "f" beschriftet. Eine blaue vertikale Fläche ist bei etwa 430,0075 MHz markiert und trägt die Markierung "f_T". Darunter steht "70 cm Band" mit einer Linie und Pfeilen, die nach links und rechts weisen.
+Diagramme avec un système de coordonnées bidimensionnel. La flèche horizontale est étiquetée « f ». Une zone verticale bleue est marquée à environ 430,0075 MHz et porte l’étiquette « f_T ». En dessous, « bande de 70 cm » est écrit avec une ligne et des flèches pointant vers la gauche et la droite.

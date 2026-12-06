@@ -1,27 +1,28 @@
-## Betriebliche Abkürzungen
+## Abréviations opérationnelles
 
-| l: Abkürzung | X: Bedeutung |
-| CQ | allgemeiner Anruf |
-| CW | Continuous Wave; Morsetelegrafie |
-| DX | große Entfernung oder weit entfernte Station |
-| RX | Empfänger |
-| TX | Sender |
-| TRX | Transceiver oder Sendeempfänger |
+| l: Abréviation | X: Signification |
+| CQ | Appel général |
+| CW | Continuous Wave ; télégraphie Morse |
+| DX | Grande distance ou station lointaine |
+| RX | Récepteur |
+| TX | Émetteur |
+| TRX | Émetteur-récepteur |
 
 <note>
-Die international verständlichen Abkürzungen sparen Zeit und helfen über Sprachgrenzen hinweg. Ein SWL arbeitet im RX-Betrieb.
+Les abréviations internationalement reconnues permettent d’économiser du temps et facilitent la communication au-delà des barrières linguistiques. Un SWL travaille en mode réception (RX).
 </note>
 
 ---
 
-### Ein allgemeiner Anruf
+### Un appel général
 
 *CQ CQ CQ de DL1ABC*
 
-* *CQ* richtet sich an alle empfangenden Stationen
-* *de* bedeutet *von*
-* danach folgt das Rufzeichen der rufenden Station
-* für SWLs eine gute Gelegenheit, das erste Rufzeichen sicher aufzunehmen
+
+* *CQ* s’adresse à toutes les stations en réception
+* *de* signifie *de la part de*
+* suit ensuite l’indicatif de la station appelante
+* pour les SWL, une bonne occasion de noter correctement leur premier indicatif
 
 ---
 

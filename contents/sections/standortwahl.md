@@ -1,13 +1,13 @@
-Bei der Standortwahl einer Antenne ist zu beachten, dass man Wechselwirkungen mit anderen elektrischen Installationen und Geräten in der eigenen Wohnung und bei Nachbarn vermeiden sollte. Solche Wechselwirkungen können sowohl den eigenen Funkempfang stören als auch im Sendebetrieb die Funktionsweise anderer Geräte.
+Lors du choix de l’emplacement d’une antenne, il faut veiller à éviter les interactions avec d’autres installations et appareils électriques dans son propre logement ainsi que chez les voisins. De telles interactions peuvent perturber non seulement la réception radioélectrique, mais aussi, en fonctionnement en émission, le bon fonctionnement d’autres appareils.
 
-Eine erste Regel ist, dass eine Antenne möglichst im Außenbereich angebracht werden sollte, damit eine Kopplung zwischen der Antenne und elektrischen Leitungen im Haus möglichst vermieden werden kann. 
+Une première règle consiste à installer l’antenne de préférence en extérieur, afin de réduire autant que possible le couplage entre l’antenne et les lignes électriques du bâtiment.
 
 %TODO: Distraktor "in geringerem Maß Ausstrahlungen unterworfen" scheint nicht ganz falsch zu sein.
 [question:EG223]
 
-Im Kurzwellenbereich bietet es sich an, die Antenne möglichst rechtwinklig vom Haus wegzuführen. Dadurch wird vermieden, dass sich die Antenne parallel zu elektrischen Leitungen befindet.
+En ondes courtes, il est conseillé de guider l’antenne à angle droit par rapport au bâtiment. Cela permet d’éviter que l’antenne ne soit parallèle aux lignes électriques.
 [question:EJ110]
 
-Richtantennen sollten grundsätzlich so hoch und so weit entfernt wie möglich entfernt positioniert werden, da die Feldstärke (selbst in Hauptstrahlrichtung) mit der Entfernung abnimmt.
+Les antennes directives doivent en principe être placées aussi haut et aussi loin que possible, car l’intensité de champ (même dans la direction principale de rayonnement) diminue avec la distance.
 
 [question:EG112]

@@ -1,5 +1,5 @@
-## Vorwort
+## Avant-propos
 
-* Dieser Foliensatz basiert auf dem Online-Lehrgang auf [50Ohm.de](https://50ohm.de)
-* Jedes Kapitel ist ein Foliensatz mit mehreren Sektionen
-* Die Sektionen sind als vertikale Slides angeordnet
+* Cet ensemble de diapositives est basé sur le cours en ligne disponible sur [50Ohm.de](https://50ohm.de)
+* Chaque chapitre est présenté sous forme d’un ensemble de diapositives avec plusieurs sections
+* Les sections sont organisées sous forme de diapositives verticales

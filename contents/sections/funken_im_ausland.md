@@ -1,52 +1,52 @@
-Mit einer Amateurfunkzulassung ist es unter bestimmten Voraussetzungen möglich, auch im Ausland Funkbetrieb aufzunehmen. Dazu haben viele Staaten ein Abkommen geschlossen, welches Funkbetrieb bei vorübergehendem Aufenthalt im Ausland und die gegenseitige Anerkennung von Amateurfunkzeugnissen regelt.
-Das Abkommen wurde durch die Mitgliedsstaaten der *Europäischen Konferenz der Verwaltungen für Post und Telekommunikation* (Conférence Européenne des Administrations des Postes et des Télécommunications, CEPT) ausgearbeitet.
+Avec une autorisation de radioamateurisme, il est possible, sous certaines conditions, d'effectuer des opérations radio à l'étranger. Pour cela, de nombreux États ont conclu un accord qui réglemente les opérations radio lors d'un séjour temporaire à l'étranger et la reconnaissance mutuelle des certificats de radioamateurisme.
+Cet accord a été élaboré par les États membres de la *Conférence européenne des administrations des postes et des télécommunications* (CEPT).
 
-Das Abkommen der CEPT besteht aus den in der Tabelle [ref:n_funken_im_ausland_cept_empfehlungen] genannten Empfehlungen. Keine Sorge, die einzelnen Empfehlungen muss man nicht auswendig lernen. In der Prüfung reicht es, die wichtigsten Regelungen zu kennen.
+L'accord de la CEPT comprend les recommandations mentionnées dans le tableau [ref:n_funken_im_ausland_cept_empfehlungen]. Ne vous inquiétez pas, il n'est pas nécessaire de mémoriser chaque recommandation individuellement. Pour l'examen, il suffit de connaître les principales réglementations.
 
 <margin>
-| l: CEPT-Empfehlung | X: Erläuterung |
-| ERC-Report 32 | Grundlage für ECC Report (05) 06 |
+| l: Recommandation CEPT | X: Explication |
+| ERC-Report 32 | Base pour ECC Report (05) 06 |
 | ECC-Empfehlung (05) 06 | HB3 |
 | T/R 61-01 | HB9 |
 | T/R 61-02 | HAREC |
-[table:n_funken_im_ausland_cept_empfehlungen:CEPT-Empfehlungen]
+[table:n_funken_im_ausland_cept_empfehlungen:Recommandations CEPT]
 </margin>
 
 [question:VB104]
 
 ---
 
-Nicht alle Mitgliedsstaaten der CEPT setzen die Regelungen zum Amateurfunk auch um. Amateurfunkbetrieb darf daher nur in den Staaten durchgeführt werden, welche die CEPT-Regelungen auch anwenden. Man darf dort keinen festen Wohnsitz haben und sich nur vorübergehend für bis zu 3 Monaten dort aufhalten.
+Tous les États membres de la CEPT ne mettent pas en œuvre les réglementations relatives au radioamateurisme. Par conséquent, les opérations radioamateur ne peuvent être effectuées que dans les États qui appliquent les règles de la CEPT. On ne doit pas y avoir de résidence fixe et ne s'y trouver que temporairement, pour une durée maximale de 3 mois.
 
-% Bittet die USKA etwas ähnliches?
+% L'USKA propose-t-elle quelque chose de similaire ?
 <tip>
-In der [CEPT-Länderliste](https://50ohm.de/cll) des DARC-Auslandsreferat kann für jedes Land nachgeschlagen werden, welche Regelungen dort genau gelten und zu beachten sind.
+Dans la [liste des pays CEPT](https://50ohm.de/cll) du service des relations internationales du DARC, on peut vérifier pour chaque pays quelles réglementations s'appliquent exactement et doivent être respectées.
 
-[Jetzt Mitglied im DARC werden!](https://50ohm.de/mw)
+[Devenez membre du DARC maintenant !](https://50ohm.de/mw)
 </tip>
 
 [question:VB106]
 [question:VB107]
 [question:VB109]
 
-Man muss wissen, dass es Staaten gibt, die dieser Konferenz nicht angehören, aber trotzdem die Regelungen der CEPT teilweise oder ganz anwenden, z. B. die USA und Australien. 
+Il faut savoir qu'il existe des pays qui ne font pas partie de cette conférence mais qui appliquent néanmoins partiellement ou totalement les règles de la CEPT, par exemple les États-Unis et l'Australie.
 
 [question:VB108]
 
 ---
 
-Wenn man im Ausland funkt, muss das mit einem zusätzlichen Rufzeichenpräfix gekennzeichnet werden. Nehmen wir beispielsweise an, die Funkamateure mit den Rufzeichen HB3YPA und HB9EVT reisen nach Deutschland und wollen dort funken. Abhängig von der Klasse muss in der Schweiz ein anderer Präfix verwendet werden, DO für die HB3er und DL für die HB9er. In Deutschland müssen die beiden Funkamateure also die Rufzeichen DO/HB3YPA bzw. DL/HB9EVT verwenden. In anderen Ländern gibt es ähnliche Regelungen. Welcher Präfix jeweils verwendet werden muss, ist von Land zu Land unterschiedlich. 
+Lorsqu'on opère à l'étranger, cela doit être indiqué par un préfixe d'indicatif d'appel supplémentaire. Supposons, par exemple, que les radioamateurs avec les indicatifs HB3YPA et HB9EVT voyagent en Allemagne et souhaitent y opérer. Selon la classe, un préfixe différent doit être utilisé en Suisse, DO pour les HB3 et DL pour les HB9. En Allemagne, les deux radioamateurs doivent donc utiliser les indicatifs DO/HB3YPA et DL/HB9EVT respectivement. Dans d'autres pays, des règles similaires existent. Le préfixe à utiliser varie d'un pays à l'autre.
 
 
 <attention>
-Die Trennung zwischen dem ausländischen Präfix und dem eigenen Rufzeichen soll durch das Wort „stroke“ erfolgen!
+La séparation entre le préfixe étranger et son propre indicatif d'appel doit se faire par le mot « stroke » !
 </attention>
 
 [question:BD213]
 [question:BD214]
 
 
-Ausländischen Funkamateure dürfen auf Grundlage der CEPT-Regelungen in der Schweiz Funkbetrieb aufnehmen. Je nachdem welcher Klasse die Amateurfunkzulassung aus dem Heimatland in der Schweiz zugeordnet ist, muss er das Prefix *HB3/* oder *HB9/* seinem persönlichen Rufzeichen voranstellen.
+Sur la base des règles de la CEPT, les radioamateurs étrangers peuvent effectuer des opérations radio en Suisse. Selon la classe à laquelle l'autorisation de radioamateurisme du pays d'origine est attribuée en Suisse, il doit ajouter le préfixe *HB3/* ou *HB9/* devant son indicatif d'appel personnel.
 
 [question:VB110]
 [question:BD212]
@@ -54,22 +54,22 @@ Ausländischen Funkamateure dürfen auf Grundlage der CEPT-Regelungen in der Sch
 
 ---
 
-Die Empfehlungen der CEPT werden ausschließlich für persönliche Rufzeichen angewendet. Der Betrieb einer Klubstation bedarf immer der Beantragung einer Gastgenehmigung. Eine Gastzulassung benötigt man auch für einen Betrieb einer Amateurfunkstation, wenn das Land die CEPT-Empfehlung nicht anwendet.
+Les recommandations de la CEPT s'appliquent exclusivement aux indicatifs d'appel personnels. L'exploitation d'une station de club nécessite toujours une demande d'autorisation d'invité. Une autorisation d'invité est également nécessaire pour exploiter une station de radioamateur si le pays n'applique pas la recommandation de la CEPT.
 
 [question:VB114]
 [question:VB113]
 
-Wie in der Schweiz gibt es in den einzelnen CEPT-Ländern unterschiedliche nationale Regelungen für den Amateurfunk. Nur weil in der Schweiz beispielsweise das $\qty{6}{\meter}$-Band für HB9 freigegeben ist, bedeutet das nicht automatisch, dass man auch im Ausland das $\qty{6}{\meter}$-Band verwenden darf. Man muss sich den Bestimmungen und Auflagen des Gastlandes anpassen.
+Comme en Suisse, les différents pays de la CEPT ont des réglementations nationales différentes pour le radioamateurisme. Le fait que, par exemple, la bande des $\qty{6}{\meter}$ soit autorisée pour HB9 en Suisse ne signifie pas automatiquement que l'on peut également utiliser la bande des $\qty{6}{\meter}$ à l'étranger. Il faut se conformer aux dispositions et exigences du pays d'accueil.
 
 [question:VB111]
 [question:VB112]
 
-% Bietet die USKA etwas ähnliches?
+% L'USKA propose-t-elle quelque chose de similaire ?
 <tip>
-Durchquert man bei einer Reise ein Land, in dem die Amateurfunkzulassung nicht anerkannt wird, sollte man sich vorher informieren, ob Funkgeräte transportiert werden dürfen, und sich gegebenenfalls eine entsprechende Erlaubnis einholen. Das [DARC-Auslandsreferat](https://50ohm.de/ra) kann Mitgliedern bei der Klärung dieser Fragen helfen.
+Si l'on traverse un pays lors d'un voyage où l'autorisation de radioamateurisme n'est pas reconnue, il faut se renseigner à l'avance si les équipements radio peuvent être transportés et, le cas échéant, obtenir une autorisation correspondante. Le [service des relations internationales du DARC](https://50ohm.de/ra) peut aider ses membres à clarifier ces questions.
 </tip>
 
-Verlegt man seinen Wohnsitz länger als 3 Monate oder dauerhaft ins Ausland, kann man auf Grundlage der CEPT-Novice-Amateurfunk-Prüfungsbescheinigung oder der Harmonized Amateur Radio Examination Certificate (HAREC) dort vereinfacht eine Amateurfunkzulassung beantragen, ohne erneut eine Prüfung ablegen zu müssen. Der Schweizer "Einsteigerausweis für Funkamateurinnen und Funkamateure" (HB3) ist zugleich eine CEPT-Novice-Amateurfunk-Prüfungsbescheinigung und das Schweizer "Fähigkeitszeugnis für den Amateurfunk" ist gleichzeitig eine HAREC-Bescheinigung. 
+Si l'on déménage à l'étranger pour plus de 3 mois ou de manière permanente, on peut demander une autorisation de radioamateurisme simplifiée sur la base de l'attestation d'examen CEPT-Novice-Amateurfunk ou du certificat d'examen harmonisé de radioamateurisme (HAREC), sans avoir à repasser un examen. La « licence d’initiation pour les radioamateurs » suisse (HB3) est également une attestation d'examen CEPT-Novice-Amateurfunk et le « certificat de capacité pour le service radioamateur » suisse est en même temps une attestation HAREC.
 
 [question:VB102]
 [question:VB103]
@@ -81,8 +81,8 @@ Verlegt man seinen Wohnsitz länger als 3 Monate oder dauerhaft ins Ausland, kan
 </latexonly>
 
 ---
-% Text muss noch erfunden werden
-NEU HB: Abschnitt zu HB0
+% Le texte doit encore être inventé
+NOUVEAU HB : Section sur HB0
 [question:BD215]
 [question:BD216]
 [question:BD217]

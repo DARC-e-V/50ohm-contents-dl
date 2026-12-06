@@ -1,48 +1,48 @@
-Bereits aus dem Kapitel [sec:halbleiter] ist die Grundfunktion der Diode bekannt: sie lässt Strom nur in einer Richtung fließen, nämlich wenn die an der Anode anliegende Spannung ($U_a$) größer ist als die Spannung an der Kathode ($U_k$), vgl. Abbildung [ref:e_diode_u_i].
+La fonction de base de la diode est déjà connue du chapitre [sec:halbleiter] : elle ne laisse passer le courant que dans une seule direction, à savoir lorsque la tension appliquée à l'anode ($U_a$) est supérieure à la tension à la cathode ($U_k$), cf. figure [ref:e_diode_u_i].
 
 <margin>
-[picture:859:e_diode_u_i:Spannungen und Strom an einer Diode mit Vorwiderstand]
+[picture:859:e_diode_u_i:Tensions et courant sur une diode avec résistance en série]
 </margin>
 
-Mathematisch können wir diese Forderung so schreiben:
+Mathématiquement, nous pouvons écrire cette condition ainsi :
 
 $U_d = U_a - U_k > 0$
 
-Ist allerdings $U_d$ nur ein ganz wenig größer als 0, fließt noch kein merkbarer Strom. Sobald $U_d$ eine Schwellspannung überschreitet, fliesst ein grosser Strom. Diese Schwellspannung ist von der Bauart der Diode abhängig und heisst auch Flussspannung, weil bei ihrem Überschreiten so richtig viel Strom fliesst. Das liegt an der *exponentiellen Kennlinie* einer Diode. 
+Cependant, si $U_d$ est seulement un tout petit peu supérieur à 0, aucun courant perceptible ne circule encore. Dès que $U_d$ dépasse une tension de seuil, un courant important circule. Cette tension de seuil dépend de la construction de la diode et est aussi appelée tension directe, car lorsqu'elle est dépassée, le courant circule vraiment beaucoup. Cela est dû à la *caractéristique exponentielle* d'une diode.
 
 <margin>
-[picture:861:e_diode_kennlinie_iu:Kennlinie einer Diode]
+[picture:861:e_diode_kennlinie_iu:Caractéristique d'une diode]
 </margin>
 
 <indepth>
-Der Diodenstrom ist durch eine exponentielle Gleichung gegeben. "Exponentiell" heisst sie, weil sich die unabhängige Variable $U_d$ im Exponenten, also der "Hochzahl" befindet.
+Le courant de la diode est donné par une équation exponentielle. Elle est dite « exponentielle » car la variable indépendante $U_d$ se trouve dans l'exposant, c'est-à-dire la « puissance ».
 
 $I_d = I_S \left(e^{\frac{U_d}{U_T}}-1\right)$
 
-$e$ ist die sogenannte Euler'sche Zahl ($e\approx 2,718$), $U_T$ eine Konstante, die bei Raumtemperatur etwa $\qty{26}{\milli\volt}$ beträgt.
+$e$ est le nombre dit d'Euler ($e\approx 2,718$), $U_T$ une constante qui vaut environ $\qty{26}{\milli\volt}$ à température ambiante.
 
-$I_S$ ist hier der *Sperrsättigungsstrom*, das ist der sehr kleine Strom, der bei negativen Spannungen durch die Diode fließt. Der Wert von $I_S$ hängt neben ein paar Parametern der Diode, wie der Diodenfläche, vor allem auch vom verwendeten Halbleitermaterial ab. Bei Materialien wie Germanium (Ge) mit einer geringen *Energiebandlücke* (darauf gehen wir im Abschnitt [sec:diode_2] näher ein) ist $I_S$ größer, bei Materialien mit größerer Energiebandlücke ist $I_S$ kleiner. 
+$I_S$ est ici le *courant de saturation inverse*, c'est le très faible courant qui traverse la diode pour des tensions négatives. La valeur de $I_S$ dépend, outre quelques paramètres de la diode comme la surface de la diode, surtout du matériau semi-conducteur utilisé. Pour des matériaux comme le germanium (Ge) avec une faible *largeur de bande interdite* (nous y reviendrons plus en détail dans la section [sec:diode_2]), $I_S$ est plus grand ; pour des matériaux avec une largeur de bande interdite plus grande, $I_S$ est plus petit.
 </indepth>
 
 [question:EC501]
 
-Betrachten wir eine Diodenkennlinie in Abbildung [ref:e_diode_kennlinie_iu], so steigt der Diodenstrom bei positiven $U_d$ ab einer gewissen Spannung steil an. Diese Spannung wird auch als *Schwellspannung* $U_{th}$ bezeichnet, sie ist aber nur Ausdruck der unterschiedlichen $I_S$: je kleiner $I_S$, desto höher ist die Schwellspannung. 
+En considérant une caractéristique de diode dans la figure [ref:e_diode_kennlinie_iu], le courant de la diode augmente fortement pour des $U_d$ positifs à partir d'une certaine tension. Cette tension est aussi appelée *tension de seuil* $U_{th}$, mais elle n'est que l'expression des différents $I_S$ : plus $I_S$ est petit, plus la tension de seuil est élevée.
 
-Als Anhaltspunkte für die Schwellspannung von Dioden können wir für Germanium (Ge) etwa $\qtyrange{0,2}{0,3}{\volt}$ und für Silizium (Si) etwa $\qtyrange{0,6}{0,7}{\volt}$ angeben.
+Comme points de repère pour la tension de seuil des diodes, nous pouvons indiquer pour le germanium (Ge) environ $\qtyrange{0,2}{0,3}{\volt}$ et pour le silicium (Si) environ $\qtyrange{0,6}{0,7}{\volt}$.
 
 <attention>
-Die Schwellspannung $U_{th}$ wird auch *Flussspannung* genannt, weil erst ab dieser Spannung der Strom markant zu fliessen beginnt.
+La tension de seuil $U_{th}$ est aussi appelée *tension directe*, car ce n'est qu'à partir de cette tension que le courant commence à circuler de manière marquée.
 </attention>
 
 %<margin>
-%*Wasserkanal-Analogie einer Diode:*
+%*Analogie d'un canal d'eau pour une diode :*
 %
-%Ein federbelastetes Kugel-Rückschlagventil sperrt, solange die Strömungskraft $F_{\text{Strom}}$ kleiner %als die Federkraft $F_{\text{Feder}}$ ist (oben); übersteigt sie die Schwellenkraft, hebt die Kugel ab und %der Kanal wird leitend (unten) – analog zum Verhalten einer Diode oberhalb ihrer Schwellenspannung $U_S$.
-%[picture:10102:e_diode_wasserkanal_analogie:Wasserkanal_Analogie]
+%Une vanne à clapet à bille avec ressort bloque tant que la force d'écoulement $F_{\text{Strom}}$ est inférieure %à la force du ressort $F_{\text{Feder}}$ (en haut) ; si elle dépasse la force de seuil, la bille se soulève et %le canal devient conducteur (en bas) – analogue au comportement d'une diode au-dessus de sa tension de seuil $U_S$.
+%[picture:10102:e_diode_wasserkanal_analogie:Analogie_canal_eau]
 %</margin>
-% auskommentiert, weil die Schrift verzerrt ist.
+% commenté car le texte est déformé.
 
-*Leuchtdioden* (LEDs) sind spezielle Dioden, bei denen das Halbleitermaterial so beschaffen ist, dass es bei Polung der Diode in Flussrichtung Licht aussendet. Das geht nur mit bestimmten Materialien - mit Si und Ge nicht. Die Farbe des Lichts ist durch die Energiebandlücke gegeben. Je größer die Energiebandlücke, desto kurzwelliger das Licht, um so geringer der Sperrsättigungsstrom, und daher um so höher die Schwellspannung. Daher haben rote LEDs etwa $\qty{1,7}{\volt}$ Schwellspannung und grüne LEDs $\qty{2,5}{\volt}$. Die verschiendenen Kennlinien sind in der Abbildung [ref:e_diode_kennlinien] dargestellt.
+Les *diodes électroluminescentes* (LEDs) sont des diodes spéciales dont le matériau semi-conducteur est conçu pour émettre de la lumière lorsque la diode est polarisée en sens direct. Cela n'est possible qu'avec certains matériaux - pas avec Si et Ge. La couleur de la lumière est déterminée par la largeur de bande interdite. Plus la largeur de bande interdite est grande, plus la lumière est courte en longueur d'onde, plus le courant de saturation inverse est faible, et donc plus la tension de seuil est élevée. Ainsi, les LEDs rouges ont environ $\qty{1,7}{\volt}$ de tension de seuil et les LEDs vertes $\qty{2,5}{\volt}$. Les différentes caractéristiques sont représentées dans la figure [ref:e_diode_kennlinien].
 
 [question:EC513]
 [question:EC510]
@@ -53,7 +53,7 @@ Die Schwellspannung $U_{th}$ wird auch *Flussspannung* genannt, weil erst ab die
 ---
 
 <margin>
-[picture:858:e_diode_kennlinien:Kennlinien verschiedener Dioden]
+[picture:858:e_diode_kennlinien:Caractéristiques de différentes diodes]
 </margin>
 
 
@@ -62,7 +62,7 @@ Die Schwellspannung $U_{th}$ wird auch *Flussspannung* genannt, weil erst ab die
 [question:EC507]
 [question:EC508]
 
-Da LEDs in Flussrichtung betrieben werden, ist es wichtig, einen Widerstand $R_V$ zwischen Spannungsquelle $U$ und LED zu schalten. $R_V$ stellt den erwünschten Strom $I$ ein. Dabei ist die Schwellspannung $U_{th}$ der LED zu berücksichtigen:
+Puisque les LEDs sont utilisées en sens direct, il est important de placer une résistance $R_V$ entre la source de tension $U$ et la LED. $R_V$ règle le courant souhaité $I$. La tension de seuil $U_{th}$ de la LED doit être prise en compte :
 
 $ I=\frac{U-U_{th}}{R_V}$
 
@@ -72,20 +72,20 @@ $ I=\frac{U-U_{th}}{R_V}$
 
 ---
 
-In unserem einfachen Modell fließt für negative $U_d$ nur ein geringer Sperrstrom. Das stimmt aber nicht für sehr negative Spannungen. Irgendwann wird das elektrische Feld über der Sperrschicht zu hoch und die Diode "bricht durch", der Strom in Rückwärtsrichtung steigt extrem stark an, wie in Abbildung [ref:n_diode_kennlinie_uz] gezeigt.
+Dans notre modèle simple, pour des $U_d$ négatifs, seul un faible courant inverse circule. Ce n'est cependant pas vrai pour des tensions très négatives. À un moment donné, le champ électrique à travers la couche de blocage devient trop élevé et la diode « perce », le courant en sens inverse augmente extrêmement fortement, comme le montre la figure [ref:n_diode_kennlinie_uz].
 
-Dieser *Sperrdurchbruch* kann verschiedene physikalische Ursachen haben, die wir hier nicht im Detail behandeln können. Die Spannung, bei der dieser Durchbruch passiert, wird gemeinhin als *Zener-Spannung* $U_z$ bezeichnet, auch wenn der Zener-Effekt (ein quantenmechanischer Tunneleffekt) nur ein möglicher Durchbruchmechanismus ist. *Zenerdioden* werden zur Spannungsstabilisierung verwendet. Dabei ist es wichtig, den Durchbruchstrom durch einen Vorwiderstand zu begrenzen. 
+Cette *percée inverse* peut avoir différentes causes physiques que nous ne pouvons pas traiter en détail ici. La tension à laquelle cette percée se produit est communément appelée *tension Zener* $U_z$, même si l'effet Zener (un effet tunnel quantique) n'est qu'un mécanisme de percée possible. Les *diodes Zener* sont utilisées pour la stabilisation de tension. Il est alors important de limiter le courant de percée par une résistance en série.
 
 <margin>
-[picture:862:n_diode_kennlinie_uz:Kennlinie einer Z-Diode]
+[picture:862:n_diode_kennlinie_uz:Caractéristique d'une diode Z]
 </margin>
 
 ---
 
-Das Schaltsymbol einer Zenerdiode (Abbildung [ref:e_zener_symbol]) ist das einer regulären Diode, bei der der Kathodenstrich eine zusätzliche Fortsetzung unter $\qty{90}{\degree}$ erhält. Dies soll an das "Abknicken" der Kennlinie im Durchbruch erinnern.
+Le symbole électrique d'une diode Zener (figure [ref:e_zener_symbol]) est celui d'une diode régulière, où le trait de la cathode a un prolongement supplémentaire à $\qty{90}{\degree}$. Cela doit rappeler le « cassement » de la caractéristique lors de la percée.
 
 <margin>
-[picture:860:e_zener_symbol:Schaltsymbol einer Zenerdiode]
+[picture:860:e_zener_symbol:Symbole électrique d'une diode Zener]
 </margin>
 
 
@@ -95,22 +95,22 @@ Das Schaltsymbol einer Zenerdiode (Abbildung [ref:e_zener_symbol]) ist das einer
 [question:EC521]
 [question:EC522]
 
-Die bisher behandelten Dioden waren Dioden, deren Diodeneigenschaft durch einen Halbleiterübergang entsteht, der erst in [sec:diode_2] behandelt wird. Bei der *Schottky-Diode* handelt es sich um eine Diode, deren Eigenschaften durch einen Metall-Halbleiter-Übergang entstehen. Die Schwellspannung ist etwa halb so gross wie die einer herkömmlichen Halbleiterdiode aus dem selben Material, oder kleiner, abhängig von der genauen Gestaltung des Metall-Halbleiter-Übergangs. Schottky-Dioden werden eingesetzt, wenn die Schwellspannung gering sein soll, oder aber als sehr schnelle Schaltdioden.
+Les diodes traitées jusqu'à présent étaient des diodes dont la propriété de diode provient d'une jonction semi-conductrice, qui ne sera abordée qu'en [sec:diode_2]. La *diode Schottky* est une diode dont les propriétés proviennent d'une jonction métal-semi-conducteur. La tension de seuil est environ deux fois plus petite que celle d'une diode à semi-conducteur classique du même matériau, ou plus petite, selon la conception exacte de la jonction métal-semi-conducteur. Les diodes Schottky sont utilisées lorsque la tension de seuil doit être faible, ou comme diodes de commutation très rapides.
 
 [question:EC504]
 [question:EC505]
 
 <margin>
-Metall-Halbleiter-Dioden sind die ältesten Gleichrichterbauelemente auf Halbleiterbasis. Ferdinand Braun entdeckte ihren Gleichrichtereffekt bereits 1874, ohne aber seine Beobachtung erklären zu können.
+Les diodes métal-semi-conducteur sont les plus anciens éléments redresseurs à base de semi-conducteurs. Ferdinand Braun a découvert leur effet redresseur dès 1874, sans pouvoir expliquer son observation.
 </margin>
 
-Fassen wir zusammen:
+Résumons :
 
-Dioden lassen Strom nur einer Richtung fließen. Daher eignen sie sich zur Gleichrichtung von Wechselstrom.
+Les diodes ne laissent passer le courant que dans une seule direction. Elles conviennent donc au redressement du courant alternatif.
 
-Bei hohen Sperrspannungen allerdings ($U_d < U_z$), steigt der Strom in Rückwärtsrichtung stark an. Dieser Betriebspunkt kann sehr gut zur Spannungsstabilisierung genutzt werden (*Zenerdiode*).
+Cependant, pour des tensions inverses élevées ($U_d < U_z$), le courant en sens inverse augmente fortement. Ce point de fonctionnement peut être très bien utilisé pour la stabilisation de tension (*diode Zener*).
 
-Daneben lassen sie sich in Sperrrichtung auch als spannungsgesteuerte Kapazitäten verwenden, dies werden wir aber erst im Abschnitt [sec:oszillator_vco] behandeln. 
+Par ailleurs, en polarisation inverse, elles peuvent aussi être utilisées comme capacités commandées en tension, mais nous ne traiterons cela que dans la section [sec:oszillator_vco].
 
 [question:EC502]
 [question:EC518]

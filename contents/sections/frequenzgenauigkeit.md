@@ -1,30 +1,34 @@
-Die *Frequenzgenauigkeit* gibt an, wie stark eine erzeugte, eingestellte oder gemessene Frequenz von ihrem tatsächlichen Wert abweichen kann. Sie wird häufig in Prozent ($\unit{\percent}$), in *parts per million* ($\unit{\ppm}$) oder direkt als relative Abweichung angegeben.
+La *précision de fréquence* indique dans quelle mesure une fréquence générée, réglée ou mesurée peut s’écarter de sa valeur réelle. Elle est souvent exprimée en pourcentage ($\unit{\percent}$), en *parts per million* ($\unit{\ppm}$) ou directement comme écart relatif.
 
-Dabei gilt:
+Dans ce cas, on a :
 
 $\qty{1}{\percent} = 1 \cdot 10^{-2}$
 
-und
+et
 
 $\qty{1}{\ppm} = 1 \cdot 10^{-6}$
 
-Bei einem Frequenzzähler hängt die erreichbare Genauigkeit wesentlich von seiner *Zeitbasis* ab. Der Frequenzzähler bestimmt die Frequenz des Eingangssignals mithilfe einer internen Referenzfrequenz. Weicht diese Referenz von ihrem Sollwert ab, wirkt sich diese Abweichung entsprechend auf das Messergebnis aus.
 
-Als Zeitbasis werden deshalb möglichst stabile Oszillatoren eingesetzt. Hochwertige Frequenzzähler verwenden beispielsweise einen TCXO oder OCXO. Für besonders genaue Messungen kann häufig auch eine externe Frequenzreferenz angeschlossen werden, beispielsweise ein GPS-synchronisierter Oszillator (GPSDO).
+Pour un fréquencemètre, la précision atteignable dépend principalement de sa *base de temps*. Le fréquencemètre détermine la fréquence du signal d’entrée à l’aide d’une fréquence de référence interne. Si cette référence s’écarte de sa valeur nominale, cet écart se répercute directement sur le résultat de la mesure.
 
-Ist die relative Frequenzgenauigkeit bekannt, kann daraus die maximal zu erwartende Frequenzabweichung berechnet werden:
+Pour cette raison, on utilise des oscillateurs aussi stables que possible comme base de temps. Les fréquencemètres de haute qualité emploient par exemple un TCXO ou un OCXO. Pour des mesures particulièrement précises, il est souvent possible de connecter une référence de fréquence externe, par exemple un oscillateur synchronisé par GPS (GPSDO).
+
+
+Si la précision relative de la fréquence est connue, on peut calculer l’écart maximal de fréquence attendu :
 
 $\Delta f = f \cdot a$
 
-Dabei ist $f$ die betrachtete Frequenz und $a$ die relative Frequenzgenauigkeit.
+
+Ici, $f$ représente la fréquence considérée et $a$ la précision relative de la fréquence.
+
 
 <indepth>
-  Hinweis bzgl. Umrechnung/Darstellung von 10er Potenzen:
+  Remarque concernant la conversion/la représentation des puissances de 10 :
   
   $1 \cdot {\num{10^{-2}}} = \frac{1}{\num{10^2}}$
   $1 \cdot {\num{10^{-6}}} = \frac{1}{\num{10^6}}$
   
-  usw.
+  etc.
 </indepth>
   
 [question:AA115]

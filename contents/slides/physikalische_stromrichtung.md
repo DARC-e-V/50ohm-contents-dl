@@ -1,16 +1,16 @@
 <left>
-* Technische Stromrichtung vom Plus-Pol zum Minus-Pol
-* In der Wissenschaft hat sich später erst herausgestellt, dass sich in Metallen die negativ geladenen Teilchen (Elektronen) bewegen
-* Elektronen werden vom Minus-Pol der Spannungsquelle abgestoßen und vom Plus-Pol angezogen
-* Die *Physikalische Stromrichtung* ist entgegen gesetzt zur technischen Stromrichtung
+* Sens conventionnel du courant du pôle positif vers le pôle négatif
+* La science a ensuite établi que dans les métaux, ce sont les particules chargées négativement (les électrons) qui se déplacent
+* Les électrons sont repoussés par le pôle négatif de la source de tension et attirés par le pôle positif
+* Le *sens physique du courant* est opposé au sens conventionnel du courant
 </left>
 <right>
-[picture:1002:a_physikalische_stromrechnung:Technische und physikalische Stromrichtung]
+[picture:1002:a_physikalische_stromrechnung:Sens conventionnel et sens physique du courant]
 </right>
 
 <note>
-- Elektronen bewegen sich nicht mit der Geschwindigkeit des Stroms, denn dieser erfolgt durch das elektrische Feld im Leiter
-- In leitfähigen Flüssigkeiten können sich auch die Ionen bewegen; dann stimmen technische und physikalische Stromrichtung überein
+- Les électrons ne se déplacent pas à la vitesse du courant, car celui-ci est dû au champ électrique dans le conducteur
+- Dans les liquides conducteurs, les ions peuvent aussi se déplacer ; dans ce cas, le sens conventionnel et le sens physique du courant coïncident
 </note>
 
 ---

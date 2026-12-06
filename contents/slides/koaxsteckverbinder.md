@@ -1,19 +1,19 @@
 <left>
-* Bestehen aus Innen- und Außenleiter
-* Außengehäuse mit Außenleiter verbunden
-* Innenleiter mit Kontaktstift oder Kontaktöffnung verbunden
-* Verbindung durch Löten oder Crimpen
+* Composés d’un conducteur intérieur et d’un conducteur extérieur
+* Le boîtier extérieur est relié au conducteur extérieur
+* Le conducteur intérieur est relié à une broche de contact ou à une ouverture de contact
+* Connexion par soudure ou sertissage
 </left>
 <right>
-* *Stecker*: Kontaktstift nach außen
-* *Kupplung*: Kontaktöffnung nach innen
-* Sonderform *Buchse*: In Gerät eingebaute Kupplung
-* Sonderform *Einbaustecker*: In Gerät eingebauter Stecker
+* *Fiche* : broche de contact vers l’extérieur
+* *Connecteur femelle* : ouverture de contact vers l’intérieur
+* Forme spéciale *douille* : connecteur femelle intégré à l’appareil
+* Forme spéciale *fiche encastrable* : fiche intégrée à l’appareil
 </right>
 
 ---
 
-### Häufige Koaxialsteckverbinder im Amateurfunk
+### Connecteurs coaxiaux courants en radioamateurisme
 
 <left>
 * PL
@@ -22,29 +22,29 @@
 * SMA
 </left>
 <right>
-Abhängig vom Einsatzzweck
-* Frequenzbereich
-* Sendeleistung
-* Kabeltyp
+Selon l’usage prévu
+* Bande de fréquences
+* Puissance d’émission
+* Type de câble
 </right>
 
 <note>
-* werden in den folgenden Abschnitten tiefer erklärt
-* Diese 4 Koaxialsteckverbinder reichen für die Prüfung aus – in der Praxis kommen noch mehr zum Einsatz
+* Explication détaillée dans les sections suivantes
+* Ces 4 connecteurs coaxiaux suffisent pour l’examen – en pratique, d’autres sont utilisés
 </note>
 
 ---
 
-## Hinweise zur Verwendung
+## Conseils d’utilisation
 
 <left>
-* Sorgsamer Umgang
-* Fest verschrauben
-* Innenleiter kann brechen
-* Schirmung kann verrutschen
-* Ggf. auf Kurzschluss prüfen
+* Manipulation prudente
+* Serrage ferme
+* La broche intérieure peut se casser
+* Le blindage peut se déplacer
+* Vérifier éventuellement l’absence de court-circuit
 </left>
 <right>
-* Stecker passend zu Kabeldurchmesser/-stärke verwenden
-* Gleicher Wellenwiderstand wie Koaxialkabel $\rightarrow$ vermeidet unerwünschte Reflexionen
+* Utiliser une fiche adaptée au diamètre/épaisseur du câble
+* Impédance caractéristique identique à celle du câble coaxial $\rightarrow$ évite les réflexions indésirables
 </right>

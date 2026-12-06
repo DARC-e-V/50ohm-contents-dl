@@ -1,63 +1,63 @@
-%YPA an EXR: Zeile 3 = c&p aus "Prinzipien der Frequenzverwaltung". Zeile 6 helvetisiert, aber nicht auf Korrektheit kontrolliert. Fachgebiet EXR.
+%YPA à EXR : Ligne 3 = copié-collé de "Principes de la gestion des fréquences". Ligne 6 helvétisée, mais non vérifiée pour exactitude. Domaine EXR.
 
-Da Funkfrequenzen eine beschränkt verfügbare Ressource sind, ist eine effiziente Nutzung dieser Ressource für das Funktionieren moderner Kommunikationsgesellschaften unabdingbar. Das Fernmeldegesetz (FMG) beinhaltet deswegen einen direkten Auftrag an das mit der Frequenzverwaltung beauftragte Organ (BAKOM), geeignete Massnahmen zur Gewährleistung einer effizienten und störungsfreien Nutzung zu ergreifen (Art. 25 Abs. 1 FMG)
+Les fréquences radio étant une ressource limitée, leur utilisation efficace est indispensable au fonctionnement des sociétés de communication modernes. La loi sur les télécommunications (LTC) confie donc un mandat direct à l'organe chargé de la gestion des fréquences (OFCOM) de prendre les mesures appropriées pour garantir une utilisation efficace et sans interférence (art. 25, al. 1 LTC).
 
 ---
-Im Fernmeldegesetz [index:Fernmeldegesetz] (FMG) ist das Prinzip verankert, dass jede Frequenznutzung einer vorherigen *Frequenzzuteilung* [index:Frequenzzuteilung] bedarf. Das kann eine Einzelzuteilung oder eine Allgemeinzuteilung sein. Eine Einzelzuteilung [index:Frequenzzuteilung:Einzelzuteilung] liegt beispielsweise vor, wenn Frequenzen einem Unternehmen für den Betriebsfunk zugeteilt werden. Eine Allgemeinzuteilung [index:Frequenzzuteilung:Allgemeinzuteilung] hingegen kann für die Allgemeinheit oder auch für einen bestimmten Personenkreis erfolgen, z. B. für Funkamateure. Die Zuteilungen sind im "Nationalen Frequenzzuweisungsplan" (NaFZ) des BAKOM dokumentiert.
+La loi sur les télécommunications [index:Fernmeldegesetz] (LTC) consacre le principe selon lequel toute utilisation d'une fréquence nécessite une *attribution de fréquence* [index:Frequenzzuteilung] préalable. Il peut s'agir d'une attribution individuelle ou d'une attribution générale. Une attribution individuelle [index:Frequenzzuteilung:Einzelzuteilung] existe, par exemple, lorsque des fréquences sont attribuées à une entreprise pour la radio opérationnelle. Une attribution générale [index:Frequenzzuteilung:Allgemeinzuteilung] peut, en revanche, être accordée au public ou à un groupe spécifique de personnes, par exemple aux radioamateurs. Les attributions sont documentées dans le « Plan national d'attribution des fréquences » (NaFZ) de l'OFCOM.
 
 <indepth>
-["Nationalen Frequenzzuweisungsplan" (NaFZ)](https://www.bakom.admin.ch/dam/de/sd-web/Y3GtudExOtP2/Swiss_National_Frequency_Allocation_Plan_2026.pdf) 
+[« Plan national d'attribution des fréquences » (NaFZ)](https://www.bakom.admin.ch/dam/de/sd-web/Y3GtudExOtP2/Swiss_National_Frequency_Allocation_Plan_2026.pdf)
 </indepth>
 ---
 <law>
-[Anhang 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums" VVNF
+[Annexe 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) de l'« ordonnance de l'OFCOM sur l'utilisation du spectre des fréquences de radiocommunication » OOUS
 
 </law>
-Funkamateure dürfen Funkbetrieb nur auf den ihnen zugeteilten Frequenzen durchführen.
-Die Frequenzbereiche für den Amateurfunkdienst in der Schweiz sind im Anhang 4 der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums" (VVNF) geregelt. 
-Auch wenn die Frequenzbereiche international vereinbart werden, sind ausschließlich die nationalen Bestimmungen massgebend, die sich jedoch an den internationalen Vereinbarungen orientieren.
+Les radioamateurs ne peuvent effectuer des émissions radio que sur les fréquences qui leur sont attribuées.
+Les bandes de fréquences pour le service d'amateur en Suisse sont réglementées dans l'annexe 4 de l'« ordonnance de l'OFCOM sur l'utilisation du spectre des fréquences de radiocommunication » (OOUS).
+Même si les bandes de fréquences sont convenues au niveau international, seules les dispositions nationales sont déterminantes, bien qu'elles s'inspirent des accords internationaux.
 [question:VO034]
 [question:VO037]
 
 ---
 
 <margin>
-[photo:1005:Legende_zu_Verweiszeichen:Legende zu den Verweiszeichen]
+[photo:1005:Legende_zu_Verweiszeichen:Légende des signes de référence]
 </margin>
 
-Der Anhang 4 besteht aus zwei Tabellen. Die eine Tabelle gilt für die Amateurfunkzulassung (HB9), die andere Tabelle gilt für die Amateurfunkzulassung NOVICE (HB3). Zu beiden Listen gibt es eine Legende, welche die in der Tabelle verwendeten hochgestellten Verweiszeichen erläutert, die die speziellen Nutzungsbestimmungen kennzeichnen.
-%Evtl Bild von Legende in Marginale?
+L'annexe 4 se compose de deux tableaux. Un tableau s'applique à la licence de radioamateur (HB9), l'autre tableau s'applique à la licence de radioamateur NOVICE (HB3). Pour les deux listes, il existe une légende qui explique les signes de référence en exposant utilisés dans le tableau et qui indiquent les conditions d'utilisation spéciales.
+%Éventuellement une image de la légende dans la marge ?
 
-Denn neben den Frequenzbereichen enthält der Anhang 4 auch ausführliche Nutzungsbestimmungen [index:Frequenzzuteilung:Nutzungsbestimmungen] u.a. mit welcher maximalen Leistung man senden darf, die ebenfalls von jedem Funkamateur einzuhalten sind. 
+Car outre les bandes de fréquences, l'annexe 4 contient également des conditions d'utilisation détaillées [index:Frequenzzuteilung:Nutzungsbestimmungen], notamment la puissance maximale avec laquelle on peut émettre, que chaque radioamateur doit également respecter.
 
-Zudem unterliegen gewisse Frequenzen *speziellen* Nutzungsbestimmungen. So gibt es Frequenzen auf welchen andere Nutzer Vorrang haben, sprich der Amateurfunk nur *sekundäre* Nutzungsrechte hat und somit dafür sorgen muss, dass er den *primären* Dienst nicht stört. Mehr dazu später im Abschnitt [sec:primaerer_sekundaerer_funkdienst].
+De plus, certaines fréquences sont soumises à des conditions d'utilisation *spéciales*. Ainsi, il existe des fréquences sur lesquelles d'autres utilisateurs ont la priorité, c'est-à-dire que le radioamateurisme n'a que des droits d'utilisation *secondaires* et doit donc veiller à ne pas interférer avec le service *primaire*. Plus d'informations à ce sujet plus loin dans la section [sec:primaerer_sekundaerer_funkdienst].
 
 [question:VN008]
 
 ---
-Für einige Frequenzen bedarf es vor der Benutzung gar einer Meldung an das BAKOM. Diese muss über das vom BAKOM bestimmte System elektronisch übermittelt werden.
+Pour certaines fréquences, une déclaration à l'OFCOM est même nécessaire avant utilisation. Elle doit être transmise électroniquement via le système défini par l'OFCOM.
 [question:VN009]
 <law>
-Hier gehts direkt zum System zur Meldung für [Spezielle Frequenznutzung](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
+Accès direct au système de déclaration pour [l'utilisation spéciale de fréquences](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 </law>
 
 ---
 <law>
-Hier gehts direkt zur [Hilfstabelle](https://www.bakom.admin.ch/de/amateurfunk-pruefungen#Zugelassene-Hilfsmittel-f%C3%BCr-die-Amateurfunkpr%C3%BCfungen) wie sie an der Prüfung abgegeben wird.
+Accès direct à la [table d'aide](https://www.bakom.admin.ch/de/amateurfunk-pruefungen#Zugelassene-Hilfsmittel-f%C3%BCr-die-Amateurfunkpr%C3%BCfungen) telle qu'elle est émise à l'examen.
 
-Weil in Artikel 6 der VVNF definiert ist, wer diese Frequenzen nutzen darf und dort auf die Liste im Anhang 4 verwiesen wird, trägt auch die Liste den "Titel" Art. 6 VVNF, obwohl es strenggenommen der Anhang 4 zur VVNF ist.
+Parce que l'article 6 de l'OOUS définit qui peut utiliser ces fréquences et y fait référence à la liste de l'annexe 4, la liste porte également le « titre » Art. 6 OOUS, bien qu'il s'agisse strictement parlant de l'annexe 4 de l'OOUS.
 </law>
 
 <margin>
-[photo:1004:hb9_frequenzen:Ausschnitt der Hilfstabelle]
+[photo:1004:hb9_frequenzen:Extrait de la table d'aide]
 </margin>
 
-Das BAKOM bezeichnet den "Anhang 4" auch als "Hilfstabelle". Dies weil diese Tabelle an der Prüfung ausgeteilt wird und zur Beantwortung der Fragen benutzt werden darf. Man muss folglich die genauen Nutzungsbestimmungen nicht auswendig können, sondern nur die Tabelle richtig interpretieren können. Mit der "Hilfstabelle" können die folgenden Fragen beantwortet werden.
+L'OFCOM désigne également l'« annexe 4 » comme « table d'aide ». Ceci parce que ce tableau est distribué à l'examen et peut être utilisé pour répondre aux questions. On n'a donc pas besoin de connaître par cœur les conditions d'utilisation exactes, mais seulement de pouvoir interpréter correctement le tableau. Avec la « table d'aide », les questions suivantes peuvent être répondues.
 
-% der folgende Satz muss spätestens mit den zukünftigen Bedingungen hier stehen: Es ist zu beachten, dass dies nur Musterfragen sind, damit man eine Vorstellung hat, wie solche Fragen aussehen könnten. An der Prüfung können auch Fragen zu anderen Frequenzen oder Nutzungsbedingungen gestellt werden.
-% Alternative: Den Satz heute schon platzieren, dafür nur noch 3-4 Fragen hier und im Katalog haben.
+% La phrase suivante doit être présente au plus tard avec les futures conditions ici : Il est à noter qu'il ne s'agit que de questions types, afin de donner une idée de ce à quoi de telles questions pourraient ressembler. À l'examen, des questions sur d'autres fréquences ou conditions d'utilisation peuvent également être posées.
+% Alternative : Placer la phrase dès aujourd'hui, mais n'avoir ici et dans le catalogue que 3-4 questions.
 
-% Fragen dieser Art (DL-VD727-737) sind in DL in 14.7. Entscheid EXR/YPA, dass hier sinnvoller und stimmiger
+% Les questions de ce type (DL-VD727-737) sont dans DL en 14.7. Décision EXR/YPA, que c'est plus sensé et cohérent ici.
 [question:VO004]
 [question:VO005]
 [question:VO006]
@@ -74,4 +74,3 @@ Das BAKOM bezeichnet den "Anhang 4" auch als "Hilfstabelle". Dies weil diese Tab
 [question:VO017]
 [question:VO018]
 [question:VO019]
-

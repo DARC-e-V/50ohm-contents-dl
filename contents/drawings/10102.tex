@@ -2,6 +2,11 @@
 % Mechanisches Analogon einer Diode, das der Veranschaulichung dienen kann.
 % In der einen Richtung fliesst nie Wasser.
 % In der anderen Richtung kann Wasser nach der Überwindung eines Schwellwerts fliessen.
+\documentclass[tikz,border=4mm]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,decorations.pathreplacing}
+\begin{document}
 \begin{tikzpicture}[scale=1]
 \definecolor{DARCblue}{RGB}{0,63,116}
 
@@ -26,12 +31,12 @@
 
   % Kraftpfeile
   \draw[-{Latex[length=3mm]}, DARCblue, thick] (2.6,1.5) -- (4.9,1.5);
-  \node[above, DARCblue] at (3.3,1.55) {\small $F_{\text{Strom}} < F_{\text{Feder}}$};
+  \node[above, DARCblue] at (3.3,1.55) {\small $F_{\text{écoulement}} < F_{\text{ressort}}$};
   \node[DARCblue, thick] at (5.85,2.95) {\Large $\times$};
-  \node[DARCblue] at (5.85,3.35) {\small kein Durchfluss (sperrend)};
+  \node[DARCblue] at (5.85,3.35) {\small aucun écoulement (bloquant)};
 
   \node[below, DARCblue, align=center] at (7,-0.4)
-    {\small Geschlossen \\ \small (Kraft unterhalb Schwellwert -- Analogie: $U<U_S$)};
+    {\small Fermé \\ \small (force sous le seuil -- analogie : $U<U_S$)};
 \end{scope}
 
 % ======================= PANEL 2 (unten): OFFEN / LEITEND =======================
@@ -55,13 +60,14 @@
 
   % Durchfluss: Pfeile durch die geoeffnete Bohrung hindurch
   \draw[-{Latex[length=3mm]}, DARCblue, thick] (2.6,1.5) -- (4.9,1.5);
-  \node[above, DARCblue] at (3.3,1.55) {\small $F_{\text{Strom}} > F_{\text{Feder}}$};
+  \node[above, DARCblue] at (3.3,1.55) {\small $F_{\text{écoulement}} > F_{\text{ressort}}$};
   \draw[-{Latex[length=3mm]}, DARCblue, thick] (5.8,1.0) -- (7.0,1.0);
   \draw[-{Latex[length=3mm]}, DARCblue, thick] (10.5,1.5) -- (12.8,1.5);
-  \node[DARCblue] at (5.85,3.35) {\small Durchfluss (leitend)};
+  \node[DARCblue] at (5.85,3.35) {\small écoulement (passant)};
 
   \node[below, DARCblue, align=center] at (7,-0.4)
-    {\small Offen \\ \small (Kraft oberhalb Schwellwert -- Analogie: $U>U_S$)};
+    {\small Ouvert \\ \small (force au-dessus du seuil -- analogie : $U>U_S$)};
 \end{scope}
 
 \end{tikzpicture}
+\end{document}

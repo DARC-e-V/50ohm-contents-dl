@@ -1,31 +1,31 @@
-Eine weitere Möglichkeit zur Unterdrückung von Mantelwellen besteht darin, eine $\lambda / 2$-Umwegleitung zu verwenden.
+Une autre méthode pour la suppression des courants de gaine consiste à utiliser une ligne de dérivation de $\lambda / 2$.
 
 [question:AG420]
 
 <margin>
-[picture:562:e_umwegleitung:Umwegleitung]
+[picture:562:e_umwegleitung:Ligne de dérivation]
 </margin>
 
-Wie eine solche Umwegleitung funktioniert, sei im Folgenden erklärt.
+Voici le fonctionnement d’une telle ligne de dérivation.
 
-Eine symmetrische Antenne benötigt an beiden Anschlusspunkten eine HF-Spannung gegenüber Erde. Hierbei müssen die Spannungen betragsmäßig gleich groß sein, jedoch mit umgekehrtem Vorzeichen, also $\qty{180}{\degree}$ phasenverschoben.
+Une antenne symétrique nécessite, aux deux points de connexion, une tension HF par rapport à la terre. Ces tensions doivent avoir la même amplitude, mais être déphasées de $\qty{180}{\degree}$.
 
-Eine solche Phasenverschiebung lässt sich mittels einer $\lambda / 2$-Umwegleitung erreichen. So kann man beispielsweise *beide* Anschlusspunkte eines Faltdipols an den Innenleiter anschließen, wobei der eine Anschlusspunkt hinter einer Umwegleitung angeschlossen wird, die eine $\qty{180}{\degree}$-Phasenverschiebung erzeugt.
+Un déphasage peut être obtenu à l’aide d’une ligne de dérivation de $\lambda / 2$. Par exemple, on peut connecter *les deux* points de connexion d’un dipôle replié au conducteur intérieur du câble coaxial, l’un des points étant relié après une ligne de dérivation qui introduit un déphasage de $\qty{180}{\degree}$.
 
-Der Schirm des Koaxialkabels weist dann Erdpotential auf und es entstehen keine Mantelwellen.
+Le blindage du câble coaxial est alors au potentiel de la terre, ce qui élimine les courants de gaine.
 
-Aufpassen muss man jedoch mit den Impedanzen. Obwohl die Umwegeleitung nicht direkt die Impedanz transformiert, so ergibt der Anschluss einer Antenne auf diese Weise dennoch eine Transformation der Impedanz. Die Antenne muss einen vier mal höhere Impedanz als das Koaxialkabel aufweisen, damit Anpassung vorliegt. Ursache hierfür, ist dass jeder Anschlusspunkt der Antenne gegenüber Erde nur den halben Widerstand aufweist, beide Anschlusspunkte jedoch parallel, d.h. beide am Innenleiter, angeschlossen werden.
+Il faut cependant prêter attention aux impédances. Bien que la ligne de dérivation ne transforme pas directement l’impédance, cette configuration entraîne une transformation de l’impédance. Pour obtenir une adaptation, l’antenne doit présenter une impédance quatre fois supérieure à celle du câble coaxial. La raison en est que chaque point de connexion de l’antenne présente, par rapport à la terre, une résistance égale à la moitié de celle du dipôle replié, mais comme les deux points sont connectés en parallèle au conducteur intérieur, l’impédance résultante est divisée par quatre.
 
 ---
 
 <tip>
-Für die beiden folgenden Fragen zur Umwegeleitung reicht es, sich zu *merken*, dass es sich bei der dargestellten Antenne um einen Faltdipol handelt und eine $\lambda/2$-Umwegleitung eine $\qty{180}{\degree}$-Phasenverschiebung erzeugt.
+Pour les deux questions suivantes concernant la ligne de dérivation, il suffit de *retenir* que l’antenne représentée est un dipôle replié et qu’une ligne de dérivation de $\lambda/2$ introduit un déphasage de $\qty{180}{\degree}$.
 </tip>
 
 [question:AG423]
 
 <indepth>
-Der *Anschluss des Koax-Schirms* an den Mittelpunkt des Faltdipols ist optional und hat oft mechanische Gründe (z. B. kann so der Faltdipol leitend mit einem geerdeten Metallträger verbunden werden).
+La *connexion du blindage du coaxial* au point milieu du dipôle replié est optionnelle et répond souvent à des raisons mécaniques (par exemple, permettre une fixation conductrice sur un support métallique mis à la terre).
 </indepth>
 
 ---
@@ -33,5 +33,5 @@ Der *Anschluss des Koax-Schirms* an den Mittelpunkt des Faltdipols ist optional 
 [question:AG424]
 
 <attention>
-Obwohl sich durch die Verschaltung insgesamt eine 1:4-Impedanztransformation ergibt, wird in der Umwegeleitung selbst keine Impedanztransformation vorgenommen.
+Bien que la configuration globale entraîne une transformation d’impédance de 1:4, la ligne de dérivation elle-même ne réalise aucune transformation d’impédance.
 </attention>

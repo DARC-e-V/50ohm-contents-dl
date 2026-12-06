@@ -1,55 +1,55 @@
 ## Amplitude
 
 <left>
-[picture:726:amplitude_periode_amplitudee: Amplitude einer Sinusschwingung]
+[picture:726:amplitude_periode_amplitudee: Amplitude d’une oscillation sinusoïdale]
 </left>
 <right>
-Der maximale Abstand von der Nulllinie zum höchsten oder tiefsten Punkt heißt *Amplitude*
+La distance maximale entre la ligne zéro et le point le plus haut ou le plus bas s’appelle *amplitude*
 </right>
 <note>
-* Darstellung von Schwingungen auf einem *Oszilloskop* möglich
-* Diese bildliche Darstellung wird *Oszillogramm* genannt
+* Représentation des oscillations possible sur un *oscilloscope*
+* Cette représentation visuelle est appelée *oscillogramme*
 </note>
 ---
 [question:NB404]
 ---
 
-## Halbwellen
+## Demi-ondes
 
 <left>
-[picture:727:amplitude_periode_halbwellen:Positive und negative Halbwellen einer Sinusschwingung]
+[picture:727:amplitude_periode_halbwellen: Demi-ondes positives et négatives d’une oscillation sinusoïdale]
 </left>
 <right>
-Bei einer Sinusschwingung gibt es positive und negative *Halbwellen*
+Dans une oscillation sinusoïdale, il existe des *demi-ondes* positives et négatives
 </right>
 
 ---
-## Periode
+## Période
 
 <left>
-[picture:728:amplitude_periode_perioden:Perioden einer Sinusschwingung]
+[picture:728:amplitude_periode_perioden:périodes d’une oscillation sinusoïdale]
 </left>
 <right>
-Die Zeit ($t$) vom Beginn einer positiven Halbwelle bis zum Ende der darauf folgenden negativen Halbwelle heißt *Periode* oder *Periodendauer*
+Le temps ($t$) entre le début d’une demi-onde positive et la fin de la demi-onde négative suivante s’appelle *période* ou *durée d’une période*
 </right>
 ---
-## Interaktiv
+## Interactif
 
 [include:applet_sinus_amplitude_und_periode]
 
 <note>
-* Einstellungen im Speaker View sind nur dort sichtbar und werden nicht gespiegelt
-* Zur demonstration das große Präsentationsfenster verwenden
+* Les paramètres dans la vue Speaker ne sont visibles que dans cette vue et ne sont pas reflétés
+* Utiliser la grande fenêtre de présentation pour la démonstration
 </note>
 
 ---
 [question:NB405]
 ---
 
-### Schwingung und Periode
+### Oscillation et période
 
-* 1 Periode = 1 Schwingung
-* 1 Schwingung pro Sekunde = $\qty{1}{\hertz}$
+* 1 période = 1 oscillation
+* 1 oscillation par seconde = $\qty{1}{\hertz}$
 
 ---
 [question:NA213]

@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Blockdiagramm mit zwei rechteckigen Kästchen. Links zeigt ein Pfeil mit der Beschriftung "Eingangssignal \( f_e \)" auf ein Kästchen mit einem Kreis und einem X. Rechts davon zeigt ein Pfeil auf den Text "Frequenzgemisch \( f_z = | f_e \pm f_o | \)". Unterhalb des Kreises zeigt ein Pfeil auf das Kästchen mit der Beschriftung "G \( \approx \) \( f_o \)".
+<em>Diagramme en blocs</em> avec deux rectangles. À gauche, une flèche avec la légende « signal d'entrée \( f_e \) » pointe vers un rectangle contenant un cercle et une croix. Une flèche pointe ensuite vers le texte « mélange de fréquences \( f_z = | f_e \pm f_o | \) ». Sous le cercle, une flèche pointe vers le rectangle portant la légende « G \( \approx \) \( f_o \) ».

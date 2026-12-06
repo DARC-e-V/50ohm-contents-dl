@@ -1,90 +1,87 @@
-%ARK: Grundhelvetisierung duchgeführt
-%ARK: Frage VD106 eventuell löschen
-
-%--- data-transition="none"
-### 1. Mikrofon
+--- data-transition=« none »
+### 1. Microphone
 
 <left>
 [picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
 </left>
 <right>
-* Wandelt Schallwellen in NF-Signal um
-* Oder Signal vom Audio-Ausgang eines Computers
+* Convertit les ondes sonores en signal BF
+* Ou transmet le signal de la sortie audio d’un ordinateur
 </right>
 
---- data-transition="none"
+--- data-transition=« none »
 
-### 2. Niederfrequenz-Verstärker
+### 2. Amplificateur basse fréquence
 
 <left>
 [picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
 </left>
 <right>
-* Verstärkt das NF-Signal vom Mikrofon bzw. Computer
+* Amplifie le signal BF provenant du microphone ou de l’ordinateur
 </right>
 
---- data-transition="none"
+--- data-transition=« none »
 
-### 3. Mischer
+### 3. Mélangeur
 
 <left>
 [picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
 </left>
 <right>
-* Mischt das NF-Signal mit dem HF-Träger vom Oszillator (4)
-* Der Hochfrequenzträger ist amplitudenmoduliert
+* Combine le signal BF avec la porteuse HF de l’oscillateur (4)
+* La porteuse haute fréquence est modulée en amplitude
 </right>
 <note>
-Wenn ein Mischer zwei Signale zusammenfügt, dann entspricht das mathematisch einer Multiplikation der beiden Signale. Daher findet sich auch das Malkreuz im Block-Symbol für den Mischer wieder. Wie ein Mischer genau funktioniert, ist Inhalt des Kurses für die HB9 Prüfung.
+Lorsqu’un mélangeur combine deux signaux, cela correspond mathématiquement à une multiplication des deux signaux. C’est pourquoi le symbole du mélangeur dans le diagramme en blocs représente également une croix de multiplication. Le fonctionnement exact d’un mélangeur est abordé dans le cours de classe A.
 </note>
 
---- data-transition="none"
+--- data-transition=« none »
 
-### 4. Oszillator
-
-<left>
-[picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
-</left>
-<right>
-* Erzeugt hochfrequente Schwingung der Sendefrequenz
-</right>
-
---- data-transition="none"
-
-### 5. Bandpassfilter
+### 4. Oscillateur
 
 <left>
 [picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
 </left>
 <right>
-* Mischer erzeugt weitere, unerwünschte Frequenzen
-* Mit dem Bandpassfilter werden nur die gewünschten Frequenzen durchgelassen
+* Génère une oscillation haute fréquence à la fréquence d’émission
 </right>
 
---- data-transition="none"
+--- data-transition=« none »
 
-### 6. Verstärker
+### 5. Filtre passe-bande
 
 <left>
 [picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
 </left>
 <right>
-* Verstärkt das HF-Signal auf gewünschte Sendeleistung
+* Le mélangeur génère d’autres fréquences indésirables
+* Le filtre passe-bande ne laisse passer que les fréquences souhaitées
 </right>
 
---- data-transition="none"
+--- data-transition=« none »
 
-### 7. Tiefpassfilter
+### 6. Amplificateur
 
 <left>
 [picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
 </left>
 <right>
-* Verstärker kann unerwünschte Frequenzen erzeugen
-* Nur die gewünschten Frequenzen werden durchgelassen
+* Amplifie le signal HF à la puissance d’émission souhaitée
 </right>
 
---- data-transition="none"
+--- data-transition=« none »
+
+### 7. Filtre passe-bas
+
+<left>
+[picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
+</left>
+<right>
+* L’amplificateur peut générer des fréquences indésirables
+* Seul les fréquences souhaitées sont transmises
+</right>
+
+--- data-transition=« none »
 
 ### 8. Antenne
 
@@ -92,8 +89,8 @@ Wenn ein Mischer zwei Signale zusammenfügt, dann entspricht das mathematisch ei
 [picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
 </left>
 <right>
-* HF-Signal wird auf Antenne gegeben
-* Antenne strahlt es als Funkwelle ab
+* Le signal HF est appliqué à l’antenne
+* L’antenne l’émet sous forme d’onde radio
 </right>
 
 ---
@@ -107,7 +104,7 @@ Wenn ein Mischer zwei Signale zusammenfügt, dann entspricht das mathematisch ei
 
 ---
 
-Eine Amateurfunkanlage muss nach den allgemein anerkannten Regeln der Technik aufgebaut und betrieben werden. Das gilt natürlich auch ganz besonders für Sender.
+Une installation de radioamateur doit être conçue et exploitée conformément aux règles techniques généralement reconnues. Cela s’applique bien sûr tout particulièrement aux émetteurs.
 
 ---
 [question:VD106]

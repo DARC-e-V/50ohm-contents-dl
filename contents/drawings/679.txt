@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung: Eine horizontale Reihe aus neun umrandeten Quadraten mit den Ziffern 0 und 1; das rechte Endfeld ist grau hinterlegt.
+1) Résumé court : Une série horizontale de neuf carrés bordés contenant les chiffres 0 et 1 ; le carré final à droite est grisé.
 
-2) Detaillierte Beschreibung: Von links nach rechts sind neun gleich große, schwarz umrandete Kästchen zu sehen. In den ersten acht, weiß hinterlegten Kästchen stehen in schwarzer Schrift die Ziffern: 0, 0, 1, 0, 1, 0, 1, 1. Das neunte Kästchen am rechten Rand ist hellgrau hinterlegt und zeigt die schwarze Ziffer 0. Weitere Beschriftungen, Achsen oder Symbole sind nicht vorhanden.
+2) Description détaillée : De gauche à droite, neuf carrés de même taille à bordure noire sont visibles. Dans les huit premiers carrés à fond blanc, les chiffres suivants sont inscrits en noir : 0, 0, 1, 0, 1, 0, 1, 1. Le neuvième carré, à l'extrémité droite, est à fond gris clair et montre le chiffre 0 en noir. Aucune autre légende, axe ou symbole n'est présent.

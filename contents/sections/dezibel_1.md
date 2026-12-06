@@ -1,26 +1,26 @@
-An vielen Stellen der Hochfrequenztechnik spielen Leistungsverhältnisse eine wichtige Rolle, etwa beim Gewinn einer Antenne oder eines Verstärkers, oder bei der Dämpfung eines Kabels. Bisher haben wir diese Zusammenhänge noch in Form einfacher Faktoren kennengelernt, zum Beispiel: „Die Antenne hat einen Gewinn von Faktor $2$“.
+Dans de nombreux domaines de la technique des hautes fréquences, les rapports de puissance jouent un rôle important, par exemple pour le gain d'une antenne ou d'un amplificateur, ou encore pour l'atténuation d'un câble. Jusqu'à présent, nous avons appris à connaître ces relations sous la forme de facteurs simples, par exemple : « L'antenne a un gain de facteur $2$. »
 
-Diese Verhältnisse können sehr große oder sehr kleine Zahlenwerte annehmen. So besitzt beispielsweise ein Kurzwellenempfänger einen Gesamtverstärkungsfaktor von $\num{1000000000000}$, also eine Eins mit zwölf Nullen. Mit solchen Zahlen wird das Rechnen schnell unübersichtlich, und man beginnt unweigerlich, die Nullen zu zählen.
+Ces rapports peuvent prendre des valeurs numériques très grandes ou très petites. Par exemple, un récepteur ondes courtes possède un facteur de gain total de $\num{1000000000000}$, soit un 1 suivi de douze zéros. Avec de tels nombres, les calculs deviennent rapidement peu maniables, et on commence inévitablement à compter les zéros.
 
-Vereinfacht gesagt gibt es jedoch ein mathematisches Hilfsmittel für dieses „Zählen von Nullen“: die Logarithmen. Mit ihrer Hilfe lassen sich außerdem Multiplikationen in Additionen und Divisionen in Subtraktionen umwandeln. Das macht das Rechnen mit großen Zahlen sehr einfach. 
-
----
-
-Es hat sich daher eingebürgert, Leistungsverhältnisse auf einer logarithmischen Skala anzugeben.
-Das Logarithmieren ist die Umkehroperation des Potenzierens. Im Amateurfunk nutzen wir in der Regel den dekadischen Logarithmus ("Zehnerlogarithmen") zur Basis $10$:
+Cependant, il existe un outil mathématique simplifiant ce « comptage des zéros » : les logarithmes. Grâce à eux, il est possible de transformer des multiplications en additions et des divisions en soustractions. Cela rend les calculs avec de grands nombres très simples.
 
 ---
 
-$a =\log_{10} (b) \qquad \text{falls} \qquad b=10^{a}$
+Il est donc devenu courant d'exprimer les rapports de puissance sur une échelle logarithmique.
+Le passage au logarithme est l'opération inverse de l'élévation à une puissance. En radioamateurisme, on utilise généralement le logarithme décimal (« logarithmes à base 10 ») :
 
-Der Logarithmus von $100$ beträgt $\log_{10}(100)=2$, da $10^2 = 100$ ist. Anders ausgedrückt: Die Zahl $100$ besitzt zwei Nullen.
+---
+
+$a =\log_{10} (b)$, si $b=10^{a}$
+
+Le logarithme de 100 est égal à $\log_{10}(100)=2$, car $10^2 = 100$. Autrement dit : le nombre 100 possède deux zéros.
 
 <warning>
-Ein technisch-wissenschaftlicher Taschenrechner bietet neben dem dekadischen Logarithmus (Beschriftung $\lg$ oder $\log$) auch den natürlichen Logarithmus *$\ln$* an, der als Basis die Eulersche Zahl *$e=\num{2,7182818}\dots$* hat. Nicht verwechseln!
-</warning>	
+Une calculatrice scientifique propose, en plus du logarithme décimal (étiqueté $\lg$ ou $\log$), le logarithme naturel *$\ln$*, qui a pour base le nombre d’Euler *$e=\num{2,7182818}\dots$*. À ne pas confondre !
+</warning>
 
 <margin>
-| c:dB | c:≈ Leistungsfaktor |
+| c:dB | c:≈ Facteur de puissance |
 | $0$ | $1$ |
 | $1,5$ | $\sqrt{2} = 1,41$ |
 | $2,15$ | $1,64$ |
@@ -29,59 +29,59 @@ Ein technisch-wissenschaftlicher Taschenrechner bietet neben dem dekadischen Log
 | $6$ | $4$ |
 | $10$ | $10$ |
 | $20$ | $100$ |
-[table:e_dezibel_leistungsfaktoren:Wichtige Leistungsfaktoren in $\unit{\dB}$]
+[table:e_dezibel_leistungsfaktoren:Facteurs de puissance importants en $\unit{\dB}$]
 </margin>
 
-Vom dekadischen Logarithmus ist das *Bel* ($\unit{\bel}$) abgeleitet. Der Name ehrt den amerikanischen Gehörlosenlehrer und Telefonpionier, *Alexander Graham Bell*. Im obigen Beispiel hätten wir auch schreiben können:
+Le *Bel* ($\unit{\bel}$) est dérivé du logarithme décimal. Ce nom rend hommage à l'enseignant américain pour sourds et pionnier du téléphone, *Alexander Graham Bell*. Dans l'exemple ci-dessus, nous aurions aussi pu écrire :
 
 $\log_{10}(b)=\qty{a}{\bel}$
 
-In der Regel wird statt des Bels das *Dezibel* (Einheitenzeichen $\unit{\dB}$) verwendet, also der zehnte Teil eines Bels:
+En pratique, on utilise généralement le *décibel* (symbole $\unit{\dB}$), soit la dixième partie d'un Bel :
 
 $10 \cdot \log_{10}(b) = \qty{a}{\dB}$
 
 ---
 
-Die Formelsammlung gibt für das Umrechnen eines Leistungsverhältnisses folgende Formel an:
+Le recueil de formules indique la formule suivante pour convertir un rapport de puissance :
 
 $g = 10\cdot \log_{10}\left(\frac{P_2}{P_1}\right)\unit{\dB}$
 
-Wobei $P_1$ der Eingangsleistung entspricht und $P_2$ der Ausgangsleistung. Nehmen wir nun an, wir haben einen Verstärker der die Eingangsleistung $P_1=\qty{50}{\watt}$ auf $P_2=\qty{100}{\watt}$ verstärkt, also verdoppelt. So ergibt sich nach unserer Formel folgender Verstärkungsfaktor in $\unit{\dB}$:
+Où $P_1$ correspond à la puissance d'entrée et $P_2$ à la puissance de sortie. Supposons maintenant que nous avons un amplificateur qui amplifie la puissance d'entrée $P_1=\qty{50}{\watt}$ à $P_2=\qty{100}{\watt}$, soit le double. Selon notre formule, le facteur d'amplification en $\unit{\dB}$ est alors :
 
 $g = 10\cdot \log_{10}\left(\frac{\qty{100}{\watt}}{\qty{50}{\watt}}\right)\unit{\dB} = 10\cdot \log_{10}\left(2\right)\unit{\dB} = 10\cdot \qty{0.301}{\dB} \approx \qty{3}{\dB} $
 
-Für HB3 ist es zunächst ausreichend, den Dezibelwert für den Leistungsfaktor $2$ zu kennen. Die Formelsammlung enthält dazu eine Tabelle, die auch in Tabelle [ref:e_dezibel_leistungsfaktoren] dargestellt ist. Daraus lässt sich ablesen, dass ein Leistungsfaktor von $2$ einem Dezibelwert von $\qty{3}{\dB}$ entspricht. Das ausführliche Rechnen mit Dezibelwerten wird erst im Abschnitt [sec:dezibel_2] behandelt.
+Pour HB3, il suffit dans un premier temps de connaître la valeur en décibels pour un facteur de puissance de 2. Le recueil de formules contient un tableau qui est également présenté dans le tableau [ref:e_dezibel_leistungsfaktoren]. On peut y lire qu'un facteur de puissance de 2 correspond à une valeur de $\qty{3}{\dB}$. Les calculs détaillés avec des valeurs en décibels ne sont abordés qu'au niveau de la classe A.
 
 <tip>
-Ganz ohne Taschenrechner lassen sich Dezibelwerte abschätzen, die auf "$0$" enden: Einfach die letzte Null zuhalten, die Ziffer gibt dann die Anzahl der Nullen des Verhältnisfaktors an. Beispiel: $\qty{30}{\dB} \rightarrow 3 \rightarrow 3~\text{Nullen} \rightarrow \text{Verhältnisfaktor}~1000$!
+Sans calculatrice, il est possible d'estimer des valeurs en décibels se terminant par « $0$ » : il suffit de masquer le dernier zéro, le chiffre obtenu indique alors le nombre de zéros du facteur de rapport. Exemple : $\qty{30}{\dB} \rightarrow 3 \rightarrow 3~\text{zéros} \rightarrow \text{facteur de rapport}~1000$ !
 </tip>
 
 <indepth>
-Einige weitere Dezibelwerte lassen sich mit nachfolgender Tabelle auch ganz ohne Taschenrechner abschätzen:
-  
-| c:dB | l:Faktor | c:dB | l:Faktor |
-| -3 | 0.5 | +3 | 2 |
-| -6 | 0.25 | +6 | 4 |
+D'autres valeurs en décibels peuvent être estimées sans calculatrice à l'aide du tableau suivant :
+
+| c:dB | l:Facteur | c:dB | l:Facteur |
+| -3 | 0,5 | +3 | 2 |
+| -6 | 0,25 | +6 | 4 |
 | -10 | 1/10 | +10 | 10 |
 | -20 | 1/100 | +20 | 100 |
 | -30 | 1/1000 | +30 | 1000 |
-[table:n_db_leistungsangaben:Oft verwendete (Leistungs-) Dezibel Angaben]
+[table:n_db_leistungsangaben:Valeurs en décibels (puissance) fréquemment utilisées]
 </indepth>
 
 <tip>
-Durch Kombinieren obiger Werte lassen sich noch weitere Werte ohne Taschenrechner abschätzen.
-  
-| c:Faktor | c:dB | l:Herleitung |
+En combinant les valeurs ci-dessus, il est possible d'estimer d'autres valeurs sans calculatrice.
+
+| c:Facteur | c:dB | l:Calcul |
 | ×8 | 9 | 3+3+3 |
 | ×20 | 13 | 10+3 |
 | ×1/8 | -9 | -3-3-3 |
 | ×50 | 17 | 20-3 |
-| ×3 | 5 | näherungsweise |
-| ×1.25 | 1 | 10-9 |
-| ×1.5 | 2 | näherungsweise |
-[table:n_db_beispiele:dB Beispiele]
+| ×3 | 5 | approximativement |
+| ×1,25 | 1 | 10-9 |
+| ×1,5 | 2 | approximativement |
+[table:n_db_beispiele:Exemples de dB]
 </tip>
 
 [question:EA107]
 
-Neben der Einheit $\unit{dB}$ begegnet man in der Praxis häufig auch Angaben wie $\unit{\dBi}$, $\unit{\dBm}$, $\unit{\dBW}$ oder $\unit{\dBu}$. Diese Zusätze geben an, auf welche Bezugsgröße sich der jeweilige Dezibelwert bezieht. Insbesondere bei Antennen werden uns die Angaben $\unit{\dBi}$ und $\unit{\dBd}$ im Kapitel [sec:antennengewinn] begegnen. Die anderen Größen wie $\unit{\dBm}$ und $\unit{\dBW}$ werden erst im Kapitel [sec:dezibel_2]  benötigt.
+Outre l'unité $\unit{dB}$, on rencontre fréquemment en pratique des indications comme $\unit{\dBi}$, $\unit{\dBm}$, $\unit{\dBW}$ ou $\unit{\dBu}$. Ces suffixes indiquent la grandeur de référence à laquelle se rapporte la valeur en décibels. En particulier pour les antennes, nous rencontrerons les indications $\unit{\dBi}$ et $\unit{\dBd}$ dans le chapitre [sec:antennengewinn]. Les autres grandeurs comme $\unit{\dBm}$ et $\unit{\dBW}$ ne seront abordées qu'au chapitre [sec:dezibel_2].

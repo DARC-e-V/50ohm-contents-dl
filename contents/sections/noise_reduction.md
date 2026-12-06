@@ -1,15 +1,15 @@
-% TODO: Idee Soundbeispiele dafür Zeigen.
+% TODO: Idée : montrer des exemples sonores.
 
-Das Empfangssignal eines Transceivers wird beispielsweise durch Rauschen oder impulsförmige Störungen beeinträchtigt. Diese können verschiedenste Ursachen haben. Ein schwaches Empfangssignal kann durch Rauschanteile überlagert sein oder es sind z.B. Störungen durch Zündfunken von Fahrzeugen, Aussendungen von Schaltnetzteilen oder Maschinen aller Art im Signal vorhanden.
+Le signal reçu d’un transceiver est par exemple perturbé par du bruit ou des interférences impulsionnelles. Ces perturbations peuvent avoir des origines très variées. Un signal reçu faible peut être masqué par des composantes de bruit ou être perturbé, par exemple, par des étincelles d’allumage de véhicules, des émissions de blocs d’alimentation à découpage ou de machines de toutes sortes.
 
-Moderne Empfänger verfügen über entsprechende Systeme, welche Rauschanteile im Empfangssignal erkennen und unterdrücken können. Diese Funktion nennt man *Noise Reduction (NR)*. Sind diese digital ausgeführt nennt man sie auch Digital Noise Reduction (DNR). Die digitale Rauschunterdrückung hat hierbei den Vorteil, dass sie aktiv zwischen Nutzsignal und Rauschen differenzieren kann, soweit das Nutzsignal nicht zu weit im Rauschen verschwindet. Hierdurch ist eine effektive Rauschunterdrückung möglich.
+Les récepteurs modernes disposent de systèmes correspondants qui permettent de détecter et de supprimer les composantes de bruit dans le signal reçu. Cette fonction s’appelle *Noise Reduction (NR)*. Si elle est implémentée de manière numérique, on parle aussi de Digital Noise Reduction (DNR). La réduction numérique du bruit présente l’avantage de pouvoir différencier activement le signal utile du bruit, tant que le signal utile n’est pas trop noyé dans le bruit. Cela permet une suppression efficace du bruit.
 
 <margin>
-[photo:326:e_dnr:DNR Taste am Kurzwellenfunkgerät FT-710]
+[photo:326:e_dnr:Touche DNR sur l’émetteur-récepteur HF FT-710]
 </margin>
 
 [question:EF213]
 
-Impulsförmige Störungen können hingegen mittels eines Störaustasters bzw. *Noise Blankers (NB)* aus dem Empfangssignal ausgetastet werden.
+Les interférences impulsionnelles peuvent quant à elles être supprimées du signal reçu à l’aide d’un réducteur de bruit impulsionnel, ou *Noise Blanker (NB)*.
 
 [question:EF214]

@@ -1,24 +1,23 @@
 <left>
-[picture:674:kanal:Kanal]
+[picture:674:kanal:Canal]
 </left>
 <right>
-* Die Abbildung zeigt einen Sender und einen Empfänger, welche über einen Kanal miteinander verbunden sind.
-* Durch atmosphärische Einflüsse oder Aussendungen anderer Stationen kann es zu Störungen auf dem Kanal kommen, welche zu Fehlern bei der Übertragung führen.
+* L’illustration montre un émetteur et un récepteur reliés par un canal.
+* En raison d’effets atmosphériques ou d’émissions d’autres stations, des perturbations peuvent survenir sur le canal, entraînant des erreurs lors de la transmission.
 </right>
 <note>
 </note>
 
 ---
 
-Die Kanalcodierung fügt der zu übertragenden Information gezielt Redundanz hinzu, beispielsweise Wiederholungen oder Prüfsummen.
+Le codage de canal ajoute de la redondance à l’information à transmettre, par exemple des répétitions ou des sommes de contrôle.
 
 ---
 [question:AE409]
 
 ---
-[picture:676:kanalcodierer:Kanalcodierer]
+[picture:676:kanalcodierer:Codeur de canal]
 
-Wir unterscheiden zwei Arten der Kanalcodierung:
-* *Fehlererkennung*: Man kann erkennen, dass bei der Übertragung ein Fehler aufgetreten ist, und dann z. B. eine erneute Übertragung anfordern.
-* *Vorwärtsfehlerkorrektur*: Fehler, die bei der Übertragung entstehen, werden mit Hilfe der Redundanz beim Empfänger korrigiert.
-
+On distingue deux types de codage de canal :
+* *Détection d’erreurs* : on peut détecter qu’une erreur s’est produite lors de la transmission, puis par exemple demander une nouvelle transmission.
+* *Correction d’erreurs sans voie de retour* : les erreurs survenues lors de la transmission sont corrigées à l’aide de la redondance au niveau du récepteur.

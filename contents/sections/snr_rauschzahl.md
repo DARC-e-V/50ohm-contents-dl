@@ -1,4 +1,4 @@
-Das Signal-to-Noise Ratio (SNR) ist definiert als das Verhältnis von Nutzsignal zu Rauschsignal (Noise), wie in Abbildung [ref:a_snr] dargestellt. Je höher das SNR eines empfangenen Signals ist, desto mehr hebt sich das Nutzsignal vom Rauschen bei gegebener Bandbreite ab.
+Le rapport signal sur bruit (SNR) est défini comme le rapport du signal utile au signal de bruit (noise), comme illustré dans la figure [ref:a_snr]. Plus le SNR d'un signal reçu est élevé, plus le signal utile se distingue du bruit pour une bande passante donnée.
 
 <margin>
 [picture:1097:a_snr:Signal-to-Noise Ratio (SNR)]
@@ -6,39 +6,39 @@ Das Signal-to-Noise Ratio (SNR) ist definiert als das Verhältnis von Nutzsignal
 
 [question:AF227]
 
-Die Rauschzahl wird häufig bei HF-Vorverstärkern angegeben. Diese beschreibt die Verschlechterung des SNR bei Durchgang eines Signals durch diese Baugruppe. Hierbei wird die Rauschzahl als Verhältnis des eingehenden SNR-Wertes zum ausgehenden SNR-Wert bestimmt. Die Rauschzahl wird üblicherweise mittels Logarithmierung in Dezibel ($\unit{\dB}$) dargestellt. Eine Rauschzahl von $\num{2}$ in linearer Notation entspricht in logarithmischer Darstellung $\qty{3}{\dB}$.
+Le facteur de bruit est souvent spécifié pour les préamplificateurs HF. Il décrit la dégradation du SNR lors du passage d'un signal à travers ce composant. Le facteur de bruit est déterminé comme le rapport de la valeur SNR d'entrée à la valeur SNR de sortie. Le facteur de bruit est généralement exprimé en décibels ($\unit{\dB}$) par logarithmisation. Un facteur de bruit de $\num{2}$ en notation linéaire correspond à $\qty{3}{\dB}$ en représentation logarithmique.
 
 [question:AF228]
 [question:AF229]
 
 <indepth>
-Laut DIN wird die in $\unit{\decibel}$ dargestellte Rauschzahl als Rauschmaß bezeichnet. Leider gibt es noch eine anderslautende Definition des Rauschmaßes, sodass diese Bezeichnung nicht sehr verbreitet ist.
+Selon la norme DIN, le facteur de bruit exprimé en $\unit{\decibel}$ est appelé mesure de bruit. Malheureusement, il existe une autre définition de la mesure de bruit, ce qui rend cette désignation peu répandue.
 </indepth>
 
 <indepth>
-Die *Rauschzahl* beschreibt, wie stark ein elektronisches Bauteil oder eine Verstärkerstufe das Signal-Rausch-Verhältnis eines Signals verschlechtert.
+Le *facteur de bruit* décrit la mesure dans laquelle un composant électronique ou un étage amplificateur dégrade le rapport signal / bruit d'un signal.
 
-Ein Verstärker soll ein schwaches Signal verstärken. Dabei entsteht im Verstärker selbst jedoch zusätzliches Rauschen.
+Un amplificateur est destiné à amplifier un signal faible. Cependant, l'amplificateur lui-même génère un bruit supplémentaire.
 
-Man vergleicht deshalb
+On compare donc
 
-- das Signal-Rausch-Verhältnis am Eingang mit dem
+- le rapport signal / bruit à l'entrée avec le
 
-- Signal-Rausch-Verhältnis am Ausgang.
+- rapport signal / bruit à la sortie.
 
-Die Rauschzahl $F$ ist definiert als
+Le facteur de bruit $F$ est défini comme
 
-$F = \frac{(S/N)_\mathrm{Eingang}}{(S/N)_\mathrm{Ausgang}}$
+$F = \frac{(S/N)_\mathrm{entrée}}{(S/N)_\mathrm{sortie}}$
 
-Dabei gilt:
+Où :
 
-- $S$ = Signalleistung
-- $N$ = Rauschleistung
-- $F$ = Rauschzahl als dimensionslose Grösse
+- $S$ = puissance de signal
+- $N$ = puissance du bruit
+- $F$ = facteur de bruit en tant que grandeur sans dimension
 
-*Rauschzahl in Dezibel*
+*Facteur de bruit en décibels*
 
-Die Rauschzahl (noise figure, NF) wird sehr häufig logarithmisch in Dezibel angegeben:
+Le facteur de bruit (noise figure, NF) est très souvent exprimé logarithmiquement en décibels :
 
 $NF = 10 \cdot \log_{10}(F)\;\mathrm{dB}$
 </indepth>

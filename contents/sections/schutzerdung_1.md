@@ -1,5 +1,5 @@
-Alle elektrisch leitfähigen Gegenstände in unserer Station können unerwünschte Potentiale aus eigenen oder fremden Quellen aufweisen. Das kann viele Ursachen haben z.B. durch elektrostatische Aufladung, durch einen Blitz oder durch einen Fehler einer beliebigen elektrischen Anlage, der sich auf unsere Umgebung auswirkt. 
+Tous les objets conducteurs d'électricité présents dans notre station peuvent présenter des potentiels indésirables provenant de sources propres ou externes. Cela peut avoir de nombreuses causes, par exemple une charge électrostatique, un éclair ou une défaillance de n'importe quelle installation électrique ayant un impact sur notre environnement.
 
-Indem man alle elektrische leitende Teile miteinander verbindet, werden mögliche Potentialunterschiede ausgeglichen. Bei Koaxialkabel ist der Schutz recht einfach zu realisieren. Man verbindet die Schirme aller Koaxialkabel miteinander und schließt sie zusätzlich an die Haupterdungsschiene an.
+En reliant entre eux tous les éléments conducteurs d'électricité, les différences de potentiel possibles sont équilibrées. Pour les câbles coaxiaux, la protection est facile à mettre en œuvre : il suffit de relier entre eux les blindages de tous les câbles coaxiaux et de les connecter en plus à la barre omnibus de mise à la terre principale.
 
 [question:EK208]

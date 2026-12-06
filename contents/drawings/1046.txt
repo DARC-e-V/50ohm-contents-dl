@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Antennendiagramm bestehend aus drei geraden Linien im Winkel von 120° zueinander und einer nahezu kreisförmigen Kontur mit Einbuchtungen an den Schnittstellen mit den geraden Linien.
+1) Description brève : Diagramme d’antenne composé de trois lignes droites formant un angle de 120° entre elles et d’un contour quasi circulaire avec des indentations aux intersections avec les lignes droites.
 
-2) Ausführliche Beschreibung: Die Abbildung zeigt ein Antennendiagramm mit drei geraden Linien, die im Winkel vom 120° zueinander stehen. Ein nahezuförmiger Kreis mit Einbuchtungen an den Schnittstellen mit den geraden Linien umschließt die Anordnung.
+2) Description détaillée : L’illustration montre un diagramme d’antenne avec trois lignes droites formant entre elles un angle de 120°. Un contour quasi circulaire, avec des indentations aux intersections avec les lignes droites, entoure la disposition.

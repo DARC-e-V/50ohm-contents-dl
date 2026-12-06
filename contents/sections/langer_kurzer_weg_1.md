@@ -1,12 +1,11 @@
-Funkwellen breiten sich geradlinig aus. Um zwei Orte auf der Erdoberfläche zu verbinden, gibt es daher immer genau zwei Wege (es sei denn, die beiden Orte befinden sich genau gegenüber). Daraus ergibt sich die Richtung, in die eine Richtantenne gedreht werden muss. Die Funkverbindung läuft also nicht über den direkten Weg zur Gegenstation, sondern über die dem kürzesten Weg entgegengesetzte Richtung.
+Les ondes radio se propagent en ligne droite. Pour relier deux points sur la surface de la terre, il y a donc toujours exactement deux chemins (à moins que les deux points ne soient exactement opposés). Cela détermine la direction dans laquelle une antenne directionnelle doit être orientée. La liaison radio ne passe donc pas par le chemin direct vers la station correspondante, mais par la direction opposée au chemin le plus court.
 
 [question:EH216]
 
-Einer der beiden Wege ist kürzer als der andere, deswegen sprechen wir vom *kurzen* und vom *langen Weg* (manchmal auch "direkter Weg" und "indirekter Weg"). Normalerweise läuft die Verbindung über den kurzen Weg, da mehr Wegstrecke auch immer mehr Dämpfung bedeutet und man daher auf dem kurzen Weg mit einer besseren Signalstärke rechnen kann. Es ist aber - abhängig von den Ausbreitungsbedingungen, der Tageszeit und der genutzten Frequenz - durchaus auch möglich, das Zielgebiet auf dem langen Weg zu erreichen. In [sec:langer_kurzer_weg_2] werden wir diese Zusammenhänge genauer betrachten. 
+L'un des deux chemins est plus court que l'autre, c'est pourquoi nous parlons du *chemin court* et du *chemin long* (parfois aussi « chemin direct » et « chemin indirect »). Normalement, la connexion passe par le chemin court, car une plus grande distance signifie toujours plus d'atténuation et on peut donc s'attendre à une meilleure intensité du signal sur le chemin court. Cependant, selon les conditions de propagation, l'heure de la journée et la fréquence utilisée, il est tout à fait possible d'atteindre la zone cible par le chemin long. Dans [sec:langer_kurzer_weg_2], nous examinerons ces relations plus en détail.
 
 <margin>
-[picture:873:n_kurzer_langer_weg:Kurzer und langer Weg]
+[picture:873:n_kurzer_langer_weg:Chemin court et chemin long]
 </margin>
 
 [question:EH217]
-

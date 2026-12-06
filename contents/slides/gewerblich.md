@@ -1,11 +1,11 @@
-## Gewerbliche Nutzung
+## Utilisation commerciale
 
-* Der Amateurfunk darf nicht wirtschaftlich genutzt werden.
-* Es ist unzulässig, gegen Geld die Nutzung des Amateurfunks anzubieten.
-* Der Amateurfunk darf nicht für Absprachen in einem Unternehmen benutzt werden.
+* Le radioamateurisme ne doit pas être utilisé à des fins économiques.
+* Il est interdit de proposer l'utilisation du radioamateurisme contre rémunération.
+* Le radioamateurisme ne doit pas être utilisé pour des accords au sein d'une entreprise.
 
 <note>
-* Beispiel: Taxi-Funk
+* Exemple : radio taxi
 </note>
 
 ---

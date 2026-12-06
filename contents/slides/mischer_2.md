@@ -1,40 +1,40 @@
-## Steuerkennlinien
+## Courbes de commande
 
 <left>
-[picture:804:mischer_linear_vs_nichtlinear:Linearer Widerstand und nichtlineare Diode]
-Steuerkennlinien können linear oder nicht-linear sein
+[picture:804:mischer_linear_vs_nichtlinear:Résistance linéaire et diode non linéaire]
+Les courbes de commande peuvent être linéaires ou non linéaires
 </left>
 <right>
-* Im linearen Bereich finden keine Verzerrungen statt
-* Mathematisches Verhalten wie bei Addition
+* Dans la zone linéaire, il n'y a pas de distorsions
+* Comportement mathématique similaire à une addition
 </right>
 
 ---
-* Im nichtlinearen Bereich bewirkt die Steuerkennlinie die Verzerrung von einem Eingangssignal zu unterschiedlichen Änderungen am Ausgangssignal
-* Mathematischen Verhalten wie bei einer Multiplikation
-* Deshalb findet im nichtlinearen Bereich immer ein Mischprozess statt
-* Mischprodukte erzeugen immer zusätzliche Frequenzen im Ausgangssignal
+* Dans la zone non linéaire, la courbe de commande provoque la distorsion d'un signal d'entrée en différentes modifications sur le signal de sortie
+* Comportement mathématique similaire à une multiplication
+* C'est pourquoi un processus de mélange a toujours lieu dans la zone non linéaire
+* Les produits de mélange génèrent toujours des fréquences supplémentaires dans le signal de sortie
 
 ---
 [question:AF212]
---- style="font-size: smaller;"
-## Ringmischer
+--- style=« font-size: smaller; »
+## Mélangeur en anneau
 
 <left>
-[picture:805:mischer_ringmischer:Balancemischer, Ringmischer oder auch Ringmodulator]
+[picture:805:mischer_ringmischer:Mélangeur équilibré, mélangeur en anneau ou modulateur en anneau]
 </left>
 <right>
-* Am Ausgang eines Mischers soll nur das Mischprodukt erscheinen
-* Unerwünschte Mischprodukte und die Eingangssignale sollen maximal unterdrückt werden
-* 4 Dioden in Ringschaltung
-* Oszillator an $U_2$ schaltet immer zwei Dioden aktiv
-* In dieser Zeit kann eine gleichförmige Welle von $U_1$ zum Ausgang gelangen
+* À la sortie d'un mélangeur, seul le produit de mélange doit apparaître
+* Les produits de mélange indésirables et les signaux d'entrée doivent être maximément supprimés
+* 4 diodes en montage en anneau
+* L'oscillateur sur $U_2$ active toujours deux diodes
+* Pendant ce temps, une onde uniforme de $U_1$ peut atteindre la sortie
 </right>
 <note>
-Nicht mit der Brückenschaltung verwechseln! 
+Ne pas confondre avec le montage en pont !
 </note>
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 [include:applet_ringmodulator]
 
 ---

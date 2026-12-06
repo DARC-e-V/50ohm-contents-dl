@@ -1,20 +1,20 @@
-Im Abschnitt [sec:dynamik_kompressor_1] haben wir bereits den *Dynamic Compressor* kennengelernt. Ein NF-Sprachsignal weist durch die unterschiedlichen Lautstärken beim Sprechen große Schwankungen zwischen kleinen und großen Signalamplituden auf. Diesen Bereich bezeichnet man als *Dynamikumfang*. Ein *NF-Dynamikkompressor oder NF-Sprachprozessor* arbeitet als Sprachprozessor zur Verringerung des Dynamikumfangs in der Modulation: Laute Signalanteile werden gegenüber leiseren Signalanteilen weniger stark verstärkt, sodass die Unterschiede zwischen ihnen kleiner werden. Anschließend kann der Gesamtpegel angehoben werden (vgl. Abbildung [ref:a_kompressor]).
+Dans la section [sec:dynamik_kompressor_1], nous avons déjà découvert le *Dynamic Compressor*. Un signal vocal BF présente, en raison des différents volumes lors de la parole, de grandes variations entre de petites et de grandes amplitudes de signal. Cette plage est appelée *plage dynamique*. Un *compresseur dynamique BF ou processeur vocal BF* fonctionne comme un processeur vocal pour réduire la plage dynamique dans la modulation : les parties fortes du signal sont amplifiées moins fortement que les parties plus faibles, de sorte que les différences entre elles deviennent plus petites. Ensuite, le niveau global peut être augmenté (voir figure [ref:a_kompressor]).
 
-Dadurch steigt der mittlere Pegel des Sprachsignals und damit auch der mittlere Sendepegel, ohne dass die Spitzenleistung entsprechend erhöht werden muss. Auf diese Weise kann die mittlere Sendeleistung verzerrungsarm angehoben werden. Ein Dynamikkompressor wird deshalb häufig bei DX-Verbindungen und in Contesten eingesetzt, bei denen ein starkes und gut verständliches Signal besonders wichtig ist.
+Ainsi, le niveau moyen du signal vocal et donc le niveau d'émission moyen augmentent, sans qu'il soit nécessaire d'augmenter la puissance de crête en conséquence. De cette manière, la puissance d'émission moyenne peut être augmentée avec peu de distorsion. Un compresseur dynamique est donc souvent utilisé pour les liaisons DX et dans les concours, où un signal fort et bien compréhensible est particulièrement important.
 
 [question:AE210]
 [question:AE211]
 
 <margin>
-[picture:1043:a_kompressor:Funktionsweise eines Kompressors]
+[picture:1043:a_kompressor:Fonctionnement d'un compresseur]
 </margin>
 
-Beim Einsatz eines Sprachkompressors sollte jedoch darauf geachtet werden, dass eine zu hohe Kompression vermieden wird. Eine zu starke Kompression kann das Sprachsignal unnatürlich und schlechter verständlich machen. Werden dabei der Sprachprozessor oder nachfolgende Stufen übersteuert, können zusätzlich Verzerrungen und eine Verbreiterung des ausgesendeten Signals (*Splatter*) entstehen. Deshalb sollte die Kompression nur so weit erhöht werden, dass das Signal weiterhin sauber und gut verständlich bleibt.
+Cependant, lors de l'utilisation d'un compresseur vocal, il faut veiller à éviter une compression trop élevée. Une compression trop forte peut rendre le signal vocal artificiel et moins compréhensible. Si le processeur vocal ou les étages suivants sont surmodulés, des distorsions supplémentaires et un élargissement du signal émis (*splatter*) peuvent se produire. Par conséquent, la compression ne doit être augmentée que dans la mesure où le signal reste propre et bien compréhensible.
 
 [question:AE212]
 
 <tip>
-Für eine optimale Einstellung des Dynamic Compressors sollte man wie folgt vorgehen:
-  1. Einstellung der Mikrofonverstärkung ohne Aktivierung des Dynamic Compressors, so dass das ALC-Meter des Transceivers gerade anspricht bzw. in dessen Regelbereich liegt.
-  2. Aktivierung des Dynamic Compressors schrittweise und Prüfung der Verständlichkeit und Deutlichkeit des Signals z.B. durch ein QSO mit einer Gegenstation und Rapport der Signalverständlichkeit und Qualität. Alternativ hierzu verfügen manche Geräte über eine Monitoring-Funktion, so dass das gesendete Signal auch über diese Funktion abgehört werden kann. Auch mit einem 2. Empfänger und Abschluss des Senders mittels Dummy-Load kann das Sendesignal abgehört werden. Hierdurch werden auch Störungen anderer Stationen durch Testaussendungen vermieden.
+Pour un réglage optimal du Dynamic Compressor, procédez comme suit :
+  1. Réglage du gain du microphone sans activation du Dynamic Compressor, de sorte que le mètre ALC du transceiver réagisse juste ou se trouve dans sa plage de régulation.
+  2. Activation progressive du Dynamic Compressor et vérification de la compréhensibilité et de la clarté du signal, par exemple via un QSO avec une station correspondante et rapport sur la compréhensibilité et la qualité du signal. Alternativement, certains appareils disposent d'une fonction de monitoring, permettant d'écouter le signal émis via cette fonction. Il est également possible d'écouter le signal d'émission avec un 2ème récepteur et en chargeant l'émetteur avec une charge fictive. Cela évite également les interférences avec d'autres stations dues aux émissions de test.
 </tip>

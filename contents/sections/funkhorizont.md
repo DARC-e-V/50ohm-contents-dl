@@ -1,13 +1,11 @@
-Die Funkwellen im VHF- und UHF-Bereich verhalten sich ähnlich wie das Licht. Das Licht reicht maximal bis zum geografischen (sichtbaren) Horizont. Funkwellen schaffen ca. $\qty{15}{\percent}$ mehr Reichweite, da sie ein wenig der Erdkrümmung folgen (Abbildung [ref:n_funkhorizont]). Wir sprechen dann vom *Funkhorizont* [index:Funkhorizont].
+Les ondes radio dans les bandes VHF et UHF se comportent de manière similaire à la lumière. La lumière atteint au maximum l'horizon géographique (visible). Les ondes radio atteignent environ $\qty{15}{\percent}$ plus loin, car elles suivent un peu la courbure terrestre (figure [ref:n_funkhorizont]). Nous parlons alors d'*horizon radio* [index:Funkhorizont].
 
 <webmargin>
-[picture:484:n_funkhorizont:Ausbreitung]
+[picture:484:n_funkhorizont:Propagation]
 </webmargin>
- 
-Für eine zuverlässige Funkverbindung im VHF- und UHF-Bereich und besonders auch auf noch höheren Frequenzen ist meistens eine Sichtverbindung [index:Sichtverbindung] erforderlich. Hohe Gebäude oder Berge können die Funkverbindung beeinträchtigen. Je höher die Antenne ist, umso größer ist die Reichweite. Weit entfernte Stationen erreicht man von einem höheren Berg besser als aus einem Tal oder dem Stadtzentrum.
+
+Pour une liaison radio fiable dans les bandes VHF et UHF, et particulièrement à des fréquences encore plus élevées, une liaison à vue [index:Sichtverbindung] est généralement nécessaire. Des bâtiments élevés ou des montagnes peuvent perturber la liaison radio. Plus l'antenne est haute, plus la portée est grande. On atteint des stations éloignées plus facilement depuis une montagne élevée que depuis une vallée ou le centre-ville.
 
 [question:NH301]
 [question:NH303]
 [question:NH302]
-
-

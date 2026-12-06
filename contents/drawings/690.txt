@@ -1,4 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Bild zeigt vier elektronische Bauteile, die vertikal angeordnet sind. Von links nach rechts: Ein kleiner schwarzer Zylinder mit der Markierung "EGF1A" und "50V / 1A", ein bauteil mit gelbem Ring und der Markierung "1N4148" und "100V / 200 mA", ein weiteres schwarzes Bauteil mit der Markierung "1N4007" und "1000V / 1A", sowie ein größeres, rechteckiges schwarzes Bauteil mit drei Metallanschlüssen und der Aufschrift "GI 636 MBR3045PT" mit der Markierung "45V / 30A". Links daneben ein Symbol einer Diode und der Buchstabe "D". 
-
+Une image montre quatre composants électroniques disposés verticalement. De gauche à droite : un petit cylindre noir marqué « EGF1A » et « 50V / 1A », un composant avec un anneau jaune marqué « 1N4148 » et « 100V / 200 mA », un autre composant noir marqué « 1N4007 » et « 1000V / 1A », ainsi qu'un composant rectangulaire noir plus grand avec trois broches métalliques et l'inscription « GI 636 MBR3045PT » marquée « 45V / 30A ». À gauche, un symbole de diode et la lettre « D ».

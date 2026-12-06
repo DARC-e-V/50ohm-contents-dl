@@ -1,15 +1,15 @@
-## Anwendung
+## Application
 
 <left>
-* Eine Diode lässt den Stromfluss nur in eine Richtung durch
-* In die andere Richtung wirkt sie wie ein hoher Widerstand
-* Dioden werden u.a. zur Gleichrichtung von Wechselspannung eingesetzt
+* Une diode ne laisse passer le courant que dans un seul sens
+* Dans l’autre sens, elle se comporte comme une résistance élevée
+* Les diodes sont notamment utilisées pour redresser une tension alternative
 </left>
 <right>
-[picture:689:e_led:Diverse LED in verschiedenen Bauformen und Farben]
+[picture:689:e_led:Diverses LED sous différentes formes et couleurs]
 </right>
 <note>
-* Eine spezielle Bauform haben wir schon als LED kennengelernt
+* Une forme particulière nous est déjà connue sous le nom de LED
 </note>
 
 ---
@@ -18,34 +18,34 @@
 [question:EC502]
 ---
 
-## Schwellenspannung
+## Tension de seuil
 
 <left>
-* Damit eine Diode in Durchlassrichtung leitet, muss eine bestimmte Spannung – die Schwellenspannung oder Durchlassspannung – überschritten werden
-* Je nach Basis des chemischen Elements ist die Schwellenspannung unterschiedlich hoch
+* Pour qu’une diode conduise en polarisation directe, une certaine tension – la tension de seuil ou tension directe – doit être dépassée
+* Selon la base de l’élément chimique, la tension de seuil varie
 </left>
 <right>
-* Germanium: $\qtyrange{0,2}{0,4}{\volt}$
-* Silizium: $\qtyrange{0,6}{0,8}{\volt}$
-* LED (Rot): $\qtyrange{1,6}{2,2}{\volt}$
-* LED (Gelb, Grün): $\qtyrange{1,9}{2,5}{\volt}$
-* LED (Blau, Weiß): $\qtyrange{2,7}{3,5}{\volt}$
+* Germanium : $\qtyrange{0,2}{0,4}{\volt}$
+* Silicium : $\qtyrange{0,6}{0,8}{\volt}$
+* LED (rouge) : $\qtyrange{1,6}{2,2}{\volt}$
+* LED (jaune, vert) : $\qtyrange{1,9}{2,5}{\volt}$
+* LED (bleu, blanc) : $\qtyrange{2,7}{3,5}{\volt}$
 </right>
 
 ---
 [question:EC503]
 ---
 
-## Schottky-Diode
+## Diode Schottky
 
-* Erlaubt eine hohe Schaltfrequenz
-* Nur eine sehr niedrige Schwellenspannung von $\qty{0,4}{\volt}$ bis unter $\qty{0,1}{\volt}$ ist nötig
+* Permet une fréquence de commutation élevée
+* Nécessite une très faible tension de seuil, comprise entre $\qty{0,4}{\volt}$ et moins de $\qty{0,1}{\volt}$
 
 ---
 [question:EC504]
 ---
 
-## Kennlinien
+## Caractéristiques
 
 ---
 [question:EC506]
@@ -57,15 +57,15 @@
 [question:EC505]
 ---
 
-## Leitende Diode
+## Diode passante
 
 <left>
-* Eine Diode leitet immer dann, wenn die Spannung an der Anode um die Schwellenspannung positiver ist als an der Kathode
-* Gilt auch für negative Spannungen
-* In der Prüfung kommen nur Siliziumdioden mit $\qty{0,7}{\volt}$ Schwellenspannung vor
+* Une diode conduit toujours lorsque la tension à l’anode est plus positive que celle à la cathode d’une valeur égale à la tension de seuil
+* Cela s’applique également aux tensions négatives
+* À l’examen, seules les diodes au silicium avec une tension de seuil de $\qty{0,7}{\volt}$ sont considérées
 </left>
 <right>
-[picture:113:e_leitende_siliziumdiode:Spannungen an einer leitenden Siliziumdiode]
+[picture:113:e_leitende_siliziumdiode:Tensions aux bornes d’une diode au silicium passante]
 </right>
 
 ---
@@ -80,33 +80,33 @@
 [question:EC512]
 ---
 
-## LED Anwendung 
+## Application de la LED
 
 <left>
-* Eine LED dient als Leuchtanzeige
+* Une LED sert d’indicateur lumineux
 </left>
 <right>
-[picture:324:e_led_schaltung:LED mit Vorwiderstand]
+[picture:324:e_led_schaltung:LED avec résistance en série]
 </right>
 
 ---
 [question:EC514]
 ---
-### Vorwiderstand
+### Résistance en série
 
 <left>
-* Da die LED selbst kaum einen Widerstand hat, würde sie bei einem direkten Anschluss an eine Spannungsquelle wie ein Kurzschluss wirken
-* Mit einem Vorwiderstand wird der Durchlassstrom begrenzt
+* Comme la LED elle-même présente une résistance quasi nulle, elle se comporterait comme un court-circuit si elle était directement connectée à une source de tension
+* Une résistance en série limite le courant de conduction
 </left>
 <right>
-[picture:324:e_led_schaltung:LED mit Vorwiderstand]
+[picture:324:e_led_schaltung:LED avec résistance en série]
 </right>
 
 ---
-* Berechnung: $R = \dfrac{U_q - U_{\mathrm{LED}}}{I_D}$
-* $U_q$: Spannungsquelle
-* $U_{\mathrm{LED}}$: Schwellenspannung LED
-* $I_D$: Durchlassstrom
+* Calcul : $R = \dfrac{U_q - U_{\mathrm{LED}}}{I_D}$
+* $U_q$ : source de tension
+* $U_{\mathrm{LED}}$ : tension de seuil de la LED
+* $I_D$ : courant de conduction
 
 ---
 [question:EC515]
@@ -114,29 +114,29 @@
 [question:EC516]
 ---
 
-## Z-Diode
+## Diode Zener
 
 <left>
-* Normalerweise liegt die maximale Sperrspannung einer Diode bei ca. $\qty{1000}{\volt}$
-* Bei Z-Dioden erfolgt ein Spannungsdurchbruch je nach Bauart zwischen $\qty{3}{\volt}$ und $\qty{100}{\volt}$
-* Dienen zur Spannungsstabilisierung
+* Normalement, la tension inverse maximale d’une diode est d’environ $\qty{1000}{\volt}$
+* Pour les diodes Zener, un claquage en tension inverse se produit, selon le modèle, entre $\qty{3}{\volt}$ et $\qty{100}{\volt}$
+* Elles servent à la stabilisation de tension
 </left>
 <right>
-[picture:560:_e_z_diode:Schaltzeichen Z-Diode]
+[picture:560:_e_z_diode:symbole de circuit diode Zener]
 </right>
 <note>
-* Früher nach Clarence Melvin Zener benannt
-* Heute sind andere Effekte ausschlaggebend, aber Z-Diode blieb als Name
+* Autrefois nommée d’après Clarence Melvin Zener
+* Aujourd’hui, d’autres effets sont déterminants, mais le terme diode Zener est resté
 </note>
 
 ---
-### Polung
+### Polarisation
 
 <left>
-* Z-Dioden werden mit Vorwiderstand in Sperrrichtung betrieben
+* Les diodes Zener sont utilisées avec une résistance en série en polarisation inverse
 </left>
 <right>
-[picture:549:e_z_diode_polung:Z-Diode korrekt in Sperrichtung eingesetzt]
+[picture:549:e_z_diode_polung:Diode Zener correctement polarisée en inverse]
 </right>
 
 ---
@@ -149,13 +149,13 @@
 [question:EC520]
 ---
 
-### Vorwiderstand
+### Résistance en série
 
 <left>
-[picture:753:e_z_diode_spannungsstabilisierung:Z-Diode zur Spannungsstabilisierung]
+[picture:753:e_z_diode_spannungsstabilisierung:Diode Zener pour stabilisation de tension]
 </left>
 <right>
-* $U_Z$ ist die Spannung, auf die die Z-Diode stabilisiert
+* $U_Z$ est la tension à laquelle la diode Zener stabilise
 * $U_V = U_1 - U_Z = \qty{13,8}{\volt} - \qty{5}{\volt} = \qty{8,8}{\volt}$
 * $R_V = \frac{U_V}{I} = \frac{\qty{8,8}{\volt}}{\qty{30}{\milli\ampere}} \approx \qty{293}{\ohm}$
 </right>
@@ -165,6 +165,6 @@
 [question:EC522]
 
 <note>
-* Ströme am Vorwiderstand addieren sich
-* Kirchhoff'sche Regeln war noch nicht Thema
+* Les courants dans la résistance en série s’additionnent
+* Les règles de Kirchhoff n’ont pas encore été abordées
 </note>

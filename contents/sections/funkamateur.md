@@ -1,10 +1,10 @@
-Nicht jeder darf sich Funkamateur nennen. Nach den Radio Regulations (RR) dürfen sich nur *ordnungsgemäß befugte Personen* so bezeichnen. Das persönliche Interesse am Amateurfunk ist das einzig zulässige Motiv. Finanzielle Interessen sind mit dem Amateurfunk nicht vereinbar.
+Tout le monde ne peut pas s’appeler radioamateur. Selon le règlement des radiocommunications (RR), seules les *personnes dûment autorisées* peuvent se désigner ainsi. Le seul motif valable est l’intérêt personnel pour le radioamateurisme. Les intérêts financiers sont incompatibles avec le radioamateurisme.
 
 [question:VA104]
 
-Im § 2 Absatz 1 des Amateurfunkgesetzes ist genau beschrieben, wer sich in Deutschland als Funkamateur bezeichnen darf. Danach ist nur der Inhaber eines *Amateurfunkzeugnisses* oder einer *harmonisierten Amateurfunk-Prüfungsbescheinigung* ein Funkamateur. Der Weg führt in beiden Fällen nur über das Bestehen einer Prüfung.
+Selon le § 2, alinéa 1, de la loi allemande sur le service radioamateur, il est précisément décrit qui peut se désigner comme radioamateur. Selon cette loi, seul le titulaire d’un *certificat de capacité pour le service radioamateur* ou d’une *attestation d’examen harmonisée de radioamateur* est un radioamateur. Dans les deux cas, le chemin passe uniquement par la réussite à un examen.
 
-Das ist aber nicht alles. Ein Funkamateur darf sich mit dem Amateurfunkdienst nur aus persönlicher Neigung und nicht aus gewerblich-wirtschaftlichem Interesse befassen. Dazu ein Beispiel: Funkamateure, die gemeinsam bei einem Handwerksbetrieb arbeiten, dürfen Ihre Arbeit nicht über das örtliche Amateurfunkrelais koordinieren.
+Mais ce n’est pas tout. Un radioamateur ne peut s’occuper du service d’amateur que par inclination personnelle et non dans un but commercial ou économique. Voici un exemple : des radioamateurs travaillant ensemble dans une entreprise artisanale ne peuvent pas coordonner leur travail via le relais radioamateur local.
 
 [question:VC105]
 

@@ -1,115 +1,149 @@
-## Messungen für Funkamateure
+## Mesures pour radioamateurs
 
-* Wichtige Messungen: Ausgangsleistung und HF-Spannungen
-* Messung der Senderausgangsleistung erfordert definierten Abschluss
-* Übliche Impedanz im Amateurfunk: $\qty{50}{\ohm}$
-* Direktes Messen in der Schaltung nur bei kleinen Leistungen sinnvoll
+* Mesures importantes : puissance de sortie et tensions HF
+* La mesure de la puissance de sortie de l'émetteur nécessite une charge définie
+* Impédance courante en radioamateurisme : $\qty{50}{\ohm}$
+* Une mesure directe dans le circuit n'est judicieuse qu'en cas de faibles puissances
 
----
-## HF-Spannungsmessung
-
-* HF-Spannung wird mit einem HF-Tastkopf gemessen
-* Diodengleichrichtung und Glättung mit nachgeschaltetem Kondensator
 
 ---
-### HF-Tastkopf mit einfacher Gleichrichtung
+
+## Mesure de tension HF
+
+* La tension HF est mesurée à l'aide d'une sonde HF
+* Redressement par diode et lissage avec un condensateur en aval
+
+
+---
+
+### Sonde HF à redressement simple
+
 
 
 
 <left>
-[picture:576:a_messung_hf_tastkopf_leistungsmessung:Messkopf zur HF-Leistungsmessung über einen Spannungsteiler]
+[picture:576:a_messung_hf_tastkopf_leistungsmessung:Sonde pour la mesure de puissance HF via un diviseur de tension]
 </left>
 <right>
-* Eine Diode am Ausgang liefert die Spitzenspannung der HF-Spannung
-* Abzüglich Forward-Spannung der Diode und evtl. Spannungsteiler
+* Une diode en sortie fournit la tension de crête de la tension HF
+* Moins la tension directe de la diode et, le cas échéant, la division de tension
 </right>
 
+
 ---
+
 [question:AI608]
 
+
 ---
-### HF-Tastkopf mit doppelter Gleichrichtung
+
+### Sonde HF à double redressement
 
 <left>
-[picture:770:a_messung_hf_tastkopf_doppeldiode:HF-Tastkopf mit zwei Dioden für beide Halbwellen]
+[picture:770:a_messung_hf_tastkopf_doppeldiode:Sonde HF avec deux diodes pour les deux alternances]
 </left>
 <right>
-* Zwei Dioden zur Erhöhung der Messgenauigkeit, insbesondere bei kleinen Leistungen
-* Beide Halbwellen werden gleichgerichtet
-* Ergebnis: Doppelte Spitzenspannung abzüglich zweimal der Forward-Spannung der Dioden
+* Deux diodes pour améliorer la précision de mesure, notamment pour les faibles puissances
+* Les deux alternances sont redressées
+* Résultat : double tension de crête moins deux fois la tension directe des diodes
 </right>
 
+
 ---
+
 [question:AI605]
 
+
 ---
+
 [question:AI604]
 
----
-### Messen hoher HF-Leistungen
-
-* Erfordert belastbares Dämpfungsglied
-* Nimmt einen Großteil der Leistung auf
-* Dämpfungsglied muss in die Berechnung einbezogen werden
 
 ---
+
+### Mesure de puissances HF élevées
+
+* Nécessite un atténuateur robuste
+* Absorbe une grande partie de la puissance
+* L'atténuateur doit être pris en compte dans le calcul
+
+
+---
+
 [question:AI609]
 
 <note>
-Keine Berechnung notwendig, da es nur eine Antwort mit Dämpfungsglied gibt
+Aucun calcul nécessaire, car il n'y a qu'une seule réponse avec atténuateur.
 </note>
 
----
-## Kalibrierung von Messschaltungen
-
-* Notwendig für exakte Leistungsmessungen
-* Korrekturwerte müssen erstellt werden
 
 ---
+
+## Étalonnage des circuits de mesure
+
+* Indispensable pour des mesures de puissance précises
+* Des valeurs de correction doivent être établies
+
+
+---
+
 [question:AI612]
 
+
 ---
-### Berechnung eines HF-Tastkopfes
+
+### Calcul d'une sonde HF
 
 <left>
-[picture:576:a_messung_messschaltung_beispiel_1:Beispiel einer HF-Messschaltung]
+[picture:576:a_messung_messschaltung_beispiel_1:Exemple d'un circuit de mesure HF]
 </left>
 <right>
-* Eingangssignal wird impedanzrichtig abgeschlossen
-* Spannung wird durch Spannungsteiler halbiert
-* Nach Gleichrichtung durch Diode verbleibt die Spitzenspannung abzüglich Forward-Spannung
+* Le signal d'entrée est terminé avec une impédance adaptée
+* La tension est divisée par deux via un diviseur de tension
+* Après redressement par diode, il reste la tension de crête moins la tension directe
 </right>
 
+
 ---
+
 [question:AI610]
 
---- style="font-size: smaller;"
-#### Lösungsweg
 
-* gegeben: $P_E = \qty{1}{\watt}$
-* gegeben: $U_F = \qty{0,23}{\volt}$
-* gegeben: $R_V = \qty{110}{\ohm}$, $R_T = \qty{330}{\ohm}$
-* gesucht: $U_A$
+--- style=« font-size: smaller; »
+
+#### Méthode de résolution
+
+* donné : $P_E = \qty{1}{\watt}$
+* donné : $U_F = \qty{0,23}{\volt}$
+* donné : $R_V = \qty{110}{\ohm}$, $R_T = \qty{330}{\ohm}$
+* recherché : $U_A$
+
 
 
 <fragment>
 $\begin{split}R &= \left(\frac{1}{R_T + R_T} + \frac{1}{R_V} + \frac{1}{R_V}\right)^{-1}\\ &= \left(\frac{1}{\qty{330}{\ohm} + \qty{330}{\ohm}} + \frac{1}{\qty{110}{\ohm}} + \frac{1}{\qty{110}{\ohm}}\right)^{-1}\\ &= \qty{50,77}{\ohm}\end{split}$
 </fragment>
 
---- style="font-size: smaller;"
-* gegeben: $P_E = \qty{1}{\watt}$
-* gegeben: $U_F = \qty{0,23}{\volt}$
-* berechnet: $R = \qty{50,77}{\ohm}$
-* gesucht: $U_A$
+
+--- style=« font-size: smaller; »
+
+* donné : $P_E = \qty{1}{\watt}$
+* donné : $U_F = \qty{0,23}{\volt}$
+* calculé : $R = \qty{50,77}{\ohm}$
+* recherché : $U_A$
+
 
 <fragment>
 $\begin{split}P_E &= \frac{U_{E,eff}^2}{R}\\ \Rightarrow U_{E,eff} &= \sqrt{P_E \cdot R}\\ &= \sqrt{\qty{1}{\watt} \cdot \qty{50,77}{\ohm}}\\ &= \qty{7,125}{\volt}\end{split}$
 </fragment>
 
---- style="font-size: smaller;"
-* gegeben: $U_F = \qty{0,23}{\volt}$
-* berechnet: $U_{E,eff} = \qty{7,125}{\volt}$
-* gesucht: $U_A$
+
+--- style=« font-size: smaller; »
+
+* donné : $U_F = \qty{0,23}{\volt}$
+* calculé : $U_{E,eff} = \qty{7,125}{\volt}$
+* recherché : $U_A$
+
 
 <left>
 <fragment>
@@ -122,27 +156,35 @@ $\begin{split}U_A &= \frac{U_S}{2}\,-\,U_F\\ &= \frac{\qty{10,07}{\volt}}{2}\,-\
 </fragment>
 </right>
 
+
 ---
-### Berechnung der Eingangsleistung aus gemessener Gleichspannung
+
+### Calcul de la puissance d'entrée à partir de la tension continue mesurée
+
 
 <left>
-[picture:577:a_messung_messschaltung_beispiel_2:Beispiel einer HF-Messschaltung]
+[picture:577:a_messung_messschaltung_beispiel_2:Exemple d'un circuit de mesure HF]
 </left>
 <right>
-* Spannung am Spannungsteiler entspricht der Ausgangsspannung zzgl. der Diodenspannung
-* Effektivwerte berechnen
-* Ermittlung der Eingangsleistung über den Schaltungswiderstand
+* La tension au niveau du diviseur de tension correspond à la tension de sortie plus la tension de la diode
+* Calculer les valeurs efficaces
+* Détermination de la puissance d'entrée via la résistance du circuit
 </right>
 
+
 ---
+
 [question:AI611]
 
---- style="font-size: smaller;"
-#### Lösungsweg
-* gegeben: $U_A = \qty{14,9}{\volt}\text{ DC}$
-* gegeben: $U_F = \qty{0,7}{\volt}$
-* gegeben: $R_1 = \qty{54,1}{\ohm}$, $R_T = \qty{330}{\ohm}$
-* gesucht: $P_E$
+
+--- style=« font-size: smaller; »
+
+#### Méthode de résolution
+* donné : $U_A = \qty{14,9}{\volt}\text{ DC}$
+* donné : $U_F = \qty{0,7}{\volt}$
+* donné : $R_1 = \qty{54,1}{\ohm}$, $R_T = \qty{330}{\ohm}$
+* recherché : $P_E$
+
 
 <left>
 <fragment>
@@ -155,11 +197,14 @@ $\begin{split}U_S &= \left(U_A + U_F\right) \cdot 2\\ &= \left(\qty{14,9}{\volt}
 </fragment>
 </right>
 
---- style="font-size: smaller;"
+
+--- style=« font-size: smaller; »
+
 <left>
-* berechnet: $R = \qty{50}{\ohm}$
-* berechnet: $U_S = \qty{31,2}{\volt}$
-* gesucht: $P_E$
+* calculé : $R = \qty{50}{\ohm}$
+* calculé : $U_S = \qty{31,2}{\volt}$
+* recherché : $P_E$
+
 
 <fragment>
 $\begin{split}U_{E,eff}\\ &= \frac{U_S}{\sqrt{2}}\\ &= \frac{\qty{31,2}{\volt}}{1,414}\\ &= \qty{22,06}{\volt}\end{split}$
@@ -171,28 +216,35 @@ $\begin{split}P_E &= \frac{U_{E,eff}^2}{R}\\ &= \frac{(\qty{22,06}{\volt})^2}{\q
 </fragment>
 </right>
 
+
 ---
-### HF-Tastkopf mit doppelter Spitzenwertgleichrichtung
+
+### Sonde HF à double redressement de crête
 
 <left>
-[picture:771:a_messung_hf_tastkopf_doppeldiode_2:HF-Tastkopf mit doppelter Spitzenwertgleichrichtung]
+[picture:771:a_messung_hf_tastkopf_doppeldiode_2:Sonde HF à double redressement de crête]
 </left>
 <right>
-* Berechnung wie bei einfacher Gleichrichtung
-* Zusätzliche Berücksichtigung der doppelten Spitzenspannung
-* Doppelte Forward-Spannung der Dioden beachten
+* Calcul similaire à celui du redressement simple
+* Prendre en compte la tension de crête double
+* Tenir compte de la double tension directe des diodes
 </right>
 
+
 ---
+
 [question:AI607]
 
---- style="font-size: smaller;"
-#### Lösungsweg
 
-* gegeben: $U_A = \qty{15,3}{\volt}\text{ DC}$
-* gegeben: $U_F = \qty{0,23}{\volt}$
-* gegeben: $R_{V1} = \qty{56}{\ohm}$, $R_{V2} = \qty{470}{\ohm}$
-* gesucht: $P_E$
+--- style=« font-size: smaller; »
+
+#### Méthode de résolution
+
+* donné : $U_A = \qty{15,3}{\volt}\text{ DC}$
+* donné : $U_F = \qty{0,23}{\volt}$
+* donné : $R_{V1} = \qty{56}{\ohm}$, $R_{V2} = \qty{470}{\ohm}$
+* recherché : $P_E$
+
 
 <left>
 <fragment>
@@ -205,11 +257,14 @@ $\begin{split}U_S &= \frac{U_A}{2} + U_F\\ &= \frac{\qty{15,3}{\volt}}{2} + \qty
 </fragment>
 </right>
 
---- style="font-size: smaller;"
+
+--- style=« font-size: smaller; »
+
 <left>
-* berechnet: $R = \qty{50,04}{\ohm}$
-* berechnet: $U_S = \qty{7,88}{\volt}$
-* gesucht: $P_E$
+* calculé : $R = \qty{50,04}{\ohm}$
+* calculé : $U_S = \qty{7,88}{\volt}$
+* recherché : $P_E$
+
 
 <fragment>
 $\begin{split}U_{E,eff} &= \frac{U_S}{\sqrt{2}}\\ &= \frac{\qty{7,88}{\volt}}{1,414}\\ &= \qty{5,57}{\volt}\end{split}$
@@ -221,16 +276,21 @@ $\begin{split}P_E &= \frac{U_{E,eff}^2}{R}\\ &= \frac{{\qty{5,57}{\volt}}^2}{\qt
 </fragment>
 </right>
 
+
 ---
+
 [question:AI606]
 
---- style="font-size: smaller;"
-#### Lösungsweg
 
-* gegeben: $U_A = \qty{15,3}{\volt}\text{ DC}$
-* gegeben: $U_F = \qty{0,23}{\volt}$
-* gegeben: $R = \qty{50}{\ohm}$ aus dem Messsystem
-* gesucht: $P_E$
+--- style=« font-size: smaller; »
+
+#### Méthode de résolution
+
+* donné : $U_A = \qty{15,3}{\volt}\text{ DC}$
+* donné : $U_F = \qty{0,23}{\volt}$
+* donné : $R = \qty{50}{\ohm}$ issu du système de mesure
+* recherché : $P_E$
+
 
 <left>
 <fragment>
@@ -242,29 +302,36 @@ $\begin{split}U_S &= \frac{U_A}{2} + U_F\\ &= \frac{\qty{15,3}{\volt}}{2} + \qty
 $\begin{split}U_{E,eff} &= \frac{U_S}{\sqrt{2}}\\ &= \frac{\qty{7,88}{\volt}}{1,414}\\ &= \qty{5,57}{\volt}\end{split}$
 </fragment>
 </right>
-  
---- style="font-size: smaller;"
-* berechnet: $U_{E,eff} = \qty{5,57}{\volt}$
-* gegeben: $R = \qty{50}{\ohm}$ aus dem Messsystem
-* gesucht: $P_E$
+
+
+--- style=« font-size: smaller; »
+
+* calculé : $U_{E,eff} = \qty{5,57}{\volt}$
+* donné : $R = \qty{50}{\ohm}$ issu du système de mesure
+* recherché : $P_E$
+
 
 <fragment>
 $\begin{split}P_E &= \frac{(U_{E,eff} \cdot 10)^2}{R}\\ &= \frac{(\qty{5,57}{\volt} \cdot 10)^2}{\qty{50}{\ohm}}\\ &\approx \qty{60}{\watt}\end{split}$
 </fragment>
 
---- style="font-size: smaller;"
-## Feldstärkeanzeiger zur Leistungsmessung
+
+--- style=« font-size: smaller; »
+
+## Indicateur d'intensité de champ pour la mesure de puissance
 
 <left>
-[picture:496:a_messung_feldstaerkeanzeiger:Feldstärkeanzeiger]
+[picture:496:a_messung_feldstaerkeanzeiger:Indicateur d'intensité de champ]
 </left>
 <right>
-* Messung der HF-Leistung über eine Antenne
-* Empfangene HF wird gleichgerichtet und gepuffert
-* Anzeige über empfindliches Strommessgerät
-* Je höher der Zeigerausschlag, desto höher die HF-Feldstärke
-* Exakte Messungen erfordern Kalibrierung
+* Mesure de la puissance HF via une antenne
+* La HF reçue est redressée et tamponnée
+* Affichage via un ampèremètre sensible
+* Plus l'aiguille dévie, plus l'intensité de champ HF est élevée
+* Des mesures précises nécessitent un étalonnage
 </right>
 
+
 ---
+
 [question:AI613]

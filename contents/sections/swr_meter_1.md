@@ -1,7 +1,7 @@
-Ein Stehwellenmessgerät (vgl. Abbildung [ref:swr_meter_kreuzzeiger]) wird bei Sendern eingesetzt, um die Anpassung der Antenne beziehungsweise der Speiseleitung an die Antenne zu überprüfen. Oft wird ein SWR-Meter,  entsprechend seines Aufbaus, als SWR-Messbrücke bezeichnet. Damit lassen sich die folgenden Fragen leicht beantworten:
+Un ROS-mètre (voir figure [ref:swr_meter_kreuzzeiger]) est utilisé avec les émetteurs pour vérifier l’adaptation de l’antenne ou de la ligne d’alimentation à l’antenne. Souvent, un ROS-mètre est appelé pont de mesure de ROS en raison de sa structure. Il permet de répondre facilement aux questions suivantes :
 
 <margin>
-[photo:143:swr_meter_kreuzzeiger:SWR-Meter mit Kreuzzeiger, linker Zeiger für die vorlaufende und rechter Zeiger für die rücklaufende Leistung; um das SWR abzulesen, wird der grünen Linie am Schnittpunkt beider Zeiger nach unten gefolgt]
+[photo:143:swr_meter_kreuzzeiger:ROS-mètre à aiguilles croisées, l’aiguille de gauche indique la puissance incidente et celle de droite la puissance réfléchie ; pour lire le ROS, on suit la ligne verte à l’intersection des deux aiguilles vers le bas]
 </margin>
 
 [question:EI401]
@@ -10,24 +10,24 @@ Ein Stehwellenmessgerät (vgl. Abbildung [ref:swr_meter_kreuzzeiger]) wird bei S
 
 ---
 
-Da eine Speiseleitung Verluste aufweist, und daher auch das Stehwellenverhältnis verändert, kommt es darauf an, *wo* wir ein Stehwellenmessgerät einschleifen.
+Comme une ligne d’alimentation présente des pertes et modifie donc le rapport d’ondes stationnaires, l’emplacement *où* l’on insère le ROS-mètre est important.
 
 ---
 
-Möchten wir messen, wie gut eine Antenne angepasst ist, dann sollten wir das Stehwellenmessgerät unmittelbar vor der Antenne anschließen (vgl. Abbildung [ref:swr_meter_antenne]).
+Si l’on souhaite mesurer la qualité d’adaptation d’une antenne, il faut brancher le ROS-mètre directement avant l’antenne (voir figure [ref:swr_meter_antenne]).
 
 <margin>
-[picture:1051:swr_meter_antenne:Position für das SWR-Meter zur Ermittlung der Antennenanpassung]
+[picture:1051:swr_meter_antenne:Position du ROS-mètre pour déterminer l’adaptation de l’antenne]
 </margin>
 
 [question:EI404]
 
 ---
 
-Interessiert uns hingegen, wie gut ein Sender auf die gesamte Antennenanlage (einschließlich ggf. vorhandener Filter und/oder Antennentuner) angepasst ist, dann sollten wir das Stehwellenmessgerät unmittelbar hinter dem Sender anschließen (vgl. Abbildung [ref:swr_meter_anlage]).
+Si l’on s’intéresse à la qualité d’adaptation de l’émetteur à l’ensemble de l’installation d’antenne (y compris les éventuels filtres et/ou accordeurs d’antenne), il faut brancher le ROS-mètre directement après l’émetteur (voir figure [ref:swr_meter_anlage]).
 
 <margin>
-[picture:1052:swr_meter_anlage:Position für das SWR-Meter zur Ermittlung der Anpassung der gesamten Antennenanlage]
+[picture:1052:swr_meter_anlage:Position du ROS-mètre pour déterminer l’adaptation de l’ensemble de l’installation d’antenne]
 </margin>
 
 [question:EI405]

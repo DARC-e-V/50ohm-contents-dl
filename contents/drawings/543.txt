@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Lange vertikale Linie, die am oberen Ende in ein kopfstehendes, gleichschenkliges Dreieck eingebettet ist.
+1) Description courte : Longue ligne verticale qui, à son extrémité supérieure, est intégrée dans un triangle isocèle inversé.
 
-2) Ausführliche Beschreibung: Das Schaltzeichen besteht aus einer durchgehenden vertikalen Linie. Im oberen Teil der Linie ist ein großes, kopfstehendes, gleichschenkliges Dreieck zu sehen mit einer horizontalen Linie oben und zwei schräg nach unten führenden Linien, die sich in einem Punkt auf der vertikalen Linie treffen. Es gibt keine Achsen, Maßstäbe, Text- oder Zahlenbeschriftungen und keine weiteren Bauteilsymbole.
+2) Description détaillée : Le symbole de circuit consiste en une ligne verticale continue. Dans la partie supérieure de la ligne se trouve un grand triangle isocèle inversé avec une ligne horizontale en haut et deux lignes s'étendant en diagonale vers le bas qui se rejoignent en un point sur la ligne verticale. Il n'y a ni axes, ni échelles, ni inscriptions textuelles ou numériques, ni autres symboles de composants.

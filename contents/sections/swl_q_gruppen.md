@@ -1,19 +1,19 @@
-Q-Gruppen bestehen aus drei Buchstaben und beginnen mit *Q*. Sie wurden für die schnelle Telegrafie entwickelt, werden aber im Amateurfunk auch im Sprechfunk benutzt. Mit Fragezeichen sind viele Gruppen eine Frage, ohne Fragezeichen eine Aussage oder Aufforderung.
+Les groupes Q sont composés de trois lettres et commencent par *Q*. Ils ont été développés pour la télégraphie rapide, mais sont également utilisés en radioamateurisme dans la radiotéléphonie. Avec un point d'interrogation, de nombreux groupes forment une question, sans point d'interrogation, une affirmation ou une demande.
 
 <margin>
-| l: Gruppe | X: Bedeutung |
-| QRM | Ich werde durch andere Stationen gestört |
-| QRN | Ich werde durch atmosphärische Störungen beeinträchtigt |
-| QRO? | Soll ich die Sendeleistung erhöhen? |
-| QRT | Stellen Sie die Übermittlung ein |
-| QRV | Ich bin bereit |
-| QRX? | Wann werden Sie mich wieder rufen? |
-| QRZ? | Von wem werde ich gerufen? |
-| QSB? | Schwankt die Stärke meiner Zeichen? |
-| QSL? | Können Sie mir Empfangsbestätigung geben? |
-| QSO? | Können Sie mit einer bestimmten Station verkehren? |
-| QTH | Mein Standort ist ... |
-[table:swl_q_gruppen_uebersicht:Wichtige Q-Gruppen für die DE-Prüfung]
+| l: Groupe | X: Signification |
+| QRM | Je suis perturbé par d'autres stations |
+| QRN | Je suis affecté par des perturbations atmosphériques |
+| QRO? | Dois-je augmenter la puissance d'émission ? |
+| QRT | Arrêtez la transmission |
+| QRV | Je suis prêt |
+| QRX? | Quand me rappellerez-vous ? |
+| QRZ? | Par qui suis-je appelé ? |
+| QSB? | L'intensité de mes signaux varie-t-elle ? |
+| QSL? | Pouvez-vous me confirmer la réception ? |
+| QSO? | Pouvez-vous communiquer avec une station spécifique ? |
+| QTH | Ma position est ... |
+[table:swl_q_gruppen_uebersicht:Groupes Q importants pour l'examen DE]
 </margin>
 
 [question:BB201]
@@ -21,8 +21,8 @@ Q-Gruppen bestehen aus drei Buchstaben und beginnen mit *Q*. Sie wurden für die
 [question:BB203]
 [question:BB204]
 
-Für SWLs ist *QSL* besonders wichtig: Daraus leitet sich die Bezeichnung QSL-Karte ab. *QRM*, *QRN* und *QSB* beschreiben unterschiedliche Ursachen eines schwierigen Empfangs.
+Pour les écouteurs (SWL), *QSL* est particulièrement important : c'est de là que vient le terme carte QSL. *QRM*, *QRN* et *QSB* décrivent différentes causes de réception difficile.
 
 <tip>
-Merkhilfe: QRM ist eine *m*enschengemachte Störung, QRN eine *n*atürliche Störung und QSB geht mit der *S*ignalstärke *b*ergauf und *b*ergab.
+Astuce mnémotechnique : QRM est une perturbation *m*an-made (d'origine humaine), QRN une perturbation *n*aturelle et QSB va avec la *s*trength (force) du signal qui *b*aisse et *b*ouge.
 </tip>

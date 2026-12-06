@@ -1,16 +1,13 @@
-Ohne finanzielle Beiträge geht es im Amateurfunk leider nicht. Nach dem TKG und dem EMVG müssen Funkamateure jährliche Beiträge zahlen, die in der Frequenzschutzbeitragsverordnung (FSBeitrV) im Detail festgelegt werden. Die FSBeitrV beschränkt die Zahlung auf Funkamateure mit Zulassung. Die Zahlungsaufforderung erhält man per Gebührenbescheid von der Bundesnetzagentur.
+Le radioamateurisme ne fonctionne malheureusement pas sans contributions financières. Selon la loi sur les télécommunications (TKG) et la loi sur la compatibilité électromagnétique (EMVG), les radioamateurs doivent payer des cotisations annuelles, détaillées dans l'ordonnance sur les contributions de protection des fréquences (FSBeitrV). La FSBeitrV limite le paiement aux radioamateurs titulaires d'une licence. L'invitation à payer est envoyée sous forme de décision de frais par l'Agence fédérale des réseaux (Bundesnetzagentur).
 
 [question:VE701]
 
 [question:VE702]
 
-Neben den laufenden Gebühren fallen weitere Gebühren an, die in der "Besonderen Gebührenverordnung BNetzA (BNetzABGebV)" geregelt sind. Dazu gehören z. B. Gebühren für die Amateurfunkprüfungen und natürlich auch die Gebühr für die Erteilung der Zulassung.
+En plus des frais récurrents, d'autres frais s'appliquent, régis par le « Règlement particulier des frais de l'Agence fédérale des réseaux (BNetzABGebV) ». Cela inclut, par exemple, les frais d'examen pour le radioamateurisme ainsi que les frais d'obtention de la licence.
 
-Wenn man eine Gebühr nicht bezahlt, dann treibt der Staat diese nach dem Verwaltungs-Vollstreckungsgesetz (VwVG) ein. Nach dem Gesetz hat die BNetzA unterschiedliche Vollstreckungsmöglichkeiten.
+Si une redevance n'est pas payée, l'État la recouvre conformément à la loi sur l'exécution administrative (VwVG). Selon cette loi, la Bundesnetzagentur dispose de différentes méthodes de recouvrement.
 
 [question:VE703]
 
 [question:VE704]
-
-
-

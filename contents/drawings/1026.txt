@@ -1,7 +1,7 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Kurze Zusammenfassung: Zwei LC-Schaltbilder: links eine vertikale Reihenschaltung aus Spule (L) und Kondensator (C) mit zwei Anschlussknoten, rechts eine rechteckige Leiterschleife mit einem Kondensator (C) auf der linken Seite und einer Spule (L) auf der rechten Seite.
+Résumé court : Deux schémas de circuits LC : à gauche, un montage en série vertical composé d'une bobine (L) et d'un condensateur (C) avec deux nœuds de connexion, à droite, une boucle conductrice rectangulaire avec un condensateur (C) sur le côté gauche et une bobine (L) sur le côté droit.
 
-Detaillierte Beschreibung: 
-- Abbildung „a.“: Ein vertikaler Leiter mit einem offenen Anschlusskreis (kleiner Kreis) oben und unten. In der oberen Hälfte ist eine Spule mit der Beschriftung „L“ eingezeichnet (gewellte Linie). Darunter, in der unteren Hälfte, ein Kondensator mit der Beschriftung „C“ (zwei parallele Platten). Unter dem Schaltbild steht linksbündig „a.“. 
-- Abbildung „b.“: Ein rechteckiger, geschlossener Leiterrahmen. Auf der linken Rahmenseite unterbricht ein Kondensator mit zwei parallelen Platten den Leiter; neben dem Bauteil steht „C“. Auf der rechten Rahmenseite ist eine Spule (gewellte Linie) in den Leiter integriert; daneben steht „L“. Unter dem Schaltbild steht mittig „b.“.
+Description détaillée :
+- Figure « a. » : Un conducteur vertical avec un circuit ouvert (petit cercle) en haut et en bas. Dans la moitié supérieure est dessinée une bobine avec l'inscription « L » (ligne ondulée). En dessous, dans la moitié inférieure, un condensateur avec l'inscription « C » (deux plaques parallèles). Sous le schéma figure « a. » aligné à gauche.
+- Figure « b. » : Un cadre conducteur rectangulaire fermé. Sur le côté gauche du cadre, un condensateur avec deux plaques parallèles interrompt le conducteur ; à côté du composant figure « C ». Sur le côté droit du cadre, une bobine (ligne ondulée) est intégrée au conducteur ; à côté figure « L ». Sous le schéma figure « b. » centré.

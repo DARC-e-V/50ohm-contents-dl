@@ -1,15 +1,15 @@
-Um früher in Amateurfunk-Mehrbandsendern nicht für jeden Frequenzbereich einzelne Oszillatoren bauen und abstimmen zu müssen, verwendete man das Prinzip der Frequenzvervielfachung. Hierbei wurde ein stabiler Oszillator auf der Frequenz des niedrigsten Bandes (z.B. $\qty{3,5}{\mega\hertz}$) betrieben, dessen Ausgangssignal dann anschließend mittels Frequenzvervielfachern auf die jeweils gewünschten Amateurfunkbänder umgesetzt wurde. Hierbei ist es von Vorteil, dass die einzelnen Frequenzbänder zueinander in festen Verhältnissen stehen (z.B. $\qty{3,5}{\mega\hertz}$, $\qty{7}{\mega\hertz}$, $\qty{14}{\mega\hertz}$ usw.) und meist ganzzahlige Vielfache des niedrigsten Bandes sind. Hierdurch fallen auch Oberwellen wieder in einen Amateurfunkbereich, was seitens der Regulierungsbehörden durchaus gewünscht ist, um Störungen anderer Dienste durch Oberwellen zu vermeiden. Generell kann man Oszillatoren auf niedrigen Frequenzen mit höherer Stabilität einfacher konstruieren und bauen als auf hohen Frequenzen. 
+Pour éviter de devoir construire et accorder un oscillateur séparé pour chaque bande de fréquences dans les émetteurs multi-bandes du radioamateurisme, on utilisait le principe de la multiplication de fréquence. Un oscillateur stable fonctionnant à la fréquence de la bande la plus basse (par exemple $\qty{3,5}{\mega\hertz}$) était utilisé, dont le signal de sortie était ensuite converti vers les bandes de radioamateur souhaitées à l'aide de multiplicateurs de fréquence. L'avantage de cette méthode est que les bandes de fréquences sont dans des rapports fixes entre elles (par exemple $\qty{3,5}{\mega\hertz}$, $\qty{7}{\mega\hertz}$, $\qty{14}{\mega\hertz}$, etc.) et sont généralement des multiples entiers de la bande la plus basse. Ainsi, les harmoniques se retrouvent également dans une bande de radioamateur, ce qui est souhaité par les autorités de régulation pour éviter les interférences avec d'autres services. En général, il est plus simple de concevoir et de construire des oscillateurs à basse fréquence avec une stabilité plus élevée qu'à haute fréquence.
 
 ---
 
-Abbildung [ref:n_f_vervielfacher] zeigt das Blockschaltbild eines Frequenzvervielfachers mit dem Faktor $2$ bei dem die Eingangsfrequenz von $\qty{3,5}{\mega\hertz}$ auf $\qty{7}{\mega\hertz}$ angehoben wird. Ein Frequenzvervielfacher wird dabei typischerweise durch eine Nichtlinearität (z. B. Diode) erzeugt, die gezielt Oberwellen des Eingangssignals erzeugt, aus denen anschließend mit einem Bandpassfilter die gewünschte Vielfachfrequenz ausgewählt wird.
+La figure [ref:n_f_vervielfacher] montre le schéma bloc d'un multiplicateur de fréquence avec un facteur $2$, où la fréquence d'entrée de $\qty{3,5}{\mega\hertz}$ est élevée à $\qty{7}{\mega\hertz}$. Un multiplicateur de fréquence est généralement réalisé à l'aide d'une non-linéarité (par exemple une diode) qui génère intentionnellement des harmoniques du signal d'entrée, parmi lesquelles un filtre passe-bande sélectionne ensuite la fréquence multiple souhaitée.
 
 <margin>
-[picture:1042:n_f_vervielfacher:Blockschaltbild eines Frequenzvervielfachers]
+[picture:1042:n_f_vervielfacher:Schéma bloc d'un multiplicateur de fréquence]
 </margin>
 
-Häufig verwendet man eine Kette von Frequenzvervielfachern, um die gewünschten Multiplikationsfaktoren zu erreichen. Hierbei werden bei Reihenschaltung von Vervielfachern die einzelnen Faktoren miteinander multipliziert.
-Umgekehrt kann eine solche Schaltung natürlich auch rückgerechnet werden. Hierbei muss durch die entsprechenden Teilfaktoren dann dividiert werden.
+On utilise souvent une chaîne de multiplicateurs de fréquence pour atteindre les facteurs de multiplication souhaités. Dans ce cas, en en série, les facteurs individuels sont multipliés entre eux.
+Inversement, un tel circuit peut bien sûr aussi être utilisé en sens inverse. Il faut alors diviser par les facteurs partiels correspondants.
 
 [question:EF303]
 [question:EF302]

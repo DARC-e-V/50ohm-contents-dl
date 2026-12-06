@@ -1,47 +1,46 @@
-Am Anfang dieses Kapitels haben wir uns mit dem Dipol als Grundform aller Antennen beschäftigt. Der Halbwellendipol strahlt Funkwellen senkrecht zur Drahtrichtung ab. Andere Antennenformen können ihre Funkwellen je nach Bauform bevorzugt in eine oder mehrere Richtungen abstrahlen und dafür weniger in andere Richtungen:
-* Eine Groundplane-Antenne strahlt in alle Himmelsrichtungen nahezu gleichmäßig ab, aber nicht nach oben oder unten.
-* Bei einer Yagi-Uda-Antenne werden die Funkwellen wie bei einer Taschenlampe in einem Strahl nach vorn gebündelt und in alle anderen Richtungen reduziert.
+Au début de ce chapitre, nous avons abordé le dipôle comme forme de base de toutes les antennes. Le dipôle demi-onde émet des ondes radio perpendiculairement à la direction du fil. D’autres types d’antennes peuvent, selon leur conception, émettre leurs ondes radio de manière préférentielle dans une ou plusieurs directions, et moins dans d’autres :
+* Une antenne Groundplane émet de manière quasi uniforme dans toutes les directions horizontales, mais pas vers le haut ou vers le bas.
+* Une antenne Yagi-Uda concentre les ondes radio en un faisceau dirigé vers l’avant, comme une lampe torche, et réduit les émissions dans les autres directions.
 
 ---
 
 <law>
-Die Grenzwerte, die eine Sendeanlage einhalten muss, sind in der Nicht-Ionisierenden-Strahlungs-Verordnung
-[NISV](https://www.fedlex.admin.ch/eli/cc/2000/38/de) festgelegt. Die *NISV* ist ziemlich umfangreich und betrifft auch die kommerziellen Funkdienste. Deshalb ist hier das für Amateurfunkanlagen relevante zusammengefasst:
+Les valeurs limites que doit respecter une installation d’émission sont définies dans l’ordonnance sur la protection contre les rayonnements non ionisants [ORNI](https://www.fedlex.admin.ch/eli/cc/2000/38/fr). L’ORNI est un texte très complet qui s’applique également aux services de radiocommunication commerciaux. Voici un résumé des aspects pertinents pour les installations de radioamateur :
 
-*Grenzwerte für Amateurfunkanlagen* 
+*Valeurs limites pour les installations de radioamateur*
 
-Amateurfunkanlagen müssen die *Immissionsgrenzwerte* der NISV einhalten. Je nach Frequenz liegen diese zwischen 28 und 87 [V/m].
-Zur Berechnung der einzuhaltenden Abstände gibt es im Mitgliederbereich der USKA geeignete Programme bzw. Excel Tabellen:
+Les installations de radioamateur doivent respecter les *valeurs limites d’immission* de l’ORNI. Selon la fréquence, celles-ci se situent entre 28 et 87 [V/m].
+Pour calculer les distances à respecter, il existe dans l’espace membre de l’USKA des programmes ou des tableaux Excel adaptés :
 
-[Hilfsmittel zur NISV-Berechnung](https://uska.ch/emissions-berechnung/)
+[Outils de calcul pour l’ORNI](https://uska.ch/emissions-berechnung/)
 
-Darüber hinaus ist *kein Anlagegrenzwert* einzuhalten, solange die Betriebsdauer *unter 800 Stunden pro Jahr* liegt. Dies ist bei Amateurfunkanwendungen praktisch immer der Fall. Sendet eine Anlage ausnahmsweise doch mehr, so muss sie an Orten mit empfindlicher Nutzung (OMEN) einen Anlagegrenzwert einhalten. Dieser beträgt bei Langwellen- und Mittelwellensendern 8.5 V/m und für alle übrigen Frequenzbänder 3.0 V/m
-[Quellenangabe](https://www.bafu.admin.ch/de/amateurfunk-als-elektrosmog-quelle)
+En outre, *aucune valeur limite d’installation* ne doit être respectée tant que la durée d’exploitation est *inférieure à 800 heures par an*. Cela est pratiquement toujours le cas pour les applications radioamateur. Si une installation émet exceptionnellement plus longtemps, elle doit respecter une valeur limite d’installation dans les lieux à occupation sensible (LOS). Cette valeur est de 8.5 V/m pour les émetteurs en ondes longues et moyennes, et de 3.0 V/m pour toutes les autres bandes de fréquences.
+[Source](https://www.bafu.admin.ch/fr/radioamateurisme-comme-source-de-smog-electromagnetique)
 
-Als "Orte Mit Empfindlicher Nutzung" (OMEN) gelten Orte, an denen sich Personen regelmässig während längerer Zeit aufhalten.
+Les « lieux à occupation sensible » (LOS) désignent les endroits où des personnes séjournent régulièrement pendant de longues périodes.
 </law>
 
 ---
 
-Die vom Nachweisverfahren zum Schutz von Personen in elektromagnetischen Feldern vorgegebenen Grenzwerte muss eine Sendeanlage in jede Richtung einhalten. Wenn in einem bestimmten Abstand von der Antenne die Grenzwerte in die Richtung eingehalten werden, in die sie am stärksten abstrahlt, dann wird sie die Grenzwerte im gleichen Abstand auch in alle anderen Richtungen einhalten. Daher interessiert uns besonders die Richtung der stärksten Abstrahlung. Diese wird als *Hauptstrahlrichtung* bezeichnet.
+Les valeurs limites prescrites par la procédure de preuve pour la protection des personnes contre les champs électromagnétiques doivent être respectées par une installation d’émission dans toutes les directions. Si, à une certaine distance de l’antenne, les valeurs limites sont respectées dans la direction où l’émission est la plus forte, alors elles le seront également à la même distance dans toutes les autres directions. C’est pourquoi nous nous intéressons particulièrement à la direction de l’émission maximale, appelée *direction principale de rayonnement*.
 
 ---
 
-Wie stark eine Antenne in ihre Hauptstrahlrichtung abstrahlt, wird durch den *Gewinnfaktor* bezogen auf den Halbwellendipol ausgedrückt. Dieser gibt an, wieviel besser eine Antenne im Vergleich zu einem Halbwellendipol in die jeweilige Hauptstrahlrichtung abstrahlt. Ein Gewinnfaktor von $\num{2}$ gegenüber dem Halbwellendipol bedeutet beispielsweise, dass eine Antenne in die Hauptstrahlrichtung doppelt so stark abstrahlt wie ein Halbwellendipol in seine Hauptstrahlrichtung.
+La force avec laquelle une antenne émet dans sa direction principale de rayonnement est exprimée par le *facteur de gain* par rapport au dipôle demi-onde. Celui-ci indique dans quelle mesure une antenne émet mieux qu’un dipôle demi-onde dans sa direction principale de rayonnement. Un facteur de gain de $\num{2}$ par rapport au dipôle demi-onde signifie par exemple qu’une antenne émet deux fois plus fortement dans sa direction principale de rayonnement qu’un dipôle demi-onde dans la sienne.
 
 <indepth>
-% TODO: Editionsspezifisch machen
-Anstelle des Gewinnfaktors von Antennen wird häufig der "Gewinn in Dezibel ($\unit{\dB}$)" angegeben. Mit der Einheit Dezibel beschäftigt sich der Kurs im Kapitel [sec:dezibel_1].
+% TODO : À adapter selon l’édition
+Au lieu du facteur de gain des antennes, on indique souvent le « gain en décibels ($\unit{\dB}$) ». Le cours aborde l’unité décibel dans le chapitre [sec:dezibel_1].
 </indepth>
 
 ---
 
-Um nun anzugeben, wieviel eine konkrete Antenne in die Hauptstrahlrichtung abstrahlt wenn man eine bestimmte Sendeleistung eingibt, multipliziert man die Sendeleistung mit dem auf den Halbwellendipol bezogenen Gewinnfaktor. Dann erhält man die *effektive Strahlungsleistung*, die meist als ERP (vom englischen "effective radiated power") abgekürzt wird. Geben wir beispielsweise eine Sendeleistung von $\qty{5}{\watt}$ in eine Antenne mit einem Gewinnfaktor von $\num{2}$ gegenüber dem Halbwellendipol, dann ergibt sich eine Strahlungsleistung von $\qty{10}{\watt}$ ERP.
+Pour indiquer la puissance émise par une antenne dans sa direction principale de rayonnement avec une puissance d’émission donnée, on multiplie la puissance d’émission par le facteur de gain par rapport au dipôle demi-onde. On obtient ainsi la *puissance rayonnée effective*, généralement abrégée ERP (de l’anglais « effective radiated power »). Par exemple, si l’on injecte une puissance d’émission de $\qty{5}{\watt}$ dans une antenne avec un facteur de gain de $\num{2}$ par rapport au dipôle demi-onde, on obtient une puissance rayonnée de $\qty{10}{\watt}$ ERP.
 
 <margin>
-Man kann sich die effektive Strahlungsleistung (ERP) auch so vorstellen: Es ist die Leistung, die man in einen Halbwellendipol einspeisen müsste, damit dieser in seiner Hauptstrahlrichtung genauso stark abstrahlt wie die betrachtete Antenne.
+On peut également se représenter la puissance rayonnée effective (ERP) de la manière suivante : c’est la puissance qu’il faudrait injecter dans un dipôle demi-onde pour qu’il émette aussi fortement dans sa direction principale de rayonnement que l’antenne considérée.
 </margin>
 
-Richtantennen können viel größere Gewinnfaktoren haben. Eine Yagi-Uda-Antenne aus 9 Elementen kann beispielsweise leicht einen Gewinnfaktor von $\num{10}$ oder mehr gegenüber dem Halbwellendipol erreichen. Gibt man in eine solche Antenne z. B. $\qty{100}{\watt}$ ein, beträgt die Strahlungsleistung bereits $\qty{1000}{\watt}$ ERP oder mehr!
+Les antennes directives peuvent avoir des facteurs de gain bien plus élevés. Une antenne Yagi-Uda à 9 éléments peut par exemple facilement atteindre un facteur de gain de $\num{10}$ ou plus par rapport au dipôle demi-onde. Si l’on injecte $\qty{100}{\watt}$ dans une telle antenne, la puissance rayonnée atteint déjà $\qty{1000}{\watt}$ ERP ou plus !
 
 [question:NG401]

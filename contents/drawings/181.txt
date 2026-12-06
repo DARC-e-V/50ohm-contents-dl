@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Schaltplan mit einem einzigen horizontalen Leiter und jeweils einem Anschlusspunkt links und rechts; darin Widerstand, Spule, Kondensator in Reihe geschaltet.
+1) Description courte : Schéma électrique avec un seul conducteur horizontal et un point de connexion à gauche et à droite ; une résistance, une bobine et un condensateur y sont connectés en série.
 
-2) Ausführliche Beschreibung: Die Abbildung besteht aus einem Schaltplan mit einem einzigen horizontalen Leiter und jeweils einem Anschlusspunkt links und rechts. Darin sind ein Widerstand, eine Spule und ein Kondensator in Reihe geschaltet.
+2) Description détaillée : L'illustration montre un schéma électrique avec un seul conducteur horizontal et un point de connexion à gauche et à droite. Une résistance, une bobine et un condensateur y sont connectés en série.

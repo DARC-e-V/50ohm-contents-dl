@@ -1,3 +1,3 @@
-Kurzbeschreibung: Horizontale Linie mit einem in der Mitte eingefügten Kreis mit einem „V“ in der Mitte.
+Description courte : ligne horizontale avec un cercle inséré au centre contenant un « V ».
 
-Detailbeschreibung: Eine horizontale Linie verläuft über die gesamte Breite. Etwa in der Mitte ist das folgende Schaltzeichen eingezeichnet: ein Kreis mit einem „V“ in der Mitte. Es sind keine Beschriftungen oder Maße vorhanden.
+Description détaillée : une ligne horizontale s'étend sur toute la largeur. Environ au centre est représenté le symbole de circuit suivant : un cercle avec un « V » au centre. Aucune étiquette ni mesure n'est présente.

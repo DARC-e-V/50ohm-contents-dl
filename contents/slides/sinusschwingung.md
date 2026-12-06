@@ -1,22 +1,22 @@
 <left>
-[picture:725:n_frequenz_sinusschwingung:Die Spannung des Stromnetzes im zeitlichen Verlauf. Da die Spannung nicht die ganze Zeit den Höchstwert von $\qty{325}{\volt}$ aufweist, wirkt sie effektiv übrigens nur mit $\qty{230}{\volt}$.]
+[picture:725:n_frequenz_sinusschwingung:L'évolution temporelle de la tension du réseau électrique. Comme la tension n'atteint pas en permanence sa valeur maximale de $\qty{325}{\volt}$, elle n'agit en réalité qu'avec une valeur efficace de $\qty{230}{\volt}$.]
 </left>
 <right>
-* Die Wechselspannung aus dem Stromnetz schwingt nicht direkt zurück
-* Es gibt einen sanften Übergang über 0
-* Wie bei einem Pendel
-* Diese Art der Schwingung ist eine Sinusschwingung
+* La tension alternative du réseau électrique ne revient pas directement à zéro
+* Il y a une transition progressive par 0
+* Comme un pendule
+* Ce type d'oscillation est une oscillation sinusoïdale
 </right>
 
 ---
 
 <left>
-Weitere bekannte Schwingungsarten
-[picture:505:sinusschwingung_rechteck:Rechteckförmige Schwingung]
+Autres types d'oscillations connus
+[picture:505:sinusschwingung_rechteck:Oscillation rectangulaire]
 </left>
 <right>
-[picture:504:sinusschwingung_dreieck:Dreieckförmige Schwingung]
-[picture:506:sinusschwingung_saegezahn:Sägezahnförmige Schwingung]
+[picture:504:sinusschwingung_dreieck:Oscillation triangulaire]
+[picture:506:sinusschwingung_saegezahn:Oscillation en dents de scie]
 </right>
 
 ---

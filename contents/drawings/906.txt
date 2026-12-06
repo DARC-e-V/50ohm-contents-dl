@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „t“ und einer vertikalen Achse „Amplitude“; sinusförmige Kurve entlang der Nulllinie mit konstanter Amplitude und variierender Periodendauer.
+1) Description succincte : Diagramme avec un axe horizontal « t » et un axe vertical « amplitude » ; courbe sinusoïdale le long de la ligne zéro avec une amplitude constante et une durée d’une période variable.
 
-2) Ausführliche Beschreibung: Ein Koordinatensystem hat eine horizontale Achse mit der Beschriftung „t“ und eine vertikale Achse mit der Beschriftung „Amplitude“. Eine sinusförmige Kurve läuft über die gesamte Bildbreite entlang der Nulllinie. Sie weist eine konstante Amplitude, aber eine variierende Periodendauer auf. Weitere Beschriftungen oder Maße sind nicht vorhanden.
+2) Description détaillée : Un système de coordonnées possède un axe horizontal étiqueté « t » et un axe vertical étiqueté « amplitude ». Une courbe sinusoïdale s’étend sur toute la largeur de l’image le long de la ligne zéro. Elle présente une amplitude constante, mais une durée d’une période variable. Aucune autre étiquette ou mesure n’est présente.

@@ -1,10 +1,10 @@
 <left>
-* Empfang des gewünschten Signals
-* Bei gleichzeitiger Unterdrückung von naheliegenden, unerwünschten Signalen
+* Réception du signal souhaité
+* Tout en assurant la suppression des signaux indésirables proches
 </left>
 <right>
-* Hohe Trennschärfe $\rightarrow$ geringe Bandbreite notwendig
-* Idealerweise nur so breit wie das zu empfangene Signal
+* Une haute sélectivité $\rightarrow$ nécessite une bande passante réduite
+* Idéalement, aussi étroite que le signal à recevoir
 </right>
 
 ---

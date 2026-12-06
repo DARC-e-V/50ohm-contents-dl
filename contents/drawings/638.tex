@@ -9,9 +9,9 @@
         -| ++(0.5, +0.5)
         to [short] ++(0.5,0) node[inputarrow] {};
     \draw (c2)
-        to [twoportsplit,     l ={\footnotesize~~~~~~~Kanaldecodierer}] ++(1,0)
+        to [twoportsplit,     l ={\footnotesize~~~~~~~Décodeur de canal}] ++(1,0)
         to [twoportsplit, >,  l_={\footnotesize De-Mapper}] ++(3,0)
-        to [twoportsplit, >,  l ={\footnotesize Quellendecodierer}] ++(1,0)
+        to [twoportsplit, >,  l ={\footnotesize Décodeur source}] ++(1,0)
         to [short] ++ (1.25,0) node[inputarrow] {};
     % Decoration:
     \draw[thick] (11+0.3,0.4) -- ++(0,-0.4);
@@ -30,7 +30,7 @@
 
     % Dashed Block:
     \draw[thick, gray, dashed] (8.25,-1) rectangle ++(6.5,2.25);
-    \draw[gray] (11.5,1.5) node(){FPGA oder Software};
+    \draw[gray] (11.5,1.5) node(){FPGA ou logiciel};
 \end{circuitikz}
 
 

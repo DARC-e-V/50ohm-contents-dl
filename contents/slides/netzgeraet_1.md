@@ -1,9 +1,9 @@
 <left>
-* Netzgerät wandelt Wechselspannung von $\qty{230}{\volt}$ aus der Steckdose in kleinere Gleichspannung um
-* Im Amateurfunk wird häufig $\qty{13,8}{\volt}$ für Transceiver verwendet
+* Le bloc d’alimentation convertit la tension alternative de $\qty{230}{\volt}$ du secteur en une tension continue plus faible
+* En radioamateurisme, une tension de $\qty{13,8}{\volt}$ est couramment utilisée pour les émetteurs-récepteurs
 </left>
 <right>
-[picture:740:n_netzgeraet:Netzgerät]
+[picture:740:n_netzgeraet:Bloc d’alimentation]
 </right>
 
 ---
@@ -16,23 +16,23 @@
 
 ---
 
-## Schutzkontakt
+## Contact de protection
 
 <left>
-* Beim *Schutzkontaktstecker* gibt es drei Pole
-* L- und N-Leiter durch Stifte
-* Dort liegt die $\qty{230}{\volt}$-Spannung an
-* *Schutzkontakt* ist der dritte Pol
-* PE-Leiter durch äußere Schleifkontakte
+* La fiche de contact de protection possède trois pôles
+* Conducteurs L et N par broches
+* La tension de $\qty{230}{\volt}$ est présente sur ces broches
+* Le *contact de protection* est le troisième pôle
+* Conducteur PE par contacts glissants extérieurs
 </left>
 <right>
-[photo:86:n_schutzkontakt:Schutzkontakt an einer Steckdose und Schukostecker]
+[photo:86:n_schutzkontakt:Contact de protection sur une prise de courant et fiche Schuko]
 </right>
 <note>
-* Schuko-Stecker haben keinen Verpolschutz für L- und N-Leiter
-* "protective earth" — Schutzerdung
-* Metallisches Gehäuse wird geerdet
-* Durch die Erdung wird eine gefährliche Spannung auf dem Gehäuse ausgeschlossen
+* Les fiches Schuko ne protègent pas contre une inversion des conducteurs L et N
+* *Protective Earth* — mise à la terre de protection
+* Le boîtier métallique est mis à la terre
+* La mise à la terre élimine tout risque de tension dangereuse sur le boîtier
 </note>
 
 ---
@@ -41,25 +41,25 @@
 
 ---
 
-## Gleichspannungsausgang
+## Sortie en tension continue
 
-[picture:680:n_Netzgeraet_TRX:Anschluss von Netzgerät und TRX]
+[picture:680:n_Netzgeraet_TRX:Branchement d’un bloc d’alimentation et d’un émetteur-récepteur]
 
 <left>
-* Ist zweipolig zum Transceiver
-* Klemmen sind in der Regel farbig
+* Connexion bipolaire vers l’émetteur-récepteur
+* Les bornes sont généralement colorées
 </left>
 <right>
 <fragment>
-* Rot für Plus
-* Schwarz für Minus
-* Polung beachten!
+* Rouge pour le positif
+* Noir pour le négatif
+* Respecter la polarité !
 </fragment>
 </right>
 
 <note>
-* Kurzschluss oder Zerstörung des Transceivers möglich
-* Leitungen kontrollieren, dann erst einschalten
+* Risque de court-circuit ou de destruction de l’émetteur-récepteur
+* Contrôler les câbles avant de mettre sous tension
 </note>
 
 ---
@@ -84,47 +84,47 @@
 
 ---
 
-## Feinsicherungen
+## Fusibles miniatures
 
 <left>
-[photo:88:n_feinsicherungen:Feinsicherungen]
+[photo:88:n_feinsicherungen:Fusibles miniatures]
 </left>
 <right>
-* Unterbrechen Stromfluss im Fehlerfall (Kurzschluss oder Überlastung)
-* Schmelzsicherungen in denen ein dünner Draht schmilzt
-* *Durchgebrannte Sicherung* bzw. *thermische Abschaltung*
+* Interrompent le flux de courant en cas de défaut (court-circuit ou surcharge)
+* Fusibles à fusion dans lesquels un fil fin fond
+* *Fusible grillé* ou *coupure thermique*
 </right>
 
 ---
 
-### Feinsicherungen austauschen
+### Remplacer les fusibles miniatures
 
-* Erst die Ursache beheben
-* Durch gleichartige ersetzen
-* Stromstärke und Auslösecharakteristik
+* D’abord corriger la cause du défaut
+* Remplacer par un fusible de même type
+* Tenir compte de l’intensité du courant et de la caractéristique de déclenchement
 
 <note>
-ACHTUNG: Eine defekte Sicherung z.B. mit Alufolie zu überbrücken ist unzulässig und sehr gefährlich - es besteht Brandgefahr!
+ATTENTION : Il est interdit et très dangereux de court-circuiter un fusible défectueux avec du papier aluminium — risque d’incendie !
 </note>
 
 ---
 
-### Kenngrößen von Feinsicherungen
+### Caractéristiques des fusibles miniatures
 
-| c: Auslösecharakteristik | c: Kennzeichen | c: Abschaltzeit bei zehnfachem Nennstrom |
-| flink | F | max. $\qty{30}{\milli\second}$ |
-| mittelträge | MT | max. $\qty{90}{\milli\second}$ |
-| träge | T | max. $\qty{300}{\milli\second}$ |
-[table:n_feinsicherung:Kenngrößen von Feinsicherungen]
+| c: Caractéristique de déclenchement | c: Symbole | c: Temps de coupure à dix fois le courant nominal |
+| rapide | F | max. $\qty{30}{\milli\second}$ |
+| moyenne | M | max. $\qty{90}{\milli\second}$ |
+| lente | T | max. $\qty{300}{\milli\second}$ |
+[table:n_feinsicherung:Caractéristiques des fusibles miniatures]
 
 ---
 
-### Elektronische Begrenzung
+### Limitation électronique
 
-* In hochwertigen Netzgeräten
-* Im Kurzschlussfall wird die Stromstärke begrenzt
-* *Kurzschlussstrombegrenzung*
-* Kein Austausch von Sicherungen notwendig
+* Présente dans les blocs d’alimentation haut de gamme
+* En cas de court-circuit, la limitation de courant est activée
+* *Limitation du courant de court-circuit*
+* Pas besoin de remplacer les fusibles
 
 ---
 [question:ND108]

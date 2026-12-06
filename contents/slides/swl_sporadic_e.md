@@ -1,19 +1,19 @@
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-## Sporadic-E
+## E sporadique
 
 <left>
-[picture:733:swl_sporadic_e_ausbreitung:Brechung von Funkwellen an einem stark ionisierten Bereich der E-Region]
+[picture:733:swl_sporadic_e_ausbreitung:Réfraction des ondes radio dans une zone fortement ionisée de la couche E]
 </left>
 <right>
-* oberhalb von $\qty{30}{\mega\hertz}$ breiten sich Funkwellen normalerweise eher geradlinig aus
-* vorübergehend entstehen kleine, stark ionisierte Bereiche in der E-Region
-* Funkwellen werden dort gebrochen
-* auf dem $\qty{2}{\meter}$-Band werden plötzlich große Reichweiten möglich
+* au-dessus de $\qty{30}{\mega\hertz}$, les ondes radio se propagent normalement de manière plutôt rectiligne
+* des zones fortement ionisées apparaissent temporairement dans la couche E
+* les ondes radio y sont réfractées
+* sur la bande des $\qty{2}{\meter}$, des portées importantes deviennent soudainement possibles
 </right>
 
 <note>
-Über Sporadic-E können auf dem 2-m-Band Stationen aus etwa 1000 bis 2000 km Entfernung hörbar werden.
+Grâce à l’E sporadique, des stations situées à environ 1000 à 2000 km de distance peuvent être audibles sur la bande des 2 mètres.
 </note>
 
 ---
@@ -22,17 +22,17 @@
 
 ---
 
-### Sporadic-E erkennen
+### Reconnaître l’E sporadique
 
-* tritt besonders häufig in den Sommermonaten auf
-* Öffnungen beginnen und enden manchmal sehr plötzlich
-* weit entfernte Stationen werden unerwartet stark hörbar
-* Ort und Zeitpunkt lassen sich nicht zuverlässig vorhersagen
+* survient particulièrement souvent pendant les mois d’été
+* les ouvertures commencent et se terminent parfois très brusquement
+* des stations éloignées deviennent soudainement audibles avec une intensité élevée
+* il n’est pas possible de prévoir de manière fiable le lieu et le moment
 
 <fragment>
-Bei einer Öffnung Frequenz, Uhrzeit und gehörte Rufzeichen im Logbuch festhalten.
+Lors d’une ouverture, noter dans le journal de réception la fréquence, l’heure et les indicatifs d’appel entendus.
 </fragment>
 
 <note>
-Eine Sporadic-E-Öffnung eignet sich besonders gut als praktische SWL-Beobachtung, weil sich die Ausbreitungsbedingungen innerhalb kurzer Zeit deutlich verändern können.
+Une ouverture d’E sporadique se prête particulièrement bien à une observation pratique de réception, car les conditions de propagation peuvent changer de manière significative en peu de temps.
 </note>

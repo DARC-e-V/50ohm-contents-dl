@@ -1,1 +1,1 @@
-Zur Patenkarte
+Vers la carte de licence

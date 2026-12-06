@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Schematische Darstellung einer zylindrischen Spule mit sieben Windungen und zwei Anschlusspunkten.
+1) Description brève : représentation schématique d’une bobine cylindrique avec sept spires et deux points de connexion.
 
-2) Ausführliche Beschreibung: Die Abbildung zeigt eine Spule mit sieben Windungen, die an beiden Enden jeweils einen Anschlusspunkt hat. Die Windungen selbst sind innerhalb der Spule durch gestrichelte Linien angedeutet. Durch die gesamte Spule verlaufen von links nach rechts sechs hellgraue Linien.
+2) Description détaillée : L’illustration montre une bobine avec sept spires, avec un point de connexion à chacune de ses deux extrémités. Les spires elles-mêmes sont suggérées par des lignes en pointillés à l’intérieur de la bobine. Six lignes gris clair traversent la bobine de gauche à droite.

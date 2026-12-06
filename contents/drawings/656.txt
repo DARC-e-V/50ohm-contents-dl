@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Eine Karte von Europa zeigt Länderflächen in Blau oder Grau, jeweils mit den Landeskennern innerhalb der Landesgrenzen.
+1) Description courte : Une carte de l’Europe montre les surfaces des pays en bleu ou en gris, chacun avec les [préfixes nationaux] à l’intérieur des frontières.
 
-2) Ausführliche Beschreibung: Die Abbildung zeigt eine Karte von Europa mit den entsprechenden Landeskennern. Die Darstellung ist flächig, ohne Legende oder Achsen. Küstenlinien und Landesgrenzen sind als schmale weiße Linien gezeichnet, das Meer ist weiß. Die meisten Länderflächen sind blau eingefärbt, einige grau. Die Landeskenner sind in schwarzer Schrift eingetragen.
+2) Description détaillée : L’illustration montre une carte de l’Europe avec les [préfixes nationaux] correspondants. La représentation est en aplat, sans légende ni axes. Les lignes côtières et les frontières sont dessinées en traits blancs fins, la mer est blanche. La plupart des surfaces des pays sont colorées en bleu, certaines en gris. Les [préfixes nationaux] sont inscrits en noir.

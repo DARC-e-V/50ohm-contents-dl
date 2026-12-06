@@ -1,19 +1,19 @@
-Wenn sich zwei (oder mehr) Signale gleicher Frequenz überlagern, dann addieren sich im Empfänger ihre Amplituden. Je nach Phasenlage führt das zu einer Verstärkung oder Abschwächung des resultierenden Summensignals. Sind die Amplituden zweier Signale gleich groß, aber die Phase um $\qty{180}{\degree}$ verschoben, wird ihr Summensignal sogar zu Null, verschwindet also.
+Lorsque deux (ou plusieurs) signaux de même fréquence se superposent, leurs amplitudes s'additionnent dans le récepteur. Selon leur déphasage, cela conduit à une amplification ou à une atténuation du signal résultant. Si les amplitudes de deux signaux sont égales mais que leur phase est décalée de $\qty{180}{\degree}$, leur signal somme devient même nul, c'est-à-dire qu'il disparaît.
 
 <indepth>
 [include:fading_applet]
 </indepth>
 
 <indepth>
-Je nach der Phasenverschiebung zwischen den Signalen spricht man von
+Selon le déphasage entre les signaux, on parle de
 
-- Konstruktiver Interferenz, wenn sich die Signale gegenseitig verstärken oder von
+- Interférence constructive, lorsque les signaux s'amplifient mutuellement, ou de
 
-- Destruktiver Interferenz, wenn sich die Signale gegenseitig abschwächen oder gar auslöschen.
+- Interférence destructive, lorsque les signaux s'atténuent mutuellement ou s'annulent même complètement.
 
 </indepth>
 
-Solche Überlagerungen bezeichnet man als *Interferenz*. Sie treten beispielsweise auf, wenn man von einem Sender sowohl die Bodenwelle als auch die Raumwelle empfängt oder wenn die Raumwelle auf mehreren Wegen zum Empfänger gelangt (*Mehrwegeausbreitung*). Wenn sich zudem die Amplitude und/oder Phase dieser Funkwellen verändert, führt dies im Empfänger zu einer ständig schwankenden Feldstärke des Signals. Der Fachbegriff für dieses Phänomen lautet *Fading* (*Schwund*). Es gibt sogar eine Abkürzung dafür: *QSB*, sodass man seinem Funkpartner das auch mitteilen kann. Das Schwanken von Amplitude und/oder Phase wird auf der Kurzwelle durch die Brechung an der Ionosphäre verursacht, auf VHF und darüber häufig durch Reflexion des Signals an beweglichen Objekten.
+De telles superpositions sont appelées *interférences*. Elles se produisent, par exemple, lorsqu'on reçoit à la fois l'onde de sol et l'onde spatiale d'un émetteur, ou lorsque l'onde spatiale atteint le récepteur par plusieurs chemins (*propagation par trajets multiples*). Si, de plus, l'amplitude et/ou la phase de ces ondes radio change, cela entraîne dans le récepteur une intensité de champ du signal constamment fluctuante. Le terme technique pour ce phénomène est *fading* (*évanouissement*). Il existe même une abréviation pour cela : *QSB*, afin de pouvoir l'indiquer à son correspondant radio. La fluctuation de l'amplitude et/ou de la phase est causée sur les ondes courtes par la réfraction dans l'ionosphère, et sur VHF et au-dessus, souvent par la réflexion du signal sur des objets mobiles.
 
 [question:EH203]
 [question:EH202]

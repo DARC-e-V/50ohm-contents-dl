@@ -1,23 +1,23 @@
-## CQ, DX, Contest und Pile-up
+## CQ, DX, concours et pile-up
 
-* *CQ*: allgemeiner Anruf
-* *DX*: große Entfernung oder weit entfernte Station
-* *Contest*: möglichst viele wertbare Verbindungen in begrenzter Zeit
-* *Pile-up*: viele Stationen rufen gleichzeitig eine begehrte Station
+* *CQ* : appel général
+* *DX* : grande distance ou station lointaine
+* *Contest* : établir autant de contacts exploitables que possible dans un temps limité
+* *Pile-up* : de nombreuses stations appellent simultanément une station très recherchée
 
 <note>
-Im Contest werden Rufzeichen oft sehr schnell genannt. Zunächst das sicher verstandene Fragment notieren und beim nächsten Durchgang vervollständigen.
+Lors d’un concours, les indicatifs sont souvent énoncés très rapidement. Noter d’abord le fragment compris avec certitude, puis le compléter lors de l’appel suivant.
 </note>
 
 ---
 
-### Split-Verkehr
+### Trafic en split
 
-* Die gesuchte Station sendet und empfängt auf unterschiedlichen Frequenzen
-* Hinweise wie *up 5* geben den Abstand zur Antwortfrequenz an
-* Die gesuchte Station bleibt dadurch frei vom Pile-up hörbar
+* La station recherchée émet et reçoit sur des fréquences différentes
+* Des indications comme *up 5* précisent l’écart par rapport à la fréquence de réponse
+* La station recherchée reste ainsi audible, sans être submergée par le pile-up
 
-[picture:672:swl_betriebsbeobachtung_split:Sendefrequenz einer gesuchten Station und die um 5 kHz höhere Antwortfrequenz]
+[picture:672:swl_betriebsbeobachtung_split:Fréquence d’émission d’une station recherchée et fréquence de réponse supérieure de 5 kHz]
 
 ---
 
@@ -25,12 +25,12 @@ Im Contest werden Rufzeichen oft sehr schnell genannt. Zunächst das sicher vers
 
 ---
 
-### Split aus Sicht des SWLs
+### Split du point de vue du SWL
 
-* Für den Hörbericht werden weiterhin beide Rufzeichen benötigt
-* Mit zwei VFOs kann zwischen Sende- und Antwortfrequenz gewechselt werden
-* Nur eindeutig verstandene Verbindungen werden dokumentiert
+* Pour le rapport d’écoute, les deux indicatifs restent nécessaires
+* Avec deux VFO, il est possible de basculer entre la fréquence d’émission et la fréquence de réponse
+* Seuls les contacts clairement compris sont documentés
 
 <fragment>
-Manchmal nennt nur die DX-Station das vollständige Rufzeichen ihrer Gegenstation.
+Parfois, seule la station DX mentionne l’indicatif complet de sa station correspondante.
 </fragment>

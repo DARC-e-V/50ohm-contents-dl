@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Diagramm eines Blockschaltbildes mit einer Abfolge von Blöcken. Links ist eine Antenne, die zu einem Block mit der Beschriftung "HF 3–30 MHz" führt. Danach folgt ein Mischerkreis. Weiter führt die Linie zu einem Block "ZF 455 kHz", gefolgt von einem weiteren Mischerkreis. Anschließend gibt es einen Block "NF" und am Ende ein Lautsprechersymbol. Unten führen Linien von einem Block "VFO 3,455–30,455 MHz" zum ersten Mischerkreis und von einem Block "BFO" zum zweiten Mischerkreis.
+Schéma bloc montrant une succession de modules. À gauche, une antenne mène à un bloc étiqueté « HF 3–30 MHz ». Vient ensuite un circuit mélangeur. Le conducteur continue vers un bloc « FI 455 kHz », suivi d'un autre circuit mélangeur. Puis un bloc « BF » et enfin un symbole de haut-parleur. En bas, des conducteurs relient un bloc « VFO 3,455–30,455 MHz » au premier circuit mélangeur et un bloc « BFO » au second circuit mélangeur.

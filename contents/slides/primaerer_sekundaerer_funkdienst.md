@@ -1,43 +1,55 @@
-Einige Frequenzbereiche sind uns primär und andere sekundär zugewiesen
-* *Primär* bedeutet, dass wir vor anderen Funkdiensten Vorrang haben und von diesen keine Störungen hinnehmen müssen
-* *Sekundär* bedeutet, dass wir als Funkamateure andere Funkdienste nicht stören dürfen und Störungen durch diese hinnehmen müssen
-* Der Status steht im Anhang 4 der VVNF in der Spalte «Status für terrestrische Verbindungen»
+Certaines bandes de fréquences nous sont attribuées en priorité, d'autres en secondaire
+* *Primaire* signifie que nous avons la priorité sur les autres services de radiocommunication et ne devons pas subir leurs perturbations
+* *Secondaire* signifie que nous, radioamateurs, ne devons pas perturber les autres services de radiocommunication et devons accepter leurs perturbations
+* Le statut est indiqué dans la colonne 3 de l'annexe 1 de l'AFuV par les lettres P et S
+
+---
+[question:VD704]
+---
+[question:VD705]
+---
+[question:VD706]
+---
+
+## Attributions dans d'autres pays
+
+* Les attributions en primaire et secondaire peuvent varier selon les pays
+* Avant de commencer à émettre, informez-vous sur la réglementation du pays hôte !
+
+---
+
+## Service maritime mobile
+
+* La bande $\qty{80}{\meter}$ est attribuée en priorité au radioamateurisme
+* Les stations côtières du service maritime mobile conservent cependant la priorité
+* Raison : attribution de fréquences fixes
 
 <note>
-Das hochgestellte b verweist auf die Legende: Der Frequenzbereich steht auch anderen Nutzerinnen und Nutzern zur Verfügung, die bei der Nutzung Vorrang haben.
+* En pratique, grâce aux satellites, le service maritime sur 80m est rarement utilisé
+* Le service maritime civil a été arrêté en Allemagne le 31.12.1998
+* Il existe encore des stations côtières militaires
 </note>
-
 ---
-[question:VO035]
----
-[question:VO036]
+[question:VD707]
 ---
 
-## Zuweisungen in anderen Ländern
-
-* Die primären und sekundären Zuweisungen können in anderen Ländern abweichen
-* Vor der Betriebsaufnahme über die Bestimmungen im Gastland informieren!
-
----
-
-## ISM-Bereich
+## Bande ISM
 
 <left>
-* "*I*ndustrial, *S*cientific and *M*edical Band"
-* Teilbereich des $\qty{70}{\centi\meter}$-Amateurfunkbandes
-* Viele Haushaltsgeräte nutzen dieses
-* In der Schweiz ist der Amateurfunk dort sekundär
+* « *I*ndustrielle, *S*cientifique et *M*édicale »
+* Sous-bande du $\qty{70}{\centi\meter}$ du service amateur
+* De nombreux appareils ménagers l'utilisent
+* Malgré l'attribution en priorité, les perturbations dans le service amateur doivent être acceptées
 </left>
 
 <right>
-  * Garagentoröffner
-  * Funkwetterstationen
-  * Autoschlüssel
-  * Wegfahrsperren
-  * Reifendrucksensoren
+  * Ouvre-porte de garage
+  * Stations météo sans fil
+  * Clés de voiture
+  * Immobiliseurs
+  * Capteurs de pression des pneus
   * …
 </right>
 
-<note>
-In Deutschland ist der Amateurfunk dort eigentlich primär, muss Störungen durch ISM-Geräte aber ausnahmsweise hinnehmen.
-</note>
+---
+[question:VD708]

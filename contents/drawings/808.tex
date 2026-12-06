@@ -7,14 +7,14 @@
         node[inputarrow, DARCblue] {} coordinate(foo1)
         node[anchor=south east](){$f_\text{e1}$};
     \draw[DARCblue]
-        (bp.south) node[below](){Filtert $f_\text{e2}$ raus};
+        (bp.south) node[below](){filtre $f_\text{e2}$};
     \draw (foo1)
-        node[mixer, box, label=Mischer, anchor=west] (mix) {};
+        node[mixer, box, label=mélangeur, anchor=west] (mix) {};
     \draw[DARCgreen] (mix.south)
         node[inputarrow, rotate=90, DARCgreen] {}
         to [short,-o, label=${f}_\text{o}$] ++(0,-1.5);
     \draw[DARCorange] (mix.east)
         to [short, >] ++(2,0)
         node[inputarrow, DARCorange](){}
-        node[anchor=south east](){$f_\text{ZF}$};
+        node[anchor=south east](){$f_\text{FI}$};
 \end{circuitikz}

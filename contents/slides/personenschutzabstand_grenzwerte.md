@@ -1,19 +1,19 @@
-* Der menschliche Körper kann [hochfrequente Strahlung absorbieren](https://50ohm.de/bfs)
-* Die Strahlung wird dabei in Wärme umgewandelt
-* Thermoregulation des Körpers schafft begrenzt einen Ausgleich
+* Le corps humain peut [absorber un rayonnement haute fréquence](https://50ohm.de/bfs)
+* Ce rayonnement est alors converti en chaleur
+* La thermorégulation du corps permet dans une certaine mesure de compenser cet effet
 
 ---
 
 <left>
-Eindringtiefe der Strahlung:
-* $\unit{\mega\hertz}$ ca. $\qtyrange{10}{30}{\centi\meter}$
-* $\unit{\giga\hertz}$ wenige $\unit{\centi\meter}$
-* $>\qty{10}{\giga\hertz}$ ca. $<\qty{1}{\milli\meter}$
+Profondeur de pénétration du rayonnement :
+* $\unit{\mega\hertz}$ environ $\qtyrange{10}{30}{\centi\meter}$
+* $\unit{\giga\hertz}$ quelques $\unit{\centi\meter}$
+* $>\qty{10}{\giga\hertz}$ environ $<\qty{1}{\milli\meter}$
 </left>
 <right>
-* Resonanz bei $\textrm{Körpergröße} \approx \frac{\lambda}{2}$
-* Hohe Aufnahme von Strahlungsenergie bei Resonanz
-* Deshalb sind die *Feldstärkegrenzwerte* für den Schutz von Personen in elektromagnetischen Feldern *von der Frequenz abhängig*
+* Résonance lorsque $\textrm{taille du corps} \approx \frac{\lambda}{2}$
+* Forte absorption d'énergie rayonnée en cas de résonance
+* C'est pourquoi les *valeurs limites d'intensité de champ* pour la protection des personnes dans les champs électromagnétiques *dépendent de la fréquence*
 </right>
 
 ---
@@ -22,40 +22,41 @@ Eindringtiefe der Strahlung:
 
 ---
 
-## Zeitbezug
+## Référence temporelle
 
-* In der "26. Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes" wird ein zeitlicher Bezug zur Einhaltung der Feldstärke-Grenzwerte hinzugefügt
-* Es muss nach drei Fällen für Grenzwerte unterschieden werden
-
----
-### Momentaner Spitzenwert
-* Maximaler momentaner Spitzenwert
-* Elektrische Feldstärke in $\unit{\kilo\volt\per\meter}$
-* Grenzwerte sind bis $\qty{10}{\mega\hertz}$ frequenzabhängig
-* z.B. $\qty{0,083}{\kilo\volt\per\meter}$ bei $\qty{3,5}{\mega\hertz}$
+* Dans le « 26e règlement d'application de la loi fédérale sur la protection contre les immissions », une référence temporelle est ajoutée pour le respect des valeurs limites d'intensité de champ.
+* Il faut distinguer trois cas pour les valeurs limites.
 
 ---
-### 6-Minuten-Intervalle
-* Da nicht ständig gesendet wird, Verwendung des quadratischen Mittels der Feldstärke ($\unit{\volt\per\meter}$) über 6 Minuten
-* Grenzwerte sind frequenzabhängig
-* z.B. $\qty{28}{\volt\per\meter}$ bei $\qty{14}{\mega\hertz}$
-* Berechnung erfolgt mit Näherungsformel (im nächsten Abschnitt)
+### Valeur de crête instantanée
+* Valeur de crête instantanée maximale
+* Intensité du champ électrique en $\unit{\kilo\volt\per\meter}$
+* Les valeurs limites dépendent de la fréquence jusqu'à $\qty{10}{\mega\hertz}$
+* Par exemple $\qty{0,083}{\kilo\volt\per\meter}$ à $\qty{3,5}{\mega\hertz}$
 
 ---
-### Gepulste Felder
-* Schnelles Ein- und Ausschalten
-* Als Faktor für den momentanen Spitzenwert oder das 6-Minuten-Intervall
-* Grenzwerte sind frequenzabhängig
-* z.B. 32-fache des 6-Minuten-Intervalls bei $\qty{14}{\mega\hertz}$
+### Intervalles de 6 minutes
+* Comme l'émission n'est pas continue, utilisation de la moyenne quadratique de l'intensité de champ ($\unit{\volt\per\meter}$) sur 6 minutes
+* Les valeurs limites dépendent de la fréquence
+* Par exemple $\qty{28}{\volt\per\meter}$ à $\qty{14}{\mega\hertz}$
+* Le calcul s'effectue à l'aide d'une formule d'approximation (dans la section suivante)
+
+---
+### Champs pulsés
+* Allumage et extinction rapides
+* Facteur appliqué à la valeur de crête instantanée ou à l'intervalle de 6 minutes
+* Les valeurs limites dépendent de la fréquence
+* Par exemple 32 fois l'intervalle de 6 minutes à $\qty{14}{\mega\hertz}$
 
 ---
 
 [question:EK102]
 
 ---
-## Körperhilfen
-* Aktive Körperhilfen (z.B. Herzschrittmacher) dürfen nicht in elektrische Felder gebracht werden, deren Stärke die Grenzwerte der aktiven Körperhilfe überschreiten
-* Der Grenzwert ist hier immer der maximale Momentanwert
+
+## Aides corporelles actives
+* Les aides corporelles actives (par exemple, stimulateur cardiaque) ne doivent pas être exposées à des champs électriques dont l'intensité dépasse les valeurs limites des aides corporelles actives.
+* La valeur limite est ici toujours la valeur de crête maximale.
 
 ---
 

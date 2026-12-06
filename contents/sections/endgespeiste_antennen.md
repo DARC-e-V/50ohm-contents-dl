@@ -1,31 +1,33 @@
-Anstatt in der Mitte kann man das Antennenkabel auch an einem Ende des Dipols anschließen [ref:n_antennenformen_schaltbild_endfed]. Diese Antenne bezeichnet man dann als *Endgespeiste Antenne* oder auch kurz *End-Fed*.
+Au lieu d’être connecté au centre, le câble de l’antenne peut aussi être branché à une extrémité du dipôle [ref:n_antennenformen_schaltbild_endfed]. On parle alors d’*antenne alimentée en bout* ou plus simplement d’*antenne end-fed*.
 
 <margin>
-[picture:615:n_antennenformen_schaltbild_endfed:Schaltbild einer endgespeisten Antenne]
+[picture:615:n_antennenformen_schaltbild_endfed:Schéma d’une antenne alimentée en bout]
 </margin>
 
-Eine häufige Bauform ist der endgespeiste Halbwellendipol. Die Länge des Drahtes beträgt dann $\lambda / 2$, entsprechend der Gesamtlänge des normalen Halbwellendipols. Damit die Antenne funktioniert, muss ein spezielles Anpassglied verwendet werden. 
+Une forme de construction courante est le dipôle demi-onde alimenté en bout. La longueur du fil est alors de $\lambda / 2$, correspondant à la longueur totale d’un dipôle demi-onde classique. Pour que l’antenne fonctionne, il faut utiliser un élément d’adaptation spécial.
 
 <indepth>
-% TODO: Editionsspezifisch machen
-Das *Anpassglied* ist erforderlich, da die Antenne im Gegensatz zu den bisher vorgestellten Antennen nicht über den richtigen Speisewiderstand verfügt. 
-Was das ist, behandeln wir im weiteren Verlauf dieses Kapitels. Wie ein Anpassglied funktioniert, wird in den Abschnitten [sec:strom_spannung_speisung_1] und [sec:antennenformen_2] erklärt.
+% TODO: À adapter selon l’édition
+L’*élément d’adaptation* est nécessaire car, contrairement aux antennes présentées jusqu’ici, cette antenne ne dispose pas de la bonne impédance d’alimentation.
+Ce point sera traité plus en détail dans la suite de ce chapitre. Le fonctionnement d’un élément d’adaptation est expliqué dans le cours pour la classe E.
 </indepth>
 
 <indepth>
-Die End-Fed ist eine beliebte Antennenbauform. Sie hat den Vorteil, dass der Anschluss der Speiseleitung nicht am Mittelpunkt, sondern an einem der Enden erfolgt.
+L’antenne end-fed est une forme de construction d’antenne très appréciée. Elle présente l’avantage que le branchement de la ligne d’alimentation ne se fait pas au centre, mais à l’une des extrémités.
 </indepth>
 
 <indepth>
-Wo ist eigentlich das *Gegengewicht bei der End-Fed-Antenne*? Wir haben ja gelernt, dass eine Antenne immer aus zwei Teilen besteht. Bei der endgespeisten Antenne wird oft ein Teil der Speiseleitung als Gegengewicht genutzt. Das kann jedoch zu Störungen bei elektrischen Geräten und auch in der eigenen Funkanlage führen. Solche Störungen können beispielsweise durch ein $\lambda / 4$-langes Radial als Gegengewicht, eine gute Verbindung zur Erde und Verwendung einer Mantelwellensperre vermieden werden.
+Où se trouve donc le *contrepoids* dans le cas de l’antenne end-fed ? Nous avons appris qu’une antenne est toujours composée de deux parties. Dans le cas de l’antenne alimentée en bout, une partie de la ligne d’alimentation sert souvent de contrepoids. Cela peut cependant entraîner des perturbations sur les appareils électriques et même dans sa propre installation radio. Pour éviter de telles perturbations, on peut utiliser un radial de $\lambda / 4$ comme contrepoids, une bonne connexion à la terre et un self de mode commun.
 </indepth>
 
 [question:NG107]
 
-Im Kurzwellenbereich werden oft besonders lange endgespeiste Antennen benutzt. Eine endgespeiste Antenne, deren Draht länger als $\lambda$ ist, nennt man *Langdraht-Antenne*.  Im VHF/UHF-Bereich werden üblicherweise keine Langdrahtantennen benutzt.
+
+Dans la bande HF, on utilise souvent des antennes end-fed particulièrement longues. Une antenne end-fed dont le fil est plus long que $\lambda$ est appelée *antenne filaire longue*. Dans les bandes VHF/UHF, on n’utilise généralement pas d’antennes filaires longues.
+
 
 <indepth>
-Der Begriff *Langdraht-Antenne* wird machmal auch fälschlicherweise für den endgespeisten Halbwellendipol benutzt, obwohl dieser kürzer als $\lambda$ ist.
+Le terme *antenne filaire longue* est parfois utilisé à tort pour désigner le dipôle demi-onde alimenté en bout, bien que celui-ci soit plus court que $\lambda$.
 </indepth>
 
 [question:NG109]

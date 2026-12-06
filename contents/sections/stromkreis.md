@@ -1,60 +1,60 @@
-Stromkreise bilden die Grundlage der gesamten Elektrotechnik und spielen deshalb auch im Amateurfunk eine große Rolle. Grundsätzlich haben wir den Stromkreis schon kennengelernt. Schließt man an eine Stromquelle wie eine Batterie einen Verbraucher an, also z. B. eine Lampe, dann haben wir den Stromkreis geschlossen und es fließt Strom.
+Les circuits électriques constituent la base de toute l'électrotechnique et jouent donc également un rôle important dans le radioamateurisme. Nous avons déjà abordé le principe du circuit électrique. Si l'on connecte un consommateur à une source de courant, par exemple une batterie, comme une lampe, le circuit est fermé et le courant circule.
 
 <margin>
-[picture:667:n_stromkreis_wasserkreislauf:Wasserkreislauf]
+[picture:667:n_stromkreis_wasserkreislauf:Cycle de l'eau]
 </margin>
 
-Um das Ganze zu veranschaulichen, schauen wir uns zunächst einen ähnlichen Sachverhalt an. Die Abbildung [ref:n_stromkreis_wasserkreislauf] zeigt einen Wasserkreislauf, bei dem Folgendes passiert:
-1. Eine Pumpe erzeugt Druck und pumpt damit das Wasser nach oben
-2. Das Wasser strömt durch ein offenes Ventil durch
-3. Ein Wasserrad wird vom fließenden Wasser angetrieben
+Pour mieux comprendre, examinons d'abord une situation similaire. L'illustration [ref:n_stromkreis_wasserkreislauf] montre un cycle de l'eau dans lequel se produisent les étapes suivantes :
+1. Une pompe génère une pression et pompe l'eau vers le haut
+2. L'eau s'écoule à travers une vanne ouverte
+3. Une roue hydraulique est entraînée par l'eau en mouvement
 
-Abschließend ist der Druck abgebaut und das Wasser kann durch die Pumpe erneut hochgepumpt werden. Schließt man das Ventil, so wird der Wasserkreislauf unterbrochen, und das Wasserrad läuft nicht mehr.
+Enfin, la pression est réduite et l'eau peut être à nouveau pompée vers le haut. Si l'on ferme la vanne, le cycle de l'eau est interrompu et la roue hydraulique s'arrête.
 
 ---
 
-Ein Stromkreis wie in der Abbildung [ref:n_stromkreis_geschlossen] funktioniert so ähnlich wie der Wasserkreislauf. Auch wenn die Analogie des Wasserkreislaufs nur ein Modell ist und nicht für alle Sachverhalte in der Elektrotechnik herangezogen werden darf, kann es beim Verständnis des Stromkreises helfen.
+Un circuit électrique, comme illustré dans l'image [ref:n_stromkreis_geschlossen], fonctionne de manière similaire au cycle de l'eau. Même si l'analogie avec le cycle de l'eau n'est qu'un modèle et ne peut pas s'appliquer à tous les aspects de l'électrotechnique, elle peut aider à comprendre le fonctionnement d'un circuit électrique.
 
 <margin>
-[picture:662:n_stromkreis_geschlossen:Geschlossener Stromkreis]
+[picture:662:n_stromkreis_geschlossen:Circuit électrique fermé]
 </margin>
 
-Statt einer Pumpe verwenden wir eine Spannungsquelle, zum Beispiel eine Batterie, die statt eines Drucks eine Spannung ($U$) erzeugt. Diese Spannung bringt den Strom ($I$) zum Fließen, genauso wie der Druck das Wasser zum Fließen bringt.
+Au lieu d'une pompe, nous utilisons une source de tension, par exemple une batterie, qui génère une tension ($U$) au lieu d'une pression. Cette tension fait circuler le courant ($I$), tout comme la pression fait circuler l'eau.
 
 ---
 
-Die Aufgabe des Ventils übernimmt ein *Schalter*. Mit diesem kann man den Stromkreis unterbrechen oder schließen. Es kann immer nur dann Strom fließen, wenn der Stromkreis geschlossen ist. Öffnet man den Schalter, wie in Abbildung [ref:n_stromkreis_offen] gezeigt, wird der Stromfluss unterbrochen. Das Symbol des Schalters sowie praktische Umsetzungen als Kipp- und Schiebeschalter sieht man in der Abbildung [ref:n_stromkreis_schalter].
+Le rôle de la vanne est joué par un *interrupteur*. Celui-ci permet d'ouvrir ou de fermer le circuit électrique. Le courant ne peut circuler que si le circuit est fermé. Si l'on ouvre l'interrupteur, comme montré dans l'image [ref:n_stromkreis_offen], le flux de courant est interrompu. Le symbole de l'interrupteur ainsi que des exemples pratiques de commutateurs à bascule et à glissière sont présentés dans l'image [ref:n_stromkreis_schalter].
 
 <margin>
-[picture:663:n_stromkreis_offen:Offener Stromkreis]
+[picture:663:n_stromkreis_offen:Circuit électrique ouvert]
 </margin>
 
 <margin>
-[photo:202:n_stromkreis_schalter:Schaltzeichen und Bauformen von Schaltern]
+[photo:202:n_stromkreis_schalter:Symboles de circuit et formes constructives d'interrupteurs]
 </margin>
 
 [question:NB701]
 
 ---
 
-In unserem Wasserbeispiel bremst das Wasserrad den Wasserfluss. Analog dazu wird im elektrischen Beispiel der Stromfluss durch einen *Widerstand* ($R$) gebremst. Ein Widerstand ist ein künstlicher Verbraucher, der Strom in Wärme umwandelt. Er hat nur den Zweck, den Stromfluss zu begrenzen. Verschiedene Arten von Widerständen sind in der Abbildung [ref:n_stromkreis_widerstand] dargestellt.
+Dans notre exemple avec l'eau, la roue hydraulique freine le flux d'eau. De manière analogue, dans le circuit électrique, le flux de courant est ralenti par une *résistance* ($R$). Une résistance est un consommateur artificiel qui convertit le courant en chaleur. Son seul but est de limiter le flux de courant. Différents types de résistances sont illustrés dans l'image [ref:n_stromkreis_widerstand].
 
 [question:NC101]
 
-Im geschlossenen Stromkreis fließt der Strom immer vom Pluspol der Batterie zum Minuspol der Batterie. Diese Flussrichtung wird in der Fachsprache als *technische Stromrichtung* bezeichnet und ist in der Abbildung [ref:n_stromkreis_geschlossen] durch Pfeile gekennzeichnet.
+Dans un circuit électrique fermé, le courant circule toujours du pôle positif de la batterie vers le pôle négatif de la batterie. Cette direction de flux est appelée en termes techniques *sens conventionnel du courant* et est indiquée par des flèches dans l'image [ref:n_stromkreis_geschlossen].
 
 ---
 
 <danger>
-Damit kein Kurzschluss entsteht, darf ein Stromkreis nicht nur aus Draht und geschlossenen Schaltern bestehen, sondern der Strom muss immer auch durch einen Widerstand, z. B. einen Verbraucher, fließen. Ein Kurzschluss kann sehr gefährlich sein, weil er eine unkontrollierte große Menge an Strom durch die Leitungen fließen lässt, was zu Beschädigungen an der Spannungsquelle, Geräten, schweren Verletzungen, einer Überhitzung oder möglicherweise sogar zu einem Brand führen kann.
+Pour éviter un court-circuit, un circuit électrique ne doit pas être composé uniquement de fils et d'interrupteurs fermés. Le courant doit toujours circuler à travers une résistance, par exemple un consommateur. Un court-circuit peut être très dangereux, car il permet à une quantité de courant importante et incontrôlée de circuler dans les conducteurs, ce qui peut endommager la source de tension, les appareils, provoquer des blessures graves, une surchauffe ou même un incendie.
 </danger>
 
 [question:NB702]
 
-Die folgende Frage ist etwas knifflig. Man könnte meinen, dass Strom fließen kann, da ein Plus-Pol mit einem Minus-Pol verbunden ist. Das reicht jedoch nicht, da sich die getrennten Ladungen innerhalb einer Spannungsquelle ausgleichen wollen. Damit das möglich ist, muss der Stromkreis vom Plus-Pol einer Spannungsquelle zum Minus-Pol *derselben* Spannungsquelle führen. Merke: Nur in einem geschlossenen Stromkreis kann Strom fließen!
+La question suivante est un peu délicate. On pourrait penser que le courant peut circuler car un pôle positif est relié à un pôle négatif. Cependant, cela ne suffit pas, car les charges séparées à l'intérieur d'une source de tension veulent s'équilibrer. Pour que cela soit possible, le circuit électrique doit relier le pôle positif d'une source de tension au pôle négatif *de la même source de tension*. À retenir : le courant ne peut circuler que dans un circuit électrique fermé !
 
 <margin>
-[photo:203:n_stromkreis_widerstand:Schaltzeichen und Bauformen von Widerständen]
+[photo:203:n_stromkreis_widerstand:Symboles de circuit et formes constructives de résistances]
 </margin>
 
 [question:NB207]

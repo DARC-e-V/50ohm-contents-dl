@@ -1,11 +1,11 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Kurzfassung: Ein zweidimensionales Liniendiagramm zeigt eine orangefarbene Kurve der Feldstärke über der Frequenz, die in mehreren Stufen von sehr niedrigen Werten bei 0,01 MHz bis auf etwa 2 000 V/m ab rund 1 000 MHz ansteigt und dann konstant bleibt.
+Résumé : Un graphique linéaire en deux dimensions montre une courbe orange de l’intensité de champ en fonction de la fréquence, qui augmente par paliers depuis des valeurs très basses à 0,01 MHz jusqu’à environ 2 000 V/m à partir de 1 000 MHz, puis reste constante.
 
-Detaillierte Beschreibung: 
-- Achsenbeschriftungen: y-Achse (vertikal) „Feldstärke in V m“ (das „m“ steht unter dem „V“), Skala 0, 500, 1 000, 1 500, 2 000, 2 500; x-Achse (horizontal) „Frequenz in MHz“, Skala 0.01, 0.1, 1, 10, 100, 1 000, 10 000, 100 000. 
-- Die x-Achse ist logarithmisch mit vielen feinen grauen vertikalen Hilfslinien (einige etwas dunkler), die y-Achse wirkt linear. 
-- Die orange Linie verläuft von links unten bei 0.01 MHz knapp über 0 V/m nahezu waagerecht bis etwa 0.1 MHz, steigt dann allmählich an, erreicht um 1 MHz ungefähr 600 V/m und steigt weiter leicht bis auf etwa 850–900 V/m bei rund 10 MHz. 
-- Von etwa 10 MHz bis knapp unter 1 000 MHz bleibt die Kurve nahezu horizontal auf diesem Niveau. 
-- Bei ungefähr 1 000 MHz zeigt sie einen steilen Anstieg auf etwa 2 000 V/m und verläuft anschließend bis 100 000 MHz wieder horizontal auf diesem höheren Niveau. 
-- Es gibt keine Legende, keine Markierungen für Messpunkte und keine weiteren Textelemente.
+Description détaillée :
+- Étiquettes des axes : axe y (vertical) « intensité de champ en V/m », échelle 0, 500, 1 000, 1 500, 2 000, 2 500 ; axe x (horizontal) « fréquence en MHz », échelle 0,01, 0,1, 1, 10, 100, 1 000, 10 000, 100 000.
+- L’axe x est logarithmique avec de nombreuses fines lignes verticales grises auxiliaires (certaines légèrement plus foncées), l’axe y semble linéaire.
+- La ligne orange part du bas à gauche à 0,01 MHz, juste au-dessus de 0 V/m, presque horizontalement jusqu’à environ 0,1 MHz, puis monte progressivement, atteint environ 600 V/m vers 1 MHz et continue à augmenter légèrement jusqu’à environ 850–900 V/m vers 10 MHz.
+- De 10 MHz jusqu’à juste en dessous de 1 000 MHz, la courbe reste presque horizontale à ce niveau.
+- Vers 1 000 MHz, elle montre une forte augmentation jusqu’à environ 2 000 V/m, puis reste horizontale à ce niveau plus élevé jusqu’à 100 000 MHz.
+- Il n’y a ni légende, ni marquages de points de mesure, ni autres éléments textuels.

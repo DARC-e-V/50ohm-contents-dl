@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Kurz-Zusammenfassung: Eine horizontale Linie mit der Beschriftung „0 V“ zeigt drei wiederkehrende, bogenförmige Pulse oberhalb der Linie, getrennt durch flache Abschnitte auf Null.
+Résumé court : Une ligne horizontale marquée « 0 V » montre trois impulsions courbes récurrentes au-dessus de la ligne, séparées par des sections plates au niveau zéro.
 
-Detaillierte Beschreibung: Eine waagerechte Grundlinie verläuft von links nach rechts und endet rechts in einem Pfeil; links neben der Linie steht die Beschriftung „0 V“. Oberhalb dieser Nulllinie erscheinen drei identische, glatte Hügelformen: Jeder Puls steigt von der Nulllinie sanft an, hat einen einzelnen runden Scheitelpunkt und fällt wieder auf die Nulllinie zurück. Zwischen den Pulsen verläuft die Linie gerade auf „0 V“. Es gibt keine vertikale Achse, keine Gitterlinien und keine weiteren Beschriftungen.
+Description détaillée : Une ligne de base horizontale s'étend de gauche à droite et se termine à droite par une flèche ; à gauche de la ligne figure l'étiquette « 0 V ». Au-dessus de cette ligne de référence à zéro apparaissent trois formes de collines identiques et lisses : chaque impulsion monte doucement depuis la ligne de référence, présente un sommet arrondi unique et redescend jusqu'à la ligne de référence. Entre les impulsions, la ligne reste droite au niveau « 0 V ». Il n'y a ni axe vertical, ni lignes de grille, ni autres étiquettes.

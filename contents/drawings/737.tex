@@ -85,9 +85,9 @@
         \addplot[smooth, draw=DARCblue, thick] table [x=a, y=b, col sep=comma] {sql.csv};
         \addplot[mark=none, DARCorange, samples=2, thick, dashed, domain=0:60] {8.1};
 
-        \draw[DARCblue](axis cs: 14,18) node[](){Starkes Signal};
-        \draw[DARCblue](axis cs: 30,2) node[](){Rauschen};
-        \draw[DARCblue](axis cs: 45,10) node[](){Schwaches Signal};
+        \draw[DARCblue](axis cs: 14,18) node[](){Signal fort};
+        \draw[DARCblue](axis cs: 30,2) node[](){bruit};
+        \draw[DARCblue](axis cs: 45,10) node[](){Signal faible};
         \draw[DARCorange](axis cs: 30,8.1) node[anchor=north](){Squelch};
     \end{axis}
 \end{tikzpicture}

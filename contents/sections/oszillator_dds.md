@@ -1,41 +1,41 @@
-Die *Direkte Digitale Synthese*, englisch *Direct Digital Synthesis* oder kurz DDS [index:Direkte Digitale Synthese] [index:DDS], dient zur Erzeugung periodischer Signale mit einer sehr fein einstellbaren Frequenz. Sie wird heute neben der Frequenzsynthese mit PLL-Schaltungen häufig in modernen Amateurfunkgeräten eingesetzt. Ein wesentlicher Vorteil einer DDS besteht darin, dass sich die Ausgangsfrequenz digital mit einer sehr hohen Auflösung einstellen lässt. Außerdem kann sehr schnell zwischen unterschiedlichen Frequenzen gewechselt werden, da keine Regelschleife auf eine neue Frequenz einrasten muss, wie es bei einer klassischen PLL der Fall ist.
+La *Synthèse numérique directe*, en anglais *Direct Digital Synthesis* ou DDS [index:Synthèse numérique directe] [index:DDS], sert à générer des signaux périodiques avec une fréquence réglable de manière très fine. Aujourd’hui, elle est utilisée, en plus de la synthèse de fréquence par circuits PLL, dans les équipements modernes de radioamateur. Un avantage majeur de la DDS réside dans le fait que la fréquence de sortie peut être réglée numériquement avec une résolution très élevée. De plus, il est possible de basculer très rapidement entre différentes fréquences, car il n’est pas nécessaire d’attendre qu’une boucle de régulation se stabilise sur une nouvelle fréquence, comme c’est le cas avec une PLL classique.
 
 <margin>
-[picture:1082:a_dds_aufbau:Blockschaltbild einer DDS (Direct Digital Synthesizer)]
+[picture:1082:a_dds_aufbau:Schéma bloc d’une DDS (Direct Digital Synthesizer)]
 </margin>
 
-Der grundlegende Aufbau einer DDS ist in [ref:a_dds_aufbau] dargestellt. Ein Taktgenerator erzeugt ein Taktsignal mit einer festen Frequenz $f_\mathrm{Takt}$. Mit jedem Takt erhöht ein Phasenakkumulator [index:DDS:Phasenakkumulator], vereinfacht auch Adresszähler genannt, seinen aktuellen Phasenwert um das Phaseninkrement $K$:
+La structure de base d’une DDS est illustrée dans [ref:a_dds_aufbau]. Un générateur d’horloge produit un signal d’horloge à une fréquence fixe $f_\mathrm{Takt}$. À chaque impulsion d’horloge, un accumulateur de phase [index:DDS:Accumulateur de phase], aussi appelé compteur d’adresses, augmente sa valeur de phase actuelle de l’incrément de phase $K$ :
 
 $\varphi_{n+1} = \varphi_n + K$
 
-Das Phaseninkrement $K$ wird auch als *Tuning Word* bezeichnet. Es bestimmt, um wie viele Phasenschritte der Phasenakkumulator bei jedem Takt weitergeschaltet wird. Der aktuelle Wert des Phasenakkumulators dient als Adresse für eine Wertetabelle, die auch als *Lookup-Tabelle* bezeichnet wird. Für die Erzeugung einer Sinusschwingung enthält diese Tabelle die digitalen Amplitudenwerte einer vollständigen Sinusperiode. Zu jedem Phasenwert wird der zugehörige Amplitudenwert aus der Sinustabelle ausgelesen. Durch die Größe des Phaseninkrements $K$ wird bestimmt, wie schnell die Sinustabelle durchlaufen wird und damit die Frequenz des Ausgangssignals. Das Phaseninkrement kann z. B. von einem Mikrocontroller gesteuert werden. Ein Register übernimmt den digitalen Amplitudenwert synchron zum Taktsignal und übergibt ihn an einen D/A-Wandler. Dieser wandelt die Folge der digitalen Amplitudenwerte in ein analoges, zunächst stufenförmiges Signal um. Ein nachgeschalteter Tiefpass entfernt unerwünschte hochfrequente Signalanteile und glättet das Ausgangssignal.
+L’incrément de phase $K$ est également désigné par *Tuning Word*. Il détermine de combien de pas de phase l’accumulateur de phase est incrémenté à chaque impulsion d’horloge. La valeur actuelle de l’accumulateur de phase sert d’adresse pour une table de valeurs, aussi appelée *table de consultation* (Lookup-Tabelle). Pour générer une oscillation sinusoïdale, cette table contient les valeurs d’amplitude numériques d’une période sinusoïdale complète. Pour chaque valeur de phase, la valeur d’amplitude correspondante est extraite de la table de sinus. L’incrément de phase $K$ détermine la vitesse à laquelle la table de sinus est parcourue, et donc la fréquence du signal de sortie. L’incrément de phase peut, par exemple, être contrôlé par un microcontrôleur. Un registre reprend la valeur d’amplitude numérique de manière synchrone avec le signal d’horloge et la transmet à un convertisseur numérique-analogique (DAC). Ce dernier convertit la séquence des valeurs d’amplitude numériques en un signal analogique, d’abord en escalier. Un filtre passe-bas en aval élimine les composantes haute fréquence indésirables et lisse le signal de sortie.
 
 ---
 
-Durch das folgende Beispiel wird es anschaulich dargestellt: Bei einem Phaseninkrement von $K=1$ wird der Phasenwert mit jedem Takt um genau einen Schritt erhöht ($\varphi_{n+1} = \varphi_n + 1$). Die Sinustabelle wird dadurch schrittweise durchlaufen. Ist eine vollständige Periode erzeugt, wird der Adresszähler zurückgesetzt und der Phasenakkumulator beginnt erneut von vorne. Das entstehende Ausgangssignal ist in [ref:a_dds_phaseninkrement_k1] dargestellt.
+L’exemple suivant illustre ce principe : avec un incrément de phase $K=1$, la valeur de phase est incrémentée d’un pas à chaque impulsion d’horloge ($\varphi_{n+1} = \varphi_n + 1$). La table de sinus est ainsi parcourue pas à pas. Une fois qu’une période complète est générée, le compteur d’adresses est réinitialisé et l’accumulateur de phase recommence depuis le début. Le signal de sortie obtenu est représenté dans [ref:a_dds_phaseninkrement_k1].
 
 <margin>
-[picture:1083:a_dds_phaseninkrement_k1:Vergleichssignal]
+[picture:1083:a_dds_phaseninkrement_k1:Signal de comparaison]
 </margin>
 
 ---
 
-Wird das Phaseninkrement auf $K=2$ verdoppelt, erhöht sich der Phasenwert mit jedem Takt um zwei Schritte ($\varphi_{n+1} = \varphi_n + 2$). Dadurch wird nur jeder zweite Phasenwert aufgerufen und die Sinustabelle doppelt so schnell durchlaufen. Die Periodendauer des Ausgangssignals halbiert sich und seine Frequenz verdoppelt sich. Dies ist in [ref:a_dds_phaseninkrement_k2] dargestellt.
+Si l’incrément de phase est doublé à $K=2$, la valeur de phase est incrémentée de deux pas à chaque impulsion d’horloge ($\varphi_{n+1} = \varphi_n + 2$). Ainsi, une valeur de phase sur deux est appelée, et la table de sinus est parcourue deux fois plus vite. La durée d’une période du signal de sortie est divisée par deux, et sa fréquence est doublée. Cela est illustré dans [ref:a_dds_phaseninkrement_k2].
 
 <margin>
-[picture:1084:a_dds_phaseninkrement_k2:Doppeltes Phaseninkrement und doppelte Ausgangsfrequenz]
+[picture:1084:a_dds_phaseninkrement_k2:Incrément de phase doublé et fréquence de sortie doublée]
 </margin>
 
 [question:AD620]
 
 <indepth>
-Besitzt der Phasenakkumulator eine Breite von $N$ Bit, kann er $2^N$ unterschiedliche Phasenwerte darstellen. Wird der größte Wert überschritten, läuft der Zähler über und beginnt wieder am Anfang:
+Si l’accumulateur de phase a une largeur de $N$ bits, il peut représenter $2^N$ valeurs de phase différentes. Lorsqu’il dépasse la valeur maximale, le compteur se réinitialise et recommence depuis le début :
 
 $\varphi_{n+1} = \left(\varphi_n + K\right) \bmod 2^N$
 
-Dieser Überlauf entspricht dem Übergang von $\qty{360}{\degree}$ zurück zu $\qty{0}{\degree}$. Das Phaseninkrement $K$ kann nahezu beliebig gewählt werden und muss keine Zweierpotenz sein. Dadurch lassen sich auch Ausgangsfrequenzen erzeugen, die keine ganzzahligen Teiler der Taktfrequenz sind.
+Ce dépassement correspond à la transition de $\qty{360}{\degree}$ à $\qty{0}{\degree}$. L’incrément de phase $K$ peut être choisi presque arbitrairement et ne doit pas nécessairement être une puissance de deux. Cela permet de générer des fréquences de sortie qui ne sont pas des diviseurs entiers de la fréquence d’horloge.
 
-Eine DDS ist außerdem nicht auf Sinusschwingungen beschränkt. Enthält die Wertetabelle beispielsweise die Amplitudenwerte einer Dreieck- oder Sägezahnschwingung, kann die DDS auch diese Signalformen erzeugen.
+Une DDS n’est pas non plus limitée aux oscillations sinusoïdales. Si la table de valeurs contient, par exemple, les valeurs d’amplitude d’une oscillation triangulaire ou en dents de scie, la DDS peut également générer ces formes d’onde.
 
-Die Qualität des Ausgangssignals hängt vor allem von der Stabilität und dem Jitter [index:Jitter] des Taktgenerators sowie von der Auflösung und Linearität des D/A-Wandlers ab. Durch die begrenzte Anzahl an Phasen- und Amplitudenwerten entstehen Quantisierungsfehler und zusätzliche spektrale Anteile. Ein nachgeschalteter Tiefpass unterdrückt einen großen Teil dieser unerwünschten Signalanteile.
+La qualité du signal de sortie dépend principalement de la stabilité et du jitter [index:Jitter] du générateur d’horloge, ainsi que de la résolution et de la linéarité du convertisseur numérique-analogique. En raison du nombre limité de valeurs de phase et d’amplitude, des erreurs de quantification et des composantes spectrales supplémentaires apparaissent. Un filtre passe-bas en aval supprime une grande partie de ces composantes indésirables du signal.
 </indepth>

@@ -1,34 +1,23 @@
-Es können allerdings nicht nur andere durch unsere Amateurfunkstation gestört werden, sondern es geht auch andersherum: Der Empfang unserer Amateurfunkanlage kann gestört sein. Häufige Verursacher sind Wechselrichter von Solaranlagen, Schaltnetzteile und LED-Leuchten.
+Il est possible que non seulement d'autres stations soient perturbées par notre installation de radioamateur, mais que la réception de notre installation soit également affectée. Les causes fréquentes sont les onduleurs des installations solaires, les alimentations à découpage et les lampes LED.
 
-Die allererste Maßnahme bei einer Störung des Empfangs sollte bei uns selbst stattfinden. Häufig stammt die Störung nämlich von einem Gerät aus dem eigenen Haushalt.
+La toute première mesure à prendre en cas de perturbation de la réception doit être effectuée chez soi. En effet, la source de la perturbation provient souvent d'un appareil de la maison.
 
+[question:VE307]
 [question:VU018]
 ---
 
-Kann man den eigenen Haushalt ausschließen, sucht man in der Nachbarschaft weiter. Hat man die Störungsquelle ausfindig gemacht, sollte man versuchen festzustellen, ob das störende Gerät die zulässigen Grenzwerte überschreitet. Werden die Grenzwerte eingehalten, kann man nur auf die freiwillige Kooperationsbereitschaft des Nachbarn setzen, da wir grundsätzlich Störungen hinnehmen müssen, wenn das verursachende Gerät die gesetzlichen Anforderungen einhält.
+Si l'on peut exclure la perturbation au sein de son propre foyer, il faut chercher dans le voisinage. Une fois la source de perturbation identifiée, il convient de vérifier si l'appareil perturbateur dépasse les valeurs limites autorisées. Si les valeurs limites sont respectées, il ne reste plus qu'à compter sur la coopération volontaire du voisin, car nous devons en principe accepter les perturbations si l'appareil en cause respecte les exigences légales.
 
 <tip>
-  
-EMV: Elektromagnetische Verträglichkeit
+Pour la *mesure des appareils perturbateurs*, les membres disposant de connaissances techniques et d'appareils de mesure peuvent être soutenus par les référents en compatibilité électromagnétique du DARC.
 
-EMC: Electromagnetic Compatibility (englische Bezeichnung für EMV)
-
+[Devenir membre du DARC !](https://50ohm.de/mw)
 </tip>
 
-<tip>
-Bei der *Messung von störenden Geräten* kann die USKA ihre Mitglieder unterstützen mit ihren
-[EMC-Spezialisten](https://uska.ch/de/mitglieder/emc/) und der
-[EMC-Fachstelle](https://uska.ch/de/mitglieder/emc/emc-fachstelle/). Diese Stellen haben Fachwissen und Messgeräte.
-
-[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
-</tip>
-
+[question:VE308]
 [question:VU019]
 
-Bei der [USKA](https://uska.ch/de/)  gibt es EMC-Level 1 und EMC-Level 2 Spezialisten. EMC-Level 1 Spezialisten sind in den USKA-Sektionen zuständig für EMC-Belange der Sektionsmitglieder und
-sie werden von einem kleinen Kreis der EMC-Level-2 Spezialisten der USKA
-unterstützt. 
+En dernier recours, il reste à contacter le service de réception des perturbations radio de l'Agence fédérale des réseaux. Si cela ne peut plus être évité, il est conseillé de se préparer en conséquence. Il peut être très utile de noter à quel moment surviennent les perturbations afin de pouvoir les communiquer à l'Agence fédérale des réseaux. Les sources présumées doivent également être mentionnées.
 
-Als letztes Mittel bleibt, die [Störungsmeldung](https://www.egov.swiss/de/funk/stoerungsmeldung-beschreibung) an das BAKOM. Ist diese nicht mehr zu vermeiden, sollte man sich entsprechend vorbereiten. Es kann sehr hilfreich sein zu notieren, wann welche Störungen auftreten, damit man dies dem BAKOM mitteilen kann. Auch vermutete Quellen sollten benannt werden.
-
+[question:VE309]
 [question:VU020]

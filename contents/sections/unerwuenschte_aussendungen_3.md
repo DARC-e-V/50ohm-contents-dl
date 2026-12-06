@@ -1,129 +1,78 @@
+Dans les sections [sec:unerwuenschte_aussendungen_1] et [sec:unerwuenschte_aussendungen_2], nous avons déjà rencontré des émissions indésirables sous forme d'*harmoniques* et d'*émissions parasites*. Les harmoniques supérieures ou harmoniques d'un signal se produisent toujours lorsque des écarts par rapport à la courbe sinusoïdale idéale se forment et sont toujours des multiples entiers de la fréquence fondamentale, comme illustré dans la figure [ref:a_harmonische].
 
-[index:Oberwellen] [index:Harmonische] [index:Nebenaussendungen]
-
-In den Abschnitten [sec:unerwuenschte_aussendungen_1] und [sec:unerwuenschte_aussendungen_2] haben wir bereits unerwünschte Aussendungen in Form von *Oberwellen* und *Nebenaussendungen* kennengelernt. Oberwellen bzw. Harmonische eines Signals entstehen immer, wenn sich Abweichungen von der idealen Sinus-Kurve bilden und sind immer ganzzahlige Vielfache der Grundfrequenz, wie in Abbildung [ref:a_harmonische] dargestellt.
-
-Ein Beispiel zeigt die folgende Prüfungsfrage: Wird ein Verstärker übersteuert, werden die Spitzen der Amplitude des Sinussignals begrenzt – dadurch entstehen Oberwellen.
+Un exemple est montré dans la question d'examen suivante : Si un amplificateur est surmodulé, les pics de l'amplitude du signal sinusoïdal sont limités – ce qui génère des harmoniques.
 
 [question:AJ207]
 
 <margin>
-[picture:868:a_harmonische: Oberwellen (OW), Harmonische (Harm.) und Nebenaussendungen (NA)]
+[picture:868:a_harmonische: Harmoniques supérieures (OW), Harmoniques (Harm.) et émissions parasites (NA)]
 </margin>
 
 ---
 
-Bei der Betrachtung von Vielfachen der Grundfrequenz eines Signals unterscheiden wir zwischen den Begriffen *Harmonische und Oberwellen* des Signals. Diese beiden Begriffe unterscheiden sich nur in deren Definition und Zählweise. Die 1. Harmonische eines Signals ist dessen Grundfrequenz selbst. Die 2. Harmonische entspricht der 1. Oberwelle eines Signals, die 3. Harmonische der 2. Oberwelle eines Signals und so weiter. Die nebenstehende Tabelle [ref:a_harmonische_tabelle] zeigt den Zusammenhang. 
+Lors de l'examen des multiples de la fréquence fondamentale d'un signal, nous distinguons les termes *harmoniques et harmoniques supérieures* du signal. Ces deux termes ne diffèrent que par leur définition et leur méthode de comptage. La 1ère harmonique d'un signal est sa fréquence fondamentale elle-même. La 2ème harmonique correspond à la 1ère harmonique supérieure d'un signal, la 3ème harmonique à la 2ème harmonique supérieure d'un signal, et ainsi de suite. Le tableau adjacent [ref:a_harmonische] montre la relation.
 
 <margin>
-| l: Vielfaches der Grundfrequenz | l: Harmonische | l: Oberwelle |
+| l: Multiple de la fréquence fondamentale | l: Harmonique | l: Harmonique supérieure |
 | $f_0$ | 1 | ~ |
 | $2 \cdot f_0$ | 2 | 1 |
 | $3 \cdot f_0$ | 3 | 2 |
 | $4 \cdot f_0$ | 4 | 3 |
-[table:a_harmonische_tabelle:Harmonische und Oberwellen]
+[table:a_harmonische:Harmoniques et harmoniques supérieures]
 </margin>
 
 ---
-  
+
 [question:AJ203]
 [question:AJ204]
 
 <tip>
-Das UKW-Radio ist das klassische analoge Radio auf Ultrakurzwelle (UKW). Die Ausstrahlung von Radioprogrammen erfolgt im Frequenzbereich von 87,5 bis 108 MHz.
-
-In der Schweiz sollte die UKW-Verbreitung ursprünglich bis Ende 2026 eingestellt werden; die SRG hat ihre UKW-Sender bereits Ende 2024 abgeschaltet. Im Dezember 2025 hat das Parlament jedoch entschieden, die UKW-Verbreitung weiterhin zu ermöglichen. Das BAKOM vergibt dafür neue UKW-Funkkonzessionen für die Jahre 2027 bis 2034.
+La radiodiffusion FM est la radiodiffusion « classique » sur onde ultracourte (FM). La diffusion des programmes radio s'effectue dans la bande de fréquences de $\qtyrange{87,6}{107,9}{\mega\hertz}$.
+En Suisse, contrairement aux plans précédents, les émetteurs FM doivent continuer à fonctionner de manière limitée.
 </tip>
+%TODO: Helvetisation
 
-Sollen bestimmte Oberwellen oder Harmonische eines Signals einzeln unterdrückt werden, so kann dies neben dem klassischen Oberwellenfilter (Tiefpass) auch durch sog. *Sperrkreise* erfolgen. Ein Sperrkreis unterdrückt genau eine Frequenz maximal und lässt ansonsten alle anderen nahezu ungehindert passieren.
+Si certaines harmoniques supérieures ou harmoniques d'un signal doivent être supprimées individuellement, cela peut être réalisé, en plus du filtre classique pour harmoniques supérieures (passe-bas), par des *circuits bouchons*. Un circuit bouchon supprime au maximum exactement une fréquence et laisse passer presque toutes les autres sans entrave.
 
 [question:AJ210]
 
 ---
 
-Das BAKOM verweist bezüglich der einzuhaltenden technischen Daten auf die **Radio Interface Regulations** 
-**RIR**. RIR1101 enthält die Anforderungen an Amateurfunkanlagen. Die Schweiz lehnt sich hierbei eng an das ITU Radioreglement (Anhang 3) und die harmonisierten europäischen Normen (ETSI EN 301 783) an.
-Die Dämpfung der Nebenaussendungen (*Spurious Emissions*) relativ zur Leistung der Hauptfrequenz muss folgende Mindestwerte einhalten.
-
-| **Frequenzen**   | **Grenzwert für Nebenaussendungen**                     |
-| **Bis 30 MHz**   | Höherer Wert aus −(43 + 10 · log₁₀(PEP)) dBc und −50 dBc |
-| **Über 30 MHz**  | Höherer Wert aus −(43 + 10 · log₁₀(PEP)) dBc und −70 dBc |
-
-Die Abbildung [ref:a_uagw3] stellt die zulässigen Grenzwerte für zwei verschiedene Sendeleistungen dar.
+Selon l'Ordonnance sur les radioamateurs (AFuV), les émissions indésirables doivent être limitées au minimum possible. La [Disposition 33](https://50ohm.de/vfg33) de 2007 fixe cependant des valeurs limites précises, qui doivent être respectées par le radioamateur ainsi que par les fabricants d'appareils commerciaux.
+%TODO: Helvetisation
 
 <margin>
-[picture:1139:a_uagw3:Oberwellendämpfungen nach ETSI EN 301 783 für verschiedene Frequenzen und Leistungen]
+[photo:319:a_vfg33:Extrait de la Disposition 33 de 2007]
 </margin>
 
-<indepth>
-Der Erfolg der modernen Telekommunikation beruht auch auf gut verfügbaren, internationalen Normen. Wichtige Normen-Organisationen sind:
-
-- **I**nternational **T**elecommunication **U**nion (**ITU**)
-
-- **C**onférence **E**uropéenne des Administrations des **P**ostes et des **T**élécommunications (**CEPT**)
-
-- **E**uropean **T**elecommunications **S**tandards **I**nstitute (**ETSI**)
-
-</indepth>
-
-<margin>
-**Zahlenbeispiel für Kurzwelle**
-
-Nehmen wir einen Kurzwellen-Sender mit einer Spitzenleistung bei der Modulation (PEP) von **100 W**.
-Nach der zuvor genannten ETSI-Formel ergibt sich:
-
-$43 + 10 \cdot \log_{10}(100) = 43 + 20 = \qty{63}{\dB}$
-
-Der Grenzwert ist der weniger strenge der beiden Werte −63 dBc und −50 dBc, also **−50 dBc**.
-Das bedeutet: Die Nebenaussendung darf höchstens 50 dB unter der Bezugsleistung liegen.
-
-Umgerechnet in eine absolute Leistung:
-
-$P_{\text{Neben}} = \qty{100}{\watt} \cdot 10^{-50/10} = \qty{1}{\milli\watt}$
-
-**Praxisergebnis:**
-Bei einem Sender mit 100 W PEP liegt der Grenzwert für die Nebenaussendungen bei **$\qty{1}{\milli\watt}$**.
-
-**Rechenaufgabe**
-
-Berechne den maximal zulässigen Pegel der Nebenaussendungen für einen QRP-Kurzwellensender mit $\qty{1}{\watt}$ PEP!
-Das richtige Ergebnis ist: $\qty{50}{\micro\watt}$  (-43 dBc)
-</margin>
-
-Unerwünschte Aussendungen sind auf das geringstmögliche Maß zu beschränken und dürfen den Grenzwert für Nebenaussendungen keinesfalls überschreiten. Diese Grenzwerte gelten sowohl für Hersteller kommerzieller Amateurfunkgeräte als auch für selbstgebaute Funkgeräte.
-
-Für den Kurzwellenbereich unter $\qty{30}{\mega\hertz}$ gilt, dass Nebenaussendungen und Oberwellen mindestens $\qty{50}{\dB}$ gegenüber dem maximalen Sendesignalspitzenpegel des Senders (PEP) gedämpft werden müssen, solange sich die Leistung der Signale oberhalb eines Pegels von $\qty{50}{\micro\watt}$ befindet (vgl. Abbildung [ref:a_uagw1]).
-
-[question:AJ224]
-
-<margin>
-[picture:1140:a_uagw1:Oberwellendämpfung KW-Bereich]
-</margin>
-
-<margin>
-[picture:918:a_uagw:Oberwellendämpfung VHF/UHF/SHF-Bereich]
-</margin>
-
-Für den VHF/UHF/SHF-Bereich über $\qty{30}{\mega\hertz}$ gilt, dass Nebenaussendungen und Oberwellen mindestens $\qty{70}{\dB}$ gegenüber dem maximalen Sendesignalspitzenpegel des Senders (PEP) gedämpft werden müssen, so lange sich die Leistung der Signale oberhalb eines Pegels von $\qty{50}{\micro\watt}$ befindet (vgl. Abbildung [ref:a_uagw]).
+Pour la gamme VHF/UHF/SHF de $\qtyrange{50}{1000}{\mega\hertz}$, il est stipulé que les émissions parasites et les harmoniques supérieures doivent être atténuées d'au moins $\qty{60}{\dB}$ par rapport au niveau de crête maximal du signal d'émission de l'émetteur (PEP), tant que la puissance des signaux se situe au-dessus d'un niveau de $\qty{0,25}{\micro\watt}$ (cf. figure [ref:a_uagw]).
 
 [question:AJ225]
 
-%DARC TODO BILD VON DL1COM EINBAUEN
-Mit einem Spektrumanalysator lässt sich im Modus *Spurious Emissions* eine Messung der Oberwellen bzw. Harmonischen (engl. harmonics) durchführen, wie in Abbildung [ref:a_uagw1] und [ref:a_uagw] dargestellt. Der Spektrumanalysator erfasst dabei automatisch den Pegel des Trägers sowie die Unterdrückung der Harmonischen und zeigt diese zusätzlich auf dem Bildschirm an. Wenn man ein Gerät selbst baut, ist es entscheidend, durch Messungen sicherzustellen, dass die vorgeschriebenen Grenzwerte eingehalten werden. Ein kommerzieller Funkgerätehersteller bestätigt mit der CE-Erklärung zwar die Einhaltung dieser Grenzwerte, dennoch kommt es vor, dass einzelne Geräte die Vorgaben nicht erfüllen – in solchen Fällen kann das BAKOM deren Betrieb, Import und Verkauf verbieten.
+<margin>
+[picture:918:a_uagw:Atténuation des harmoniques supérieures gamme VHF/UHF/SHF]
+</margin>
 
-Unerwünschte Aussendungen entstehen nicht nur durch Oberwellen, sondern können auch in der Frequenzaufbereitung von Sendern auftreten – etwa durch unerwünschte Mischprodukte, durch Schwankungen in der Versorgungsspannung oder durch eine Übersteuerung des NF-Signals. Das wollen wir uns im Folgenden noch etwas genauer anschauen. 
+Pour la gamme des ondes courtes de $\qtyrange{1,7}{35}{\mega\hertz}$, il est stipulé que les émissions parasites et les harmoniques supérieures doivent être atténuées d'au moins $\qty{40}{\dB}$ par rapport au niveau de crête maximal du signal d'émission de l'émetteur (PEP), tant que la puissance des signaux se situe au-dessus d'un niveau de $\qty{0,25}{\micro\watt}$.
 
-Zur Unterdrückung von unerwünschten Mischprodukten – aber auch der Oberwellen – wird nach Mischern häufig ein Bandpassfilter eingesetzt. Besonders bei Einbandsendern sowie bei Geräten für den VHF-, UHF- und SHF-Bereich kommen statt klassischer Oberwellen-Tiefpässe nämlich Bandpässe zum Einsatz. Bei diesen Funkgeräten müssen oft auch Signalanteile unterdrückt werden, die bereits innerhalb der Aufbereitung des Sendesignals entstehen und sich sogar unterhalb der eigentlichen Sendefrequenz befinden können.
+[question:AJ224]
+
+%TODO INTÉGRER IMAGE DE DL1COM
+Avec un analyseur de spectre, une mesure des harmoniques supérieures ou harmoniques (angl. harmonics) peut être effectuée en mode émissions parasites, comme illustré dans la figure [ref:a_uagw]. L'analyseur de spectre capture automatiquement le niveau de la porteuse ainsi que la suppression des harmoniques et les affiche en plus sur l'écran. Lorsqu'on construit soi-même un appareil, il est crucial de s'assurer par des mesures que les valeurs limites prescrites sont respectées. Un fabricant d'équipements radio commerciaux confirme le respect de ces limites par la déclaration CE, mais il arrive que certains appareils individuels ne respectent pas les exigences – dans de tels cas, l'Agence fédérale des réseaux peut interdire leur fonctionnement et leur vente.
+
+Les émissions indésirables ne proviennent pas seulement des harmoniques supérieures, mais peuvent également survenir dans la préparation de fréquence des émetteurs – par exemple par des produits de mélange indésirables, par des fluctuations de la tension d'alimentation ou par une surmodulation du signal BF. Nous allons examiner cela de plus près dans ce qui suit.
+
+Pour supprimer les produits de mélange indésirables – mais aussi les harmoniques supérieures – un filtre passe-bande est souvent utilisé après les mélangeurs. En particulier pour les émetteurs monobande ainsi que pour les appareils destinés aux gammes VHF, UHF et SHF, des filtres passe-bande sont utilisés à la place des filtres passe-bas classiques pour harmoniques supérieures. Pour ces équipements radio, des composantes de signal qui se produisent déjà lors de la préparation du signal d'émission et peuvent même se situer en dessous de la fréquence d'émission réelle doivent souvent être supprimées.
 
 [question:AJ211]
 [question:AJ209]
 [question:AJ208]
 
-Unerwünschte Aussendungen können auch in unmittelbarer Nähe zum Sendesignal vorliegen. Diese sind durch den Einsatz von Filtern nur schwer oder gar nicht zu unterdrücken und sollten daher bereits zu Beginn der Signalaufbereitung durch entsprechende Maßnahmen wirksam unterdrückt werden. Häufig entstehen solche *Nebenaussendungen*, oder auch *Nebenprodukte* genannt (umgangssprachlich auch als "Splatter" bezeichnet), welche das Sendesignal ungewollt verbreitern, durch eine zu hohe Einstellung des Mikrofonverstärkers eines Senders. Hierdurch wird das NF-Signal verzerrt, was unerwünschte Nebenaussendungen zur Folge hat. Abbildung [ref:a_harmonische] zeigt die Nebenaussendungen. 
+Les émissions indésirables peuvent également être présentes à proximité immédiate du signal d'émission. Celles-ci sont difficiles voire impossibles à supprimer par l'utilisation de filtres et devraient donc être efficacement supprimées dès le début de la préparation du signal par des mesures appropriées. De telles *émissions parasites*, également appelées *produits secondaires* (communément appelés « splatter »), qui élargissent involontairement le signal d'émission, sont souvent générées par un réglage trop élevé de l'amplificateur de microphone d'un émetteur. Cela déforme le signal BF, ce qui entraîne des émissions parasites indésirables. La figure [ref:a_harmonische] montre les émissions parasites.
 
 [question:AJ219]
 
-Auch durch eine nicht ausreichend stabilisierte Versorgungsspannung von Senderendstufen können unerwünschte Aussendungen entstehen. Hierbei kann beispielsweise ein schlecht gefiltertes oder stabilisiertes Netzteil (mit Brummspannung behaftet) auf der Versorgungsspannungsseite zu AM-Aussendungen der Endstufe führen. Auch Einstreuungen von NF-Signalen auf der Netzversorgungsseite eines Senders können zu entsprechenden AM-Aussendungen führen. Dies ist oft bei CW-Aussendungen als "verbrummter" Träger/Ton wahrzunehmen, insbesondere bei älteren Sendern.
+Des émissions indésirables peuvent également provenir d'une tension d'alimentation insuffisamment stabilisée des étages finals d'émetteur. Par exemple, une alimentation mal filtrée ou stabilisée (avec une tension de ronflement) du côté de la tension d'alimentation peut entraîner des émissions AM de l'étage final. Des interférences de signaux BF sur le côté de l'alimentation secteur d'un émetteur peuvent également conduire à des émissions AM correspondantes. Cela est souvent perceptible lors d'émissions CW comme une porteuse/tonalité « ronflante », en particulier avec les émetteurs plus anciens.
 
 [question:AJ222]
 [question:AJ223]

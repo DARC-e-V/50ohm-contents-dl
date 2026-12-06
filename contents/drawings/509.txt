@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Horizontale Linie mit einem Symbol aus einem liegenden Rechteck in der Mitte.
+1) Description courte : ligne horizontale avec un symbole composé d'un rectangle horizontal au centre.
 
-2) Ausführliche Beschreibung: Eine horizontale Linie ist in der Mitte durch ein liegendes Rechteck unterbrochen. Es sind keine Beschriftungen, Maße, Achsen oder weiteren Bauteile vorhanden.
+2) Description détaillée : une ligne horizontale est interrompue au centre par un rectangle horizontal. Aucune étiquette, mesure, axe ou autre composant n'est présent.

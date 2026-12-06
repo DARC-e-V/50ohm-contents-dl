@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „f“, einer vertikalen Achse „Leistung“, einer vertikalen Linie im rechten Teil der Abbildung und einer Kurve, die von links bis zur vertikalen Linie horizontal verläuft, rechts davon steil nach unten abfällt und bis zum Ende der horizontalen Achse auf der Nulllinie verläuft.
+1) Description courte : Diagramme avec un axe horizontal « f », un axe vertical « puissance », une ligne verticale en pointillés dans la partie droite de l'illustration et une courbe qui s'étend horizontalement de gauche jusqu'à la ligne verticale, puis chute brusquement vers le bas à droite de celle-ci et se prolonge jusqu'à la fin de l'axe horizontal sur la ligne zéro.
 
-2) Ausführliche Beschreibung: Ein Koordinatensystem hat eine horizontale Achse mit der Beschriftung „f“ und eine vertikale Achse mit der Beschriftung „Leistung“. Im rechten Teil der Abbildung ist eine gestrichelte vertikale Linie eingezeichnet. Eine horizontale Kurve verläuft links bis zur vertikalen Linie und fällt rechts davon steil nach unten ab. Am Ende verläuft sie bis zum Ende der horizontalen Achse auf der Nulllinie.
+2) Description détaillée : Un système de coordonnées présente un axe horizontal avec l'étiquette « f » et un axe vertical avec l'étiquette « puissance ». Dans la partie droite de l'illustration, une ligne verticale en pointillés est tracée. Une courbe horizontale s'étend de gauche jusqu'à la ligne verticale et chute brusquement vers le bas à droite de celle-ci. Elle se prolonge ensuite jusqu'à la fin de l'axe horizontal sur la ligne zéro.

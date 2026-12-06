@@ -1,47 +1,53 @@
-# Die DE-Prüfung
+# L’examen DE
 
-Die DE-Prüfung weist grundlegende Kenntnisse für die Tätigkeit als SWL nach.
+L’examen DE atteste des connaissances de base nécessaires pour exercer en tant que SWL.
 
-Der Fragenkatalog enthält Fragen aus drei Bereichen:
 
-- Technik
-- Betriebstechnik
-- Vorschriften
+Le catalogue de questions couvre trois domaines :
+
+
+- Technique
+- Technique d’exploitation
+- Réglementation
 
 ---
 
-# Ablauf der Prüfung
+# Déroulement de l’examen
 
-Der Prüfungsbogen enthält insgesamt **17 Fragen** aus den drei Bereichen.
+Le questionnaire comporte au total **17 questions** réparties sur les trois domaines.
 
-Jede richtige Antwort zählt einen Punkt. Mit mindestens **9 Punkten** ist die Prüfung bestanden.
+Chaque bonne réponse vaut un point. L’examen est réussi à partir de **9 points**.
+
 
 <note>
 
-Der gesamte Fragenkatalog umfasst 70 mögliche Prüfungsfragen.
+Le catalogue complet comprend 70 questions possibles.
 
 </note>
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-# Wer nimmt die Prüfung ab?
+# Qui fait passer l’examen ?
 
-Die Prüfung kann im DARC unter anderem abgenommen werden durch:
 
-- Ortsverbandsvorsitzende
-- Distriktsvorsitzende
-- AJW-Referenten der Distrikte
-- den DL-AJW-Referenten
-- Mitglieder des DARC-Vorstands
+L’examen peut être organisé par le DARC, entre autres, par :
 
-Die Prüfungsberechtigung kann nach den DARC-Regeln delegiert werden.
+
+- Les présidents de sections locales
+- Les présidents de districts
+- Les référents AJW des districts
+- Le référent AJW du DARC
+- Les membres du comité directeur du DARC
+
+La compétence pour faire passer l’examen peut être déléguée selon les règles du DARC.
+
 
 ---
 
-# Keine staatliche Prüfung
+# Un examen interne au club
 
-Die DE-Prüfung ist eine vereinsinterne Prüfung von DARC und VFDB.
+L’examen DE est un examen interne au club, organisé par le DARC et la VFDB.
 
-Sie ersetzt weder die Prüfung der Bundesnetzagentur noch die Zulassung zur Teilnahme am Amateurfunkdienst.
+Il ne remplace ni l’examen de l’Agence fédérale des réseaux (Bundesnetzagentur) ni l’autorisation d’exercer dans le service d’amateur.
 
-Aktuelle Unterlagen: [50ohm.de/swl](https://50ohm.de/swl/)
+Documents actuels : [50ohm.de/swl](https://50ohm.de/swl/)

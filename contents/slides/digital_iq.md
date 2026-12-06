@@ -1,10 +1,10 @@
-### Abbildung des Frequenzbereichs beim I/Q-Verfahren
+### Représentation de la bande de fréquences dans la méthode I/Q
 
-* Der I/Q-Datenstrom bildet den Frequenzbereich um eine Mittenfrequenz ab  
-* Beispiel:  
-    * $\qty{435}{\mega\hertz}$-Träger
-    * Abtastrate von $\num{10}$ Mio. Samples/s $\rightarrow$ Bandbreite = $\qty{10}{\mega\hertz}$ ($\pm\qty{5}{\mega\hertz}$ um die Mittenfrequenz)
-    * Abgedeckter Bereich: ca. $\qty{430}{\mega\hertz}$ bis $\qty{440}{\mega\hertz}$
+* Le flux de données I/Q représente la bande de fréquences autour d’une fréquence centrale
+* Exemple :
+    * Porteuse à $\qty{435}{\mega\hertz}$
+    * Fréquence d’échantillonnage de $\num{10}$ millions d’échantillons/s $\rightarrow$ bande passante = $\qty{10}{\mega\hertz}$ ($\pm\qty{5}{\mega\hertz}$ autour de la fréquence centrale)
+    * Plage couverte : environ $\qty{430}{\mega\hertz}$ à $\qty{440}{\mega\hertz}$
 
 ---
 
@@ -12,9 +12,9 @@
 
 ---
 
-### Abhängigkeit der Bandbreite von der Abtastrate
+### Dépendance de la bande passante par rapport à la fréquence d’échantillonnage
 
-* Die abgedeckte Bandbreite in $\unit{\hertz}$ entspricht der Abtastrate in Samples pro Sekunde
+* La bande passante couverte en $\unit{\hertz}$ correspond à la fréquence d’échantillonnage en échantillons par seconde
 
 ---
 

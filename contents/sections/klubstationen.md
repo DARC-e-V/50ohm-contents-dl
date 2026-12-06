@@ -1,16 +1,16 @@
-%TODO Bild ändern. Wenn besseres Bild vorhanden.
+%TODO Modifier l’image. Si une meilleure image est disponible.
 <margin>
-[photo:58:n_klubstationen_klubstation:Die Klubstation DL0AO des DARC-Ortsverbands Amberg]
+[photo:58:n_klubstationen_klubstation:La station club DL0AO de l’association locale DARC d’Amberg]
 </margin>
 
 ---
 
-In der Regel wird eine Amateurfunkstation nur von einer Person betrieben. Es gibt aber auch Amateurfunkvereine die eine Station betreiben, die dann als Klubstation bezeichnet wird. Neben den personengebundenem Rufzeichen gibt es für solche Gruppen  spezielle Rufzeichen zur Nutzung an der Klubstation. Diese werden Vereinsrufzeichen genannt. 
+En règle générale, une station de radioamateurisme est exploitée par une seule personne. Cependant, il existe aussi des associations de radioamateurisme qui gèrent une station, appelée alors station club. En plus des indicatifs d’appel attribués à des personnes, il existe des indicatifs spéciaux pour ces groupes, utilisés à la station club. On les appelle des indicatifs d’association.
 
 ---
-% Tabelle umnutzen für Beispiel zu den verschidenen Rufzeichen (Vereine, Contest, Armee)
+% Réutiliser le tableau pour un exemple des différents indicatifs (associations, concours, armée)
 <margin>
-| l: Rufzeichen | l: | l: | X: Klasse |
+| l: Indicatif d’appel | l: | l: | X: Classe |
 | DAØAA | - | DAØZZZ | A |
 | DAØA | - | DA3Z | A |
 | DBØA | - | DD9Z | A |
@@ -24,57 +24,57 @@ In der Regel wird eine Amateurfunkstation nur von einer Person betrieben. Es gib
 | DOØA | - | DO9Z | E |
 | DP3A | - | DP9Z | A |
 | DQØA | - | DR9Z | A |
-[table:n_klubstation_rufzeichen:Rufzeichen für Klubstationen]
+[table:n_klubstation_rufzeichen:Indicatifs pour stations club]
 </margin>
 
 
 
 ---
 <law>
-Direktlink ins [eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Vereinsrufzeichen sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
+Lien direct vers le site [eGov](https://www.egov.swiss/fr/amateurfunk/rufzeichen-vereine-beschreibung) pour la demande d’un indicatif d’association ainsi que d’indicatifs de concours et d’indicatifs spéciaux pour les associations de radioamateurisme.
 
-[Direktlink ins eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Vereinsrufzeichen sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
+[Lien direct vers eGov](https://www.egov.swiss/fr/amateurfunk/rufzeichen-vereine-beschreibung) pour la demande d’un indicatif d’association ainsi que d’indicatifs de concours et d’indicatifs spéciaux pour les associations de radioamateurisme.
 
-Direktlink ins eGov zur [zur Beantragung eines Vereinsrufzeichen](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
+Lien direct vers eGov pour [la demande d’un indicatif d’association](https://www.egov.swiss/fr/amateurfunk/rufzeichen-vereine-beschreibung) ainsi que d’indicatifs de concours et d’indicatifs spéciaux pour les associations de radioamateurisme.
 
 </law>
 
-%tbd welche Schreibweise besser ist. Oder noch eine andere. 
-%Todo. Alle Law mit Link ins eGov entsprechned anpassen. 
+%tbd quelle formulation est la meilleure. Ou une autre.
+%Todo. Adapter tous les éléments <law> avec lien vers eGov selon le modèle.
 
 
-Vereinsrufzeichen sind Rufzeichen mit zweistelligem Suffix und werden nur an Amateurfunkvereine vergeben. Rufzeichenwünsche können berücksichtigt werden, sofern das gewünschte Rufzeichen seit mindestens 5 Jahren frei ist.
+Les indicatifs d’association sont des indicatifs dont le suffixe comporte deux caractères et sont attribués uniquement aux associations de radioamateurisme. Les souhaits d’indicatifs peuvent être pris en compte, à condition que l’indicatif souhaité soit libre depuis au moins 5 ans.
 
-Um ein Vereinsrufzeichen zu bestellen, müssen dem BAKOM folgende Unterlagen eingereicht werden:
-* Kopie der Vereinsstatuten;
-* aktuelle Zusammensetzung des Vereinsvorstandes;
-* der Name und das Rufzeichen des technischen Leiters. Dieser muss Inhaber eines Fähigkeitszeugnis CEPT (HB9) mit Zugang zu allen Amateurfunkbändern und Sendearten sein;
-* der Antrag erfolgt über folgenden Service auf dem eGov Portal.
+Pour commander un indicatif d’association, les documents suivants doivent être soumis à l’OFCOM :
+* Copie des statuts de l’association ;
+* Composition actuelle du comité de l’association ;
+* Le nom et l’indicatif d’appel du responsable technique. Celui-ci doit être titulaire d’un certificat de compétence CEPT (HB9) avec accès à toutes les bandes et tous les modes du service d’amateur ;
+* La demande s’effectue via le service correspondant sur le portail eGov.
+
 
 
 
 [question:BD103]
 
-Eine Klubstation darf von jedem Funkamateur genutzt werden, der über eine Zulassung zur Teilnahme am Amateurfunkdienst verfügt. 
+Une station club peut être utilisée par tout radioamateur disposant d’une autorisation pour participer au service d’amateur.
 [question:VN028]
-Die Benutzung ist *nicht* auf Mitglieder der Gruppe beschränkt.
+Son utilisation n’est *pas* limitée aux membres du groupe.
 [question:VU008]
 
-Auch ein Funkamateur mit Fähigkeitszeugnis NOVICE (HB3) darf an einer Klubstation Funkbetrieb machen, jedoch nur im Rahmen seiner Berechtigung (Bänder und Leistung).
-%TODO: Fähigkeitszeugnis an Endfassung der Frage anpassen 
+Un radioamateur titulaire d’un certificat de compétence NOVICE (HB3) peut également utiliser une station club pour des émissions radio, mais uniquement dans le cadre de ses autorisations (bandes et puissance).
+%TODO: Adapter le certificat de compétence à la version finale de la question
 [question:VU009]
-% Unter Aufsicht eines HB9ers auch volle Nutzung. Sprechfreigabe nötig dazu? EXR klärt das ab.
+% Sous la supervision d’un HB9, une utilisation complète est également possible. Une autorisation de parole est-elle nécessaire ? À clarifier avec EXR.
 
 
 ---
 <law>
-Direktlink zum [Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) 1.1.2 + 1.1.3
+Lien direct vers la [fiche d’information Radioamateur](https://www.bakom.admin.ch/fr/amateurfunk#Merkblatt-Amateurfunk) 1.1.2 + 1.1.3
 </law>
 
-Vereine können zusätzlich zum normalen Vereinsrufzeichen spezielle Contestrufzeichen beantragen.
-Contestrufzeichen können wie folgt aufgebaut sein: HB1... / HB2... / HB5... / HB6... / HB7... / HB8... 
+Les associations peuvent, en plus de leur indicatif d’association normal, demander des indicatifs de concours spéciaux.
+Les indicatifs de concours peuvent être structurés comme suit : HB1... / HB2... / HB5... / HB6... / HB7... / HB8... 
 [question:BD111]
-Rufzeichen mit HB4… sind ausschliesslich für Vereine und Stationen mit Militärbezug.
+Les indicatifs commençant par HB4… sont réservés exclusivement aux associations et stations ayant un lien avec l’armée.
 [question:BD110]
 [question:BD116]
-

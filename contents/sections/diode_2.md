@@ -1,23 +1,23 @@
 [question:AC401]
 
-Die pn-Diode besteht aus zwei Halbleiterbereichen, die durch den Vorgang der Dotierung entweder einen Überschuss an freien Elektronen (n) oder freien Löchern (p) haben. Rechts und links der Grenzfläche entsteht eine sogenannte Raumladungszone, die praktisch keine freien Ladungsträger enthält. Das n-Gebiet stellt die Kathode, das p-Gebiet die Anode dar. 
+La diode à jonction (pn) est composée de deux zones semi-conductrices qui, par le processus de dopage, présentent soit un excès d’électrons libres (n), soit de trous libres (p). De part et d’autre de l’interface se forme une zone de charge d’espace, appelée zone de déplétion, qui ne contient pratiquement pas de porteurs de charge libres. La zone n constitue la cathode, la zone p l’anode.
 
-Wird die Diode mit einer Durchlassspannung beaufschlagt (positiv an der Anode, negativ an der Kathode), so werden Elektronen vom n-dotierten Gebiet in Richtung p-Gebiet und Löcher vom p-Gebiet in Richtung n-Gebiet geschickt. So ergibt sich die richtige Antwort.
+Si la diode est soumise à une tension directe (positive à l’anode, négative à la cathode), les électrons du côté n se déplacent vers la zone p, et les trous du côté p vers la zone n. C’est ainsi que la bonne réponse est obtenue.
 
-Etwas verwirrend ist gegebenenfalls, dass die technische Stromrichtung entgegengesetzt zur Richtung des Elektronenflusses ist. Der Strompfeil zeigt also von der Anode zur Kathode, obwohl der Elektronenfluss von der Kathode zur Anode verläuft.
+Il peut être déroutant de constater que le sens conventionnel du courant est opposé au sens du flux d’électrons. La flèche de courant indique donc un sens allant de l’anode vers la cathode, bien que le flux d’électrons aille de la cathode vers l’anode.
 
 [question:AC403]
 
-pn-Dioden zeigen eine exponentielle Abhängigkeit des Diodenstroms von der Diodenspannung. Der Sättigungsstrom steigt mit steigender Temperatur. Dies sorgt dafür, dass die für einen bestimmten Diodenstrom notwendige Diodenspannung mit steigender Temperatur kleiner wird. Die "Durchlassspannung" sinkt also (als Faustformel um $\qty{-2}{\milli\volt\per\kelvin}$ Temperaturerhöhung).
+Les diodes à jonction présentent une dépendance exponentielle du courant de diode en fonction de la tension aux bornes de la diode. Le courant de saturation augmente avec la température. Cela a pour effet que la tension nécessaire pour un courant de diode donné diminue lorsque la température augmente. La « tension directe » diminue donc (en règle empirique d’environ $\qty{-2}{\milli\volt\per\kelvin}$ d’élévation de température).
 <indepth>
 
-Der Diodenstrom ist:
-  
+Le courant de diode est donné par :
+
 $I_D(T) = I_S(T) \cdot e^{\frac{U_D}{U_T}}$
-  
-$I_S$ ist der Sättigungsstrom, $U_T = k T/q$ die sogenannte Temperaturspannung. Hier ist $k$ die Boltzmann-Konstante, $q$ die Elementarladung.
-  
-Mit steigender Temperatur steigt der Sättigungsstrom und die Exponentialfunktion sinkt. Es überwiegt allerdings die Temperaturabhängigkeit des Sättigungsstroms.
+
+$I_S$ est le courant de saturation, $U_T = k T/q$ la tension thermique. Ici, $k$ est la constante de Boltzmann, $q$ la charge élémentaire.
+
+Avec l’augmentation de la température, le courant de saturation augmente et la fonction exponentielle diminue. Cependant, c’est la dépendance en température du courant de saturation qui l’emporte.
 
 </indepth>
 
@@ -25,48 +25,48 @@ Mit steigender Temperatur steigt der Sättigungsstrom und die Exponentialfunktio
 
 ---
 
-Die Kapazitätsdiode (vgl. Abbildung [ref:a_diode_kapazitaet]) nutzt die Kapazität zwischen den n- und p-Gebieten über die Raumladungszone hinweg, analog zu einem Plattenkondensator. Dabei darf aber kein nennenswerter Gleichstrom fließen, also muss die Diode in Sperrrichtung gepolt werden.
+La diode à capacité variable (voir figure [ref:a_diode_kapazitaet]) utilise la capacité entre les zones n et p à travers la zone de déplétion, de manière analogue à un condensateur à plaques. Cependant, aucun courant continu notable ne doit circuler, donc la diode doit être polarisée en polarisation inverse.
 
 <margin>
-[picture:1068:a_diode_kapazitaet:Schaltzeichen Kapazitätsdiode]
+[picture:1068:a_diode_kapazitaet:Symbole de circuit de la diode à capacité variable]
 </margin>
 
-Je negativer die Diodenspannung (bzw. je höher die Sperrspannung), umso mehr dehnt sich die Raumladungszone aus und umso geringer wird die Diodenkapazität.
+Plus la tension aux bornes de la diode est négative (ou plus la tension inverse est élevée), plus la zone de déplétion s’étend et plus la capacité de la diode diminue.
 
-In den Fragen AC405 und AC406 werden *antiparallele Dioden* eingesetzt, um die Amplitude einer Wechselspannung zu begrenzen. Solche Schaltungen werden z.B. eingesetzt, um Empfängereingänge vor Spannungen zu schützen, die die Eingangstransistoren zerstören könnten.
+Dans les questions AC405 et AC406, des *diodes antiparallèles* sont utilisées pour limiter l’amplitude d’une tension alternative. De tels circuits sont par exemple employés pour protéger les entrées de récepteurs contre des tensions susceptibles de détruire les transistors d’entrée.
 
 [question:AC405]
 
-Hier handelt es sich um Silizium-Dioden, die eine Schwellspannung von etwa $\qty{0,6}{\volt}$ haben. Wenn die Eingangsspannung also $\qty{0,6}{\volt}$ überschreitet, schaltet die rechte Diode durch. Unterschreitet sie $\qty{-0,6}{\volt}$, schaltet die linke Diode durch.
+Il s’agit ici de diodes en silicium, qui présentent une tension de seuil d’environ $\qty{0,6}{\volt}$. Si la tension d’entrée dépasse $\qty{0,6}{\volt}$, la diode de droite devient passante. Si elle descend en dessous de $\qty{-0,6}{\volt}$, la diode de gauche devient passante.
 
-Bei der ersten Halbwelle wird die nötige Spannung noch nicht erreicht, sie wird also unverändert übertragen. Die beiden nächsten Halbwellen allerdings haben Amplituden, die die Schwellspannung überschreiten. Die Amplituden werden bei $\qty{\pm 0,6}{\volt}$ "geklippt".
+Lors du premier demi-cycle, la tension nécessaire n’est pas encore atteinte, il est donc transmis sans modification. Les deux demi-cycles suivants, en revanche, ont des amplitudes dépassant la tension de seuil. Les amplitudes sont « écrêtées » à $\qty{\pm 0,6}{\volt}$.
 
 [question:AC406]
 
-Die Lösung verläuft analog zur vorhergehenden Aufgabe - aber die Dioden sind hier *Germanium-Dioden*, die Schwellspannung beträgt etwa $\qty{0,3}{\volt}$. Daher werden alle Halbwellen geklippt.
+La solution suit le même principe que dans la question précédente, mais les diodes utilisées ici sont des *diodes en germanium*, dont la tension de seuil est d’environ $\qty{0,3}{\volt}$. Par conséquent, tous les demi-cycles sont écrêtés.
 
 [question:AC407]
 
-Im folgenden werden Bauelemente beschrieben, die mit Licht interagieren: der Fotowiderstand und die Fotodiode.
+Les composants suivants interagissent avec la lumière : la photorésistance et la photodiode.
 
-Der Fotowiderstand ist ein Bauelement, das über zwei nicht-sperrende Kontakte verfügt. Es verhält sich wie ein konventioneller Ohmscher Widerstand - der Strom steigt linear mit der angelegten Spannung. Der Widerstandswert kann durch Absorption von Licht verringert werden - die absorbierten Photonen erhöhen die Dichte der freien Ladungsträger. Liegt keine Spannung an, fließt auch kein Strom.
+La photorésistance est un composant doté de deux contacts non bloquants. Elle se comporte comme une résistance ohmique classique – le courant augmente linéairement avec la tension appliquée. Sa valeur résistive peut être réduite par l’absorption de lumière : les photons absorbés augmentent la densité des porteurs de charge libres. Si aucune tension n’est appliquée, aucun courant ne circule.
 
 ---
 
-Die Fotodiode dagegen ist eine pn-Diode (vgl. Abbildung [ref:a_photodiode]). Das Licht wird hier in der Raumladungszone absorbiert, es entstehen Elektron-Loch-Paare, die im elektrischen Feld der Raumladungszone getrennt werden. Dieses Feld existiert auch ohne äußere Vorspannung. Es fließt auch für $U_D=0$ ein Strom (ein Kurzschlussstrom). Dieser Strom hat die entgegengesetzte Richtung wie der konventionelle Diodenstrom. 
+La photodiode, en revanche, est une diode à jonction (voir figure [ref:a_photodiode]). Ici, la lumière est absorbée dans la zone de déplétion, où elle génère des paires électron-trou qui sont séparées par le champ électrique de cette zone. Ce champ existe même sans polarisation externe. Un courant (courant de court-circuit) circule même pour $U_D=0$. Ce courant circule dans le sens opposé au courant conventionnel de la diode.
 
 <margin>
-[picture:1069:a_photodiode:Schaltzeichen Photodiode]
+[picture:1069:a_photodiode:Symbole de circuit de la photodiode]
 </margin>
 
 ---
 
 [question:AC408]
 
-Optokoppler vereinen eine Leuchtdiode und eine Fotodiode in einem Gehäuse, wobei die Eingangsseite (Leuchtdiode) und die Ausgangsseite (Fotodiode) voneinander isoliert sind (galvanisch getrennt).
+Les optocoupleurs combinent une diode électroluminescente et une photodiode dans un même boîtier, l’entrée (diode électroluminescente) et la sortie (photodiode) étant isolées l’une de l’autre (séparation galvanique).
 
-Diese Bauelemente werden eingesetzt, um Schnittstellen galvanisch zu trennen, zum Beispiel, um Masseschleifen zu verhindern, die für eingekoppeltes Netzbrummen sorgen können.
+Ces composants sont utilisés pour isoler galvaniquement des interfaces, par exemple pour éviter les boucles de masse responsables de ronflements du secteur induits.
 
 <margin>
-[picture:1070:a_optokoppler:Schaltzeichen Optokoppler]
+[picture:1070:a_optokoppler:Symbole de circuit de l'opto-coupleur]
 </margin>

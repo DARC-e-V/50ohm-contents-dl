@@ -1,12 +1,12 @@
-Im Abschnitt [sec:kabeldaempfung_1] wurde die Kabeldämpfung bereits besprochen. Da Dämpfung oft unerwünscht ist, besteht die Aufgabe der folgenden Fragen darin, ein Kabel aus dem Kabeldämpfungsdiagramm der Formelsammlung herauszusuchen, welches eine gegebene Dämpfung nicht überschreitet, sondern eine geringere Dämpfung aufweist.
+Dans la classe E, l’atténuation des câbles a déjà été abordée. Comme l’atténuation est souvent indésirable, les questions suivantes ont pour but de sélectionner, à partir du diagramme d’atténuation du câble du recueil de formules, un câble dont l’atténuation ne dépasse pas une valeur donnée, mais présente une atténuation plus faible.
 
 [question:AG309]
 [question:AG310]
 
-Bei der folgenden Frage ist es hilfreich zu wissen, dass die Kabeldämpfung bei steigender Frequenz zunimmt. Der Fall mit der stärksten Dämpfung ist daher der Anwendungsfall mit der höchsten Frequenz (entsprechend der kleinsten Wellenlänge).
+Pour la question suivante, il est utile de savoir que l’atténuation des câbles augmente avec la fréquence. Le cas présentant l’atténuation la plus forte est donc celui où la fréquence est la plus élevée (correspondant à la plus petite longueur d’onde).
 
 [question:AG308]
 
-Insbesondere die Dielektrika bzw. Kunststoffummantelungen tragen bei Hochfrequenzsignalen zur Dämpfung bei. Daher sind Zweidrahtleitungen mit möglichst wenig Dielektrikum zwischen den Leitern besonders dämpfungsarm.
+En particulier, les diélectriques ou gaines en matière plastique contribuent à l’atténuation des signaux haute fréquence. C’est pourquoi les lignes bifilaires avec un diélectrique minimal entre les conducteurs présentent une atténuation particulièrement faible.
 
 [question:AG311]

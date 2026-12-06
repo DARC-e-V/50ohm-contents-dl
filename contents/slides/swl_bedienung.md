@@ -1,62 +1,64 @@
-## Display und Bedienung
+## Affichage et commande
 
-[photo:95:swl_bedienung_display:Display mit Frequenzanzeige, Modulationsart, Spektrum und Wasserfalldiagramm]
+[photo:95:swl_bedienung_display:Écran affichant la fréquence, le type de modulation, le spectre et le diagramme en cascade]
+
 
 <note>
-Die Teilnehmenden zunächst selbst benennen lassen, was sie auf dem Display erkennen. Sichtbar sind unter anderem USB, die Frequenz, das S-Meter, das Spektrum und darunter der Wasserfall.
+Demander aux participants d’identifier eux-mêmes les éléments visibles sur l’écran. On y distingue notamment l’USB, la fréquence, le S-mètre, le spectre et, en dessous, le diagramme en cascade.
 </note>
 
 ---
 
-### Wichtige Anzeigen
+### Indications importantes
 
-* eingestellte Frequenz
-* gewählte Modulationsart, beispielsweise USB
-* S-Meter für die Signalstärke
-* Amplitudenspektrum
-* Wasserfalldiagramm
+* Fréquence réglée
+* Type de modulation sélectionné, par exemple USB
+* S-mètre pour l’intensité du signal
+* spectre d’amplitude
+* Diagramme en cascade
 
 <note>
-Die genaue Bedeutung des S-Meters folgt später zusammen mit dem RST-Rapport.
+La signification exacte du S-mètre sera abordée plus tard, en même temps que le rapport RST.
 </note>
 
 ---
 
-### Spektrum und Wasserfall
+### Spectre et diagramme en cascade
 
 <left>
-#### Amplitudenspektrum
+#### spectre d’amplitude
 
-* waagerecht: Frequenzbereich
-* senkrecht: Signalstärke
-* hohe Spitzen weisen auf starke Signale hin
+* horizontal : bande de fréquences
+* vertical : intensité du signal
+* les pics élevés indiquent des signaux forts
 </left>
 <right>
-#### Wasserfalldiagramm
+#### Diagramme en cascade
 
-* ergänzt den zeitlichen Verlauf
-* neue Signale erscheinen oben
-* ältere Signale wandern nach unten
+* complète l’évolution temporelle
+* les nouveaux signaux apparaissent en haut
+* les signaux plus anciens descendent vers le bas
 </right>
 
 <note>
-Der Wasserfall macht auch kurze Signale oder gerade beendete Aussendungen sichtbar.
+Le diagramme en cascade permet également de visualiser les signaux brefs ou les émissions récemment terminées.
 </note>
 
 ---
 
 [question:NF105]
 
+
 ---
 
-### Abstimmen und filtern
+### Accord et filtrage
 
-* Mit dem *VFO* wird die Empfangsfrequenz eingestellt
-* Bei SSB wird fein abgestimmt, bis die Sprache natürlich klingt
-* Filter begrenzen den empfangenen Frequenzbereich
-* Die HF-Verstärkung beeinflusst die Empfindlichkeit
-* Die Lautstärke verändert nur das Audiosignal
+* La fréquence de réception est réglée avec le *VFO*
+* En BLU, on effectue un accord fin jusqu’à ce que la voix paraisse naturelle
+* Les filtres limitent la bande de fréquences reçue
+* Le gain HF influence la sensibilité
+* Le volume ne modifie que le signal audio
 
 <fragment>
-Beim Lernen immer nur eine Einstellung ändern und ihre Wirkung beobachten.
+Lors de l’apprentissage, ne modifier qu’un seul réglage à la fois et observer son effet.
 </fragment>

@@ -1,15 +1,15 @@
-* Einsatz: Kurzwelle bis zum 2 m-Band
-* Schraubverbindung
-* Wird verwirrenderweise auch als *UHF-Steckverbinder* bezeichnet, obwohl er für UHF und darüber eigentlich gar nicht geeignet ist!
+* Utilisation : ondes courtes jusqu'à la bande 2 m
+* Connexion par vis
+* Est parfois appelé à tort *connecteur UHF*, bien qu'il ne soit pas adapté aux fréquences UHF et supérieures !
 
 <left>
-[photo:69:n_koaxsteckverbinder_pl_stecker:PL-Stecker]
+[photo:69:n_koaxsteckverbinder_pl_stecker:Connecteur PL mâle]
 </left>
 <right>
-[photo:70:n_koaxsteckverbinder_pl_einbaubuchse:PL-Einbaubuchse]
+[photo:70:n_koaxsteckverbinder_pl_einbaubuchse:Connecteur PL femelle encastrable]
 </right>
 <note>
-"Geschirmter Bananenstecker"
+« Fiche banane blindée »
 </note>
 
 ---

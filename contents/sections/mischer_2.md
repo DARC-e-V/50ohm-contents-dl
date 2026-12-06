@@ -1,45 +1,56 @@
 <margin>
-[picture:804:mischer_linear_vs_nichtlinear:Linearer Widerstand und nichtlineare Diode]
+[picture:804:mischer_linear_vs_nichtlinear:Résistance linéaire et diode non linéaire]
 </margin>
 
 
-Bauelemente und Baugruppen können sich *linear* oder *nichtlinear* verhalten. Bei einem linearen Bauelement folgt die Ausgangsgröße der Eingangsgröße nach einem festen Zusammenhang. Ein idealer Widerstand besitzt beispielsweise eine lineare Kennlinie. Die Kennlinie einer Diode ist dagegen nichtlinear (vgl. [ref:mischer_linear_vs_nichtlinear]).
+Les composants et modules peuvent se comporter de manière *linéaire* ou *non linéaire*. Dans un composant linéaire, la grandeur de sortie suit la grandeur d’entrée selon une relation fixe. Une résistance idéale possède par exemple une caractéristique linéaire. En revanche, la caractéristique d’une diode est non linéaire (cf. [ref:mischer_linear_vs_nichtlinear]).
 
-Für einen Mischprozess reicht ein rein lineares Verhalten nicht aus. Werden mehrere Signale durch eine lineare Schaltung übertragen, können sie zwar verstärkt, abgeschwächt oder miteinander addiert werden, sie beeinflussen sich dabei jedoch nicht gegenseitig. Es entstehen dadurch keine neuen Frequenzanteile.
 
-Damit eine Mischung stattfinden kann, müssen die Eingangssignale miteinander verknüpft werden. Dies kann beispielsweise durch die nichtlineare Kennlinie einer Diode oder eines Transistors geschehen. Eine weitere häufig verwendete Möglichkeit besteht darin, das Eingangssignal mit Hilfe des Oszillatorsignals schnell ein- und auszuschalten beziehungsweise umzupolen. Auch ein solcher Schaltvorgang ist kein linearer Vorgang und bewirkt, dass beide Signale miteinander verknüpft werden.
+Pour un processus de mélange, un comportement purement linéaire ne suffit pas. Si plusieurs signaux sont transmis par un circuit linéaire, ils peuvent être amplifiés, atténués ou additionnés, mais ils ne s’influencent pas mutuellement. Aucune nouvelle composante de fréquence n’est ainsi générée.
 
-Genau diese Eigenschaft wird in einem Mischer gezielt ausgenutzt. Deshalb arbeiten Mischstufen mit nichtlinearen Bauelementen oder mit Schaltungen, in denen Transistoren oder Dioden durch das Oszillatorsignal geschaltet werden.
-In der Praxis bilden sich jedoch auch viele unerwünschte Mischprodukte höherer Ordnung, die durch technische Maßnahmen wie Filterung gezielt unterdrückt werden müssen.
+
+Pour qu’un mélange ait lieu, les signaux d’entrée doivent être combinés. Cela peut par exemple se produire grâce à la caractéristique non linéaire d’une diode ou d’un transistor. Une autre méthode couramment utilisée consiste à allumer et éteindre rapidement le signal d’entrée, ou à le commuter, à l’aide du signal de l’oscillateur. Une telle opération de commutation n’est pas non plus un processus linéaire et provoque la combinaison des deux signaux.
+
+
+C’est précisément cette propriété qui est exploitée de manière ciblée dans un mélangeur. C’est pourquoi les étages de mélange fonctionnent avec des composants non linéaires ou avec des circuits dans lesquels des transistors ou des diodes sont commutés par le signal de l’oscillateur.
+
+En pratique, de nombreux produits de mélange indésirables d’ordre supérieur se forment également. Ceux-ci doivent être supprimés de manière ciblée par des mesures techniques telles que le filtrage.
+
 
 [question:AF212]
 
-Ziel eines Mischers ist, dass an dessen Ausgang idealerweise nur die gewünschten Mischprodukte erscheinen und unerwünschte Mischprodukte sowie die Eingangssignale maximal unterdrückt werden.
 
-Am besten erreicht man dieses Ziel mit Hilfe eines sog. Balancemischers. Dieser ist mit 4 Dioden oder Transistoren in Ringschaltung aufgebaut [ref:mischer_ringmischer]. Durch seinen damit symmetrischen Aufbau werden die Eingangssignale im Ausgang maximal unterdrückt. Andere Mischerbauformen wie z.B. Doppeldiodenmischer, Dualtransistormischer sowie additive Diodenmischer leiten durch ihren unsymmetrischen Aufbau immer auch eines der Eingangssignale auf den Ausgang durch.
+L’objectif d’un mélangeur est qu’à sa sortie n’apparaissent idéalement que les produits de mélange souhaités, tandis que les produits de mélange indésirables ainsi que les signaux d’entrée sont au maximum supprimés.
+
+
+On atteint au mieux cet objectif à l’aide d’un所谓 mélangeur équilibré. Celui-ci est constitué de 4 diodes ou transistors montés en anneau [ref:mischer_ringmischer]. Grâce à sa structure symétrique, les signaux d’entrée sont supprimés au maximum à la sortie. D’autres types de mélangeurs, comme par exemple les mélangeurs à double diode, les mélangeurs à double transistor ou les mélangeurs à diodes additifs, transmettent toujours l’un des signaux d’entrée à la sortie en raison de leur structure asymétrique.
+
 
 <indepth>
-Funktionsweise eines Ringmischers:
+Fonctionnement d’un mélangeur en anneau :
 
-Der Lokal-Oszillator ($U_2$ im Schaubild) schaltet immer zwei gegenüberliegende Dioden während einer Halbwelle leitend, während die beiden anderen Dioden gesperrt sind. In der nächsten Halbwelle des Lokal-Oszillators kehren sich die Verhältnisse genau um. Hierfür muss die Amplitude des Lokal-Oszillators ($U_2$) ausreichend hoch sein, damit die Dioden während der positiven und negativen Halbwellen ausreichend durchgesteuert werden können.
 
-Hierdurch arbeitet der Diodenring als Polwender für das am Eingang anliegende Signal ($U_1$).
-Zum erreichen eines guten Mischergebnisses bezüglich unerwünschter Mischprodukte und Unterdrückung des Eingangssignals muss dessen Amplitude deutlich kleiner sein als die Amplitude des Lokal-Oszillators.
-Optimale Werte werden durch sog. High-Level-Ringmischer erreicht, deren LO-Eingangspegel im Bereich von bis zu $\qty{10}{\milli\watt}$ liegen können.
+L’oscillateur local ($U_2$ sur le schéma) commute toujours deux diodes opposées à l’état passant pendant une demi-onde, tandis que les deux autres diodes sont bloquées. Lors de la demi-onde suivante de l’oscillateur local, les conditions s’inversent exactement. Pour cela, l’amplitude de l’oscillateur local ($U_2$) doit être suffisamment élevée pour que les diodes puissent être suffisamment polarisées pendant les demi-ondes positives et négatives.
+
+
+Ainsi, le montage en anneau de diodes fonctionne comme un inverseur de polarité pour le signal présent à l’entrée ($U_1$).
+Pour obtenir un bon résultat de mélange en termes de produits de mélange indésirables et de suppression du signal d’entrée, son amplitude doit être nettement inférieure à celle de l’oscillateur local.
+Les valeurs optimales sont atteintes avec les所谓 mélangeurs en anneau à haut niveau, dont le niveau d’entrée de l’oscillateur local peut atteindre jusqu’à $\qty{10}{\milli\watt}$.
 
 <webonly>
 [include:applet_ringmodulator]
 </webonly>
 <latexonly>
-[picture:805:mischer_ringmischer:Balancemischer, Ringmischer oder auch Ringmodulator]
+[picture:805:mischer_ringmischer:Mélangeur équilibré, mélangeur en anneau ou modulateur en anneau]
 </latexonly>
 </indepth>
 
 <tip>
-Wichtig ist, dass man den Ringmischer von der Schaltung eines Dioden-Gleichrichters, welcher sehr ähnlich aussieht, dadurch unterscheiden kann, dass die Dioden beim Ringmischer hintereinander als Ring geschaltet sind (Kathode jeweils mit folgender Anode der folgenden Diode verbunden). Beim Gleichrichter hingegen sind immer 2 Kathoden und 2 Anoden verbunden.
+Il est important de pouvoir distinguer un mélangeur en anneau d’un circuit redresseur à diodes, qui lui ressemble beaucoup, par le fait que dans un mélangeur en anneau, les diodes sont montées en série en anneau (la cathode de chaque diode étant reliée à l’anode de la diode suivante). Dans un redresseur, en revanche, ce sont toujours deux cathodes et deux anodes qui sont reliées entre elles.
 </tip>
-  
-Der Balancemischer, der auch als Ringmischer oder Ringmodulator bezeichnet wird, ist am besten geeignet um unerwünschte Ausgangssignale zu unterdrücken.
+
+Le mélangeur équilibré, également appelé mélangeur en anneau ou modulateur en anneau, est le plus adapté pour supprimer les signaux de sortie indésirables.
+
 
 [question:AF213]
 [question:AF214]

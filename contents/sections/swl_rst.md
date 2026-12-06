@@ -1,26 +1,26 @@
-Mit einem *Rapport* beschreibt die empfangende Station die Qualität eines Signals. Im Amateurfunk ist dafür das RST-System üblich:
+Avec un *rapport*, la station réceptrice décrit la qualité d’un signal. En radioamateurisme, le système RST est couramment utilisé :
 
 <margin>
-| X: Buchstabe | X: Bedeutung | X: Werte |
-| R | Lesbarkeit (Readability) | 1 bis 5 |
-| S | Signalstärke (Signal Strength) | 1 bis 9 |
-| T | Tonqualität (Tone) | 1 bis 9, nur bei Telegrafie (Morsen) |
-[table:swl_rst_bestandteile:Bestandteile des RST-Rapports]
+| X: Lettre | X: Signification | X: Valeurs |
+| R | Lisibilité (Readability) | 1 à 5 |
+| S | Intensité du signal (Signal Strength) | 1 à 9 |
+| T | Qualité du ton (Tone) | 1 à 9, uniquement en télégraphie (Morse) |
+[table:swl_rst_bestandteile:Composantes du rapport RST]
 </margin>
 
 [question:BE201]
 [question:BE202]
 [question:BE203]
 
-Die Lesbarkeit wird subjektiv beurteilt. *R5* bedeutet einwandfrei lesbar, *R1* nicht lesbar. Die Signalstärke wird am S-Meter des Empfängers abgelesen.
+La lisibilité est évaluée subjectivement. *R5* signifie parfaitement lisible, *R1* illisible. L’intensité du signal est lue sur le S-mètre du récepteur.
 
 <margin>
-[photo:123:swl_rst_s_meter:S-Meter eines Transceivers]
+[photo:123:swl_rst_s_meter:S-mètre d’un transceiver]
 </margin>
 
 [question:NF103]
 
-Bei SSB-Telefonie wird kein T-Wert angegeben. Ein einwandfrei lesbares Signal mit *S7* erhält daher den Rapport *57*. Ein Signal mit *S9* und weiteren $\qty{20}{\decibel}$ wird als *59 plus 20 dB* angegeben.
+En téléphonie BLU, aucune valeur T n’est indiquée. Un signal parfaitement lisible avec *S7* reçoit donc le rapport *57*. Un signal avec *S9* et $\qty{20}{\decibel}$ supplémentaires est indiqué comme *59 plus 20 dB*.
 
 [question:BE204]
 [question:BE205]
@@ -28,4 +28,4 @@ Bei SSB-Telefonie wird kein T-Wert angegeben. Ein einwandfrei lesbares Signal mi
 [question:BE207]
 [question:BE208]
 
-Für einen SWL-Bericht wird der Rapport aus der Sicht der eigenen Empfangsstation eingetragen. Er beschreibt, wie die angeschriebene Station am eigenen Empfänger angekommen ist.
+Pour un rapport SWL, le rapport est enregistré du point de vue de la station réceptrice. Il décrit comment la station contactée a été reçue sur son propre récepteur.

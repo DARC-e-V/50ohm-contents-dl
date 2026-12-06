@@ -5,15 +5,15 @@
         node[anchor=south west](){HF}
         to [short, o-] ++(2,0)
         node[inputarrow] {}
-        node[mixer, box, label=Mischer, anchor=west] (mix) {};
+        node[mixer, box, label=mélangeur, anchor=west] (mix) {};
     \draw (mix.south)
         node[inputarrow, rotate=90] {}
-        to [short, label=${f}_{\mathrm{OSZ}}$] ++(0,-1.5)
+        to [short, label=$f_\mathrm{o}$] ++(0,-1.5)
         node [vallpassshape, anchor=north](vco){};
     \draw(vco.east)
         node[anchor=west](){VCO};
     \draw (mix.east)
         to [bandpass, >] ++(3,0)
         node[inputarrow](){}
-        node[anchor=south east](){ZF};
+        node[anchor=south east](){FI};
 \end{circuitikz}

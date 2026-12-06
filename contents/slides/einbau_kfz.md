@@ -1,29 +1,29 @@
 <left>
-[photo:75:n_mobilfunkgeraet:Einbau des Bedienteils eines VHF/UHF-Funkgerätes in die Mittelkonsole eines PKW]
+[photo:75:n_mobilfunkgeraet:Montage de la partie commande d'un appareil radio VHF/UHF dans la console centrale d'une voiture]
 </left>
 <right>
-* Während der Fahrt mit anderen Funkamateuren unterhalten
-* Tipps oder Verkehrsinformationen mitbekommen
-* Benutzung nur mit Freisprecheinrichtung
+* Discuter avec d'autres radioamateurs pendant la conduite
+* Recevoir des conseils ou des informations routières
+* Utilisation uniquement avec un kit mains-libres
 </right>
 <note>
-Die Verkehrsinformationen kommen natürlich von anderen Funkamateuren, die ggf. ebenso mit dem Auto unterwegs sind und im gleichen Stau stecken
+Les informations routières proviennent naturellement d'autres radioamateurs qui, éventuellement, sont également en voiture et coincés dans le même embouteillage
 </note>
 ---
-## Einbau
+## Installation
 <left>
-[photo:64:n_magnetfussantenne:Magnetfußantenne auf Fahrzeugdach]
-* Groundplane-Antenne mit Fahrzeugdach als Gegenelement
+[photo:64:n_magnetfussantenne:Antenne à aimant sur le toit du véhicule]
+* Antenne groundplane avec le toit métallique du véhicule comme contre-élément
 </left>
 <right>
-* Möglichst mittig auf dem metallischen Fahrzeugdach
-* Vorgaben des Fahrzeugherstellers beachten
-* Leitungen so kurz wie möglich und entfernt von anderen Fahrzeugleitungen
+* De préférence au centre du toit métallique du véhicule
+* Respecter les prescriptions du constructeur automobile
+* Câbles aussi courts que possible et éloignés des autres câbles du véhicule
 </right>
 <note>
-* Manche Fahrzeughersteller haben Dokumente, in denen steht, wo eine Antenne verbaut werden sollte (insbesondere Fahrzeuge, die für den Polizei- und Rettungsdienst genutzt werden)
-* Magnetfuß hält ggf. bei hohen Geschwindigkeiten nicht
-* Bordelektronik könnte gestört werden
+* Certains constructeurs automobiles disposent de documents indiquant où une antenne doit être installée (notamment pour les véhicules utilisés par la police ou les services de secours)
+* L'aimant peut ne pas tenir à haute vitesse
+* L'électronique embarquée pourrait être perturbée
 </note>
 
 ---
@@ -36,20 +36,20 @@ Die Verkehrsinformationen kommen natürlich von anderen Funkamateuren, die ggf. 
 [question:NK309]
 
 ---
-## Achtung
+## Attention
 
 <left>
-[photo:76:n_Kabelsicherung:Stromkabel mit Sicherungshalter]
+[photo:76:n_Kabelsicherung:Câble d'alimentation avec porte-fusible]
 </left>
 <right>
-* Bordnetzspannung von $\qty{12}{\volt}$ oder $\qty{24}{\volt}$ scheint ungefährlich
-* Hohe Ströme sind möglich
-* Bei Kurzschluss sind Lichtbogen, Kabelbrand oder Fahrzeugbrand möglich
-* Sicherung des richtigen Werts für das Funkgerät verbauen
+* La tension du réseau de bord de $\qty{12}{\volt}$ ou $\qty{24}{\volt}$ semble inoffensive
+* Des courants élevés sont possibles
+* En cas de court-circuit, des arcs électriques, un incendie de câble ou un incendie du véhicule sont possibles
+* Installer un fusible de valeur adaptée pour l'appareil radio
 </right>
 <note>
-* In einem späteren Kapitel mehr dazu
-* Sicherung am besten in Plus- und Minus-Leitung
+* Plus d'informations dans un chapitre ultérieur
+* Idéalement, placer le fusible sur les câbles positif et négatif
 </note>
 
 ---

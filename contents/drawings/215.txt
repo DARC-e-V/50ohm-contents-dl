@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Koordinatensystem ohne Achsenbeschriftung; sinusförmige Kurve, deren negative Anteile jeweils um die Nulllinie gespiegelt im positiven Bereich dargestellt werden.
+1) Description courte : Système de coordonnées sans légende d'axe ; courbe sinusoïdale dont les parties négatives sont représentées par symétrie autour de la ligne zéro dans la zone positive.
 
-2) Ausführliche Beschreibung: Das Bild zeigt ein Koordinatensystem ohne Achsenbeschriftung. Eine Sinuskurve verläuft von links nach rechts: Sie startet am linken Rand auf der Nulllinie, steigt zu einem Maximum, fällt bis zur Nulllinie zurück, steigt erneut zu einem Maximum, fällt wieder zur Nulllinie zurück, steigt zu einem weiteren Maximum und fällt wieder zur Nulllinie zurück.
+2) Description détaillée : L'image montre un système de coordonnées sans légende d'axe. Une courbe sinusoïdale s'étend de gauche à droite : elle commence sur la ligne zéro à gauche, monte vers un maximum, redescend jusqu'à la ligne zéro, remonte à nouveau vers un maximum, redescend jusqu'à la ligne zéro, remonte vers un autre maximum et redescend à nouveau jusqu'à la ligne zéro.

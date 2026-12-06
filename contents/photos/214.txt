@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Zusammenfassung: Oszilloskopanzeige mit einer türkisen, sinusförmigen Kurve auf schwarzem Raster.
+Résumé : Affichage d'un oscilloscope avec une courbe sinusoïdale turquoise sur une grille noire.
 
-Detaillierte Beschreibung: Das Bild zeigt einen schwarzen Bildschirm mit feinem, grauem Gitter. Eine durchgehende, leuchtend türkise Kurve verläuft von links nach rechts und bildet eine regelmäßige Sinuswelle mit mehreren Wellenbergen und -tälern, symmetrisch um die Bildschirmmitte. Oben links steht in einem dunklen Feld „H 50.0ns“. Unten links ist ein cyanfarbener Kasten mit „2“ und „500 mV“ zu sehen; am linken Rand befindet sich ebenfalls ein kleines cyanfarbenes „2“-Label für den aktiven Kanal. Oben mittig ist ein kleines, gelbes Trigger-Dreieck, rechts mittig ein gelbes „T“-Marker am Rand. Die Kurve ist glatt, gleichmäßig und folgt dem Raster horizontal über den gesamten Anzeigebereich.
+Description détaillée : L'image montre un écran noir avec une grille fine grise. Une courbe continue, turquoise lumineuse, traverse l'écran de gauche à droite et forme une onde sinusoïdale régulière avec plusieurs crêtes et creux, symétrique par rapport au centre de l'écran. En haut à gauche, dans un champ sombre, s'affiche « H 50.0ns ». En bas à gauche, une boîte cyan contient « 2 » et « 500 mV » ; sur la bordure gauche se trouve également une petite étiquette cyan « 2 » pour le canal actif. En haut au centre, un petit triangle jaune de déclenchement est visible, et au centre droit, une marque jaune « T » est présente sur la bordure. La courbe est lisse, uniforme et suit la grille horizontalement sur toute la zone d'affichage.

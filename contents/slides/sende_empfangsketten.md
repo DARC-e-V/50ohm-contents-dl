@@ -1,23 +1,23 @@
-## Kombination von Quellencodierung und Kanalcodierung
+## Combinaison du codage de source et du codage de canal
 
-* Effektive Bandbreitennutzung durch intelligente Kombination  
-* Gleichzeitige Fehlererkennung und -korrektur durch Redundanz
-
----
-
-## Sender-Prozess
-
-1. *Quellencodierer:* Daten komprimieren  
-2. *Kanalcodierer:* Redundanz zur Fehlererkennung und -korrektur hinzufügen  
-3. *Mapper:* Binäre Daten auf Symbole (z. B. Amplitude & Phase bei QAM) abbilden
+* Utilisation efficace de la bande passante grâce à une combinaison intelligente
+* Détection et correction simultanées des erreurs grâce à la redondance
 
 ---
 
-## Empfänger-Prozess
+## Processus de l'émetteur
 
-1. *De-Mapper:* Symbole auf binäre Daten abbilden  
-2. *Kanaldecodierer:* Fehler erkennen und korrigieren  
-3. *Quellendecodierer:* Daten dekomprimieren
+1. *Codeur de source :* Compression des données
+2. *Codeur de canal :* Ajout de redondance pour la détection et la correction des erreurs
+3. *Mappeur :* Conversion des données binaires en symboles (par exemple, amplitude et phase en QAM)
+
+---
+
+## Processus du récepteur
+
+1. *Démappeur :* Conversion des symboles en données binaires
+2. *Décodeur de canal :* Détection et correction des erreurs
+3. *Décodeur de source :* Décompression des données
 
 ---
 

@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Schaltbild zeigt eine einzelne Spule auf der linken Seite, die mit rechteckigen Linien verbunden ist. Rechts befindet sich ein Rechteck mit mehreren gestrichelten Pfeilen, die nach oben zeigen, über der das Symbol "E" steht. Darunter sind mehrere Pluszeichen (+) in einer Reihe angeordnet.
+Un [schéma électrique] montre une seule [bobine] à gauche, reliée par des lignes rectangulaires. À droite se trouve un rectangle avec plusieurs flèches en pointillés pointant vers le haut, au-dessus duquel se trouve le symbole « E ». En dessous, plusieurs signes plus (+) sont disposés en ligne.

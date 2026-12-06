@@ -1,8 +1,8 @@
-## Lecherleitung: Resonanzverhalten
-* Lecherleitung: am Ende offene Zweidrahtleitung
-* Bei $\lambda/4$-Betrieb wird das offene Ende ($\qty{\infty}{\ohm}$) in einen Kurzschluss ($\qty{0}{\ohm}$) transformiert
-* Im Resonanzfall wird die Leitung leitend, obwohl die Drähte nicht verbunden sind
-* Umgekehrt gilt: Eine kurzgeschlossene Leitung wird im Resonanzfall hochohmig
+## Ligne de Lecher : comportement en résonance
+* Ligne de Lecher : ligne bifilaire ouverte à son extrémité
+* En fonctionnement à $\lambda/4$, l'extrémité ouverte ($\qty{\infty}{\ohm}$) est transformée en un court-circuit ($\qty{0}{\ohm}$)
+* En cas de résonance, la ligne devient conductrice bien que les fils ne soient pas connectés
+* Inversement : une ligne court-circuitée devient haute impédance en cas de résonance
 
 ---
 [question:AG320]
@@ -11,12 +11,12 @@
 [question:AG411]
 ---
 
-### Koaxialkabel: Ähnlicher Effekt
+### Câble coaxial : effet similaire
 <left>
-[picture:445:a_lecherleitung_koaxialkabel:Koaxialkabel zur Impedanztransformation]
+[picture:445:a_lecherleitung_koaxialkabel:Câble coaxial pour la transformation d'impédance]
 </left>
 <right>
-* Mit Koaxialkabeln lässt sich ein vergleichbarer Impedanztransformationseffekt erzielen
+* Les câbles coaxiaux permettent d'obtenir un effet de transformation d'impédance comparable
 </right>
 
 ---

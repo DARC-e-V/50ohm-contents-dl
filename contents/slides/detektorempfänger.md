@@ -1,61 +1,61 @@
 <left>
-* Einer der ersten und einfachsten Empfänger für AM
-* Energie wird direkt aus dem empfangenen Signal gezogen
-* Nur im Lokalbereich von starken Radiosendern nutzbar
+* L'un des premiers et plus simples récepteurs pour la modulation d'amplitude (AM)
+* L'énergie est directement prélevée du signal reçu
+* Ne fonctionne que dans la zone locale des émetteurs radio puissants
 </left>
 <right>
-[photo:193:am_detektor:Detektor-Empfänger]
+[photo:193:am_detektor:Récepteur à détecteur]
 </right>
 
 ---
 
 <left>
-[picture:799:am_detektor:Schaltbild eines einfachen Detektor-Empfängers]
-* Parallel-Schwingkreis aus Spule und variablen Kondensator
+[picture:799:am_detektor:Schéma d'un récepteur à détecteur simple]
+* Circuit oscillant parallèle composé d'une bobine et d'un condensateur variable
 </left>
 <right>
-[picture:800:am_detektor_antenne:Signal an der Antenne]
-[picture:801:am_detektor_diode:Gleichgerichtetes Signal an der Diode]
-[picture:802:am_detektor_kopfhoerer:Hörbares NF Signal]
+[picture:800:am_detektor_antenne:Signal à l'antenne]
+[picture:801:am_detektor_diode:Signal redressé à la diode]
+[picture:802:am_detektor_kopfhoerer:Signal BF audible]
 </right>
 
---- data-transition="none"
+--- data-transition=« none »
 
 <left>
-[picture:799:am_detektor:Schaltbild eines einfachen Detektor-Empfängers]
-* Signal von Antenne (rot) regt Schwingkreis an, wenn dieser auf die Frequenz abgestimmt ist
+[picture:799:am_detektor:Schéma d'un récepteur à détecteur simple]
+* Le signal de l'antenne (en rouge) excite le circuit oscillant s'il est accordé sur la fréquence
 </left>
 <right>
-[picture:800:am_detektor_antenne:Signal an der Antenne]
-[picture:801:am_detektor_diode:Gleichgerichtetes Signal an der Diode]
-[picture:802:am_detektor_kopfhoerer:Hörbares NF Signal]
+[picture:800:am_detektor_antenne:Signal à l'antenne]
+[picture:801:am_detektor_diode:Signal redressé à la diode]
+[picture:802:am_detektor_kopfhoerer:Signal BF audible]
 </right>
 
---- data-transition="none"
+--- data-transition=« none »
 
 <left>
-[picture:799:am_detektor:Schaltbild eines einfachen Detektor-Empfängers]
-* Diode (blau) richtet die AM-Modulation gleich
+[picture:799:am_detektor:Schéma d'un récepteur à détecteur simple]
+* La diode (en bleu) redresse la modulation AM
 </left>
 <right>
-[picture:800:am_detektor_antenne:Signal an der Antenne]
-[picture:801:am_detektor_diode:Gleichgerichtetes Signal an der Diode]
-[picture:802:am_detektor_kopfhoerer:Hörbares NF Signal]
+[picture:800:am_detektor_antenne:Signal à l'antenne]
+[picture:801:am_detektor_diode:Signal redressé à la diode]
+[picture:802:am_detektor_kopfhoerer:Signal BF audible]
 </right>
 
---- data-transition="none"
+--- data-transition=« none »
 
 <left>
-[picture:799:am_detektor:Schaltbild eines einfachen Detektor-Empfängers]
-* Hochohmiger Kopfhörer (grün) macht das Signal hörbar, da der Kopfhörer träge ist und den einzelnen Stromstößen nicht folgen kann
+[picture:799:am_detektor:Schéma d'un récepteur à détecteur simple]
+* Un casque à haute impédance (en vert) permet d'entendre le signal, car il est trop lent pour suivre les impulsions de courant individuelles
 </left>
 <right>
-[picture:800:am_detektor_antenne:Signal an der Antenne]
-[picture:801:am_detektor_diode:Gleichgerichtetes Signal an der Diode]
-[picture:802:am_detektor_kopfhoerer:Hörbares NF Signal]
+[picture:800:am_detektor_antenne:Signal à l'antenne]
+[picture:801:am_detektor_diode:Signal redressé à la diode]
+[picture:802:am_detektor_kopfhoerer:Signal BF audible]
 </right>
 <note>
-* Kopfhörer wirkt wie ein Tiefpass und stellt die Hüllkurve wieder her
+* Le casque agit comme un passe-bas et restitue l'enveloppe du signal
 </note>
 
 ---

@@ -1,3 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Blockdiagramm eines Radiosystems mit einer Antenne links. Von links nach rechts: ein Verstärker mit der Beschriftung "HF", ein Modul X mit Kreuzsymbol, ein Block "1.ZF", ein Verstärker, ein Modul Y mit Kreuzsymbol, ein Block "2.ZF", ein Verstärker mit der Beschriftung "NF" und ein Lautsprechersymbol. Unter X steht "VFO", unter Y steht "CO" und unter Z "BFO".
+Diagramme en blocs d'un système radio avec une antenne à gauche. De gauche à droite : un amplificateur étiqueté « HF », un module X avec un symbole de croix, un bloc « 1.FI », un amplificateur, un module Y avec un symbole de croix, un bloc « 2.FI », un amplificateur étiqueté « BF » et un symbole de haut-parleur. Sous X est écrit « VFO », sous Y est écrit « CO » et sous Z est écrit « BFO ».

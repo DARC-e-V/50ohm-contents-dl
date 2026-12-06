@@ -1,119 +1,118 @@
-Im Abschnitt [sec:uebertrager_1] haben wir bereits die Grundlagen des Transformators kennengelernt. Er besteht aus zwei Spulen, die über einen Eisen- oder Ferritkern magnetisch gekoppelt sind. Damit die Seiten auseinandergehalten werden können, spricht man von Primärseite mit der Windungszahl $N_P$ und der Sekundärseite mit der Windungszahl $N_S$.
+Dans la section [sec:uebertrager_1], nous avons déjà appris les bases du transformateur. Il est constitué de deux bobines couplées magnétiquement via un noyau en fer ou en ferrite. Pour distinguer les côtés, on parle du côté primaire avec le nombre de spires $N_P$ et du côté secondaire avec le nombre de spires $N_S$.
 
-Das Transformatorprinzip beruht auf einem grundlegenden physikalischen Effekt: der elektromagnetischen Induktion. Ändert sich das Magnetfeld in einer Spule – wie es beim Anlegen einer Wechselspannung der Fall ist – so wird in einer benachbarten, magnetisch gekoppelten Spule eine elektrische Spannung induziert. Diese ist gemäß dem Induktionsgesetz so gerichtet, dass sie der Ursache ihrer Entstehung entgegenwirkt. Man spricht daher auch von *Gegeninduktion*.
+Le principe du transformateur repose sur un effet physique fondamental : l'induction électromagnétique. Si le champ magnétique dans une bobine change – comme c'est le cas lorsqu'une tension alternative est appliquée – une tension électrique est induite dans une bobine voisine couplée magnétiquement. Selon la loi d'induction, cette tension est orientée de manière à s'opposer à la cause de sa formation. On parle donc aussi de *contre-induction*.
 
 [question:AC301]
 
-Im Abschnitt [sec:uebertrager_1] haben wir bereits die Formel für das Übersetzungsverhältnis $ü$ kennengelernt:
+Dans la section [sec:uebertrager_1], nous avons déjà appris la formule du rapport de transformation $r$ :
 
-$ü = \frac{N_P}{N_S} = \frac{U_P}{U_S}$
+$r = \frac{N_P}{N_S} = \frac{U_P}{U_S}$
 
-Für die Ströme gilt entsprechend umgekehrt:
+Pour les courants, la relation est inversée :
 
-$ü = \frac{N_P}{N_S} = \frac{I_S}{I_P} = \frac{U_P}{U_S}$
+$r = \frac{N_P}{N_S} = \frac{I_S}{I_P} = \frac{U_P}{U_S}$
 
-Mit dieser Formel, die auch in der Formelsammlung zu finden ist, kann die nächste Frage gelöst werden:
+Avec cette formule, que l'on trouve également dans le recueil de formules, la question suivante peut être résolue :
 
 [question:AC302]
 
 ---
 
-Da stromführende Leitungen nicht übermäßig erwärmt werden dürfen, um Schäden an der Isolation oder sogar ein Glühen des Leiters zu vermeiden, darf eine bestimmte maximale Stromstärke in Abhängigkeit vom Leiterquerschnitt nicht überschritten werden. Setzt man die Stromstärke in Bezug zum Leiterquerschnitt in $\unit{\milli\meter\squared}$, so erhält man die sogenannte Stromdichte $S$. Für Transformatoren gilt nach den relevanten Normen, dass eine maximale Stromdichte von etwa $\qty{2,5}{\ampere\per\milli\meter\squared}$ nicht überschritten werden sollte.
+Puisque les conducteurs parcourus par un courant ne doivent pas être excessivement chauffés, pour éviter des dommages à l'isolation ou même un rougissement du conducteur, une certaine intensité de courant maximale ne doit pas être dépassée en fonction de la section du conducteur. Si l'on rapporte l'intensité du courant à la section du conducteur en $\unit{\milli\meter\squared}$, on obtient la densité de courant $S$. Pour les transformateurs, selon les normes applicables, une densité de courant maximale d'environ $\qty{2,5}{\ampere\per\milli\meter\squared}$ ne devrait pas être dépassée.
 
-Die Berechnungsformel lautet (siehe Formelsammlung -  Stichwort: Belastbarkeit von Wicklungen):
+La formule de calcul est (voir recueil de formules - mot-clé : capacité de charge des enroulements) :
 
 $I = S \cdot A_\mathrm{Dr}$
 
 <unit>
-Stromdichte $S = \frac{I}{A} $ in  $\unit{\ampere\per\milli\meter\squared}$
+Densité de courant $S = \frac{I}{A} $ en  $\unit{\ampere\per\milli\meter\squared}$
 </unit>
 
 <law>
-Die Niederspannungs-Installationsnorm SN 411000 (NIN) regelt Elektroinstallationen in der Schweiz bis 1000 V AC bzw. 1500 V DC und dient dem Schutz von Personen, Tieren und Sachwerten. Sie basiert auf der Niederspannungs‑Installationsverordnung (NIV) und den internationalen Normen von IEC und Cenelec.
+La norme d'installation basse tension SN 411000 (NIN) régit les installations électriques en Suisse jusqu'à 1000 V AC ou 1500 V DC et sert à protéger les personnes, les animaux et les biens. Elle est basée sur l'Ordonnance sur les installations basse tension (OIBT) et les normes internationales de l'IEC et du Cenelec.
 
-Für frei verlegte Leiter aus Kupfer ist die maximal zulässige Stromstärke festgelegt mit:
+Pour les conducteurs en cuivre posés librement, l'intensité de courant maximale admissible est fixée à :
 
-- $\qty{6}{\ampere}$ bei einer Querschnittsfläche von $\qty{0,75}{\milli\meter\squared}$.
+- $\qty{6}{\ampere}$ pour une section de $\qty{0,75}{\milli\meter\squared}$.
 
-- $\qty{10}{\ampere}$ bei einer Querschnittsfläche von $\qty{1.00}{\milli\meter\squared}$.
+- $\qty{10}{\ampere}$ pour une section de $\qty{1.00}{\milli\meter\squared}$.
 
-max. Umgebungstemperatur: 30°C
+température ambiante max. : 30°C
 
-Leiter zusammengefasst unter einem Schutzmantel
+Conducteurs regroupés sous une gaine de protection
 
-Quelle: Kupferleiter - Dimensionierung nach NIN 2000
+Source : Conducteur en cuivre - Dimensionnement selon NIN 2000
 </law>
 
 <attention>
-Es sei an dieser Stelle ausdrücklich darauf hingewiesen, dass eine Amateurfunk-Konzession **nicht** zum Erstellen von Niederspannungs-Installationen berechtigt. 
+Il est expressément rappelé ici qu'une concession de radioamateurisme **n'autorise pas** la réalisation d'installations basse tension.
 </attention>
 
-Versuche nun die folgende Frage zu beantworten. Dafür brauchst du die Formel für die Querschnittsfläche eines Leiters und die Formel für die Belastbarkeit von Wicklungen. Achte darauf, dass die Einheiten korrekt umgerechnet werden.
+Essayez maintenant de répondre à la question suivante. Pour cela, vous avez besoin de la formule pour la section d'un conducteur et de la formule pour la capacité de charge des enroulements. Veillez à convertir correctement les unités.
 
 [question:AC307]
 
 ---
 
-Eines der wichtigsten Anwendungsgebiete von Transformatoren in der Hochfrequenztechnik ist die **Impedanzanpassung**. Hierbei werden Transformatoren als sogenannte Anpassungsübertrager eingesetzt.
+L'un des domaines d'application les plus importants des transformateurs en technique haute fréquence est l'**adaptation d'impédance**. Ici, les transformateurs sont utilisés comme transformateurs d'adaptation.
 
-Im Gegensatz zu Netztransformatoren besteht der Kern solcher Übertrager meist nicht aus massivem Eisen, sondern aus gepresstem Eisenpulver oder Ferrit. Diese Materialien sind für hohe Frequenzen besser geeignet und reduzieren Verluste.
+Contrairement aux transformateurs de réseau, le noyau de tels transformateurs n'est généralement pas en fer massif, mais en poudre de fer pressée ou en ferrite. Ces matériaux sont mieux adaptés aux hautes fréquences et réduisent les pertes.
 
 <indepth>
-Unter *Anpassung* versteht man, dass die Impedanz einer Quelle (z. B. eines Senders) möglichst genau an die Impedanz der Last (z. B. einer Antenne) angepasst wird. Nur bei guter Anpassung kann die Leistung optimal übertragen werden, ohne dass ein Teil der Energie reflektiert wird.
+Par *adaptation*, on entend que l'impédance d'une source (par exemple, d'un émetteur) correspond le plus précisément possible à l'impédance de la charge (par exemple, d'une antenne). Ce n'est qu'avec une bonne adaptation que la puissance peut être transmise de manière optimale, sans qu'une partie de l'énergie soit réfléchie.
 </indepth>
 
-Ein Anpassungsübertrager hat daher die Aufgabe, eine gegebene Impedanz in eine andere umzuwandeln, sodass Quelle und Last möglichst gut zueinander passen.
+Un transformateur d'adaptation a donc pour tâche de transformer une impédance donnée en une autre, de sorte que la source et la charge correspondent le mieux possible.
 
 ---
 
-In der Formelsammlung finden wir die Formel für das Übersetzungsverhältnis $ü$:
+Dans le recueil de formules, nous trouvons la formule pour le rapport de transformation $r$ :
 
-$ü = \sqrt{\frac{Z_p}{Z_s}} = \frac{N_p}{N_s} = \frac{U_p}{U_s}$
+$r = \sqrt{\frac{Z_p}{Z_s}} = \frac{N_p}{N_s} = \frac{U_p}{U_s}$
 
-Quadriert man die Seiten der Gleichung ergibt sich: 
+En élevant au carré les deux côtés de l'équation, on obtient :
 
+$r^2 = \frac {Z_p}{Z_s} = \left(\frac{N_p}{N_s}\right)^2 = \left(\frac{U_p}{U_s}\right)^2$
 
-$ü^2 = \frac {Z_p}{Z_s} = \left(\frac{N_p}{N_s}\right)^2 = \left(\frac{U_p}{U_s}\right)^2$
-
-Daran erkennt man, dass das Impedanzverhältnis ist das Quadrat des Spannungsverhältnisses und damit auch das Quadrat des Windungszahlenverhältnisses. Oder anders herum gesagt, ein bestimmtes Windungsverhältnis führt zu einem quadratisch höheren Impedanzverhältnis.
+On voit ainsi que le rapport d'impédance est le carré du rapport de tension et donc aussi le carré du rapport du nombre de spires. Ou, inversement, un certain rapport de spires conduit à un rapport d'impédance quadratiquement plus élevé.
 
 <indepth>
-Herleitung der Formel zur Impedanzübertragung:
+Dérivation de la formule pour le transfert d'impédance :
 $ P_p = P_s$
 $U_p \cdot I_p = U_s \cdot I_s$
-Für $U$ das Ohmsche Gesetz einsetzen: $U = I \cdot R$;
-$R$ wird durch $Z$ ersetzt
+Remplacer $U$ par la loi d'Ohm : $U = I \cdot R$ ;
+$R$ est remplacé par $Z$
 $(I_p \cdot Z_p) \cdot I_p = (I_s \cdot Z_s) \cdot I_s$
-Das Impedanzverhältnis auf einer Seite bilden:
-$ \frac{Z_p}{Z_s} = \frac{{I_s}^2}{{I_p}^2} = ü^2$
-Alternativ für $I$ das Ohmsche Gesetz einsetzen:
+Former le rapport d'impédance d'un côté :
+$ \frac{Z_p}{Z_s} = \frac{{I_s}^2}{{I_p}^2} = r^2$
+Alternativement, remplacer $I$ par la loi d'Ohm :
 $I = \frac{U}{R}$
-$R$ wird durch $Z$ ersetzt
+$R$ est remplacé par $Z$
 $\frac{U_p}{Z_p} \cdot U_p  = \frac{U_s}{Z_s} \cdot U_s$
-Das Impedanzverhältnis auf einer Seite bilden:
-$ \frac{Z_p}{Z_s} = \frac{{U_p}^2}{{U_s}^2} = ü^2$
+Former le rapport d'impédance d'un côté :
+$ \frac{Z_p}{Z_s} = \frac{{U_p}^2}{{U_s}^2} = r^2$
 </indepth>
 
 ---
 
-Als Beispiel betrachten wir eine endgespeiste Antenne, die wir in einem späteren Kapitel noch genauer untersuchen werden. Deren Eingangsimpedanz beträgt etwa $\qty{2450}{\ohm}$ und ist damit deutlich hochohmig. Sie soll an einen Sender mit einer Lastimpedanz von $\qty{50}{\ohm}$ angepasst werden.
+Prenons comme exemple une antenne alimentée à l'extrémité, que nous étudierons plus en détail dans un chapitre ultérieur. Son impédance d'entrée est d'environ $\qty{2450}{\ohm}$ et présente donc une impédance nettement élevée. Elle doit être adaptée à un émetteur avec une impédance de charge de $\qty{50}{\ohm}$.
 
 <margin>
-[picture:260:a_endgespeiste_antenne:Endgespeiste Antenne mit Impedanzanpassung durch einen Übertrager]
+[picture:260:a_endgespeiste_antenne:Antenne alimentée à l'extrémité avec adaptation d'impédance par un transformateur]
 </margin>
 
-Für die Impedanzübertragung von $\qty{50}{\ohm}$ auf $\qty{2450}{\ohm}$ ist das Verhältnis $Z_p:Z_s = \qty{50}{\ohm}:\qty{2450}{\ohm} = 1:49$. Das bedeutet $ü^2 = 1:49$ und damit $ü=\sqrt{1}:\sqrt{49}=1:7$. Das bedeutet, dass die Primärseite nur ein Siebtel der Windungen der Sekundärseite haben darf, damit die Impedanzanpassung gelingt, z.B. $N_p=1$ und $N_s=7$. In der Praxis wird üblicherweise ein Windungsverhältnis von $2:14$ verwendet (vgl. Abbildung [ref:a_unun]).
+Pour le transfert d'impédance de $\qty{50}{\ohm}$ à $\qty{2450}{\ohm}$, le rapport $Z_p:Z_s = \qty{50}{\ohm}:\qty{2450}{\ohm} = 1:49$. Cela signifie $r^2 = 1:49$ et donc $r=\sqrt{1}:\sqrt{49}=1:7$. Cela signifie que le côté primaire ne doit avoir qu'un septième des spires du côté secondaire pour que l'adaptation d'impédance réussisse, par exemple $N_p=1$ et $N_s=7$. En pratique, un rapport de spires de $2:14$ est généralement utilisé (cf. figure [ref:a_unun]).
 
 <margin>
-[photo:332:a_unun:Beispiel für einen Unun-Übertrager mit einem Windungsverhältnis von 2 zu 14, wobei die Primärseite und Sekundärseite zusammen bifilar (verdrillt) gewickelt sind]
+[photo:332:a_unun:Exemple d'un transformateur Unun avec un rapport de spires de 2 à 14, où le côté primaire et le côté secondaire sont enroulés ensemble de manière bifilaire (torsadée)]
 </margin>
 
-Die folgende Aufgabe entspricht im Wesentlichen dem zuvor betrachteten Beispiel. Für einen endgespeisten Dipol wird hier eine Eingangsimpedanz von etwa $\qty{2,5}{\kilo\ohm}$ angegeben. In der Praxis schwankt dieser Wert jedoch, abhängig von Umgebung und Aufbau, typischerweise im Bereich von etwa $\qty{2}{\kilo\ohm}$ bis $\qty{3}{\kilo\ohm}$. 
-Mit einem Windungsverhältnis von etwa $1:7$ lässt sich dennoch in der Regel eine ausreichend gute Anpassung an $\qty{50}{\ohm}$ erreichen.
+L'exercice suivant correspond essentiellement à l'exemple précédemment considéré. Pour un dipôle alimenté à l'extrémité, une impédance d'entrée d'environ $\qty{2,5}{\kilo\ohm}$ est indiquée ici. En pratique, cette valeur varie cependant, en fonction de l'environnement et de la structure, typiquement dans la plage d'environ $\qty{2}{\kilo\ohm}$ à $\qty{3}{\kilo\ohm}$.
+Avec un rapport de spires d'environ $1:7$, on peut néanmoins généralement obtenir une adaptation suffisamment bonne à $\qty{50}{\ohm}$.
 
 [question:AC306]
 
-Versuche nun, die folgenden Fragen selbständig mit deinem Wissen zu lösen.
+Essayez maintenant de résoudre les questions suivantes par vous-même avec vos connaissances.
 
 [question:AC305]
 [question:AC303]

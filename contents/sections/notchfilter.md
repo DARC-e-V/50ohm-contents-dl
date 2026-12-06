@@ -1,17 +1,17 @@
-Ein *Notch-Filter (Kerbfilter)* ist ein sehr schmalbandiges Filter, welches eine bestimmte Frequenz im NF-Spektrum des Empfangssignals unterdrücken soll. Dies dient zum Beispiel dazu einen störenden Träger in einer Übertragung gezielt auszublenden, den Rest der Übertragung jedoch nahezu unbeeinflusst hiervon zu lassen. Notchfilter können sowohl im NF-Bereich als auch im ZF-Bereich realisiert werden. Filter im ZF-Bereich haben hierbei den Vorteil, dass diese insbesondere stärkere Störsignale wirksamer unterdrücken und deren Einfluss auf die AGC reduzieren können.
+Un *filtre réjecteur (Notch-Filter)* est un filtre très étroit qui vise à supprimer une fréquence spécifique dans le spectre BF du signal reçu. Cela permet, par exemple, de masquer délibérément une porteuse perturbatrice dans une transmission tout en laissant le reste de la transmission presque inchangé. Les filtres réjecteurs peuvent être réalisés aussi bien dans la bande BF que dans la bande FI. Les filtres dans la bande FI présentent l'avantage de pouvoir supprimer plus efficacement les signaux parasites plus forts et de réduire leur influence sur l'ALC (contrôle automatique de gain).
 
 [question:EF215]
 
 <margin>
-[picture:242:frequenzverlauf_notchfilter:Filtercharakteristik eines Notch-Filters]
+[picture:242:frequenzverlauf_notchfilter:Caractéristique de fréquence d'un filtre réjecteur]
 </margin>
 
 ---
 
-Die Filtercharakteristik eines Notch-Filters ist derart gestaltet, dass nur ein kleiner Frequenzteil des NF-Signals sehr stark unterdrückt wird. Hierdurch ergibt sich eine Kerbe im Spektrum. Daher auch der Name Notch-Filter.
+La caractéristique de fréquence d'un filtre réjecteur est conçue de telle sorte qu'une petite partie de la fréquence du signal BF est fortement atténuée. Cela crée une encoche dans le spectre. D'où le nom de filtre réjecteur.
 
 [question:EF216]
 
 <tip>
-Viele moderne Geräte realisieren Notch-Filter mittels digitaler Filtertechnologie. Hierbei können oft Bandbreite sowie die Filtercharakteristik und Frequenz genau parametrisiert werden. Ein weiterer Vorteil sind in diesem Zusammenhang sog. Auto-Notch-Filter, die feste Trägerkomponenten im NF-Signal automatisch erkennen und automatisch ausblenden können.
+De nombreux appareils modernes réalisent les filtres réjecteurs à l'aide de technologies de filtrage numérique. Dans ce cas, la bande passante ainsi que la caractéristique et la fréquence du filtre peuvent souvent être paramétrées avec précision. Un autre avantage de cette approche est la possibilité d'utiliser des filtres réjecteurs automatiques (Auto-Notch), qui détectent automatiquement les composantes de porteuse fixes dans le signal BF et les masquent automatiquement.
 </tip>

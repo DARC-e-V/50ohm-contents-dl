@@ -7,12 +7,12 @@
 %     Näherung mehr. Weiterhin schematisch gleich gross
 %     dargestellt (physikalisch exakt gleiche Flächen hätten
 %     bei dieser Exzentrizität e=0.8 einen sehr grossen
-%     Öffnungswinkel nahe der Erde zur Folge, was für eine
+%     Öffnungswinkel nahe der Terre zur Folge, was für eine
 %     Prüfungsskizze unübersichtlich wäre).
 %  3. Geschwindigkeitspfeile zeigen jetzt in die tatsächliche
 %     Bahntangente (konsistente Umlaufrichtung), statt in
 %     zwei willkürliche, inkonsistente Richtungen.
-%  4. "grosse Halbachse a": Pfeil hatte vorher Länge 2a und war
+%  4. "grand axe a": Pfeil hatte vorher Länge 2a und war
 %     dennoch mit "a" beschriftet. Jetzt korrekt als Maßlinie
 %     mit Länge a (Zentrum -> Scheitelpunkt) ausserhalb der
 %     Ellipse dargestellt.
@@ -21,7 +21,7 @@
 %     transparenten Grau überdeckt werden.
 %  6. Leerer Brennpunkt ergänzt (Illustration des 1. Gesetzes:
 %     die Ellipse hat zwei Brennpunkte, nur einer enthält
-%     die Erde).
+%     die Terre).
 %  7. Zentrum der Ellipse markiert (Bezugspunkt für a).
 % ============================================================
 
@@ -84,16 +84,16 @@
 \draw[thick] (Earth) -- (S2);
 
 % ============================================================
-% Erde (im besetzten Brennpunkt)
+% Terre (im besetzten Brennpunkt)
 % ============================================================
 \filldraw[fill=blue!55, draw=blue!20!black, thick]
     (Earth) circle (0.42cm);
-\node[anchor=north] at (-\c,-0.6) {\textbf{Erde}};
+\node[anchor=north] at (-\c,-0.6) {\textbf{Terre}};
 
 % Zweiter Brennpunkt (unbesetzter Brennpunkt der Ellipse)
 \draw[gray!70, thick] (EmptyFocus) circle (0.12cm);
 \node[below=3pt, align=center, text width=1.7cm, font=\tiny, gray!40!black]
-    at (EmptyFocus) {zweiter Brennpunkt};
+    at (EmptyFocus) {deuxième foyer};
 
 % Zentrum der Ellipse
 \fill[black] (Center) circle (1.2pt);
@@ -109,10 +109,10 @@
 % Pfeillänge grob proportional zur Bahngeschwindigkeit, v ~ 1/r)
 % ============================================================
 \draw[very thick,->] (S1) -- ++(-0.429,0.344);
-\node[anchor=south west] at (3.92,2.70) {\textbf{langsamer}};
+\node[anchor=south west] at (3.92,2.70) {\textbf{plus lent}};
 
 \draw[very thick,->] (S2) -- ++(0.496,-0.061)
-    node[above right=1pt] {\textbf{schneller}};
+    node[above right=1pt] {\textbf{plus rapide}};
 
 % ============================================================
 % Beschriftung der beiden Flächen
@@ -127,31 +127,31 @@
 \draw[gray, thin, dashed] (0,-3.05) -- (0,-3.5);
 \draw[gray, thin, dashed] (\a,-3.05) -- (\a,-3.5);
 \draw[<->,thin] (0,-3.5) -- (\a,-3.5)
-    node[midway,below] {grosse Halbachse $a$};
+    node[midway,below] {grand axe $a$};
 
 \node[align=center] at (-3.3,-3.9)
     {$A_1=A_2$\\
-     (schematisch) gleiche Zeit};
+     (schématique) même durée};
 
 % ============================================================
 % Keplersche Gesetze
 % ============================================================
 \node[align=left, anchor=west] at (-5.2,4.15)
 {
-\textbf{1. Keplersches Gesetz}\\
-Der Satellit bewegt sich auf einer Ellipse.\\
-Die Erde befindet sich in einem Brennpunkt.
+\textbf{1. Première loi de Kepler}\\
+Le satellite se déplace sur une ellipse.\\
+La Terre se trouve dans un foyer.
 };
 
 \node[align=left, anchor=north west, text width=5.6cm] at (-5.2,-4.75)
 {
-\textbf{2. Keplersches Gesetz}\\
-In gleichen Zeiten werden gleiche Flächen überstrichen.
+\textbf{2. Deuxième loi de Kepler}\\
+Des surfaces égales sont balayées pendant des durées égales.
 };
 
 \node[align=left, anchor=north west] at (1.6,-4.75)
 {
-\textbf{3. Keplersches Gesetz}\\
+\textbf{3. Troisième loi de Kepler}\\
 $\displaystyle \frac{T^2}{a^3}=\mathrm{konstant}$
 };
 

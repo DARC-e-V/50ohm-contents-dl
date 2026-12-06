@@ -1,16 +1,15 @@
-% Hier wird der ganze Fähigkeitszeugnis, Rufzeichen, Zulassungs - Benennungs Erklärung - Kram eingefügt. Inkl Links zum eGov
+% Ici, toutes les informations sur le certificat de compétence, l’indicatif d’appel, l’autorisation et la désignation sont insérées, y compris les liens vers eGov.
 
-Wenn man jetzt diesen Kurs abgeschlossen und die Prüfung zum Funkamateur bestanden hat, dann erhält man einen *Prüfungsbescheid* sowie eine *Amateurfunk-Prüfungsbescheinigung* und darf sich Funkamateur nennen. Darf man damit dann eine Amateurfunkstelle betreiben? Eindeutig nein! Man braucht zusätzlich noch eine *Zulassung zur Teilnahme am Amateurfunkdienst*. Erst mit dem Zulassungsbescheid wird das persönliche Rufzeichen zugeteilt. 
+Une fois ce cours terminé et l’examen de radioamateur réussi, on reçoit un *avis d’examen* ainsi qu’un *certificat d’examen pour le service d’amateur* et on peut se nommer radioamateur. Peut-on alors exploiter une station radioamateur ? Non, absolument pas ! Il faut en plus une *autorisation de participation au service d’amateur*. Ce n’est qu’avec l’avis d’autorisation que l’indicatif d’appel personnel est attribué.
 
 <margin>
-[photo:91:n_zulassung_urkunde:Der Zulassungsbescheid zur Teilnahme am Amateurfunkdienst]
+[photo:91:n_zulassung_urkunde:Avis d’autorisation de participation au service d’amateur]
 </margin>
 
 [question:VC106]
 
-Wenn man die Gelegenheit hatte, Amateurfunkmagazine zu lesen, sind einem vielleicht schon Meldungen aufgefallen wie "Simon (14) und Sophie (11) haben am 8. Februar erfolgreich ihre Prüfung bei der Bundesnetzagentur Dortmund bestanden". Unser Amateurfunkgesetz kennt nämlich kein Mindestalter für Funkamateure. Im § 4 des AFuG heißt es dazu: "Jede natürliche Person mit Wohnsitz in Deutschland ist auf Antrag zur fachlichen Prüfung für Funkamateure zuzulassen."
+Si l’on a eu l’occasion de lire des magazines de radioamateurisme, on a peut-être remarqué des annonces comme « Simon (14 ans) et Sophie (11 ans) ont réussi leur examen à l’Agence fédérale des réseaux de Dortmund le 8 février ». En effet, notre loi sur le radioamateurisme ne prévoit pas d’âge minimum pour les radioamateurs. Le § 4 de l’AFuG précise à ce sujet : « Toute personne physique ayant son domicile en Allemagne peut, sur demande, être autorisée à passer l’examen technique pour les radioamateurs. »
 
 [question:VC108]
-
 
 [question:VN011]

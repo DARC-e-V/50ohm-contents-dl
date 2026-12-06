@@ -1,18 +1,18 @@
-Während in Städten die elektrische Energiezufuhr in Wohngebäuden und in Häusern unsichtbar im Boden verlegt ist, findet man in ländlichen Gebieten manchmal noch offene Zuleitungen, sogenannte Freileitungen. Diese enden am Hausgiebel oder einem Dachständer (Abbildung [ref:n_Dachstaender]) auf dem Hausdach und führen so die elektrische Energie vom Stromnetz zu. Manchmal gibt es auch Freileitungen in Hausnähe, die noch wesentlich höhere Spannungen tragen können, wie z. B. Hochspannungsleitungen.
+Alors que dans les villes, l'alimentation électrique des bâtiments et des maisons est invisible et enterrée, on trouve encore parfois en milieu rural des lignes aériennes ouvertes, appelées lignes aériennes. Ces lignes se terminent au pignon de la maison ou sur un support de toit (illustration [ref:n_Dachstaender]) sur le toit de la maison et acheminent ainsi l'énergie électrique du réseau vers le bâtiment. Il existe parfois également des lignes aériennes à proximité des habitations qui peuvent transporter des tensions encore bien plus élevées, comme par exemple des lignes à haute tension.
 
 ---
-Antennen müssen immer genügend Abstand zu elektrischen Freileitungen haben. Sie dürfen solche elektrischen Leitungen unter keinen Umständen berühren. 
+Les antennes doivent toujours être suffisamment éloignées des lignes aériennes électriques. Elles ne doivent en aucun cas entrer en contact avec ces lignes électriques.
 
 <danger>
-Wenn eine Antenne eine Energieversorgungsleitung berührt,  
-* besteht akute Gefahr von lebensgefährlichen Stromschlägen!
-* können gefährlich hohe Spannungen in die Funkanlage gelangen.
+Si une antenne entre en contact avec une ligne d'alimentation électrique,
+* il y a un risque immédiat de chocs électriques mortels !
+* des tensions dangereusement élevées peuvent pénétrer dans l'installation radio.
 </danger>
 
-Nicht nur beim Aufbau von Antennen muss ausreichend Abstand von Freileitungen eingehalten werden. Es muss auch unbedingt vermieden werden, dass sich Drähte oder Teile der Antenne zum Beispiel bei einem Sturm lösen und dann in Kontakt mit solchen Leitungen kommen oder auf Personen herunterfallen können.
+Il ne faut pas seulement respecter une distance suffisante par rapport aux lignes aériennes lors de l'installation des antennes. Il faut également veiller à ce que les fils ou les parties de l'antenne ne se détachent pas, par exemple lors d'une tempête, et n'entrent pas en contact avec de telles lignes ou ne tombent pas sur des personnes.
 
 [question:NK311]
 
 <margin>
-[photo:82:n_Dachstaender:Dachständer]
+[photo:82:n_Dachstaender:Support de toit]
 </margin>

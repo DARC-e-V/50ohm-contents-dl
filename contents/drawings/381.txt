@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Horizontale Linie mit einem Schaltzeichen mit einem nach rechts zeigenden Dreieck und einem senkrechten Strich an der Dreiecksspitze.
+1) Brève description : Ligne horizontale avec un symbole de circuit composé d'un triangle pointant vers la droite et d'une ligne verticale à la pointe du triangle.
 
-2) Ausführliche Beschreibung: Eine durchgehende horizontale Linie ist in der Mitte mit einem Schaltzeichen aus einem nach rechts zeigenden Dreieck und einem senkrechten Strich an der Dreiecksspitze unterbrochen. Es sind keine Beschriftungen, Maße, Achsen oder weiteren Bauteile vorhanden.
+2) Description détaillée : Une ligne horizontale continue est interrompue au centre par un symbole de circuit composé d'un triangle pointant vers la droite et d'une ligne verticale à la pointe du triangle. Aucune étiquette, mesure, axe ou autre composant n'est présent.

@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Rechteck, das eine Spule mit mehreren Wicklungen zeigt, ist auf der linken Seite dargestellt. Von der rechten Seite des Rechtecks verläuft eine dicke Linie diagonal nach rechts oben mit mehreren bogenförmigen Linien, die von dieser Linie ausgehen. Diese bogenförmigen Linien sind in einem gleichmäßigen Abstand zueinander angeordnet und mit kleinen Pfeilen versehen.
+Un rectangle représentant une bobine avec plusieurs enroulements est montré sur le côté gauche. Depuis le côté droit du rectangle, une ligne épaisse s'étend en diagonale vers le haut à droite avec plusieurs lignes courbes partant de celle-ci. Ces lignes courbes sont régulièrement espacées et munies de petites flèches.

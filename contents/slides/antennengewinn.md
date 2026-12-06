@@ -1,34 +1,34 @@
-## Richtwirkung
+## Directivité
 
-* *Isotropstrahler*: Hypothetische Antenne, die in alle Richtungen gleich stark abstrahlt
-* Eine reale Antenne weist eine Richtwirkung auf
-* In bestimmten Richtungen stärker als der Isotropstrahler
-* In bestimmten Richtungen schwächer als der Isotropstrahler
-* Die *Hauptstrahlrichtung* ist die Richtung mit dem maximalen Antennengewinn
+* *Radiateur isotrope* : Antenne hypothétique qui rayonne avec la même intensité dans toutes les directions
+* Une antenne réelle présente une directivité
+* Dans certaines directions, elle rayonne plus fortement que le radiateur isotrope
+* Dans d'autres directions, elle rayonne moins fortement que le radiateur isotrope
+* La *direction principale de rayonnement* est la direction où le gain d'antenne est maximal
 
 ---
-## Gewinn in dBi
+## Gain en dBi
 
-* Gewinn in eine Richtung gegenüber dem Isotropstrahler
-* Kann in $\unit{\dB}$ angegeben werden
-* Bei Bezug auf den Isotropstrahler wird *$\unit{\dBi}$* verwendet
+* Gain dans une direction par rapport au radiateur isotrope
+* Peut être exprimé en $\unit{\dB}$
+* Lorsqu'il est rapporté au radiateur isotrope, on utilise *$\unit{\dBi}$*
 
 ---
 
 [question:EG220]
 
 ---
-## Gewinn eines Halbwellendipols
+## Gain d'un dipôle demi-onde
 
-* Ein Halbwellendipol strahlt senkrecht zum Leiter um $\qty{2,15}{\dB}$ stärker ab als ein Isotropstrahler
-* Der Gewinn beträgt $\qty{2,15}{\dBi}$
+* Un dipôle demi-onde rayonne perpendiculairement au conducteur avec un gain de $\qty{2,15}{\dB}$ supérieur à celui d'un radiateur isotrope
+* Le gain est de $\qty{2,15}{\dBi}$
 
 ---
-## Gewinn in dBd
+## Gain en dBd
 
-* Bei anderen Antennen ist der Gewinn gegenüber einem Halbwellendipol interessant
-* Bei Bezug auf den Halbwellendipol wird *$\unit{\dBd}$* verwendet
-* Ein Halbwellendipol hat in Hauptstrahlrichtung einen Gewinn von $\qty{0}{\dBd}$ und $\qty{2,15}{\dBi}$
+* Pour d'autres antennes, le gain par rapport à un dipôle demi-onde est intéressant
+* Lorsqu'il est rapporté au dipôle demi-onde, on utilise *$\unit{\dBd}$*
+* Un dipôle demi-onde a un gain de $\qty{0}{\dBd}$ et $\qty{2,15}{\dBi}$ dans la direction principale de rayonnement
 
 ---
 [question:EG221]

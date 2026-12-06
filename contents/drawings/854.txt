@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung: Schematische Grafik mit einem regelmäßigen 3×3-Raster aus Kreisen, jeweils mit der Beschriftung „Si“ und vier blauen Punkten darum.
+1) Résumé court : Graphique schématique avec une grille régulière 3×3 de cercles, chacun portant l'inscription « Si » et quatre points bleus autour.
 
-2) Detaillierte Beschreibung: Auf weißem Hintergrund verlaufen drei vertikale und drei horizontale, dunkelgraue, gestrichelte Linien und bilden ein gleichmäßiges 3×3-Gitter. An jedem der neun Kreuzungspunkte befindet sich ein kleiner Kreis mit hellgrauem Rand und weißer Füllung; im Inneren steht in schwarzer Schrift „Si“. Auf dem Umfang jedes Kreises sind vier kleine blaue Punkte in den Richtungen oben, rechts, unten und links angeordnet. Die gestrichelten Linien führen durch die Kreise hindurch. Es gibt keine weiteren Beschriftungen, Achsen, Legenden oder Maßeinheiten.
+2) Description détaillée : Sur fond blanc, trois lignes verticales et trois horizontales, en gris foncé et pointillées, forment une grille 3×3 régulière. À chaque intersection se trouve un petit cercle au bord gris clair et fond blanc ; à l'intérieur, en noir, figure « Si ». Sur le pourtour de chaque cercle, quatre petits points bleus sont placés en haut, à droite, en bas et à gauche. Les lignes pointillées traversent les cercles. Aucune autre inscription, axe, légende ou unité de mesure n'est présente.

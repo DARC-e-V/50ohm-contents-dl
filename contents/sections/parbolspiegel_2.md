@@ -1,18 +1,18 @@
-Im Punkt vor dem Parabolspiegel wo die Wellen gebündelt werden, wird die sogenannte *Erregerantenne* platziert. Da Parabolspiegel wie bereits erläutert vor allem für Mikrowellen eingesetzt werden, werden vor allem jene Antennen als Erregerantenne eingesetzt, die im Mikrowellenbereich geeignet sind. Neben Dipolen sind dies *Helixantennen*, die eine zirkulare Polarisation erzeugen, und auch *Hornstrahler*, die z. B. mit einem Hohlleiter gespeist werden können.
+Au point focal du réflecteur parabolique où les ondes sont concentrées, on place ce qu’on appelle l’*antenne d’excitation*. Comme les réflecteurs paraboliques sont utilisés principalement pour les micro-ondes, on utilise surtout des antennes adaptées à cette gamme de fréquences. Outre les dipôles, on utilise notamment les *antennes hélicoïdales*, qui génèrent une polarisation circulaire, ainsi que les *antennes cornet*, qui peuvent être alimentées par un guide d’ondes.
 
 <margin>
-[picture:850:a_parabol:Parabolspiegel mit Erregerantenne]
-[picture:1105:a_hornstrahler:Hornstrahler]
+[picture:850:a_parabol:Réflécteur parabolique avec antenne d’excitation]
+[picture:1105:a_hornstrahler:Antenne cornet]
 % TODO: Bild Helixantenne
 </margin>
 
 <indepth>
-*Hohlleiter* sind Metallrohre, in denen Mikrowellen geleitet werden. Vereinfacht gesagt wird die Welle an den metallischen Außenwänden reflektiert und gelangt so z. B. in ein Horn, aus dem die Welle abgestrahlt wird bzw. von dem einfallende Wellen empfangen und in den Hohlleiter geleitet werden.
+*Les guides d’ondes* sont des tubes métalliques dans lesquels les micro-ondes sont guidées. En simplifiant, l’onde est réfléchie sur les parois métalliques externes et parvient ainsi, par exemple, dans un cornet d’où elle est rayonnée ou par lequel les ondes incidentes sont reçues et dirigées vers le guide d’ondes.
 </indepth>
 
 [question:AG225]
 
-Zur Beantwortung der folgenden Fragen kann die Formel für den Gewinn einer Parabolantenne aus der Formelsammlung herangezogen werden:
+Pour répondre aux questions suivantes, on peut utiliser la formule du gain d’une antenne parabolique tirée du recueil de formules :
 
 $ g_{\mathrm{i}} = 10 \cdot \log_{10} \left[\left(\frac{\pi\cdot d}{\lambda}\right)^2 \cdot \eta \right]~\unit{\dB} $
 

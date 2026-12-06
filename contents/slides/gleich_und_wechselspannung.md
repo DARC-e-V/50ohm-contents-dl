@@ -1,64 +1,62 @@
-%ARK: Grundhelvetisierung durchgeführt
-
-## Einführung in die elektrische Spannung
+## Introduction à la tension électrique
 <left>
-[picture:713:n_frequenz_elektrische_ladungen:Positiv und negativ geladene Teilchen gleichverteilt in einem Gegenstand.]
+[picture:713:n_frequenz_elektrische_ladungen:Particules chargées positivement et négativement réparties uniformément dans un objet.]
 </left>
 <right>
-* Alle Stoffe bestehen aus winzigen Teilchen, die elektrisch geladen sind
-* Manche sind "positiv" (Plus) geladen
-* Manche sind "negativ" (Minus) geladen
+* Tous les matériaux sont constitués de minuscules particules chargées électriquement
+* Certaines sont chargées « positivement » (plus)
+* Certaines sont chargées « négativement » (moins)
 </right>
 
 <note>
-Das genügt für HB3, wir sind genau genug, um das Prinzip zu verstehen, gehen aber nicht auf die Teilchenphysik ein.
+C'est le niveau Classe N – nous sommes suffisamment précis pour comprendre le principe, mais nous n'entrons pas dans la physique des particules.
 </note>
 
 ---
 
 <left>
-[picture:710:n_ladungen:Anziehung und Abstoßung von Ladungen]
+[picture:710:n_ladungen:Attraction et répulsion des charges]
 </left>
 <right>
-* Gleich geladene Teilchen stoßen sich ab
-* Unterschiedliche Ladungen ziehen sich an
-* Die meisten Gegenstände sind elektrisch ausgeglichen
+* Les particules de même charge se repoussent
+* Les charges différentes s'attirent
+* La plupart des objets sont électriquement équilibrés
 </right>
 <note>
-Außer, man bekommt "einen gewischt".
+Sauf quand on reçoit « une décharge ».
 </note>
 ---
 
-## Ladungstrennung
+## Séparation des charges
 
-* Ladungen lassen sich gezielt trennen
-* In einer Batterie, Solarzelle oder einem Windkraftwerk
-* Ladungen versuchen wieder zusammenzukommen
-* Es liegt eine elektrische *Spannung* vor
-* Geräte zur Trennung von Ladungen heißen *Spannungsquelle*
+* Les charges peuvent être séparées de manière ciblée
+* Dans une batterie, une cellule solaire ou une éolienne
+* Les charges tentent de se rejoindre
+* Il existe une *tension* électrique
+* Les dispositifs servant à séparer les charges s'appellent des *sources de tension*
 
 ---
 
-## Spannungsquelle
+## Source de tension
 
-* Der positiv geladene Anschluss heißt Pluspol
-* Der negativ geladene Anschluss heißt Minuspol
-* Die Spannung kann unterschiedlich groß sein
-* Spannungsquellen, bei denen die Pole ständig zwischen positiver und negativer Spannung schwingen, erzeugen Wechselspannung
+* Le pôle chargé positivement s'appelle pôle positif
+* Le pôle chargé négativement s'appelle pôle négatif
+* La tension peut être de différentes valeurs
+* Les sources de tension dont les pôles oscillent constamment entre une tension positive et négative produisent une tension alternative
 
 <fragment>
-Die elektrische Spannung wird in der Einheit Volt mit der Abkürzung $\unit{V}$ gemessen.
+La tension électrique se mesure en volts, avec l'unité $\unit{V}$.
 </fragment>
 
 ---
 
-## Elektrischer Verbraucher
+## Récepteur électrique
 
 <left>
-[picture:714:n_frequenz_strom_fliesst:Die Pole einer Batterie, am Minus-Pol befindet sich ein Überschuss an negativen Ladungen und am Plus-Pol ein Überschuss an positiven Ladungen, die Pole der Batterie sind verbunden, daher kann der Strom durch den Verbraucher fließen.]
+[picture:714:n_frequenz_strom_fliesst:Les pôles d'une batterie, le pôle négatif présente un excès de charges négatives et le pôle positif un excès de charges positives, les pôles de la batterie sont reliés, donc le courant peut circuler à travers le récepteur.]
 </left>
 <right>
-* Wird ein elektrischer Verbraucher zwischen beiden Polen angeschlossen, bewegen sich die Ladungen
-* Es fließt ein elektrischer Strom
-* Die Ladungsbewegung endet bei einem Ausgleich der Ladungsträger an den Polen
+* Si un récepteur électrique est branché entre les deux pôles, les charges se déplacent
+* Un courant électrique circule
+* Le mouvement des charges cesse lorsque les porteurs de charge s'équilibrent aux pôles
 </right>

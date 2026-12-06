@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Schaltplan mit verschiedenen elektronischen Bauteilen: Am linken unteren Rand ist eine Diode dargestellt. Oben gibt es eine Plusmarkierung. Weiter rechts sind zwei Rechtecke mit diagonalen Linien, die Transistoren darstellen können. Es gibt mehrere durchgezogene und gestrichelte Leitungen, die die Bauteile miteinander verbinden. Rechte Kreise und Verbindungspunkte sind ebenfalls sichtbar. Außerdem sind vertikale und horizontale Striche dargestellt, die vermutlich Anschlüsse symbolisieren.
+Schéma électrique avec divers composants électroniques : en bas à gauche se trouve une diode. En haut, il y a une marque de plus. Plus à droite, deux rectangles avec des lignes diagonales représentent des transistors. Plusieurs lignes pleines et pointillées relient les composants entre eux. Des cercles à droite et des points de connexion sont également visibles. De plus, des traits verticaux et horizontaux représentent probablement des connexions.

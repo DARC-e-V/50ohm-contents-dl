@@ -1,19 +1,19 @@
-Wenn auf Kurzwelle eine besondere oder seltene Station ruft, dann dauert es oft nicht lange, bis sich diese Information über das Internet verbreitet. Plötzlich versuchen dutzende oder hunderte Funkamateure gleichzeitig auf die Rufe dieser Station zu antworten. Ein sogenanntes *Pile-Up* entsteht.
+Lorsqu’une station particulière ou rare émet sur ondes courtes, il n’est pas rare que cette information se propage rapidement sur Internet. Soudainement, des dizaines, voire des centaines de radioamateurs tentent de répondre simultanément à l’appel de cette station. On parle alors d’un *pile-up*.
 
 <wordorigin>
-Der Begriff *Pile-Up* kommt vom englischen Verb "to pile up", was soviel bedeutet wie "sich aufstapeln" oder "sich türmen". Was sich hier aufstapelt oder türmt, sind die immer mehr werdenden Funkamateure, die alle das gleiche Ziel verfolgen: Eine Verbindung mit der begehrten Station herzustellen.
+Le terme *pile-up* vient du verbe anglais « to pile up », qui signifie « s’entasser » ou « s’accumuler ». Ce qui s’entasse ici, ce sont les radioamateurs de plus en plus nombreux qui poursuivent le même objectif : établir une liaison avec la station convoitée.
 </wordorigin>
 
 <indepth>
-Informationen über interessante Station werden im Internet über sogenannte *DX-Cluster* verbreitet. Das sind Plattformen, auf denen Funkamateure das Rufzeichen und die Frequenz von gerade aktiven Stationen veröffentlichen können.
+Les informations concernant les stations intéressantes sont diffusées sur Internet via des *clusters DX*. Il s’agit de plateformes où les radioamateurs peuvent publier l’indicatif d’appel et la fréquence des stations actives.
 </indepth>
 
-Je mehr Funkamateure gleichzeitig auf einen CQ-Ruf antworten, umso schwieriger wird es, einzelne Rufzeichen zu verstehen. Für ein geordnetes Abarbeiten von Pile-Ups haben sich daher bestimmte Techniken entwickelt:
-* Aufruf nach Ziffern: Der CQ-Ruf wird auf bestimmte Ziffern im Rufzeichen beschränkt, beispielsweise durch "*only number* 5" (nur Ziffer 5) auf Rufzeichen, die eine 5 zwischen Präfix und Suffix enthalten. Wenn sich alle an die Aufforderung halten, antworten im Schnitt nur noch ein Zehntel der interessierten Funkamateure gleichzeitig. Die Ziffern werden in der Regel der Reihe nach aufgerufen.
-* Aufruf nach Ländern oder Kontinenten: Wird z. B. mit dem Zusatz "Asia only" gerufen, sollen nur Stationen aus Asien antworten.
-* *Listenbetrieb:* Eine andere Station nimmt die Kontaktwünsche auf und erstellt eine Liste, die von der begehrten Station abgearbeitet wird.
-* *Split-Betrieb:* Es soll auf einer anderen Frequenz geantwortet werden als gerufen wird. Dieses Verfahren behandeln wir erst nach den folgenden Fragen im nächsten Abschnitt näher.
+Plus il y a de radioamateurs qui répondent simultanément à un appel CQ, plus il devient difficile de distinguer les différents indicatifs d’appel. Pour gérer de manière ordonnée ces pile-ups, des techniques spécifiques ont été développées :
+* Appel par chiffres : L’appel CQ est restreint à certains chiffres dans l’indicatif d’appel, par exemple avec la mention « *only number* 5 » (uniquement le chiffre 5) pour les indicatifs contenant un 5 entre le préfixe et le suffixe. Si tous respectent cette consigne, en moyenne, seulement un dixième des radioamateurs intéressés répondent simultanément. Les chiffres sont généralement appelés dans l’ordre.
+* Appel par pays ou continents : Par exemple, avec la mention « Asia only », seules les stations d’Asie sont invitées à répondre.
+* *Fonctionnement en liste* : Une autre station recueille les demandes de contact et établit une liste qui sera traitée par la station convoitée.
+* *Fonctionnement en split* : Il est demandé de répondre sur une fréquence différente de celle de l’appel. Cette méthode sera abordée plus en détail dans la section suivante, après les questions ci-dessous.
 
 [question:BE305]
 [question:BE306]
-
+[question:BE307]

@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Schaltplan zeigt einen großen Kreis mit einem kleineren Kreis darin. Oben rechts am großen Kreis ist ein Pfeil mit einem Doppellinien-Symbol, das einen variablen Kondensator darstellen könnte. Unten hängt ein zylindrisches Element mit einer nach unten verlaufenden Linie.
+Un schéma électrique montre un grand cercle avec un petit cercle à l'intérieur. En haut à droite du grand cercle, une flèche avec un symbole à double ligne pourrait représenter un condensateur variable. En bas, un élément cylindrique est suspendu à une ligne qui se prolonge vers le bas.

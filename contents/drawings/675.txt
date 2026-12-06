@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Kurzfassung: Blockdiagramm mit einem beschrifteten Block „Quellencodierer“ zwischen einem Eingangs- und einem Ausgangspfeil.
+Version courte : Diagramme en blocs avec un bloc étiqueté « Codeur de source » entre une flèche d’entrée et une flèche de sortie.
 
-Detailbeschreibung: Eine waagerechte Linie verläuft von links nach rechts. Links zeigt ein Pfeil nach rechts auf einen quadratischen Block. Über dem Block steht der Text „Quellencodierer“. Im Inneren des Quadrats verläuft eine diagonale Linie von links unten nach rechts oben. Unter dem Block steht mittig der Text „01“. Vom rechten Rand des Quadrats führt die waagerechte Linie weiter und endet in einem nach rechts gerichteten Pfeil. Weitere Beschriftungen oder Achsen sind nicht vorhanden.
+Description détaillée : Une ligne horizontale s’étend de gauche à droite. À gauche, une flèche orientée vers la droite pointe vers un bloc carré. Au-dessus du bloc figure le texte « Codeur de source ». À l’intérieur du carré, une ligne diagonale va du coin inférieur gauche au coin supérieur droit. Sous le bloc, centré, figure le texte « 01 ». Depuis le bord droit du carré, la ligne horizontale se poursuit et se termine par une flèche orientée vers la droite. Aucune autre étiquette ou axe n’est présent.

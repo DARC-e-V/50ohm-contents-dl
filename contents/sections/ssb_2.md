@@ -1,23 +1,26 @@
-Wir haben gelernt, dass bei der Amplitudenmodulation neben dem Träger zwei Seitenbänder entstehen, ein unteres (LSB) und ein oberes (USB), in denen die gesamte Information des Modulationssignals enthalten ist, während der Träger selbst keine Information überträgt. Da beide Seitenbänder die gleiche Information enthalten, reicht es aus, nur eines davon zu senden und den Träger zu unterdrücken (vgl. Abbildung [ref:e_ssb_einzelsignal]). Dieses Verfahren nennt man Einseitenbandmodulation beziehungsweise Single Sideband (SSB). Der Vorteil von SSB besteht darin, dass keine Sendeleistung für den Träger und das zweite Seitenband verschwendet wird, wodurch die gesamte Leistung effizient für die Informationsübertragung genutzt werden kann und gleichzeitig die benötigte Bandbreite deutlich geringer ist als bei AM.
+Nous avons appris que dans la modulation d'amplitude, en plus de la porteuse, deux bandes latérales se forment : une inférieure (LSB) et une supérieure (USB), qui contiennent toutes les informations du signal de modulation, tandis que la porteuse elle-même ne transmet aucune information. Comme les deux bandes latérales contiennent les mêmes informations, il suffit d’en transmettre une seule et de supprimer la porteuse (cf. figure [ref:e_ssb_am_modulation]). Cette méthode s’appelle modulation à bande latérale unique ou Single Sideband (SSB). L’avantage de la SSB réside dans le fait qu’aucune puissance d’émission n’est gaspillée pour la porteuse et la seconde bande latérale, ce qui permet d’utiliser toute la puissance de manière efficace pour la transmission d’informations et réduit considérablement la bande passante nécessaire par rapport à l’AM.
 
 
-Bei der Einseitenbandmodulation (SSB) enthält das Sendesignal – abhängig vom am Transceiver gewählten Seitenband – entweder die Trägerfrequenz plus der NF-Modulationsfrequenz (bei USB) oder die Trägerfrequenz minus der NF-Modulationsfrequenz (bei LSB). Die Abbildung [ref:e_ssb_einzelsignal] zeigt hierfür zwei Beispiele: Moduliert man einen Sender mit der Trägerfrequenz $\qty{7,100}{\mega\hertz}$ mit einem NF-Signal von $\qty{1}{\kilo\hertz}$ in USB, so wird vom Sender eine Frequenz von $\qty{7,100}{\mega\hertz} + \qty{1}{\kilo\hertz} = \qty{7,101}{\mega\hertz}$ abgestrahlt. Moduliert man den Sender hingegen in LSB, so wird vom Sender eine Frequenz von $\qty{7,100}{\mega\hertz} -\qty{1}{\kilo\hertz} = \qty{7,099}{\mega\hertz}$ abgestrahlt.
+Dans la modulation à bande latérale unique (SSB), le signal émis – selon la bande latérale choisie sur l’émetteur-récepteur – contient soit la fréquence porteuse plus la fréquence de modulation BF (en USB), soit la fréquence porteuse moins la fréquence de modulation BF (en LSB). La figure [ref:e_ssb_einzelsignal] montre deux exemples : si l’on module un émetteur avec une fréquence porteuse de $\qty{7,100}{\mega\hertz}$ à l’aide d’un signal BF de $\qty{1}{\kilo\hertz}$ en USB, l’émetteur émet une fréquence de $\qty{7,100}{\mega\hertz} + \qty{1}{\kilo\hertz} = \qty{7,101}{\mega\hertz}$. Si l’on module l’émetteur en LSB, celui-ci émet une fréquence de $\qty{7,100}{\mega\hertz} -\qty{1}{\kilo\hertz} = \qty{7,099}{\mega\hertz}$.
+
 
 <margin>
-[picture:1056:e_ssb_einzelsignal:Seitenbänder bei AM und SSB]
+[picture:1056:e_ssb_einzelsignal:Bandes latérales en AM et SSB]
 </margin>
 
-Die folgenden Fragen können nach diesem Schema gelöst werden.
+Les questions suivantes peuvent être résolues selon ce schéma.
+
 
 [question:EE203]
 [question:EE204]
 
 ---
 
-AM-Signale übertragen beide Seitenbänder und den Träger und haben daher eine Bandbreite von etwas mehr als dem Doppelten des modulierenden NF-Signals (vgl. Abbildung [ref:e_ssb_einzelsignal]). Die Bandbreite eines SSB-Signals entspricht in etwa der Bandbreite des modulierenden NF-Signals (nach Filterung und Begrenzung der Bandbreite des NF-Signals). Bei SSB werden auch Signalanteile unterhalb von $\qty{300}{\hertz}$ und der Träger ($\qty{0}{\hertz}$) nicht übertragen und unterdrückt. Daher hat SSB etwas weniger als die halbe Bandbreite von AM.
+Les signaux AM transmettent les deux bandes latérales et la porteuse, ce qui leur confère une bande passante d’un peu plus du double de celle du signal BF modulant (cf. figure [ref:e_ssb_einzelsignal]). La bande passante d’un signal SSB correspond approximativement à celle du signal BF modulant (après filtrage et limitation de la bande passante du signal BF). En SSB, les composantes du signal en dessous de $\qty{300}{\hertz}$ et la porteuse ($\qty{0}{\hertz}$) ne sont pas transmises ni transmises, ce qui réduit encore davantage la bande passante nécessaire par rapport à l’AM.
+
 
 <margin>
-[picture:743:e_ssb_einzelsignal:Seitenbänder bei AM und SSB]
+[picture:743:e_ssb_einzelsignal:Bandes latérales en AM et SSB]
 </margin>
 
 [question:EE202]
@@ -25,28 +28,37 @@ AM-Signale übertragen beide Seitenbänder und den Träger und haben daher eine 
 
 ---
 
-Wie wir bereits im Abschnitt [sec:morsetelegrafie] beim Thema Morsetelegrafie mit *Continuous Wave* (CW) gelernt haben, wird dabei ein konstanter Hochfrequenzträger in einem bestimmten Rhythmus ein- und ausgeschaltet. CW-Signale benötigen im Vergleich zu sprachmodulierten Signalen wie AM und SSB die geringste Bandbreite. Dies liegt daran, dass bei CW lediglich eine einzige Frequenz getastet wird und nicht, wie bei Sprachsignalen, mehrere Frequenzanteile eines NF-Signals gleichzeitig übertragen werden müssen.
+Comme nous l’avons déjà appris dans la classe N sur le thème de la télégraphie Morse avec *Continuous Wave* (CW), celle-ci consiste à allumer et éteindre un signal haute fréquence constant selon un rythme déterminé. Les signaux CW nécessitent, comparés aux signaux modulés en parole comme l’AM et la SSB, la bande passante la plus faible. Cela s’explique par le fait que dans le cas du CW, seule une fréquence unique est manipulée, et non plusieurs composantes de fréquence d’un signal BF devant être transmises simultanément, comme c’est le cas pour les signaux vocaux.
+
 
 <indepth>
-Die Bandbreite von CW-Signalen ist von der Zeichengeschwindigkeit (Geschwindigkeit der Tastung) abhängig und beträgt bei durchschnittlichen Gebegeschwindigkeiten von 20 Wörtern pro Minute (100 Zeichen pro Minute) ca. $\qty{300}{\hertz}$.
+La bande passante des signaux CW dépend de la vitesse de transmission (vitesse de manipulation) et atteint environ $\qty{300}{\hertz}$ pour des vitesses de manipulation moyennes de 20 mots par minute (100 caractères par minute).
 </indepth>
 
 [question:EE207]
 
-Um Störungen benachbarter Stationen im Frequenzband zu vermeiden, sollte die belegte Bandbreite eines SSB-Signals auf maximal etwa $\qty{2,7}{\kilo\hertz}$ begrenzt werden. Diese Bandbreite ist für eine gute Sprachverständlichkeit vollkommen ausreichend. Aus diesem Grund wird das NF-Signal des Mikrofons im Sender bandbegrenzt: Frequenzanteile unterhalb von etwa $\qty{300}{\hertz}$ sowie oberhalb von etwa $\qty{3}{\kilo\hertz}$ werden unterdrückt, da sie nur wenig zur Sprachverständlichkeit beitragen.
+
+Pour éviter les interférences avec les stations voisines dans la bande de fréquences, la bande passante occupée d’un signal SSB doit être limitée à environ $\qty{2,7}{\kilo\hertz}$. Cette bande passante est largement suffisante pour une bonne intelligibilité de la parole. C’est pourquoi le signal BF du microphone est limité en bande passante dans l’émetteur : les composantes de fréquence en dessous d’environ $\qty{300}{\hertz}$ ainsi qu’au-dessus d’environ $\qty{3}{\kilo\hertz}$ sont supprimées, car elles contribuent peu à l’intelligibilité de la parole.
+
 
 [question:EJ211]
 [question:EJ210]
 
-In der Praxis besitzen SSB-Filter zur Erzeugung eines SSB-Signals häufig eine Bandbreite von nur etwa $\qty{2,4}{\kilo\hertz}$. Auch diese geringere Bandbreite reicht in vielen Fällen für eine gute Sprachverständlichkeit aus und ermöglicht zugleich eine noch effizientere Nutzung des verfügbaren Frequenzspektrums.
+
+En pratique, les filtres SSB utilisés pour générer un signal SSB ont souvent une bande passante d’environ $\qty{2,4}{\kilo\hertz}$. Même cette bande passante réduite est suffisante dans de nombreux cas pour une bonne intelligibilité de la parole et permet en même temps une utilisation encore plus efficace du spectre de fréquences disponible.
+
 
 [question:EF310]
 
-Störungen benachbarter Stationen können auch durch sog. *Splatter* auftreten, die durch eine zu hoch eingestellte Mikrofonverstärkung und somit Übersteuerung der NF-Stufen erfolgen können. Im Sendesignal wirkt sich dies so aus, dass die Bandbreite der SSB-Übertragung steigt, was andere Stationen stören kann.
+
+Les interférences avec les stations voisines peuvent également être causées par ce qu’on appelle le *splatter*, qui résulte d’un gain du microphone trop élevé et donc d’une surmodulation des étages BF. Dans le signal émis, cela se traduit par une augmentation de la bande passante de la transmission SSB, ce qui peut perturber d’autres stations.
+
 
 [question:EJ215]
 
-Eine zu geringe Mikrofonverstärkung (NF-Amplitude) führt zu einer geringeren Modulation des SSB-Senders, was eine Verkleinerung der Ausgangsleistung zur Folge hat. Daher ist es wichtig, dass die Mikrofonverstärkung für gute Kommunikation in SSB optimal angepasst wird (nicht zu groß und nicht zu klein). Im Kapitel Dynamikkompressor gehen wir darauf nochmal genauer ein. 
+
+Un gain du microphone trop faible (amplitude BF) entraîne une modulation insuffisante de l’émetteur SSB, ce qui réduit la puissance de sortie. Il est donc important d’ajuster correctement le gain du microphone pour une bonne communication en SSB (ni trop élevé, ni trop faible). Nous aborderons ce point plus en détail dans le chapitre sur le compresseur de dynamique.
 
 [question:EE206]
+
 [question:EE205]

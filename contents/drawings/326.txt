@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Perspektivische Darstellung einer Richtantenne mit fünf horizontalen Elementen. Die Antenne ist an einem vertikalen Mast auf einem Gitterturm befestigt.
+1) Description courte : Représentation en perspective d'une antenne directionnelle avec cinq éléments horizontaux. L'antenne est fixée à un mât vertical monté sur une tour en treillis.
 
-2) Ausführliche Beschreibung: Die Abbildung zeigt eine Richtantenne bestehend aus einem horizontalen Träger mit drei kürzeren horizontalen Elementen links, einem horizontalen Schleifenelement und einem längeren horizontalen Element rechts davon. Die Antenne ist an einem vertikalen Mast auf einem Gitterturm befestigt.
+2) Description détaillée : L'illustration montre une antenne directionnelle composée d'un boom horizontal portant trois éléments horizontaux plus courts à gauche, un élément en boucle horizontale et un élément horizontal plus long à droite. L'antenne est fixée à un mât vertical monté sur une tour en treillis.

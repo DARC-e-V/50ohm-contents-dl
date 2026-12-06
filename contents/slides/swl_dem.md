@@ -1,35 +1,35 @@
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-# Deutscher Empfangsmeister
+# Maître récepteur allemand
 
 <right>
-Der **Deutsche Empfangsmeister (DEM)** ist eine Auszeichnung des DARC für langjährige und vielseitige Tätigkeit als Empfangsamateur.
+Le **Maître récepteur allemand (DEM)** est une distinction décernée par le DARC pour une activité de longue durée et variée en tant que radioamateur récepteur.
 </right>
 <left>
-[photo:349:swl_dem_urkunde:Urkunde Deutscher Empfangsmeister in Gold]
+[photo:349:swl_dem_urkunde:Diplôme du Maître récepteur allemand en or]
 </left>
 
 ---
 
-# DEM in Bronze
+# DEM en bronze
 
-Zu den Voraussetzungen gehören unter anderem:
+Parmi les conditions requises figurent notamment :
 
-- Mitgliedschaft im DARC oder VFDB
-- mindestens ein Jahr SWL-Tätigkeit
-- ein DE-Kennzeichen
-- Empfangsmöglichkeiten auf fünf Amateurfunkbändern
-- das DLD-SWL 100
-- die geforderten bestätigten Empfangsberichte
+- Être membre du DARC ou du VFDB
+- Avoir exercé une activité de SWL pendant au moins un an
+- Posséder un indicatif DE
+- Disposer de possibilités de réception sur cinq bandes de radioamateur
+- Avoir obtenu le DLD-SWL 100
+- Présenter les rapports de réception confirmés exigés
 
 ---
 
-# Weitere Stufen
+# Autres niveaux
 
-Für DEM in Silber und Gold steigen die Anforderungen an Dauer, Diplome und bestätigte Empfangsberichte.
+Pour le DEM en argent et en or, les exigences augmentent en termes de durée, de diplômes et de rapports de réception confirmés.
 
-Empfangsmeister erhalten ein Kennzeichen aus einem **DE0-Bereich**.
+Les maîtres récepteurs reçoivent un indicatif issu d’un **domaine DE0**.
 
-Die aktuellen Bedingungen findest du unter:
+Les conditions actuelles sont disponibles sur :
 
 [50ohm.de/swl](https://50ohm.de/swl/)

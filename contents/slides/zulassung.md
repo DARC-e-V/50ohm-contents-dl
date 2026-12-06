@@ -1,18 +1,18 @@
-### Prüfungsbescheinigung
+### Attestation d’examen
 
-* Nach bestandener Prüfung erhält man einen *Prüfungsbescheid* sowie eine *Amateurfunk-Prüfungsbescheinigung* und darf sich Funkamateur nennen
-* Damit darf man aber noch keine Amateurfunkstelle betreiben!
+* Après avoir réussi l’examen, on reçoit un *avis d’examen* ainsi qu’une *attestation d’examen pour le radioamateurisme* et on peut se nommer radioamateur
+* Cependant, cela ne permet pas encore d’exploiter une station de radioamateur !
 
 ---
 
-### Zulassung
+### Autorisation
 
 <left>
-* Zusätzlich notwendig: die *Zulassung zur Teilnahme am Amateurfunkdienst*
-* Erst mit dem Zulassungsbescheid wird das persönliche Rufzeichen zugeteilt
+* Nécessaire en plus : l’*autorisation de participer au service d’amateur*
+* C’est seulement avec l’attestation d’autorisation que l’indicatif d’appel personnel est attribué
 </left>
 <right>
-[photo:91:n_zulassung_urkunde:Die Zulassungsurkunde]
+[photo:91:n_zulassung_urkunde:L’attestation d’autorisation]
 </right>
 
 ---
@@ -20,8 +20,8 @@
 
 ---
 
-* Das Amateurfunkgesetz kennt kein Mindestalter für Funkamateure
-* Nach § 4 AFuG ist jede natürliche Person mit Wohnsitz in Deutschland auf Antrag zur fachlichen Prüfung für Funkamateure zuzulassen
+* La loi sur le radioamateurisme ne prévoit pas d’âge minimum pour les radioamateurs
+* Selon le § 4 AFuG, toute personne physique ayant son domicile en Allemagne peut, sur demande, être admise à l’examen technique pour les radioamateurs
 
 ---
 [question:VC108]

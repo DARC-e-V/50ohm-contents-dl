@@ -1,9 +1,9 @@
-## Impedanztransformation im Speisekabel
+## Transformation d’impédance dans la ligne d’alimentation
 
-* Wellenwiderstand ungleich Lastwiderstand führt neben Stehwellen zu Impedanztransformation
-* Signalquelle "sieht" an den Kabelenden unterschiedliche Widerstände
-* $\lambda/4$-Leitungen transformieren kleine in große und große in kleine Wirkwiderstände
-* $\lambda/2$-Leitungen bewirken keine Impedanztransformation
+* Une impédance caractéristique différente de la résistance de charge entraîne, en plus des ondes stationnaires, une transformation d’impédance
+* La source de signal « voit » des résistances différentes aux extrémités du câble
+* Les lignes de $\lambda/4$ transforment les petites résistances en grandes et les grandes en petites
+* Les lignes de $\lambda/2$ ne provoquent aucune transformation d’impédance
 
 ---
 [question:AG412]
@@ -12,14 +12,14 @@
 [question:AG416]
 ---
 
-### Speisung bei Halb- und Ganzwellendipolen
+### Alimentation des dipôles demi-onde et onde entière
 
 <left>
-[picture:312:a_impedanztransformation_speiseleitung:Halbwellendipol mit Impedanztransformation über Speiseleitung]
+[picture:312:a_impedanztransformation_speiseleitung:Dipôle demi-onde avec transformation d’impédance via la ligne d’alimentation]
 </left>
 <right>
-* Halbwellendipol: stromgespeist (niederohmig)
-* Ganzwellendipol: spannungsgespeist (hochohmig)
+* Dipôle demi-onde : alimentation par courant (faible impédance)
+* Dipôle onde entière : alimentation par tension (impédance élevée)
 </right>
 
 ---
@@ -32,17 +32,17 @@
 [question:AG415]
 ---
 
-### Berechnung des Wellenwiderstands
-* Für eine gezielte Impedanztransformation gilt: $Z = \sqrt{Z_\mathrm{E} \cdot Z_\mathrm{A}}$
-* Der Wellenwiderstand ergibt sich als geometrisches Mittel aus Speise- und Lastwiderstand
+### Calcul de l’impédance caractéristique
+* Pour une transformation d’impédance ciblée, on a : $Z = \sqrt{Z_\mathrm{E} \cdot Z_\mathrm{A}}$
+* L’impédance caractéristique est la moyenne géométrique entre l’impédance de la ligne et la résistance de charge
 
 ---
 [question:AG417]
 ---
-#### Lösungsweg
-* gegeben: $Z_A = \qty{60}{\ohm}$
-* gegeben: $Z_E = \qty{240}{\ohm}$
-* gesucht: $Z$
+#### Méthode de résolution
+* donné : $Z_A = \qty{60}{\ohm}$
+* donné : $Z_E = \qty{240}{\ohm}$
+* recherché : $Z$
 
 <fragment>
 $\begin{split}Z &= \sqrt{Z_E \cdot Z_A}\\ &= \sqrt{\qty{240}{\ohm} \cdot \qty{60}{\ohm}}\\ &= \qty{120}{\ohm}\end{split}$ 
@@ -50,29 +50,29 @@ $\begin{split}Z &= \sqrt{Z_E \cdot Z_A}\\ &= \sqrt{\qty{240}{\ohm} \cdot \qty{60
 ---
 [question:AG418]
 ---
-#### Lösungsweg
-* gegeben: $Z_A = \qty{240}{\ohm}$
-* gegeben: $Z_E = \qty{600}{\ohm}$
-* gesucht: $Z$
+#### Méthode de résolution
+* donné : $Z_A = \qty{240}{\ohm}$
+* donné : $Z_E = \qty{600}{\ohm}$
+* recherché : $Z$
 
 <fragment>
 $\begin{split}Z &= \sqrt{Z_E \cdot Z_A}\\ &= \sqrt{\qty{600}{\ohm} \cdot \qty{240}{\ohm}}\\ &= \qty{380}{\ohm}\end{split}$ 
 </fragment>
 ---
 
-### Impedanzanpassung mit Pi-Filtern
+### Adaptation d’impédance avec des filtres en π
 
 <left>
-[picture:425:a_impedanztransformation_pi_filter:Pi-Filter zur Impedanztransformation]
+[picture:425:a_impedanztransformation_pi_filter:Filtre en π pour la transformation d’impédance]
 </left>
 <right>
-* Spulen und Kondensatoren werden zur Impedanzanpassung eingesetzt
-* Pi-Filter wirken als Tiefpass und transformieren die Impedanz
-* Sie können als Antennentuner verwendet werden
+* Des bobines et des condensateurs sont utilisés pour l’adaptation d’impédance
+* Les filtres en π agissent comme des passe-bas et transforment l’impédance
+* Ils peuvent être utilisés comme accordeurs d’antenne
 </right>
 
 <note>
-Der Name "Pi-Filter" stammt von der Anordnung der Bauteile, die an den griechischen Buchstaben $\pi$ erinnern und nichts mit der Kreiszahl zu tun haben.
+Le nom « filtre en π » provient de l’agencement des composants, qui rappelle la lettre grecque $\pi$ et n’a rien à voir avec le nombre Pi.
 </note>
 
 ---

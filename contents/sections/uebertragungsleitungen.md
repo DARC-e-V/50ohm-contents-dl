@@ -1,31 +1,32 @@
-Die im Sender erzeugte Sendeleistung möchte man möglichst vollständig und ohne Verluste von der Antenne abstrahlen. Aus diesem Grund werden spezielle Antennenleitungen benötigt, die in der Fachsprache als Übertragungsleitungen bezeichnet werden.
+La puissance d'émission générée dans l'émetteur doit être rayonnée par l'antenne de manière aussi complète et sans pertes que possible. C'est pourquoi des lignes de transmission spéciales sont nécessaires, appelées dans le langage technique *lignes de transmission*.
 
 <margin>
-[photo:65:n_Koax_Detail:Koaxialkabel im Detail]
+[photo:65:n_Koax_Detail:Câble coaxial en détail]
 </margin>
 
-Am weitesten verbreitet ist das *Koaxialkabel* (Abbildung [ref:n_Koax_Detail]). In der Umgangssprache wird häufig verkürzt von Koaxkabeln gesprochen. Koaxialkabel bestehen aus je einem voneinander isolierten Innen- und Außenleiter. Sie sind rohrförmig und mit einem Schutzmantel umgeben. Koaxialkabel gibt es in verschiedensten Ausführungen:
-* dick oder dünn
-* mit flexiblem oder starrem Innenleiter
-* mit Außenleitern aus Drahtgeflecht und/oder Folie oder sogar aus massivem Kupferrohr
+Le câble coaxial (illustration [ref:n_Koax_Detail]) est le plus répandu. Dans le langage courant, on parle souvent simplement de câbles coaxiaux. Les câbles coaxiaux sont composés d'un conducteur intérieur et d'un conducteur extérieur isolés l'un de l'autre. Ils sont de forme tubulaire et entourés d'une gaine de protection. Il existe des câbles coaxiaux de différentes exécutions :
+* épais ou fin
+* avec conducteur intérieur flexible ou rigide
+* avec conducteurs extérieurs en tresse et/ou feuille, voire en tube de cuivre massif
 
-% Nach Ticket #20292449 erstmal entfernt
+% Supprimé temporairement selon le ticket #20292449
+%
 %<margin>
-%Die *Dämpfung* kann mit dem Wasserstrahl aus einem Gartenschlauch veranschaulicht werden: Ist der Schlauch %kurz, so tritt am Ende ein kräftiger Wasserstrahl aus. Ist der Schlauch hingegen sehr lang, so ist der austretende %Wasserstrahl schwach.
+%L'*atténuation* peut être illustrée par un jet d'eau sortant d'un tuyau d'arrosage : si le tuyau est court, un jet d'eau puissant sort à l'extrémité. Si le tuyau est très long, le jet d'eau sortant est faible.
 %</margin>
 
 <margin>
-[photo:66:n_Koaxialkabel:Beispiele gebräuchlicher Koaxialkabel]
+[photo:66:n_Koaxialkabel:Exemples de câbles coaxiaux couramment utilisés]
 </margin>
 
-Aber auch im besten Koaxialkabel entsteht ein Verlust, weil ein Teil der Sendeleistung in Wärme umgesetzt wird. Wie hoch die Verluste einer Übertragungsleitung sind, gibt die sogenannte *Kabeldämpfung* an, die in Datenblättern meist in Dezibel ($\unit{\dB}$) je $\qty{100}{\meter}$ angegeben wird. Je länger ein Koaxialkabel ist, umso höher ist der Verlust durch Dämpfung. Auch die Frequenz der elektrischen Schwingung spielt eine Rolle: Mit zunehmender Frequenz steigt die Kabeldämpfung.
+Mais même dans le meilleur câble coaxial, une partie de la puissance d'émission est convertie en chaleur, ce qui entraîne des pertes. L'importance des pertes d'une ligne de transmission est indiquée par ce qu'on appelle l'*atténuation du câble*, généralement exprimée en décibels ($\unit{\dB}$) par $\qty{100}{\meter}$. Plus un câble coaxial est long, plus les pertes par atténuation sont élevées. La fréquence de l'oscillation électrique joue également un rôle : plus la fréquence augmente, plus l'atténuation du câble est importante.
 
 [question:NG207]
 
-Eine weiteres wichtiges Merkmal von Übertragungsleitungen ist der sogenannte *Wellenwiderstand*, der in Ohm ($\unit{\ohm}$) angegeben wird. Dabei handelt es sich um eine Eigenschaft, die vom Aufbau der Leitung abhängt, unter anderem vom Abstand zwischen Innen- und Außenleiter. Die Länge der Leitung hat keine Auswirkung auf den Wellenwiderstand.
+Une autre caractéristique importante des lignes de transmission est ce qu'on appelle l'*impédance caractéristique*, exprimée en ohm ($\unit{\ohm}$). Il s'agit d'une propriété qui dépend de la structure de la ligne, notamment de l'espacement entre le conducteur intérieur et le conducteur extérieur. La longueur de la ligne n'a aucune influence sur l'impédance caractéristique.
 
-Wenn man Übertragungsleitungen mit unterschiedlichem Wellenwiderstand verbindet, dann kommt es an der Verbindungsstelle zu unerwünschten Reflexionen von hochfrequenten Schwingungen. Dadurch wird ein Teil der Sendeleistung zurück in den Sender reflektiert und kann daher nicht abgestrahlt werden und im schlimmsten Fall sogar den Sender beschädigen.
+Si l'on connecte des lignes de transmission ayant des impédances caractéristiques différentes, des réflexions indésirables des oscillations haute fréquence se produisent au niveau de la jonction. Une partie de la puissance d'émission est alors réfléchie vers l'émetteur et ne peut donc pas être rayonnée. Dans le pire des cas, cela peut même endommager l'émetteur.
 
-Der Antennenanschluss von Amateurfunkgeräten ist fast immer auf einen Wellenwiderstand von $\qty{50}{\ohm}$ ausgelegt. Entsprechend haben im Amateurfunk gängige Koaxialkabel einen Wellenwiderstand von $\qty{50}{\ohm}$. In der Fernsehtechnik sind auch Koaxialkabel mit einem Wellenwiderstand von $\qty{75}{\ohm}$ üblich. Seltener finden sich Koaxialkabel mit $\qty{60}{\ohm}$.
+Le connecteur d'antenne des appareils de radioamateurisme est presque toujours conçu pour une impédance caractéristique de $\qty{50}{\ohm}$. Les câbles coaxiaux couramment utilisés en radioamateurisme ont donc une impédance caractéristique de $\qty{50}{\ohm}$. En télévision, on utilise aussi des câbles coaxiaux d'une impédance caractéristique de $\qty{75}{\ohm}$. Plus rarement, on trouve des câbles coaxiaux de $\qty{60}{\ohm}$.
 
 [question:NG201]

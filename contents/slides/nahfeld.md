@@ -1,70 +1,68 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Bewertungsverfahren nach BEMFV entfernt
+## Champ proche et ses subdivisions
 
-## Nahfeld und seine Unterteilung
-
-* Das Nahfeld gliedert sich in das reaktive und das strahlende Nahfeld
-* In den meisten Fällen kann das strahlende Nahfeld wie das Fernfeld behandelt werden
+* Le champ proche se divise en champ proche réactif et champ proche rayonnant
+* Dans la plupart des cas, le champ proche rayonnant peut être traité comme le champ lointain
 
 ---
-### Reaktives Nahfeld
+### Champ proche réactif
 
-* Im reaktiven Nahfeld besteht keine konstante Phasenbeziehung zwischen elektrischer und magnetischer Feldstärke
+* Dans le champ proche réactif, il n’existe pas de relation de phase constante entre l’intensité de champ électrique et l’intensité de champ magnétique
 
 ---
 [question:AK101]
 
 ---
-## Fernfeld und konstante Phasenbeziehung
+## Champ lointain et relation de phase constante
 
-* Eine konstante Phasenbeziehung zwischen elektrischer und magnetischer Feldstärke entsteht erst im Fernfeld
-* Das eigentliche Fernfeld beginnt erst bei $4\cdot\lambda$
-* Wird die Fernfeld-Näherungsformel im strahlenden Nahfeld verwendet, ergibt sich eine höhere, konservative Feldstärke
-* Dies gilt nicht für magnetische und sehr kurze Antennen
-
----
-### Übergang vom reaktiven Nahfeld zum strahlenden Nahfeld
-
-* Der Übergang ist abhängig von der Wellenlänge
-* Erfüllte Bedingung: $d > \frac{\lambda}{2\pi}$
-* Beispiel: Bei $\lambda = \qty{20}{\meter}$ liegt der Übergang bei ca. $d \approx \qty{3,18}{\meter}$
+* Une relation de phase constante entre l’intensité de champ électrique et l’intensité de champ magnétique n’apparaît qu’en champ lointain
+* Le champ lointain proprement dit ne commence qu’à une distance de $4\cdot\lambda$
+* Si la formule d’approximation du champ lointain est utilisée dans le champ proche rayonnant, cela donne une intensité de champ plus élevée et conservative
+* Cela ne s’applique pas aux antennes magnétiques et aux antennes très courtes
 
 ---
-### Personenschutzabstände im Fernfeld
+### Transition du champ proche réactif au champ proche rayonnant
 
-* Im Fernfeld kann eine Näherungsformel zur Berechnung von Personenschutzabständen angewendet werden
-* Formel: $d = \dfrac{\sqrt{\qty{30}{\ohm}\cdot P_{\textrm{EIRP}}}}{E}$
-* Gilt für die meisten Antennenformen, wenn $d > \frac{\lambda}{2\pi}$ erfüllt ist
-* Bei kleinen Antennen oder Sicherheitsabständen im Nahfeld ist die Formel nicht anwendbar
+* La transition dépend de la longueur d’onde
+* Condition remplie : $d > \frac{\lambda}{2\pi}$
+* Exemple : Pour $\lambda = \qty{20}{\meter}$, la transition se situe à environ $d \approx \qty{3,18}{\meter}$
+
+---
+### Distances de protection des personnes en champ lointain
+
+* En champ lointain, une formule d’approximation peut être appliquée pour calculer les distances de protection des personnes
+* Formule : $d = \dfrac{\sqrt{\qty{30}{\ohm}\cdot P_{\textrm{EIRP}}}}{E}$
+* Valable pour la plupart des formes d’antennes si la condition $d > \frac{\lambda}{2\pi}$ est remplie
+* Cette formule n’est pas applicable pour les petites antennes ou les distances de sécurité en champ proche
 
 ---
 [question:AK103]
 
-## Definition des Fernfelds
+## Définition du champ lointain
 
-* Im Fernfeld stehen die Vektoren der elektrischen Feldstärke (E), der magnetischen Feldstärke (H) und der Ausbreitungsrichtung senkrecht aufeinander
-* Es gibt keine Phasendifferenzen zwischen E und H
-* Der Feldwellenwiderstand entspricht dem des freien Raums
-
----
-### Grenze zwischen Nahfeld und Fernfeld
-
-* Die Grenze ist primär abhängig von der Wellenlänge
-* Bei Drahtantennen (z. B. Dipole) bildet sich das Fernfeld typischerweise ab einem Abstand von etwa $4\cdot\lambda$
-* Übergangsbedingung im Nahfeld: $d > \frac{\lambda}{2\pi}$; bei $\lambda = \qty{20}{\meter}$ ca. $d \approx \qty{3,18}{\meter}$
+* En champ lointain, les vecteurs de l’intensité de champ électrique (E), de l’intensité de champ magnétique (H) et de la direction de propagation sont perpendiculaires les uns aux autres
+* Il n’y a pas de différences de phase entre E et H
+* L’impédance d’onde du champ correspond à celle de l’espace libre
 
 ---
-### Anwendung der Fernfeld-Näherungsformel
+### Limite entre champ proche et champ lointain
 
-* Die Näherungsformel $d = \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{E}$ gilt für die meisten Antennenformen
-* Sie wird angewendet, wenn der berechnete Sicherheitsabstand im strahlenden Nahfeld oder im Fernfeld liegt
-* Die Formel erspart aufwendige Messungen oder Simulationen zur Ermittlung der Personenschutzabstände
+* La limite dépend principalement de la longueur d’onde
+* Pour les antennes filaires (par ex. dipôles), le champ lointain se forme généralement à partir d’une distance d’environ $4\cdot\lambda$
+* Condition de transition en champ proche : $d > \frac{\lambda}{2\pi}$ ; pour $\lambda = \qty{20}{\meter}$, cela donne environ $d \approx \qty{3,18}{\meter}$
 
-%---
-%### Bewertungsverfahren nach BEMFV
-%
-%<left>
-%[photo:80:n_Bewertungsverfahren:In diesem Dokument sind die Bewertungsverfahren beschrieben.]
-%</left>
-%<right>
-%In den [Erläuterungen der Bewertungsverfahren nach BEMFV](https://50ohm.de/bemfv) hat die BNetzA die Begriffe und Verfahren für die Ermittlung der Sicherheitsabstände beschrieben.  
-%</right>
+---
+### Application de la formule d’approximation du champ lointain
+
+* La formule d’approximation $d = \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{E}$ est valable pour la plupart des formes d’antennes
+* Elle est appliquée lorsque la distance de sécurité calculée se situe dans le champ proche rayonnant ou en champ lointain
+* La formule permet d’éviter des mesures ou simulations complexes pour déterminer les distances de protection des personnes
+
+---
+### Procédures d’évaluation selon la BEMFV
+
+<left>
+[photo:80:n_Bewertungsverfahren:Dans ce document sont décrites les procédures d’évaluation.]
+</left>
+<right>
+Dans les [explications des procédures d’évaluation selon la BEMFV](https://50ohm.de/bemfv), l’Agence fédérale des réseaux (BNetzA) a décrit les termes et procédures pour la détermination des distances de sécurité.
+</right>

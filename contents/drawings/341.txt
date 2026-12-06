@@ -1,3 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Ein Schaltplan mit einem Dämpfungsglied. Links befindet sich eine runde Quelle mit der Bezeichnung \(R_i\) und dem Wert 50 Ohm. Es gibt drei Widerstände, die mit \(R_1\), \(R_2\) und \(R_3\) beschriftet sind. Rechts ist ein weiterer Widerstand \(R_L\) mit 50 Ohm. Zwei Pfeile zeigen von links nach rechts und sind mit \(P_{IN}\) und \(P_{OUT}\) beschriftet.
+Un schéma électrique avec un atténuateur. À gauche se trouve une source ronde avec l'étiquette \(R_i\) et la valeur 50 ohm. Il y a trois résistances étiquetées \(R_1\), \(R_2\) et \(R_3\). À droite se trouve une autre résistance \(R_L\) de 50 ohm. Deux flèches allant de gauche à droite sont étiquetées \(P_{IN}\) et \(P_{OUT}\).

@@ -1,11 +1,11 @@
 ### TDMA
 <left>
-* Time Division Multiple Access – Zeitmultiplexverfahren
-* Die digitalen Nutzdaten werden getrennt und nacheinander über die dieselbe Frequenz gesandt
-* Am Empfänger wird der Datenstrom wieder zusammengesetzt
+* Time Division Multiple Access – multiplexage temporel
+* Les données numériques utiles sont séparées et envoyées successivement sur la même fréquence
+* À la réception, le flux de données est reconstitué
 </left>
 <right>
-[picture:844:e_vielfachzugriff_tdma:Zeitmultiplexverfahren mit drei Signalen]
+[picture:844:e_vielfachzugriff_tdma:Multiplexage temporel avec trois signaux]
 </right>
 
 ---
@@ -13,30 +13,29 @@
 ---
 ### CDMA
 <left>
-* Code Division Multiple Access – Codemultiplexverfahren
-* Die digitalen Nutzdaten werden mit einem digitalen Code codiert (gemischt)
-* Am Empfänger wird derselbe digitale Code zum decodieren verwendet
+* Code Division Multiple Access – procédé de multiplexage par code
+* Les données numériques utiles sont codées (mélangées) avec un code numérique
+* À la réception, le même code numérique est utilisé pour décoder
 </left>
 <right>
-[picture:846:e_vielfachzugriff_cdma:Codemultiplexverfahren mit drei Signalen]
+[picture:846:e_vielfachzugriff_cdma:Procédé de multiplexage par code avec trois signaux]
 </right>
 <note>
-* Mehrere Signale können auf derselben Frequenz übertragen werden 
+* Plusieurs signaux peuvent être transmis sur la même fréquence
 </note>
 ---
 [question:EE411]
 ---
 ### FDMA
 <left>
-* Frequency Division Multiple Access – Frequenzmultiplexverfahren
-* Das digitale Signal wird auf mehrere Frequenzen aufgeteilt
-* Dadurch kann mehr Bandbreite verwendet werden
+* Frequency Division Multiple Access – procédé de multiplexage en fréquence
+* Le signal numérique est réparti sur plusieurs fréquences
+* Cela permet d’utiliser une bande passante plus large
 </left>
 <right>
-[picture:845:e_vielfachzugriff_cdma:Frequenzmultiplexverfahren mit drei Signalen]
+[picture:845:e_vielfachzugriff_cdma:Procédé de multiplexage en fréquence avec trois signaux]
 </right>
 
 ---
 [question:EE410]
-
 

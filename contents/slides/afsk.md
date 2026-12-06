@@ -1,10 +1,10 @@
-* Eine Sonderform der digitalen Modulation stellt das Audio Frequency Shift Keying (AFSK) dar.
-* Im Gegensatz zu ASK steht hier das „A“ nicht für Amplitude, sondern für Audio, also für hörbare Frequenzen (Niederfrequenz).
-* Es wird eine Frequenzumtastung (FSK) im Bereich deutlich unter $\qty{20}{\kilo\hertz}$ durchgeführt. Oftmals wird der Bereich von ca. $\qtyrange{300}{2700}{\hertz}$ genutzt.
-* Für eine Aussendung per Funk muss eine weitere Modulation stattfinden, beispielsweise per FM, AM oder SSB.
+* Une forme particulière de modulation numérique est la modulation par déplacement de fréquence audio (AFSK).
+* Contrairement à l’ASK, le « A » ne signifie pas ici amplitude, mais audio, c’est-à-dire des fréquences audibles (basses fréquences).
+* Une modulation par déplacement de fréquence (FSK) est effectuée dans une plage bien inférieure à $\qty{20}{\kilo\hertz}$. On utilise souvent la plage allant d’environ $\qtyrange{300}{2700}{\hertz}$.
+* Pour une émission radio, une modulation supplémentaire doit être appliquée, par exemple en FM, AM ou BLU.
 
 <note>
-Wird SSB eingesetzt, so ist das Signal auf dem Band nicht mehr von einem FSK-Signal zu unterscheiden.
+Lorsqu’on utilise la BLU, le signal sur la bande ne peut plus être distingué d’un signal FSK.
 </note>
 
 ---

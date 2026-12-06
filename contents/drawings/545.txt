@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Horizontale Linie, aus der in der Mitte eine vertikale Linie nach oben ragt.
+1) Description courte : Ligne horizontale d’où une ligne verticale émerge au centre vers le haut.
 
-2) Ausführliche Beschreibung: Das Schaltzeichen besteht aus einer dicken horizontalen Linie, aus der in der Mitte eine etwas dünnere vertikale Linie nach oben ragt. Es gibt keine Beschriftungen, Achsen oder weiteren grafischen Elemente.
+2) Description détaillée : Le symbole de circuit est composé d’une ligne horizontale épaisse, d’où émerge au centre une ligne verticale légèrement plus fine vers le haut. Il n’y a ni étiquette, ni axe, ni autre élément graphique.

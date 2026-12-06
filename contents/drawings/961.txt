@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Das Bild zeigt oben einen Schaltplan mit einem Transformator, zwei Dioden (D1 und D2), einem Widerstand (R) und verschiedenen Spannungsbezeichnungen (~Ue, ~U1, ~U2, Ua). Unten sind drei Diagramme abgebildet. Jedes Diagramm zeigt eine sinusförmige Kurve gegen die Zeitachse, bezeichnet mit U1, U2 und Ua.
+L’image montre en haut un [schéma électrique] avec un [transformateur], deux diodes (D1 et D2), une [résistance] (R) et diverses indications de tension (~Ue, ~U1, ~U2, Ua). En bas sont représentés trois graphiques. Chaque graphique montre une courbe sinusoïdale en fonction du temps, désignée par U1, U2 et Ua.

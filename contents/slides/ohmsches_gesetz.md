@@ -1,7 +1,7 @@
-Kurze Wiederholung:
-* Elektrische Ladungen werden in Spannungesquellen getrennt, wodurch elektrische Spannung entsteht. Buchstabe $U$, Einheit Volt ($\unit{\volt}$).
-* Elektrische Spannung sorgt für elektrischen Stromfluss in geschlossenem Stromkreis. Buchstabe $I$, Einheit Ampere ($\unit{\ampere}$).
-* Verbraucher üben in einem Stromkreis einen Widerstand aus und bremsen den Stromfluß. Buchstabe $R$, Einheit Ohm ($\unit{\ohm}$).
+Rappel rapide :
+* Les charges électriques sont séparées dans les sources de tension, ce qui crée une tension électrique. Lettre $U$, unité volt ($\unit{\volt}$).
+* La tension électrique provoque un courant électrique dans un circuit fermé. Lettre $I$, unité ampère ($\unit{\ampere}$).
+* Les récepteurs exercent une résistance dans un circuit électrique et freinent le flux de courant. Lettre $R$, unité ohm ($\unit{\ohm}$).
 
 ---
 
@@ -9,49 +9,49 @@ Kurze Wiederholung:
 
 ---
 
-## Zusammenhang
+## Relation
 
 <left>
-[picture:664:n_ohmsches_gesetz_stromkreis_mit_batterie:Stromkreis mit Batterie]
+[picture:664:n_ohmsches_gesetz_stromkreis_mit_batterie:Circuit électrique avec batterie]
 </left>
 <right>
-* Spannung $\qty{10}{\volt}$
-* Strom $\qty{1}{\milli\ampere}$
+* Tension $\qty{10}{\volt}$
+* Courant $\qty{1}{\milli\ampere}$
 </right>
 
 ---
 
-* Bei $\qty{20}{\volt}$ erhöht sich der Strom auf $\qty{2}{\milli\ampere}$
-* Bei $\qty{5}{\volt}$ verringert sich der Strom auf $\qty{0,5}{\milli\ampere}$
+* Pour $\qty{20}{\volt}$, le courant augmente à $\qty{2}{\milli\ampere}$
+* Pour $\qty{5}{\volt}$, le courant diminue à $\qty{0,5}{\milli\ampere}$
 
 <fragment>
 $\dfrac{U}{I} = \dfrac{\qty{10}{\volt}}{\qty{0,001}{\ampere}} = \dfrac{\qty{20}{\volt}}{\qty{0,002}{\ampere}} = \dfrac{\qty{5}{\volt}}{\qty{0,0005}{\ampere}} = \qty{10000}{\volt\per\ampere}$
 </fragment>
 <fragment>
-Proportionalität: $I$ ist proportional zu $U$ mit *Proportionalitätsfaktor* $\num{10000}$
+Proportionnalité : $I$ est proportionnel à $U$ avec un *facteur de proportionnalité* de $\num{10000}$
 </fragment>
 <note>
-Der *Proportionalitätsfaktor* ist das zahlenmäßige Verhältnis zweier Größen, die proportional zueinander sind.
+Le *facteur de proportionnalité* est le rapport numérique entre deux grandeurs proportionnelles.
 </note>
 
 ---
 
-## Widerstand
+## Résistance
 
-* Der Proportionalitätsfaktor von $\num{10000}$ aus dem Beispiel ist der Widerstand $R$
-* Einheit: $\qty{1}{\ohm} = \qty{1}{\volt\per\ampere}$
-* Der Widerstand aus dem Beispiel beträgt $\qty{10000}{\ohm}$ oder $\qty{10}{\kilo\ohm}$
+* Le facteur de proportionnalité de $\num{10000}$ de l'exemple est la résistance $R$
+* Unité : $\qty{1}{\ohm} = \qty{1}{\volt\per\ampere}$
+* La résistance de l'exemple est de $\qty{10000}{\ohm}$ ou $\qty{10}{\kilo\ohm}$
 
 ---
 
-## Ohmsches Gesetz
+## Loi d'Ohm
 
-Der Widerstand ist das *Verhältnis von Spannung und Strom*
+La résistance est le *rapport entre la tension et le courant*
 
 $ R = \dfrac{U}{I} $
 
 <note>
-Der deutsche Physiker *Georg Simon Ohm* hat im Jahre 1826 den Zusammenhang zwischen der elektrischer Spannung, dem elektrischem Strom und dem Widerstand entdeckt. Ihm zu Ehren wird die Formel $ R = \frac{U}{I} $ als Ohmsches Gesetz bezeichnet.
+Le physicien allemand *Georg Simon Ohm* a découvert en 1826 la relation entre la tension électrique, le courant électrique et la résistance. En son honneur, la formule $ R = \frac{U}{I} $ est appelée loi d'Ohm.
 </note>
 
 ---
@@ -60,22 +60,22 @@ Der deutsche Physiker *Georg Simon Ohm* hat im Jahre 1826 den Zusammenhang zwisc
 
 ---
 
-## Formelumstellung
+## Réarrangement des formules
 
 <left>
-* Spannung und Widerstand bekannt
-* Strom unbekannt
+* Tension et résistance connues
+* Courant inconnu
 
 $ I = \dfrac{U}{R} $
 </left>
 <right>
-* Strom und Widerstand bekannt
-* Spannung unbekannt
+* Courant et résistance connues
+* Tension inconnue
 
 $ U = R\cdot I $
 </right>
 <note>
-* Formeln stehen in Formelsammlung
+* Les formules sont disponibles dans le recueil de formules
 </note>
 
 ---

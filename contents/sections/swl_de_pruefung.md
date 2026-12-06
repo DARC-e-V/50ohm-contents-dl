@@ -1,21 +1,21 @@
-Die *DE-Prüfung* dokumentiert Grundkenntnisse und praktisches Können eines Höramateurs. Ihr Schwierigkeitsgrad liegt unterhalb der staatlichen Amateurfunkprüfung der Klasse N. Sie berechtigt zusammen mit den weiteren Voraussetzungen zur Beantragung eines DE-Kennzeichens und damit zum internationalen QSL-Austausch über den DARC.
+L’examen *DE* atteste des connaissances de base et des compétences pratiques d’un radioécouteur. Son niveau de difficulté est inférieur à celui de l’examen d’État pour radioamateurs de classe N. Associé aux autres conditions requises, il permet de demander un indicatif DE et ainsi de participer à l’échange international de QSL via le DARC.
 
-Die 70 möglichen Fragen stammen aus drei Bereichen:
+Les 70 questions possibles proviennent de trois domaines :
 
-1. Technische Kenntnisse, etwa Empfänger, Modulationsarten, Steckverbinder, Wellenausbreitung und Sicherungen
-2. Betriebliche Kenntnisse, etwa Buchstabieralphabet, Abkürzungen, Q-Gruppen, Rufzeichen, Landeskenner und RST
-3. Kenntnisse von Vorschriften, etwa Amateurfunkrecht, Frequenzbereiche, Abhörverbot und Haftung
+1. Connaissances techniques, par exemple récepteurs, modes de modulation, connecteurs, propagation des ondes et fusibles
+2. Connaissances opérationnelles, par exemple alphabet phonétique, abréviations, groupes Q, indicatifs d’appel, préfixes nationaux et RST
+3. Connaissances réglementaires, par exemple droit du radioamateurisme, bandes de fréquences, interdiction d’écoute et responsabilité
 
-Die Prüfung wird schriftlich mit einem bereitgestellten Fragebogen durchgeführt. Jede richtige Antwort zählt einen Punkt. Insgesamt können 17 Punkte erreicht werden; mit mindestens 9 Punkten ist die Prüfung bestanden.
+L’examen se déroule sous forme écrite avec un questionnaire fourni. Chaque bonne réponse vaut un point. Au total, 17 points sont possibles ; l’examen est réussi avec au moins 9 points.
 
 <tip>
-Die Probeprüfungen auf 50ohm.de helfen beim Üben. Maßgeblich für die tatsächliche Prüfung sind immer die aktuellen Unterlagen und Regeln des DARC. Welche [hier](https://50ohm.de/swl/) zu finden sind.
+Les examens blancs disponibles sur 50ohm.de aident à s’entraîner. Pour l’examen réel, seuls les documents et règles en vigueur du DARC font foi. Ils sont disponibles [ici](https://50ohm.de/swl/).
 </tip>
 
 ---
 
-Die Prüfung kann nach den aktuellen DARC-Regularien durch den Ortsverbandsvorsitzenden, Distriktsvorsitzenden, einen AJW-Distriktsreferenten, das DL-AJW-Referat oder ein Vorstandsmitglied abgenommen werden. Die Durchführung kann von diesen Personen an ein anderes Mitglied delegiert werden. In begründeten Ausnahmefällen, etwa bei körperlichen Einschränkungen oder nachgewiesenen besonderen Vorkenntnissen, können entsprechende Ausnahmen zugelassen werden.
+L’examen peut être administré, selon les réglementations actuelles du DARC, par le président de l’association locale, le président de district, un référent AJW de district, le service DL-AJW ou un membre du comité directeur. Ces personnes peuvent déléguer la tenue de l’examen à un autre membre. Dans des cas exceptionnels justifiés, par exemple en cas de restrictions physiques ou de connaissances préalables particulières avérées, des dérogations peuvent être accordées.
 
 <attention>
-Die DE-Prüfung ist keine Sendegenehmigung. Wer selbst Amateurfunkbetrieb durchführen möchte, benötigt eine erfolgreiche staatliche Amateurfunkprüfung und eine Zulassung der Bundesnetzagentur.
+L’examen DE ne constitue pas une autorisation d’émission. Pour pratiquer le radioamateurisme en émission, il faut réussir l’examen d’État pour radioamateurs et obtenir une autorisation de la Bundesnetzagentur.
 </attention>

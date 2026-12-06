@@ -1,63 +1,76 @@
-Wie wir schon gelernt haben, liefern Batterien  deshalb eine elektrische Spannung, weil darin Ladungen getrennt werden. Dies wird durch elektrochemische Vorgänge erreicht. Diese finden statt, sobald der Stromkreis geschlossen ist. Akkumulatoren, kurz Akkus genannt, funktionieren ganz ähnlich. Sie haben aber die Besonderheit, dass sie wiederaufladbar sind. Dabei wird Spannung an die Batterie angelegt und die elektrochemische Reaktion läuft umgekehrt ab. Anschließend kann das Entladen erneut beginnen. Batterien können hingegen nicht wieder aufgeladen werden, sondern sind nur einmal verwendbar.
+Comme nous l'avons déjà appris, les batteries fournissent une tension électrique parce que des charges y sont séparées. Cela est rendu possible par des processus électrochimiques. Ceux-ci se produisent dès que le circuit électrique est fermé. Les accumulateurs, appelés plus simplement accus, fonctionnent de manière similaire. Ils ont cependant la particularité d'être rechargeables. Pour ce faire, une tension est appliquée à la batterie et la réaction électrochimique se déroule en sens inverse. Ensuite, la décharge peut recommencer. Les batteries, en revanche, ne peuvent pas être rechargées et ne sont utilisables qu'une seule fois.
 
-In Handfunkgeräten werden meistens Akkus, manchmal aber auch Batterien eingesetzt. Um Funkstationen unabhängig vom Stromnetz, z. B. auf einem Fieldday, zu betreiben, werden häufig Akkus verwendet.
 
-Der Aufdruck auf Batterien (Abbildung [ref:n_Bat_AA]) kennzeichnet z. B. den Plus- bzw. Minuspol und weist auf polungsrichtigen Einsatz hin. Bei Batterien ist der Warnhinweis "Nicht wiederaufladbar" stets zu beachten.
+Dans les talkies-walkies, on utilise généralement des accus, parfois aussi des batteries. Pour faire fonctionner des stations radio indépendamment du réseau électrique, par exemple lors d'un Fieldday, on utilise souvent des accus.
 
-Abbildung [ref:n_schaltzeichen_batt] zeigt das Schaltzeichen einer Batterie beziehungsweise eines Akkus. Der lange Strich im Schaltzeichen kennzeichnet den Plus-Pol, der kurze den Minus-Pol. Als Eselsbrücke gilt: ein Plus-Zeichen erfordert 2 Striche, ein Minus-Zeichen aber nur einen.
+
+L'inscription sur les batteries (illustration [ref:n_Bat_AA]) indique par exemple le pôle positif et le pôle négatif et signale l'importance de respecter la polarité. Pour les batteries, l'avertissement « Non rechargeable » doit toujours être respecté.
+
+
+L'illustration [ref:n_schaltzeichen_batt] montre le symbole de circuit d'une batterie ou d'un accus. Le trait long dans le symbole de circuit indique le pôle positif, le trait court le pôle négatif. Pour s'en souvenir, on peut retenir : un signe plus nécessite deux traits, un signe moins n'en nécessite qu'un seul.
+
 
 [question:NB201]
 [question:NB203]
 
 <margin>
-[photo:89:n_Bat_AA:Eine Batterie mit Kennzeichnung der Pole und Warnhinweisen]
+[photo:89:n_Bat_AA:Une batterie avec indication des pôles et des avertissements]
 </margin>
 
 <margin>
-[picture:517:n_schaltzeichen_batt:Schaltzeichen einer Batterie]
+[picture:517:n_schaltzeichen_batt:Symbole de circuit d'une batterie]
 </margin>
 
 <webindepth>
-Es gibt unterschiedlichste Batterien und Akkus mit verschiedenen Spannungen, Kapazitäten und Bauformen:
-* Häufige Spannungsangaben bei Batterien oder Akkus sind z. B. $\qty{1,5}{\volt}$ oder $\qty{9}{\volt}$. Es gibt sie aber auch mit anderen Spannungen. Ferngesteuerte Modellautos verwenden beispielsweise meist $\qty{7,2}{\volt}$. In akkubetriebenen Werkzeugen finden sich oftmals Akkus mit $\qty{18}{\volt}$, $\qty{20}{\volt}$ oder $\qty{40}{\volt}$.
-* Die Kapazität einer Batterie oder eines Akkus wird in Amperestunden ($\unit{\ampere\hour}$) angegeben. Hat ein Akku eine Kapazität von $\qty{5}{\ampere\hour}$ kann er für 5 Stunden einen Strom von einem Ampere fließen lassen - oder beispielsweise auch für 10 Stunden einen Strom von 0,5 Ampere oder einen Strom von $\qty{5}{\ampere}$ für nur eine Stunde. Bei Batterien fehlt oft die Angabe der Kapazität. Haushaltsübliche Batterien haben oft eine Kapazität von weniger als $\qty{5}{\ampere\hour}$. Große Akkus können auch $\qty{100}{\ampere\hour}$ oder mehr Kapazität aufweisen. Bei Akkus wird im Gegensatz zu Batterien praktisch immer die Kapazität angegeben.
-* Bei den Bauformen sind die zylinderförmigen AA- und AAA-Zellen sehr bekannt, die in den meisten Haushaltsgeräten eingesetzt werden. Es gibt aber gerade bei den Akkus alle möglichen Bauformen. Oftmals sogar Bauformen, die nur für ein einziges Gerät passen.
+Il existe toutes sortes de batteries et d'accus avec différentes tensions, capacités et formes de construction :
+* Les tensions courantes pour les batteries ou les accus sont par exemple $\qty{1,5}{\volt}$ ou $\qty{9}{\volt}$. Il en existe aussi avec d'autres tensions. Les voitures radiocommandées utilisent par exemple généralement des accus de $\qty{7,2}{\volt}$. Dans les outils à batterie, on trouve souvent des accus de $\qty{18}{\volt}$, $\qty{20}{\volt}$ ou $\qty{40}{\volt}$.
+* La capacité d'une batterie ou d'un accus est indiquée en ampère-heures ($\unit{\ampere\hour}$). Si un accus a une capacité de $\qty{5}{\ampere\hour}$, il peut fournir un courant d'un ampère pendant 5 heures — ou par exemple un courant de 0,5 ampère pendant 10 heures, ou encore un courant de $\qty{5}{\ampere}$ pendant seulement une heure. Pour les batteries, la capacité n'est souvent pas indiquée. Les batteries domestiques courantes ont souvent une capacité inférieure à $\qty{5}{\ampere\hour}$. Les grands accus peuvent avoir une capacité de $\qty{100}{\ampere\hour}$ ou plus. Contrairement aux batteries, les accus indiquent presque toujours leur capacité.
+* En ce qui concerne les formes de construction, les piles cylindriques AA et AAA sont très connues et utilisées dans la plupart des appareils domestiques. Il existe cependant toutes sortes de formes pour les accus, souvent même des formes spécifiques à un seul appareil.
 </webindepth>
 
 <margin>
-[photo:209:batterien_und_akkus_sammlung:Verschiedene Batterien und Akkus]
+[photo:209:batterien_und_akkus_sammlung:Différentes batteries et accus]
 </margin>
 
 <attention>
-Akkus sollten niemals komplett entladen werden. Diese sogenannte Tiefentladung kann den Akku beschädigen. Praktisch lässt sich die Entladung daran erkennen, dass die Spannung des Akkus nach und nach leicht absinkt. Die Stromentnahme muss beendet werden, bevor die vom Hersteller angegebene Mindestspannung unterschritten wird.
+Les accus ne doivent jamais être complètement déchargés. Cette décharge profonde, appelée tiefentladung, peut endommager l'accumulateur. En pratique, on peut reconnaître la décharge au fait que la tension de l'accumulateur diminue progressivement. L'extraction du courant doit être arrêtée avant que la tension minimale indiquée par le fabricant ne soit atteinte.
 </attention>
 
-Viele Geräte benötigen mehrere Batterien. In der Regel dient dies zur Spannungserhöhung, wenn die Spannung einer einzelnen Batterie von z. B. $\qty{1,5}{\volt}$ nicht für den Betrieb ausreicht. Im Batteriefach des Geräts werden diese in Serie verschaltet, sodass der Minuspol der vorhergehenden Batterie jeweils auf den Pluspol der nachfolgenden trifft. Die Spannung an den Enden dieser Kette berechnet sich wie folgt:
+Beaucoup d'appareils nécessitent plusieurs batteries. En général, cela sert à augmenter la tension lorsque la tension d'une seule batterie, par exemple $\qty{1,5}{\volt}$, ne suffit pas pour le fonctionnement. Dans le compartiment à piles de l'appareil, celles-ci sont montées en série, de sorte que le pôle négatif de la batterie précédente soit relié au pôle positif de la batterie suivante. La tension aux bornes de cette chaîne se calcule comme suit :
 
-$\text{Gesamtspannung} = \text{Anzahl Batterien} \cdot \text{Batteriespannung}$
+
+$\text{tension totale} = \text{nombre de batteries} \cdot \text{tension de la batterie}$
+
 
 [question:NB204]
 
+
 ---
 
-Generell gilt, dass bei Batterien und Akkus ein Kurzschluss verhindert werden sollte. Gerade bei leistungsfähigen, modernen Akkus besteht die Gefahr der Überhitzung. Diese können in Brand geraten oder durch den entstehenden Kurzschlusstrom einen Brand verursachen.
+
+En général, il faut éviter les courts-circuits avec les batteries et les accus. Avec les accus modernes et performants, il existe un risque de surchauffe. Ils peuvent prendre feu ou provoquer un incendie à cause du courant de court-circuit généré.
+
 
 <danger>
-Während bei Netzgeräten eine Sicherung im Fehlerfall den Stromfluss stoppen kann, fehlt dieser Schutzmechanismus bei Batterien bzw. Akkus meistens. Die Stromstärke, die Batterien und Akkus liefern können, übersteigt oftmals ein Vielfaches des Maximalstroms von Netzgeräten. Dies gilt insbesondere für hochkapazitive Akkus wie z. B. Autobatterien, die kurzzeitig $\qty{1000}{\ampere}$ und mehr Strom liefern können. Bei der Nutzung von externen, hochkapazitiven Akkus sollte unbedingt eine zusätzliche Sicherung vorgesehen werden, wie sie beispielsweise in Abbildung [ref:n_Bat_Sicherung] gezeigt wird!
-[photo:90:n_Bat_Sicherung:Anschlussbox mit Kfz-Sicherungen und verpolungsgeschützten Ausgängen zum Schutz von leistungsstarken Akkus]
+Alors que pour les alimentations secteur, un fusible peut couper le courant en cas de défaut, ce mécanisme de protection est généralement absent pour les batteries ou les accus. L'intensité du courant que les batteries et les accus peuvent fournir dépasse souvent de plusieurs fois le courant maximal des alimentations secteur. Cela vaut particulièrement pour les accus à haute capacité comme par exemple les batteries de voiture, qui peuvent fournir temporairement $\qty{1000}{\ampere}$ ou plus. Lors de l'utilisation d'accus externes à haute capacité, il est impératif de prévoir un fusible supplémentaire, comme celui montré dans l'illustration [ref:n_Bat_Sicherung] !
+[photo:90:n_Bat_Sicherung:Boîtier de connexion avec fusibles automobiles et sorties protégées contre l'inversion de polarité pour la protection des accus puissants]
 </danger>
 
-[question:ND110] 
+[question:ND110]
 
-Bei Akkus kommen unterschiedlichste Technologien zum Einsatz, die auf verschiedenen elektrochemischen Reaktionen basieren: Seit vielen Jahrzehnten werden Bleibatterien in Autos verwendet. Kleine, tragbare Geräte verwendeten früher Akkus mit Nickel und Cadmium (NiCd) und später dann die Nickel-Metallhydrid-Technologie (NiMH). Bei Mobiltelefonen, digitalen Kameras oder Notebooks dominieren heute Akkus mit Lithium-Ionen-Technologie. Im Amateurfunk werden zunehmend auch Lithium-Eisen-Phosphat-Mischungen (LiFePO4) verwendet.
 
-Die Unterschiede der elektrochemischen Reaktionen sind beim Aufladen dieser verschiedenen Akkutypen zu berücksichtigen. Es müssen jeweils speziell für die Technologie angepasste Ladegeräte verwendet werden. Unsachgemäße Lade- und Entladevorgänge können zu Überhitzung der Akkus führen. Bei Berührung kann es dann zu gefährlichen Verbrennungen kommen. Auch Explosionen der Akkus und Brände sind durch Überhitzung möglich. Durch freiwerdende Flüssigkeiten kann es zu Verätzungen oder Vergiftungen kommen.
+Différentes technologies sont utilisées pour les accus, basées sur diverses réactions électrochimiques : depuis des décennies, les batteries au plomb sont utilisées dans les voitures. Les petits appareils portables utilisaient autrefois des accus au nickel et cadmium (NiCd) puis plus tard la technologie nickel-hydrure métallique (NiMH). Aujourd'hui, les téléphones mobiles, appareils photo numériques ou ordinateurs portables utilisent principalement des accus à technologie lithium-ion. Dans le radioamateurisme, on utilise de plus en plus des mélanges lithium-fer-phosphate (LiFePO4).
+
+
+Les différences entre les réactions électrochimiques doivent être prises en compte lors de la charge de ces différents types d'accus. Il faut utiliser des chargeurs adaptés spécifiquement à chaque technologie. Des procédés de charge et de décharge inappropriés peuvent entraîner une surchauffe des accus. Au contact, cela peut provoquer des brûlures dangereuses. Des explosions ou des incendies des accus sont également possibles en cas de surchauffe. Les liquides libérés peuvent causer des brûlures chimiques ou des intoxications.
+
 
 <attention>
-Batterien und Akkus sind immer sachgerecht zu entsorgen. Sie gehören nicht in den Hausmüll! Dies wird durch das durchgestrichene Mülltonnensymbol gekennzeichnet (vergleiche Abbildung [ref:n_Bat_AA]).
+Les batteries et les accus doivent toujours être éliminés de manière appropriée. Ils ne doivent pas être jetés avec les ordures ménagères ! Cela est signalé par le symbole de la poubelle barrée (voir illustration [ref:n_Bat_AA]).
 </attention>
 
-[question:NK306] 
+[question:NK306]
+
 
 <latexonly>
 \newpage

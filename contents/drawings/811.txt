@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein elektrischer Schaltplan zeigt drei Widerstände, bezeichnet als R1, R2 und R3. Die Widerstände sind parallel zueinander geschaltet. R1 ist links, R2 in der Mitte und R3 rechts angeordnet. An den Enden der Parallelschaltung befinden sich zwei Knotenpunkte, gekennzeichnet durch schwarze Punkte, die jeweils mit einem offenen Kreis verbunden sind.
+Un schéma électrique montre trois résistances, désignées par R1, R2 et R3. Les résistances sont montées en parallèle les unes par rapport aux autres. R1 est à gauche, R2 au centre et R3 à droite. Aux extrémités du montage en parallèle se trouvent deux nœuds, marqués par des points noirs, chacun relié à un cercle ouvert.

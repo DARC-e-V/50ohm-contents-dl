@@ -1,8 +1,8 @@
-## Stromspeisung bei ungeradzahligen Vielfachen
+## Alimentation en courant pour les multiples impairs
 
-* Mittengespeister Halbwellendipol  
-* Strom an Grundfrequenz und ungeraden Vielfachen  
-* Ungerade Frequenzen: zusätzliche Stromzufuhr
+* Dipôle demi-onde alimenté au centre  
+* Courant à la fréquence fondamentale et aux multiples impairs  
+* Fréquences impaires : alimentation en courant supplémentaire
 
 ---
 
@@ -10,11 +10,11 @@
 
 ---
 
-## Spannungsspeisung bei geraden Vielfachen
+## Alimentation en tension pour les multiples pairs
 
-* Bei geraden Vielfachen: Spannungsspeisung  
-* Speisepunkt liegt am Spannungsbauch  
-* Erzeugt hohe Spannung statt Strom
+* Pour les multiples pairs : alimentation en tension  
+* Point d'alimentation situé au ventre de tension  
+* Produit une tension élevée au lieu d'un courant
 
 ---
 

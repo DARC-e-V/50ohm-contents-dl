@@ -1,48 +1,46 @@
-Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In der Schweiz gibt es zwei unterschiedliche Zulassungsklassen, mit jeweils eigenen Bereichen im Rufzeichenplan. Die beiden Klassen lauten CEPT und NOVICE. Aus der Tabelle [ref:n_persoenliche_rufzeichen_praefixe] kann man entnehmen, welche Präfixe und Ziffern den Amateurfunkklassen zugeordnet sind. In der Tabelle [ref:n_persoenliche_rufzeichen_beispiele] finden sich einige Beispiele für personengebundene Rufzeichen der beiden Klassen. *Die meisten Funkamateure in der Schweiz besitzen die Amateurfunkzulassung CEPT, deshalb wird dafür auch der vollständige Buchstabenblock des ersten Suffixzeichens verwendet.*
-% *Text* evtl irgendwo anders einbauen und oder umbauen oder löschen.
+Les indicatifs personnels sont les plus fréquemment attribués. En Suisse, il existe deux classes d’autorisation distinctes, chacune avec ses propres plages dans le plan d’attribution des indicatifs. Les classes sont les suivantes : CEPT et NOVICE. Le tableau [ref:n_persoenliche_rufzeichen_praefixe] indique quels préfixes et chiffres sont associés aux classes de radioamateurisme. Le tableau [ref:n_persoenliche_rufzeichen_beispiele] présente quelques exemples d’indicatifs personnels pour les deux classes.
+
+*La majorité des radioamateurs en Suisse possèdent l’autorisation CEPT, c’est pourquoi l’intégralité du bloc de lettres du premier suffixe est utilisée pour cette classe.*
 
 
-
-% unnötiges löschen. Wurde nur zu Anschauungszwecken stehen gelassen, bzw erweitert.
 <margin>
-| l: Klasse | X: Präfix und Ziffer |
+| l: l : Classe | X: X : Préfixe et chiffre |
 | NOVICE | HB3 |
 | CEPT | HB9 |
 | FL-NOVICE | HB0Y |
 | FL-CEPT | HB0 |
 | SWL | HE9 |
-[table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebundene Rufzeichen]
+[table:n_persoenliche_rufzeichen_praefixe:Préfixes et chiffres pour les indicatifs personnels]
 </margin>
 
 
-% FL-CEPT immer noch 2stelliges Suffix?? Muss geklärt werden.
 <margin>
-| l: Klasse | X: Rufzeichen |
+| l: l : Classe | X: X : Indicatif |
 | CEPT | HB9AAA - HB9ZZZ |
 | NOVICE | HB3XAA - HB3YZZ |
 | FL-CEPT | HB0AA - HB0ZZ |
-| FL-NOVICE| HB0YAA - HB0YZZ |
-[table:n_persoenliche_rufzeichen_beispiele:Beispiele für personengebundene Rufzeichen]
+| FL-NOVICE | HB0YAA - HB9YZZ |
+[table:n_persoenliche_rufzeichen_beispiele:Exemples d’indicatifs personnels]
 </margin>
-
 
 
 [question:BD105]
 [question:BD106]
 
 
-Nach bestandener Prüfung kann man ein persönliches Rufzeichen Amateurfunk beim BAKOM beantragen. *Nach abgeschlossener Bearbeitung bekommt man die Zulassungsurkunde mit dem persönlichen Rufzeichen zugestellt. Erst mit dieser Zulassung darf der Funkbetrieb aufgenommen werden.* Die Zulassung gilt nur persönlich für den Funkamateur, der in der Urkunde eingetragen ist. Sie ist nicht übertragbar.
-% *Text* ganz genau klären. YPA aktuell unbekannt ob das noch per Post kommt oder nur im eGov. Der Kreditkartenausweis kommt sicher per Post.
+Après avoir réussi l’examen, un radioamateur peut demander un indicatif personnel auprès de l’OFCOM. *Une fois le traitement terminé, l’attestation d’autorisation avec l’indicatif personnel est envoyée. C’est uniquement avec cette autorisation que l’exploitation radio peut commencer.* L’autorisation est strictement personnelle et ne peut être transférée. Elle est valable uniquement pour le radioamateur mentionné dans l’attestation.
+
+% *Texte* à clarifier précisément. YPA ignore actuellement si l’envoi se fait encore par courrier ou uniquement via eGov. La carte de crédit est envoyée par courrier.
 
 [question:VU002]
 
 <law>
-Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
+Lien direct vers eGov pour la [demande d’indicatif](https://www.egov.swiss/fr/amateurfunk/rufzeichen-privatpersonen-beschreibung)
 </law>
 
 ---
 
-Das BAKOM teilt Rufzeichen an Inhaber eines Fähigkeitszeugnisses fortlaufend aus der aktuellen Rufzeichenreihe zu. Rufzeichenwünsche können nicht berücksichtigt werden. Einmal zugeteilte Rufzeichen können nicht gewechselt werden.
-Inhaber eines NOVICE-Rufzeichens (HB3) müssen zuerst auf dieses verzichten, bevor sie ein neues CEPT-Rufzeichen (HB9) beantragen können.
+L’OFCOM attribue les indicatifs aux titulaires d’un certificat de compétence selon une séquence continue dans la série actuelle. Les demandes d’indicatifs spécifiques ne peuvent pas être prises en compte. Les indicatifs attribués ne peuvent pas être échangés.
+Les titulaires d’un indicatif NOVICE (HB3) doivent d’abord y renoncer avant de pouvoir demander un nouvel indicatif CEPT (HB9).
 [question:VU006]
 [question:VP001]

@@ -1,13 +1,13 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung:
-Tabelle mit der Überschrift „Richtwerte in Sendemode“, die für mehrere Frequenzbereiche die erforderliche Dämpfung unerwünschter Aussendungen sowie alternativ zulässige maximale Störleistungen angibt.
+1) Résumé court :
+Tableau intitulé « Valeurs indicatives en mode émission », indiquant pour plusieurs bandes de fréquences l'atténuation requise des émissions indésirables ainsi que les puissances parasites maximales admissibles en alternative.
 
-2) Detaillierte Beschreibung:
-- Spaltenüberschriften: links „Frequenzbereich“, Mitte „Erforderliche Dämpfung unerwünschter Aussendungen gegenüber der maximalen PEP des Senders 1)“, rechts „Alternativ zulässige maximale Leistung unerwünschter Aussendungen eines Senders 1)“. Darunter eine Zeile mit den Spaltennummern „1“, „2“, „3“.
-- Zeile 1: „0,15 MHz – 1,7 MHz“ | „60 dB“ | rechter Spaltenblock zeigt „0,25 μW (−36 dBm)“.
-- Zeile 2: „1,7 MHz – 35 MHz“ | „40 dB“ | rechter Spaltenblock weiterhin „0,25 μW (−36 dBm)“.
-- Zeile 3: „35 MHz – 50 MHz“ | „40 dB + 129,1·lg f/35 dB“ sowie darunter „mit f … Frequenz in MHz“ | rechter Spaltenblock „0,25 μW (−36 dBm)“.
-- Zeile 4: „50 MHz – 1000 MHz“ | „60 dB“ | rechter Spaltenblock „0,25 μW (−36 dBm)“.
-- Zeile 5: „>1000 MHz – 40 GHz“ | „50 dB“ | „1 μW (−30 dBm)“.
-- Fußnote unten: „1) Der jeweils höhere für einen Frequenzbereich resultierende Leistungswert in Spalten 2 und 3 ist zulässig.“
+2) Description détaillée :
+- En-têtes de colonnes : à gauche « Bande de fréquences », au centre « Atténuation requise des émissions indésirables par rapport à la puissance d'enveloppe de crête (PEP) maximale de l'émetteur 1) », à droite « Puissance maximale admissible en alternative des émissions indésirables d'un émetteur 1) ». En dessous, une ligne avec les numéros de colonnes « 1 », « 2 », « 3 ».
+- Ligne 1 : « 0,15 MHz – 1,7 MHz » | « 60 dB » | le bloc de la colonne de droite indique « 0,25 μW (−36 dBm) ».
+- Ligne 2 : « 1,7 MHz – 35 MHz » | « 40 dB » | le bloc de la colonne de droite indique toujours « 0,25 μW (−36 dBm) ».
+- Ligne 3 : « 35 MHz – 50 MHz » | « 40 dB + 129,1·lg f/35 dB » avec en dessous « où f … fréquence en MHz » | le bloc de la colonne de droite indique « 0,25 μW (−36 dBm) ».
+- Ligne 4 : « 50 MHz – 1000 MHz » | « 60 dB » | le bloc de la colonne de droite indique « 0,25 μW (−36 dBm) ».
+- Ligne 5 : « >1000 MHz – 40 GHz » | « 50 dB » | « 1 μW (−30 dBm) ».
+- Note de bas de page : « 1) La valeur de puissance la plus élevée résultant pour une bande de fréquences dans les colonnes 2 et 3 est admissible. »

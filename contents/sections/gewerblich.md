@@ -1,17 +1,10 @@
-%YPA: Wo ist das definiert? in RR 1.56? 
-%YPA: gehört "rechtsgeschäftlich" hier hin?
-%YPA: in D verboten ist "gewerbliche Nutzung" in HB ist "rechtsgeschäftliche mitteilung". Stimmt die Aussage im ersten Absatz für die Schweiz? Ich würde die ganze Seite nur auf das "Rechtsgeschäftlich" reduzieren. Mit dem ersten Absatz machen wir ein Fass auf, dass nirgends gefragt wird und wohl nicht abschliessend geklärt werden kann.
-% Die zwei Beispiele zum Rechtsgeschäftlich sind von mir.
-%YPA: der Seitentitel muss geändert werden. Neu tbd. Deshalb noch kein Issue eröffnet.
+Le radioamateurisme ne doit pas être utilisé à des fins économiques. Il est donc par exemple interdit de proposer l’utilisation du radioamateurisme contre rémunération ou d’utiliser le radioamateurisme pour des accords dans une entreprise, par exemple comme radio taxi.
 
+Les *communications à caractère juridique* sont également explicitement interdites. Deux exemples :
 
-Der Amateurfunk darf nicht wirtschaftlich genutzt werden. Es ist also beispielsweise unzulässig, gegen Geld die Nutzung des Amateurfunks anzubieten oder den Amateurfunk für Absprachen in einem Unternehmen zu benutzen, z. B. als Taxi-Funk.
+L’échange d’informations sur les prix est autorisé (« J’utilise un Yaesu FT-991A. Il coûte actuellement environ 700 francs sur le marché de l’occasion. »). En revanche, l’offre, la négociation ou la conclusion concrète d’une vente constituent une opération juridique et sont donc interdites (« J’ai un Yaesu FT-991A. Le premier qui propose 700 francs l’obtient. D’accord ? »).
 
-Auch sind *rechtsgeschäftliche Mitteilung* explizit untersagt. Zwei Beispiele: 
-
-Der Austausch von Preis-Informationen ist erlaubt ("Ich nutze ein Yaesu FT-991A. Kostet auf dem Gebrauchtmarkt aktuell ca. 700 Franken."). Das konkrete Anbieten, Verhandeln oder Abschliessen eines Verkaufs hingegen ist ein Rechtsgeschäft und damit verboten („Ich habe ein Yaesu FT-991A. Wer zuerst 700 Franken bietet, bekommt es. Deal?").
-
-Reine Vereinsinformationen ohne finanzielle Anreize sind normaler Funkbetrieb ("Unser Verein führt ein Fest durch. Wir freuen uns über Besucher und Helfer."). Das Versprechen von Gegenleistungen (Gutscheine, Geld, Gratis-Leistungen) macht den Aufruf jedoch zu einem unzulässigen rechtsgeschäftlichen Angebot ("Unser Verein sucht noch Helfer für das Fest. Wer mithilft, bekommt Gratisverpflegung.").
+Les informations purement associatives sans incitation financière relèvent du fonctionnement normal de la radio (« Notre association organise une fête. Nous nous réjouissons des visiteurs et des bénévoles. »). En revanche, la promesse d’une contrepartie (bons d’achat, argent, services gratuits) transforme l’appel en une offre juridique interdite (« Notre association cherche encore des bénévoles pour la fête. Ceux qui aident reçoivent une collation gratuite. »).
 [question:VN016]
 
 

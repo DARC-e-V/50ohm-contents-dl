@@ -1,57 +1,57 @@
-## Mapping
+## Mappage
 
-* Bits müssen den möglichen Symbolen zugeordnet werden.
-* Diese Zuordnung heißt *Mapping*.
-* Der Baustein dafür heißt *Mapper*.
-* Er wandelt Bitkombinationen in Symbole um.
+* Les bits doivent être associés aux symboles possibles.
+* Cette association s’appelle *mappage*.
+* Le composant correspondant s’appelle *mappeur*.
+* Il convertit les combinaisons de bits en symboles.
 
-[picture:1102:a_mapper:Blockschaltbild eines Mappers]
-
----
-
-## Beispiel: ASK
-
-* Bei ASK unterscheiden sich die Symbole durch ihre Amplitude.
-* Binäre ASK verwendet zwei Amplituden.
-* Beispiel:
-  * kleine Amplitude → $0$
-  * große Amplitude → $1$
-
-[picture:700:a_ask:ASK (Amplitude-Shift Keying) im zeitlichen Verlauf]
+[picture:1102:a_mapper:Schéma bloc d’un mappeur]
 
 ---
 
-## ASK im Konstellationsdiagramm
+## Exemple : ASK
+
+* Dans l’ASK, les symboles diffèrent par leur amplitude.
+* L’ASK binaire utilise deux amplitudes.
+* Exemple :
+  * amplitude faible → $0$
+  * amplitude élevée → $1$
+
+[picture:700:a_ask:ASK (Amplitude-Shift Keying) en fonction du temps]
+
+---
+
+## ASK dans le diagramme de constellation
 
 <left>
-* Beide Symbole liegen auf der I-Achse.
-* Die Phase bleibt gleich.
-* Der Abstand vom Ursprung beschreibt die Amplitude.
-* Das Mapping ordnet jedem Punkt einen Bitwert zu.
+* Les deux symboles se trouvent sur l’axe I.
+* La phase reste identique.
+* La distance par rapport à l’origine décrit l’amplitude.
+* Le mappage associe une valeur binaire à chaque point.
 </left>
 <right>
-[picture:1128:a_ask_mapping:ASK (Amplitude-Shift Keying) im Konstellationsdiagramm]
+[picture:1128:a_ask_mapping:ASK (Amplitude-Shift Keying) dans le diagramme de constellation]
 </right>
 
 ---
 
 ## 4ASK
 
-* ASK ist nicht auf zwei Amplituden beschränkt.
-* Vier Amplituden ergeben vier Symbole.
-* Vier Symbole können zwei Bits pro Symbol übertragen: $00$, $01$, $10$, $11$
+* L’ASK n’est pas limité à deux amplitudes.
+* Quatre amplitudes donnent quatre symboles.
+* Quatre symboles peuvent transmettre deux bits par symbole : $00$, $01$, $10$, $11$
 
-[picture:701:a_4_ask:Quaternäre Amplitudenumtastung]
+[picture:701:a_4_ask:Modulation d’amplitude quaternaire]
 
 ---
 
-## 4ASK im Konstellationsdiagramm
+## 4ASK dans le diagramme de constellation
 
 <left>
-* Auch bei 4ASK liegen alle Punkte auf der I-Achse.
-* Die Punkte unterscheiden sich nur im Abstand vom Ursprung.
-* Jedem Punkt ist eine Bitkombination zugeordnet.
+* Dans le cas du 4ASK également, tous les points se trouvent sur l’axe I.
+* Les points ne diffèrent que par leur distance par rapport à l’origine.
+* Chaque point est associé à une combinaison binaire.
 </left>
 <right>
-[picture:1129:a_4_ask_mapping:4ASK im Konstellationsdiagramm]
+[picture:1129:a_4_ask_mapping:4ASK dans le diagramme de constellation]
 </right>

@@ -1,22 +1,22 @@
 <left>
-Wellenausbreitung in Luft und Vakuum:
+Propagation des ondes dans l’air et dans le vide :
 $\lambda = \dfrac{c}{f}$
 </left>
 <right>
-* Leitungen und Antennendrähte benötigen einen Korrekturfaktor
-* Den *Verkürzungsfaktor* $k_\mathrm{v}$
-* In etwa $\qty{95}{\percent}$ zur Vakuumausbreitung
-* $\lambda_\mathrm{Leitung} = k_\mathrm{v} \cdot \dfrac{c}{f}$
+* Les lignes et les fils d’antenne nécessitent un facteur de correction
+* Le *facteur de vélocité* $k_\mathrm{v}$
+* Environ $\qty{95}{\percent}$ par rapport à la propagation dans le vide
+* $\lambda_\mathrm{ligne} = k_\mathrm{v} \cdot \dfrac{c}{f}$
 </right>
 <note>
-* Die Welle breitet sich im Kabel langsamer aus
-* Koaxialkabel werden später behandelt
+* L’onde se propage plus lentement dans le câble
+* Les câbles coaxiaux seront abordés plus tard
 </note>
 ---
 [question:EG201]
 ---
-* Korrekturfaktor hängt von Drahtdurchmesser, Isolierung und Umgebungseinflüssen ab
-* Bei Drahtantennen sind diese für Resonanz um ca. $\qty{5}{\percent}$ zu kürzen
+* Le facteur de correction dépend du diamètre du fil, de l’isolation et des influences environnementales
+* Pour les antennes filaires, il faut réduire la longueur de résonance d’environ $\qty{5}{\percent}$
 
 ---
 [question:EG202]

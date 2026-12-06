@@ -15,15 +15,15 @@
         node[inputarrow](){}
         node[mixer, box, anchor=west] (mix1) {};
     \draw(mix1.east)
-        to [amp, box, >, l_=1.ZF, name={amp2}] ++ (2,0)
+        to [amp, box, >, l_=1.FI, name={amp2}] ++ (2,0)
         node[inputarrow](){}
         node[mixer, box, anchor=west] (mix2) {};
     \draw(mix2.east)
-        to [amp, box, >, l_=2.ZF, name={amp3}] ++ (2,0)
+        to [amp, box, >, l_=2.FI, name={amp3}] ++ (2,0)
         node[inputarrow](){}
         node[mixer, box, anchor=west](mix3){};
     \draw(mix3.east)
-        to [amp, box, >, l_=NF, name={amp4}] ++ (2,0)
+        to [amp, box, >, l_=BF, name={amp4}] ++ (2,0)
         node[inputarrow](){}
         node[loudspeakershape, anchor=south, rotate=-90](L){};
 

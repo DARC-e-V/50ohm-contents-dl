@@ -1,43 +1,43 @@
-Um eine Funkverbindung zwischen zwei Orten über die Raumwelle herzustellen, muss eine Frequenz gewählt werden, die von der Ionosphäre zuverlässig zur Erde zurückgebrochen wird. In der Regel betrifft das nicht nur eine einzelne Frequenz, sondern einen ganzen Frequenzbereich. Oft entscheidet man sich dabei für das höchste Amateurfunkband innerhalb dieses Bereichs.
+Pour établir une liaison radio entre deux lieux via l'onde spatiale, il faut choisir une fréquence qui est réfléchie de manière fiable par l'ionosphère vers la terre. En général, cela ne concerne pas une seule fréquence, mais toute une bande de fréquences. On opte souvent pour la bande radioamateur la plus élevée dans cette plage.
 
-Dieser Frequenzbereich wird nach oben hin begrenzt durch die *MUF* (*maximal usable frequency*), also der höchsten Frequenz, die die Ionosphäre gerade noch für die Distanz zwischen Sender und Empfänger zurückbrechen kann. 
+Cette bande de fréquences est limitée vers le haut par la *MUF* (*maximal usable frequency*), c'est-à-dire la fréquence la plus élevée que l'ionosphère peut encore réfléchir pour la distance entre l'émetteur et le récepteur.
 
 [question:EH204]
 
-Die MUF hängt von der Dichte der freien Elektronen in der brechenden Region (hier: F2-Region) sowie vom Einfallswinkel der Funkwelle in die Ionosphäre ab. Abbildung [ref:e_muf_luf] zeigt die Vorhersage der MUF für einen Sommertag im Juli 2025. Dabei wird deutlich, dass die MUF von der Tageszeit abhängt: Tagsüber führt die stärkere Ionisation zu einer höheren MUF, nachts nimmt die Ionisation ab und die MUF sinkt entsprechend. Ein weiteres Beispiel zeigt Abbildung [ref:e_muf_luf2]. Die MUF liegt hier bei etwa $\qty{7,5}{\mega\hertz}$. Das bedeutet, dass die Frequenzen $\qty{3,5}{\mega\hertz}$ und $\qty{7}{\mega\hertz}$ noch zur Erde zurückgebrochen werden, während Frequenzen oberhalb von $\qty{7,5}{\mega\hertz}$ in Richtung Weltraum abgelenkt werden. Das ist auch der Grund, warum wir mit der Raumstation ISS auf dem $\qty{2}{\meter}$-Band kommunizieren: Mit $\qty{145,800}{\mega\hertz}$ liegen wir deutlich über einer typischen MUF.
+La MUF dépend de la densité des électrons libres dans la région de réflexion (ici : région F2) ainsi que de l'angle d'incidence de l'onde radio dans l'ionosphère. La figure [ref:e_muf_luf] montre la prévision de la MUF pour un jour d'été en juillet 2025. On voit clairement que la MUF dépend de l'heure de la journée : pendant la journée, l'ionisation plus forte conduit à une MUF plus élevée, la nuit l'ionisation diminue et la MUF baisse en conséquence. Un autre exemple est montré dans la figure [ref:e_muf_luf2]. La MUF est ici d'environ $\qty{7,5}{\mega\hertz}$. Cela signifie que les fréquences $\qty{3,5}{\mega\hertz}$ et $\qty{7}{\mega\hertz}$ sont encore réfléchies vers la terre, tandis que les fréquences au-dessus de $\qty{7,5}{\mega\hertz}$ sont déviées vers l'espace. C'est aussi la raison pour laquelle nous communiquons avec la station spatiale ISS sur la bande des $\qty{2}{\meter}$ : à $\qty{145,800}{\mega\hertz}$, nous sommes nettement au-dessus d'une MUF typique.
 
 <margin>
-[picture:991:e_muf_luf:Vorhersage von MUF und LUF im Juli 2025]
+[picture:991:e_muf_luf:Prévision de la MUF et de la LUF en juillet 2025]
 </margin>
 
 <margin>
-[picture:997:e_muf_luf2:Simulation der Sprungdistanzen für verschiedene Frequenzen und einer MUF bei ca. $\qty{7,5}{\mega\hertz}$ in einer Augustnacht 2024 bei einem Abstrahlwinkel von $\qty{45}{\degree}$]
+[picture:997:e_muf_luf2:Simulation des distances de saut pour différentes fréquences et une MUF d'environ $\qty{7,5}{\mega\hertz}$ lors d'une nuit d'août 2024 avec un angle de rayonnement de $\qty{45}{\degree}$]
 </margin>
 
-Die genauen Zusammenhänge der MUF, beispielsweise in Bezug auf den Abstrahlwinkel, werden erst im Stoff für HB9 behandelt. Für HB3 ist es wichtig zu wissen:
+Les relations précises de la MUF, par exemple par rapport à l'angle de rayonnement, ne seront traitées que dans la matière pour HB9. Pour HB3, il est important de savoir :
 
-*Je stärker die Ionisation der Ionosphäre, desto höher ist in der Regel auch die MUF.*
+*Plus l'ionisation de l'ionosphère est forte, plus la MUF est généralement élevée.*
 
 [question:EH207]
 [question:EH206]
 
-Die D-Region haben wir bereits im Kapitel Ionosphäre II kennengelernt. Von ihr wird eine weitere Grenzfrequenz bestimmt – die sogenannte LUF (Lowest Usable Frequency), also die niedrigste nutzbare Frequenz, unterhalb derer die Dämpfung zu stark ist.
-Nach unten hin stellt die LUF also die Begrenzung dar. Sie wird in erster Linie von der Ionisation in der *D-Region* bestimmt, hängt aber auch von der Ausrüstung (Sendestärke, Antennen, Empfindlichkeit des Empfängers) ab.
+Nous avons déjà rencontré la couche D dans le chapitre Ionosphère II. Celle-ci détermine une autre fréquence de coupure – la LUF (Lowest Usable Frequency), c'est-à-dire la fréquence utilisable la plus basse en dessous de laquelle l'atténuation est trop forte.
+
+Vers le bas, la LUF représente donc la limitation. Elle est principalement déterminée par l'ionisation dans la *couche D*, mais dépend aussi de l'équipement (puissance d'émission, antennes, sensibilité du récepteur).
 
 [question:EH209]
 
-Insbesondere bei sehr geringer Sonnenaktivität oder während starker Magnetstürme kann der Sonderfall auftreten, dass für einen bestimmten Signalweg die LUF über der MUF liegt. In diesem Fall ist zwischen den betreffenden Orten kein Funkverkehr über die Raumwelle möglich. Abbildung [ref:e_muf_luf] zeigt auch eine Vorhersage der LUF für Juli 2025. Dort wird deutlich, dass zwischen 6 und 12 Uhr die LUF oberhalb der MUF liegt und daher kein Kurzwellenbetrieb möglich ist.
- 
-Für die Ausbreitung von Kurzwellen über die Ionosphäre sind zwei Grenzfrequenzen besonders wichtig: die *LUF (Lowest Usable Frequency)* und die *MUF (Maximum Usable Frequency)*. Zwischen diesen beiden Werten ist eine Funkverbindung über die Ionosphäre grundsätzlich möglich.
+En particulier lors d'une très faible activité solaire ou pendant de fortes tempêtes magnétiques, le cas particulier peut survenir où pour un certain trajet de signal, la LUF est supérieure à la MUF. Dans ce cas, aucune communication radio via l'onde spatiale n'est possible entre les lieux concernés. La figure [ref:e_muf_luf] montre également une prévision de la LUF pour juillet 2025. On y voit clairement qu'entre 6 et 12 heures, la LUF est au-dessus de la MUF et donc aucune activité en ondes courtes n'est possible.
 
-Die *LUF (Lowest Usable Frequency)* bezeichnet die niedrigste Frequenz, bei der eine Verbindung auf einer bestimmten Funkstrecke mit ausreichender Signalqualität noch möglich ist. Die LUF ist leistungsabhängig: Wird die Sendeleistung erhöht, kann ein stärker gedämpftes Signal den Empfänger dennoch mit ausreichender Feldstärke erreichen. Dadurch sinkt die LUF, sodass auch niedrigere Frequenzen nutzbar werden.
+Pour la propagation des ondes courtes via l'ionosphère, deux fréquences de coupure sont particulièrement importantes : la *LUF (Lowest Usable Frequency)* et la *MUF (Maximum Usable Frequency)*. Entre ces deux valeurs, une liaison radio via l'ionosphère est fondamentalement possible.
+
+La *LUF (Lowest Usable Frequency)* désigne la fréquence la plus basse à laquelle une connexion sur un certain trajet radio est encore possible avec une qualité de signal suffisante. La LUF dépend de la puissance : si la puissance d'émission est augmentée, un signal plus atténué peut quand même atteindre le récepteur avec une intensité de champ suffisante. Ainsi, la LUF baisse, permettant également l'utilisation de fréquences plus basses.
 
 [question:EH220]
 
-Die *MUF (Maximum Usable Frequency)* bezeichnet dagegen die höchste Frequenz, die auf einer bestimmten Strecke und zu einem bestimmten Zeitpunkt noch von der Ionosphäre zur Erde zurückgebrochen wird. Oberhalb der MUF wird die Funkwelle nicht mehr ausreichend gebrochen und durchdringt die Ionosphäre in den Weltraum. Die MUF ist nicht von der Sendeleistung abhängig.
+La *MUF (Maximum Usable Frequency)* désigne quant à elle la fréquence la plus élevée qui, sur un certain trajet et à un moment donné, est encore réfléchie par l'ionosphère vers la terre. Au-dessus de la MUF, l'onde radio n'est plus suffisamment réfléchie et traverse l'ionosphère vers l'espace. La MUF ne dépend pas de la puissance d'émission.
 
 [question:EH221]
 
-Hinweis: Die physikalischen Grundlagen der Ionosphäre und ihrer Schichten (D-, E-, F1- und F2-Schicht) werden in den entsprechenden Abschnitten [sec:ionosphaere_3], [sec:tote_zone_2], [sec:sprungdistanz_2] und [sec:muf_luf_2] über die Ionosphäre für HB9 ausführlicher behandelt. Hier genügt das Verständnis, dass die LUF von der Signalstärke beeinflusst werden kann, die MUF hingegen ausschließlich von den Ausbreitungsbedingungen der Ionosphäre bestimmt wird.
-
+Remarque : Les bases physiques de l'ionosphère et de ses couches (couches D, E, F1 et F2) sont traitées plus en détail dans les sections correspondantes [sec:ionosphaere_3], [sec:tote_zone_2], [sec:sprungdistanz_2] et [sec:muf_luf_2] sur l'ionosphère pour HB9. Ici, il suffit de comprendre que la LUF peut être influencée par l'intensité du signal, tandis que la MUF est déterminée exclusivement par les conditions de propagation de l'ionosphère.
 

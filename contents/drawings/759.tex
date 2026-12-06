@@ -40,7 +40,7 @@
 
     \draw(R2.wiper)
         to [short, -o] (R2.wiper|-u2)
-        node[anchor=west](){$f_\mathrm{OSZ}$};
+        node[anchor=west](){$f_\mathrm{o}$};
     \ctikzset{
         quadpoles/transformer core/inner=1,
         quadpoles/transformer core/width=0.6,
@@ -72,7 +72,7 @@
         to [short, -o] ++(1,0) coordinate(m17);
 
     \draw(m17)
-        node[rotate=90, anchor=east](){Pufferstufe};
+        node[rotate=90, anchor=east](){Étage tampon};
 
     \draw(o4)
         to [C,*-] ++(0,1.5)

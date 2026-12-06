@@ -1,41 +1,46 @@
-%ARK: Grundhelvetisierung durchgeführt
-
-* Funkamateurinnen HB3 und HB9 dürfen Kurse für die jeweilige Konzession unterrichten
-* Mit einer gültigen Sprechbewilligung des BAKOM dürfen Kursteilnehmende unter Aufsicht funken
-* Im Berechtigungsumfang des Ausbildners
-* Personengebundenes Rufzeichen + Operator Silvia
-* Klubstationsrufzeichen + Operator Silvia
+* Les radioamateurs de classe E et A sont automatiquement formateurs
+* Sous supervision
+* Dans le cadre de l'étendue des droits du formateur
+* Indicatif personnel + « /T » ou « /Trainee »
+* Station de club + « /T » ou « /Trainee »
 
 <note>
-* Es gibt keine speziellen Ausbildungsrufzeichen
+* Valable jusqu'à présent et jusqu'à fin 2028 : indicatifs de formation propres avec DN1-DN8
 </note>
 
 ---
-[question:BD210]
----
-[question:BD209]
+[question:VD302]
 ---
 [question:BD211]
 ---
-
-## Ausbildungsfunkbetrieb ist Funkbetrieb …
-
-* für Personen, die nicht oder noch nicht im Besitz eines entsprechenden Fähigkeitszeugnisses sind
-* für die praktische Vorbereitung auf das Ablegen der Amateurfunkprüfung
-* für spezielle Events, besonders im Rahmen von MINT Veranstaltungen
-
+[question:VD304]
+---
+[question:BD210]
 ---
 
-## Ausbildner …
+## Le trafic radio de formation est …
 
-* muss in unmittelbarer Nähe des Auszubildenden sein
-* bei Bedienung und Betriebsabwicklung anleiten
-* greift regulierend in den Ausbildungsfunkbetrieb ein
-* schaltet den Sender im Extremfall ab
-* muss im Besitz einer gültigen BAKOM-Sprecherlaubnis sein
+* destiné aux personnes ne possédant pas de certificat de radioamateur correspondant
+* non destiné aux émissions de l'instructeur lui-même
+* la préparation pratique à l'examen technique
+
+---
+[question:VD301]
+---
+
+## Le formateur …
+
+* doit être à proximité immédiate de l'apprenant
+* doit guider lors de l'utilisation et de la gestion des opérations
+* intervient de manière régulatrice dans le trafic radio de formation
+* coupe l'émetteur en cas d'urgence
+* doit fournir, sur demande de l'OFCOM, des informations sur la « nature et l'étendue » du trafic de formation
+
 
 <note>
-* Betreuung nicht über größere Entfernung
-* auch nicht über Funk
-* unmittelbare Anleitung und Aufsicht muss gewährleistet sein
+* La supervision ne peut pas se faire à distance
+* ni par radio
+* l'instruction et la surveillance immédiates doivent être garanties
 </note>
+---
+[question:VD305]

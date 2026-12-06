@@ -1,79 +1,75 @@
-%  #20 beachten. Formel nicht in Formelsammlung.
+Nous avons appris : si une antenne est parfaitement adaptée à la ligne d'alimentation (par exemple un câble coaxial), le ROS-mètre affiche la valeur 1. C'est le meilleur cas possible, car toute la puissance d'émission est absorbée par l'antenne et aucune puissance n'est réfléchie vers l'émetteur. En revanche, si aucune antenne n'est connectée ou si la ligne de transmission est interrompue ou en court-circuit, la valeur du ROS tend vers l'infini (∞). Dans ces cas, la puissance d'émission est presque entièrement réfléchie. Une telle réflexion totale peut, dans le pire des cas, endommager l'étage final de l'émetteur. Nous approfondissons ici le sujet et abordons également les valeurs comprises entre 1 et ∞.
 
-Wir haben gelernt: Ist eine Antenne perfekt an die Zuleitung (z. B. ein Koaxialkabel) angepasst, zeigt das SWR-Meter den Wert 1 an. Dies ist der bestmögliche Fall, da die gesamte Sendeleistung von der Antenne aufgenommen wird und keine Leistung zum Sender zurückreflektiert wird. Ist hingegen gar keine Antenne angeschlossen oder ist die Übertragungsleitung unterbrochen bzw. kurzgeschlossen, steigt der SWR-Wert gegen unendlich ($\infty$). In diesen Fällen wird die Sendeleistung nahezu vollständig reflektiert. Eine solche vollständige Rückreflexion kann im schlimmsten Fall zur Beschädigung der Endstufe des Senders führen. Hier vertiefen wir das Thema nun etwas und lernen auch Werte zwischen $\num{1}$ und $\infty$ kennen.
+Le rapport d'ondes stationnaires (ROS), symbolisé par s, peut être calculé à partir de la puissance incidente P<sub>V</sub> et de la puissance réfléchie P<sub>R</sub>. La relation correspondante est la suivante :
 
-Das Stehwellenverhältnis (SWR), als Formelsymbol $s$, lässt sich aus der vorlaufenden Leistung $P_\text{V}$ und der rücklaufenden Leistung $P_\text{R}$ berechnen. Der entsprechende Zusammenhang lautet:
+s = (√P<sub>V</sub> + √P<sub>R</sub>) / (√P<sub>V</sub> − √P<sub>R</sub>)
 
-$s = \frac{\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$
+Par exemple, si l'émetteur fournit une puissance de P<sub>V</sub> = 100 W et que 25 W sont réfléchis par l'antenne en direction de l'émetteur, on obtient :
 
-Gibt zum Beispiel der Sender eine Leisung von $P_\text{V}=\qty{100}{\watt}$ ab, und es werden $P_\text{R}=\qty{25}{\watt}$ von der Antenne in Richtung Sender zurück reflektiert, so ergibt sich:
+s = (√100 + √25) / (√100 − √25) = (10 + 5) / (10 − 5) = 15 / 5 = 3
 
-$s = \frac{\sqrt{100}+\sqrt{25}}{\sqrt{100}-\sqrt{25}} = \frac{10+5}{10-5} = \frac{15}{5} = 3$
+Cela signifie qu'un ROS de 3 correspond à une réflexion de 25 W / 100 W = 25 %.
 
-Das bedeutet, dass ein SWR von $\num{3}$ einer Reflektion von $\frac{\qty{25}{\watt}}{\qty{100}{\watt}}=\qty{25}{\percent}$ entspricht. Weitere Entsprechungen sind in der Tabelle [ref:e_swr_werte] dargestellt.
+D'autres correspondances sont présentées dans le tableau [ref:e_swr_werte].
 
 <margin>
-| l: SWR | l: Reflektierte Leistung |
-| $\num{1}$ | $\qty{0}{\percent}$ |
-| $\num{1,5}$ | $\qty{4}{\percent}$ |
-| $\num{2}$ | $\qty{11,1}{\percent}$ |
-| $\num{2,5}$ | $\qty{18,4}{\percent}$ |
-| *$\num{3}$* | *$\qty{25}{\percent}$* |
-| $\num{4}$ | $\qty{36}{\percent}$ |
-| $\num{6}$ | $\qty{51}{\percent}$ |
-| $\num{10}$ | $\qty{66,9}{\percent}$ |
-| $\num{20}$ | $\qty{81,9}{\percent}$ |
-| $\infty$ | $\qty{100}{\percent}$ |
-[table:e_swr_werte:SWR-Werte in Bezug auf die reflektierte Leistung]
+| l: ROS | l: Puissance réfléchie |
+| 1 | 0 % |
+| 1,5 | 4 % |
+| 2 | 11,1 % |
+| 2,5 | 18,4 % |
+| *3* | *25 %* |
+| 4 | 36 % |
+| 6 | 51 % |
+| 10 | 66,9 % |
+| 20 | 81,9 % |
+| ∞ | 100 % |
+[table:e_swr_werte:Valeurs du ROS en fonction de la puissance réfléchie]
 </margin>
 
 ---
 
 <tip>
-Zur Beantwortung der folgenden Fragen reicht es aus zu wissen, dass ein Stehwellenverhältnis von $\num{3}$ einer Reflexion von $\qty{25}{\percent}$ der Energie entspricht, d.h. die rücklaufende Welle überträgt ein Viertel der Energie der vorlaufenden Welle. Entsprechend werden nur $\qty{75}{\percent}$ der Energie am Ende der Leitung z. B. an eine Antenne oder einen Verlustwiderstand abgegeben (also nicht reflektiert). 
+Pour répondre aux questions suivantes, il suffit de savoir qu'un rapport d'ondes stationnaires de 3 correspond à une réflexion de 25 % de l'énergie, c'est-à-dire que l'onde réfléchie transmet un quart de l'énergie de l'onde incidente. Par conséquent, seulement 75 % de l'énergie sont transmis à l'extrémité de la ligne, par exemple vers une antenne ou une résistance de perte (c'est-à-dire non réfléchie).
 </tip>
-
-
-<indepth>
-Herleitung der hier verwendeten SWR-Leistungsformel anhand der BAKOM-Formelsammlung.
-Man kann auch einfach obige Formel verwenden. Ein Verständnis der Herleitung ist nicht erforderlich! 😉
-
-1. Ausgangsbasis (BAKOM-Formelsammlung)
-
-Die BAKOM-Formelsammlung definiert das Stehwellenverhältnis ($s$) und den Reflexionsfaktor ($|r|$) über folgende zwei Gleichungen:
-
-$s = \frac{1 + |r|}{1 - |r|}$
-
-$|r| = \frac{\sqrt{P_\text{r}}}{\sqrt{P_\text{d}}}$
-
----
-
-2. Herleitung
-
-Um den Bruch für $s$ zu vereinfachen und das $|r|$ zu ersetzen, multipliziert man gedanklich jeden Term im Zähler und im Nenner direkt mit $\sqrt{P_\text{d}}$. Dadurch kürzt sich der Nenner von $|r|$ sofort weg:
-
-1. Aus der $1$ wird:
-
-$1 \cdot \sqrt{P_\text{d}} = \sqrt{P_\text{d}}$
-   
-2. Aus dem $|r|$ wird:
-
-$\frac{\sqrt{P_\text{r}}}{\sqrt{P_\text{d}}} \cdot \sqrt{P_\text{d}} = \sqrt{P_\text{r}}$
-
-Setzt man diese Terme direkt in die SWR-Gleichung ein, ergibt sich unmittelbar:
-
-$s = \frac{\sqrt{P_\text{d}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{d}} - \sqrt{P_\text{r}}}$
-
----
-
-3. Anpassung an die hier verwendete Notation
-
-Durch das Ersetzen der Variablennamen ($s \rightarrow \text{SWR}$ und $P_\text{d} \rightarrow P_\text{v}$ für die Vorwärtsleistung) erhält man exakt die Zielformel:
-
-$\text{SWR} = \frac{\sqrt{P_\text{v}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{v}} - \sqrt{P_\text{r}}}$
-</indepth>
 
 [question:EG401]
 [question:EG402]
 [question:EG403]
 
+<indepth>
+Démonstration de la formule de puissance du ROS utilisée ici, basée sur le recueil de formules de l'OFCOM.
+
+On peut également utiliser directement la formule ci-dessus. Il n'est pas nécessaire de comprendre la démonstration ! 😉
+
+1. Base de départ (recueil de formules de l'OFCOM)
+
+Le recueil de formules de l'OFCOM définit le rapport d'ondes stationnaires (ROS, s) et le coefficient de réflexion (|r|) par les deux équations suivantes :
+
+s = (1 + |r|) / (1 − |r|)
+
+$$|r| = \frac{\sqrt{P_\text{r}}}{\sqrt{P_\text{d}}}$$
+
+---
+
+2. Démonstration
+
+Pour simplifier la fraction pour s et remplacer |r|, on multiplie mentalement chaque terme du numérateur et du dénominateur par √P<sub>d</sub>. Le dénominateur de |r| se simplifie alors immédiatement :
+
+1. Le 1 devient :
+   1 × √P<sub>d</sub> = √P<sub>d</sub>
+2. Le |r| devient :
+   (√P<sub>r</sub> / √P<sub>d</sub>) × √P<sub>d</sub> = √P<sub>r</sub>
+
+En substituant ces termes directement dans l'équation du ROS, on obtient immédiatement :
+
+s = (√P<sub>d</sub> + √P<sub>r</sub>) / (√P<sub>d</sub> − √P<sub>r</sub>)
+
+---
+
+3. Adaptation à la notation utilisée ici
+
+En remplaçant les noms des variables (s → ROS et P<sub>d</sub> → P<sub>V</sub> pour la puissance incidente), on obtient exactement la formule cible :
+
+ROS = (√P<sub>V</sub> + √P<sub>R</sub>) / (√P<sub>V</sub> − √P<sub>R</sub>)
+</indepth>

@@ -1,20 +1,20 @@
 <html>
     <div class="text-start" id="attenuator-calculator">
-        <p>Mit diesem Applet können symmetrische T- und Pi-Dämpfungsglieder für ein 50-Ω-System berechnet werden.</p>
+        <p>Avec cet applet, vous pouvez calculer des atténuateurs symétriques en T et en π pour un système de 50 Ω.</p>
 
         <div class="row g-3 align-items-end">
             <div class="col-12 col-sm-6">
-                <label class="form-label" for="attenuator-db">Dämpfung in dB</label>
+                <label class="form-label" for="attenuator-db">Atténuation en dB</label>
                 <input class="form-control" id="attenuator-db" type="number" min="0.1" max="100" step="0.1" value="6" inputmode="decimal">
             </div>
 
             <div class="col-12 col-sm-6">
-                <label class="form-label" for="attenuator-impedance">Systemimpedanz</label>
+                <label class="form-label" for="attenuator-impedance">Impédance du système</label>
                 <input class="form-control" id="attenuator-impedance" type="text" value="50 Ω" readonly>
             </div>
 
             <div class="col-12 col-sm-6">
-                <span class="form-label d-block">Schaltungsform</span>
+                <span class="form-label d-block">Forme du circuit</span>
                 <div class="form-check form-check-inline">
                     <input class="form-check-input" id="attenuator-pi" type="radio" name="attenuator-topology" value="pi" checked>
                     <label class="form-check-label" for="attenuator-pi">Pi</label>
@@ -26,7 +26,7 @@
             </div>
 
             <div class="col-12 col-sm-6">
-                <label class="form-label" for="attenuator-series">Normreihe</label>
+                <label class="form-label" for="attenuator-series">Série normalisée</label>
                 <select class="form-select" id="attenuator-series">
                     <option value="E12">E12</option>
                     <option value="E24" selected>E24</option>
@@ -39,13 +39,13 @@
         <p class="text-danger mt-3" id="attenuator-error" role="alert" hidden></p>
 
         <div class="mt-4" id="attenuator-output">
-            <p class="mb-1">Die idealen Widerstandswerte betragen:</p>
+            <p class="mb-1">Les valeurs de résistance idéales sont :</p>
             <div id="attenuator-ideal-result"></div>
 
-            <p class="mb-1">Die nächsten Widerstandswerte aus der <span id="attenuator-series-name">E24</span>-Reihe betragen:</p>
+            <p class="mb-1">Les valeurs de résistance suivantes de la série <span id="attenuator-series-name">E24</span>sont :</p>
             <div id="attenuator-standard-result"></div>
 
-            <p class="mb-1">Mit diesen Normwerten wird folgende Dämpfung erreicht:</p>
+            <p class="mb-1">Avec ces valeurs normalisées, on obtient l'atténuation suivante :</p>
             <div id="attenuator-achieved-result"></div>
         </div>
     </div>

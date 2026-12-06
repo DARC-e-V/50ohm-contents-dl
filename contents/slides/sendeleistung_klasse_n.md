@@ -1,8 +1,5 @@
-%ARK: Sendeleistung der Klasse N für HB nicht relevant
-%ARK: Ganz streichen oder irgendetwas Sinnvolles zur Sendeleistung für HB3 erzählen
-
-$\qty{10}{\meter}$-Band: $\qty{10}{\watt}$ ERP / $\qty{16,4}{\watt}$ EIRP
-* $\qty{2}{\meter}$- und $\qty{70}{\centi\meter}$-Band: $\qty{6,1}{\watt}$ ERP / $\qty{10}{\watt}$ EIRP
+* Bande des $\qty{10}{\meter}$ : $\qty{10}{\watt}$ ERP / $\qty{16,4}{\watt}$ EIRP
+* Bandes des $\qty{2}{\meter}$ et $\qty{70}{\centi\meter}$ : $\qty{6,1}{\watt}$ ERP / $\qty{10}{\watt}$ EIRP
 
 ---
 [question:VD724]
@@ -11,12 +8,12 @@ $\qty{10}{\meter}$-Band: $\qty{10}{\watt}$ ERP / $\qty{16,4}{\watt}$ EIRP
 [question:VD743]
 
 ---
-#### Beispiel
+#### Exemple
 
-Ein Funkgerät mit $\qty{5}{\watt}$ Sendeleistung und einem Gewinnfaktor von $\num{1,8}$ bezogen auf den isotropen Kugelstrahler darf damit betrieben werden:<br/>$\qty{5}{\watt} \cdot 1,8 = \qty{9}{\watt}$ EIRP
+Un appareil radio d’une puissance d’émission de $\qty{5}{\watt}$ et d’un facteur de gain de $\num{1,8}$ par rapport au radiateur sphérique isotrope peut être utilisé comme suit :<br/>$\qty{5}{\watt} \cdot 1,8 = \qty{9}{\watt}$ EIRP
 
 <note>
-Dass ERP und EIRP verwendet wird, hängt (vermutlich) mit den vorangig verwendeten Antennen in den nutzbaren Bändern für Klasse N zusammen. Eine Begründung von Seiten der BNetzA gibt es nicht.
+L’utilisation d’ERP et d’EIRP dépend (probablement) des antennes principalement utilisées dans les bandes disponibles pour la classe N. L’OFCOM ne fournit pas d’explication à ce sujet.
 </note>
 ---
 [question:VD726]

@@ -1,55 +1,53 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Reihenfolge beibehalten 
-
-## Induktivität
+## Inductance
 
 <left>
-* Jeder stromdurchflossene Leiter hat eine Induktivität
-* Um einen stromdurchflossenen Leiter entsteht ein Magnetfeld
-* In einem Leiter entsteht ein Strom, wenn dieser durch ein Magnetfeld bewegt wird
+* Tout conducteur parcouru par un courant possède une inductance
+* Un champ magnétique se forme autour d’un conducteur parcouru par un courant
+* Un courant est induit dans un conducteur lorsqu’il est déplacé dans un champ magnétique
 </left>
 <right>
-[picture:833:e_spule_magnetfeld_um_leiter:Magnetfeld um einen stromdurchflossenen Leiter]
+[picture:833:e_spule_magnetfeld_um_leiter:Champ magnétique autour d’un conducteur parcouru par un courant]
 </right>
 
 ---
 [question:EC304]
 
---- style="font-size: smaller;"
-## Spule und Induktivität
+--- style=« font-size: smaller; »
+## Bobine et inductance
 
-* Eine Spule optimiert die Induktivität eines Leiters
-* Wichtigste Eigenschaft der Spule: Energie speichern
+* Une bobine optimise l’inductance d’un conducteur
+* Propriété principale de la bobine : stocker de l’énergie
 
 $L = \dfrac{N\cdot \Phi}{I}$
 
-* mit $N$ Anzahl Windungen und $\Phi$ als magnetischer Fluss
-* Einheit: $\unit{\volt\second\per\ampere}$ bzw. Henry $\unit{\henry}$
-* Die Induktivität ist der magnetische Fluss pro Ampere
+* avec $N$ nombre de spires et $\Phi$ le flux magnétique
+* Unité : $\unit{\volt\second\per\ampere}$ ou henry $\unit{\henry}$
+* L’inductance est le flux magnétique par ampère
 
 <note>
-* Henry von Joseph Henry (1797 - 1878)
+* Henry, d’après Joseph Henry (1797 – 1878)
 </note>
 
---- style="font-size: smaller;"
-## Induktivität durch Bauart
+--- style=« font-size: smaller; »
+## Inductance selon la conception
 
 <left>
-* Die Induktivität einer Ringspule kann durch die Bauart erreicht werden
+* L’inductance d’une bobine toroïdale peut être obtenue par sa conception
 
 $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 
-* $\rightarrow$ Induktivität ist größer bei größerem Querschnitt, anderem Kern oder kleinerer Länge
-* $\rightarrow$ Induktivität ist viel größer bei höherer Windungszahl
+* $\rightarrow$ L’inductance est plus grande si la section transversale est plus grande, si le noyau est différent ou si la longueur est plus petite
+* $\rightarrow$ L’inductance est bien plus grande si le nombre de spires est plus élevé
 </left>
 <right>
-* $\mu_0 = \qty{1,2566e-6}{\henry\per\meter}$: magnetische Feldkonstante
-* $\mu_r$: relative Permeabilität, abhängig vom Spulenkern (Luft $\approx 1$)
-* $N$: Windungszahl
-* $A_S$: Querschnittsfläche der Spule
-* $l$: Länge der Spule bzw. mittlere Feldlinienlänge
+* $\mu_0 = \qty{1,2566e-6}{\henry\per\meter}$ : perméabilité du vide
+* $\mu_r$ : perméabilité relative, dépend du noyau de la bobine (air $\approx 1$)
+* $N$ : nombre de spires
+* $A_S$ : aire de la section transversale de la bobine
+* $l$ : longueur de la bobine ou longueur moyenne des lignes de champ
 </right>
 <note>
-* Nur das Verständnis ist wichtig, Berechnung ist HB9-Stoff
+* Seule la compréhension est importante, le calcul relève du niveau classe A
 </note>
 
 ---
@@ -66,18 +64,18 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 [question:EB204]
 ---
 
-### Stromfluss über eine Spule
+### Passage du courant à travers une bobine
 
 <left>
-* Strom braucht länger durch die Spule
-* Erst leuchtet Lampe$_1$
-* Später leuchtet Lampe$_2$
+* Le courant met plus de temps à traverser la bobine
+* D’abord, la lampe$_1$ s’allume
+* Plus tard, la lampe$_2$ s’allume
 </left>
 <right>
-[picture:541:e_stromkreis_mit_spule:Stromkreis mit Spule]
+[picture:541:e_stromkreis_mit_spule:Circuit électrique avec bobine]
 </right>
 <note>
-* Bei Induktivitäten, Ströme sich verspäten
+* Avec les inductances, les courants sont retardés
 </note>
 ---
 
@@ -85,26 +83,26 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 
 ---
 
-## Einschaltkurve Spule
+## Courbe de mise sous tension d’une bobine
 
 <left>
-* Eine Spule wird an Gleichspannung angeschlossen
-* Die Spannung nimmt steil ab und gleicht sich mit der Zeit 0 an
+* Une bobine est connectée à une tension continue
+* La tension chute rapidement et tend vers 0 avec le temps
 </left>
 <right>
-[picture:186:e_einschaltkurve_spule:Zeitlicher Verlauf einer Gleichspannung über eine Spule]
+[picture:186:e_einschaltkurve_spule:Évolution temporelle d’une tension continue aux bornes d’une bobine]
 </right>
 
 ---
 [question:EC301]
---- 
+---
 
-## Spule im Wechselstrom
+## Bobine en courant alternatif
 
-* Im Gleichstromkreis wirkt eine Spule erst wie ein unendlich großer Widerstand, wird dann aber nach dem Einschaltvorgang so groß wie der Widerstand des Leiters
-* Bei Wechselstrom wird das Magnetfeld in der Spule ständig umgepolt
-* Dadurch entsteht eine Selbstinduktionsspannung, die entgegengerichtet ist und stört
-* Je höher die Frequenz, umso höher ist der Wechselstromwiderstand der Spule
+* Dans un circuit en courant continu, une bobine se comporte d’abord comme une résistance infinie, puis, après la phase de mise sous tension, comme la résistance du conducteur lui-même
+* En courant alternatif, le champ magnétique dans la bobine est constamment inversé
+* Cela génère une tension d’auto-induction opposée qui perturbe le circuit
+* Plus la fréquence est élevée, plus l’impédance de la bobine est grande
 
 ---
 [question:EC303]

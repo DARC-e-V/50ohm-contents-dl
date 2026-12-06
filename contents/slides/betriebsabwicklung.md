@@ -1,76 +1,76 @@
-* Funkverbindungen finden auf derselben Frequenz statt
-* Nur eine Seite kann sprechen – die andere kann nur hören
-* Beim gleichzeitigen Senden hört sich niemand
-* Kenntnisse für einen ordnungsgemässen Betriebsablauf notwendig
+* Les liaisons radio ont lieu sur la même fréquence
+* Une seule station peut parler – l’autre ne peut que recevoir
+* En cas d’émission simultanée, personne n’entend rien
+* Des connaissances pour une exploitation correcte sont nécessaires
 
 ---
 
-### Ablauf im Amateurfunk
+### Déroulement dans le radioamateurisme
 
-* Es gibt keine verpflichtenden Vorgaben ausser Nennung des Rufzeichens
-* Es macht aber Sinn, sich an der Betriebsabwicklung zu orientieren
+* Il n’y a pas d’obligations contraignantes en dehors de la mention de l’indicatif d’appel
+* Il est cependant judicieux de s’orienter sur la gestion des communications
 
 <note>
-* In anderen Funkdiensten ist die Betriebsabwicklung genau vorgeschrieben, z.B. Flugfunk, Polizei, Feuerwehr, Rettungsdienste
+* Dans d’autres services radio, la gestion des communications est strictement réglementée, par exemple en aviation, chez la police, les pompiers ou les services de secours
 </note>
 
 ---
 
-### Freie Frequenz finden
+### Trouver une fréquence libre
 
-* Frequenzen werden gemeinsam genutzt
-* Erst hören, ob die Frequenz frei ist
-* Zwei- bis dreimal kurz nachfragen, ob die Frequenz frei ist
+* Les fréquences sont partagées
+* Écouter d’abord si la fréquence est libre
+* Demander deux à trois fois brièvement si la fréquence est libre
 
 <note>
-* Manchmal hört man nur eine Seite, deshalb etwas Wartezeit geben
+* Parfois, on n’entend qu’une seule station, il faut donc laisser un peu de temps
 </note>
 
 ---
 
-### Anruf starten
+### Démarrer un appel
 
 <fragment>
-#### Allgemeiner Anruf
-* Geht an *alle* Stationen
-* Beginnt mit der internationalen Abkürzung *CQ*
+#### Appel général
+* S’adresse à *toutes* les stations
+* Commence par l’abréviation internationale *CQ*
 </fragment>
 
 <fragment>
-#### Gezielter Anruf
-* Antwort von einer bestimmten Station erwartet
+#### Appel ciblé
+* Attend une réponse d’une station déterminée
 </fragment>
 
 <fragment>
-In der Antwort wird erst das Rufzeichen der anrufenden Station, dann das eigene genannt
+Lors de la réponse, on commence par l’indicatif de la station appelante, puis on donne le sien
 </fragment>
 
 <note>
-* Es heisst wie beim Telefon "Anruf"
-* CQ in etwa wie "seek you"
-* Im Deutschen auch "Allgemeiner Anruf"
+* On dit comme au téléphone « appel »
+* CQ se prononce à peu près comme « seek you »
+* En allemand aussi appelé « Allgemeiner Anruf »
 </note>
 
 ---
 
-#### Allgemeiner Anruf
+#### Appel général
 
 <qso>
-Ist diese Frequenz frei? HB9RW
-> *(keine Antwort)*
-Ist diese Frequenz frei? HB9RW
-> *(keine Antwort)*
-CQ CQ hier ist HB9RW mit einem allgemeinen Anruf, hier ist HB9RW und hört.
-> HB9RW hier ist HB9CN bitte kommen
+Cette fréquence est-elle libre ? DL1PZ
+> *(pas de réponse)*
+Cette fréquence est-elle libre ? DL1PZ
+> *(pas de réponse)*
+CQ CQ ici DL1PZ avec un appel général, ici DL1PZ et j’écoute.
+> DL1PZ ici DL9MJ, je vous reçois
 </qso>
 
 ---
 
-#### Gezielter Anruf
+#### Appel ciblé
 
 <qso>
-HB9CN von HB9RW bitte kommen
-> HB9RW hier ist HB9CN
+DL9MJ pour DL1PZ, je vous prie de répondre
+> DL1PZ ici DL9MJ
 </qso>
 
 ---
@@ -83,25 +83,25 @@ HB9CN von HB9RW bitte kommen
 [question:BE102]
 ---
 
-#### Unklare Verständigung
+#### Communication peu claire
 
 <qso>
-H*(krschkrsch)*RW von HB9CN, bitte kommen
-> Hier ist HB9RW, wurde ich gerufen?
+D*(krschkrsch)*MJ pour DK5WP, je vous prie de répondre
+> Ici DL9MJ, ai-je été appelé ?
 </qso>
 
 <fragment>
-Nachfragen, ob man gemeint war
+Demander si l’on était bien la station visée
 </fragment>
 
 ---
 [question:BE103]
 ---
 
-### Anruf beenden
+### Terminer un appel
 
-* Die Frequenz wird der anrufenden Station überlassen
-* Falls die antwortende Station zwischendurch von einer weiteren Station gerufen wurde, soll sie sich mit dieser auf eine andere Frequenz einigen, um der bisherigen Station die Frequenz zurückzugeben
+* La fréquence est laissée à la disposition de la station appelante
+* Si la station répondante a été appelée par une autre station entre-temps, elle doit convenir avec cette dernière d’une autre fréquence pour libérer la fréquence à la station précédente
 
 ---
 [question:BE108]

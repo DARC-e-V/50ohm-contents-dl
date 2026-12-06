@@ -6,8 +6,8 @@
   </div>
 {% endmacro %}
 {% macro language_controls() %}
-  <nav class="header-languages" aria-label="DE / FR / IT">
-    {% for language in ['de', 'fr', 'it'] %}
+  <nav class="header-languages" aria-label="{{ languages|join(' / ')|upper }}">
+    {% for language in languages %}
       <a href="../{{ language }}/index.html" data-site-language="{{ language }}" lang="{{ language }}"{% if language == lang %} aria-current="true"{% endif %}>{{ language|upper }}</a>
     {% endfor %}
   </nav>

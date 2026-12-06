@@ -1,97 +1,97 @@
-Im Abschnitt [sec:spannungsquelle] haben wir bereits Spannungsquellen kennen gelernt. Zunächst wollen wir uns mit der Stromquelle beschäftigen, bevor wir den Innenwiderstand von Spannungs- und Stromquellen genauer betrachten.
+Dans la section [sec:spannungsquelle], nous avons déjà fait connaissance avec les sources de tension. Nous allons d'abord nous intéresser à la source de courant, avant d'examiner plus en détail la résistance interne des sources de tension et de courant.
 
-Ähnlich wie bei der Spannungsquelle, sorgt eine Stromquelle dafür, dass diese möglichst einen konstanten Strom liefert. Abbildung [ref:a_isource_schematic] zeigt deren Ersatzschaltbild.
+Tout comme pour la source de tension, une source de courant vise à fournir un courant aussi constant que possible. La figure [ref:a_isource_schematic] montre son schéma équivalent.
 
 <margin>
-[picture:1058:a_isource_schematic:Ersatzschaltbild Stromquelle $R_i$ hochohmig]
+[picture:1058:a_isource_schematic:Schéma équivalent d'une source de courant $R_i$ haute impédance]
 </margin>
 
 <indepth>
-Betrachtung einer Konstantstromquelle am Beispiel eines Labornetzgerätes:
+Examen d'une source de courant constant à l'exemple d'une alimentation de laboratoire :
 
-[photo:298:a_Strombegrenzung:Labornetzgerät mit eingestellter Strombegrenzung auf $\qty{500}{\milli\ampere}$]
+[photo:298:a_Strombegrenzung:Alimentation de laboratoire avec limitation de courant réglée sur $\qty{500}{\milli\ampere}$]
 
-In Labornetzgeräten ist eine Strombegrenzung eingebaut, d.h. übersteigt der Laststrom eine maximale Stromstärke, wird die Klemmenspannung so abgesenkt, dass der Laststrom konstant bleibt. Dies entspricht der Funktion einer Konstantstromquelle -- Bei Kurzschluss an den Ausgangsklemmen fließt der eingestellte maximale Strom.
+Les alimentations de laboratoire sont équipées d'une limitation de courant, c'est-à-dire que si le courant de charge dépasse une intensité de courant maximale, la tension aux bornes est réduite de manière à maintenir le courant de charge constant. Cela correspond à la fonction d'une source de courant constant -- En cas de court-circuit aux bornes de sortie, le courant maximal réglé circule.
 </indepth>
 
-Eine ideale Konstantstromquelle liefert unabhängig von der angeschlossenen Last einen konstanten Dauerstrom. In der Theorie ist dies bei einem unendlichen Innenwiderstand möglich. In der Praxis haben Stromquellen einen sehr hohen Innenwiderstand.
+Une source de courant constant idéale fournit un courant continu constant, indépendamment de la charge connectée. En théorie, cela est possible avec une résistance interne infinie. En pratique, les sources de courant ont une résistance interne très élevée.
 
 <margin>
-[picture:1018:a_vsource_schematic:Ersatzschaltbild Spannungsquelle]
+[picture:1018:a_vsource_schematic:Schéma équivalent d'une source de tension]
 </margin>
 
 ---
 
-Die Abbildung [ref:a_vsource_schematic] zeigt ein Ersatzschaltbild einer Spannungsquelle. Der Innenwiderstand $R_i$ liegt in Reihe zur idealen Spannungsquelle und sollte im Ideallfall $\qty{0}{\ohm}$ betragen. In der Praxis haben Spannungsquellen einen kleinen Innenwiderstand.
+La figure [ref:a_vsource_schematic] montre un schéma équivalent d'une source de tension. La résistance interne $R_i$ est en série avec la source de tension idéale et devrait idéalement être de $\qty{0}{\ohm}$. En pratique, les sources de tension ont une faible résistance interne.
 
 [question:AB201]
 
-Wird eine reale Spannungsquelle mit $R_L$ belastet, so sinkt die Klemmenspannung $U_k$. Grund dafür ist der vorhandene Innenwiderstand $R_i$ dieser Spannungsquelle. Durch ihn entsteht quasi ein Spannungsteiler. Da die Quellenspannung $U_q$ im Leerlauf, also ohne Belastung $U_q=U_L$ ist, nennt man diese auch Leerlaufspannung. 
+Lorsqu'une source de tension réelle est chargée avec $R_L$, la tension aux bornes $U_k$ diminue. La raison en est la résistance interne $R_i$ présente dans cette source de tension. Celle-ci forme en quelque sorte un diviseur de tension. Comme la tension de source $U_q$ à vide, c'est-à-dire sans charge, est $U_q=U_L$, on l'appelle également tension à circuit ouvert.
 
-Mit einem Multimeter ist der Innenwiderstand nicht messbar, man kann ihn aber rechnerisch über das Ohmsche Gesetz ermitteln (vgl. Formelsammlung):
+La résistance interne n'est pas mesurable avec un multimètre, mais on peut la déterminer par calcul via la loi d'Ohm (cf. recueil de formules) :
 
 $R_i = \frac{\Delta U}{\Delta I}$
 
-Zur Berechnung werden zwei Belastungsfälle benötigt:
-1. Leerlauf ohne Belastung: $I = \qty{0}{\ampere}$ und $U_L = U_q$
-2. Belastung mit $R_L$: Wir messen $I_L$ und $U_L$
+Pour le calcul, deux cas de charge sont nécessaires :
+1. Circuit ouvert sans charge : $I = \qty{0}{\ampere}$ et $U_L = U_q$
+2. Charge avec $R_L$ : Nous mesurons $I_L$ et $U_L$
 
-Über die Spannungsveränderung ($\Delta U = U_q~-~U_L$) an den Klemmen und die Laststromveränderung ($\Delta I = I_L~-~\qty{0}{\ampere}$), kann der Innenwiderstand nach der obigen Formel berechnet werden.
+À partir de la variation de tension ($\Delta U = U_q~-~U_L$) aux bornes et de la variation du courant de charge ($\Delta I = I_L~-~\qty{0}{\ampere}$), la résistance interne peut être calculée selon la formule ci-dessus.
 
 $R_i = \frac{\Delta U}{\Delta I} = \frac{U_q - U_L}{I_L-\qty{0}{\ampere}} = \frac{U_q - U_L}{I_L}$
 
-Mit diesem Wissen können wir die folgenden Prüfungsfragen beantworten:
+Avec ces connaissances, nous pouvons répondre aux questions d'examen suivantes :
 
 [question:AB205]
 [question:AB206]
 [question:AB207]
 [question:AB208]
 
-Wir fassen zusammen:
+Résumons :
 
-* Spannungsquellen sollen einen sehr niedrigen Innenwiderstand $R_i \ll R_L$ aufweisen, im Idealfall: $\qty{0}{\ohm}$, dann bleibt die Ausgangsspannung bei Belastung unverändert. Bleibt die Klemmenspannung bei Belastung konstant, dann spricht man von Spannungsanpassung.
-* Stromquellen sollen einen sehr hohen Innenwiderstand $R_i \gg R_L$ aufweisen. Idealfall: $\qty{\infty}{\ohm}$, dann bleibt der Laststrom bei Änderung des Lastwiderstandes konstant, deshalb spricht man auch von Stromanpassung.
+* Les sources de tension doivent présenter une résistance interne très faible $R_i \ll R_L$, idéalement : $\qty{0}{\ohm}$, alors la tension de sortie reste inchangée sous charge. Si la tension aux bornes reste constante sous charge, on parle d'adaptation en tension.
+* Les sources de courant doivent présenter une résistance interne très élevée $R_i \gg R_L$. Cas idéal : $\qty{\infty}{\ohm}$, alors le courant de charge reste constant lors d'un changement de la résistance de charge, c'est pourquoi on parle aussi d'adaptation en courant.
 
 [question:AB203]
 [question:AB204]
 
 ---
 
-Soll eine Spannungsquelle die maximale Leistung an eine Last abgeben, spricht man von Leistungsanpassung. Dies ist beispielsweise auch bei einem Sender wichtig, der möglichst viel Leistung an eine Antenne übertragen soll.
+Lorsqu'une source de tension doit délivrer la puissance maximale à une charge, on parle d'adaptation en puissance. C'est par exemple également important pour un émetteur qui doit transmettre le plus de puissance possible à une antenne.
 
-Die maximale Leistungsübertragung wird erreicht, wenn
+Le transfert de puissance maximal est atteint lorsque
 
 $R_i = R_L$
 
-gilt, also Innenwiderstand und Lastwiderstand gleich groß sind.
+est vérifié, c'est-à-dire lorsque la résistance interne et la résistance de charge sont égales.
 
-In diesem Fall verteilt sich die Quellenspannung gleichmäßig auf Innenwiderstand und Last. Dadurch ergibt sich an der Last das maximale Produkt aus Spannung und Strom und somit die größtmögliche Leistung.
+Dans ce cas, la tension de source se répartit également entre la résistance interne et la charge. Il en résulte sur la charge le produit maximal de tension et de courant et donc la puissance la plus élevée possible.
 
-Die Abbildung [ref:a_Leistungsanpassung] zeigt die normierte Leistung an der Last in Abhängigkeit vom Verhältnis $R_L/R_i$. Das Maximum wird genau bei $R_L/R_i = 1$ erreicht, also dann, wenn Innenwiderstand und Lastwiderstand gleich groß sind. Allerdings beträgt der Wirkungsgrad bei der Leistungsanpassung nur $\qty{50}{\percent}$, da die gleiche Leistung sowohl an der Last als auch am Innenwiderstand umgesetzt wird.
+La figure [ref:a_Leistungsanpassung] montre la puissance normalisée sur la charge en fonction du rapport $R_L/R_i$. Le maximum est atteint exactement à $R_L/R_i = 1$, c'est-à-dire lorsque la résistance interne et la résistance de charge sont égales. Cependant, le rendement lors de l'adaptation en puissance n'est que de $\qty{50}{\percent}$, car la même puissance est dissipée à la fois sur la charge et sur la résistance interne.
 
 <margin>
-[picture:1077:a_Leistungsanpassung:Optimale Leistungsanpassung bei $R_i = R_L$, hier wird der Quotient $\frac{R_L}{R_i}=1$ und damit die maximale Leistung an der Last abgegeben. Der Plot ist logarithmisch.]
-[picture:937:a_Leistungsanpassung:Optimale Ausgangsleistung bei $\qty{50}{\ohm}$ Lastwiderstand bei einem Innenwiderstand von $\qty{50}{\ohm}$. Der Plot ist nicht logarithmisch.]
+[picture:1077:a_Leistungsanpassung:Adaptation de puissance optimale à $R_i = R_L$, ici le quotient $\frac{R_L}{R_i}=1$ et donc la puissance maximale est émise sur la charge. Le graphique est logarithmique.]
+[picture:937:a_Leistungsanpassung:Puissance de sortie optimale à $\qty{50}{\ohm}$ de résistance de charge pour une résistance interne de $\qty{50}{\ohm}$. Le graphique n'est pas logarithmique.]
 </margin>
 
 <indepth>
-Wechselspannungsquellen, z.B. Sinusgeneratoren besitzen auch einen Innenwiderstand, der an der Ausgangsbuchse angeben ist.
-[photo:292:Sinusgenerator 50 Ohm:Sinusgenerator mit 50 Ohm Innenwiderstand]
+Les sources de tension alternative, par exemple les générateurs sinusoïdaux, possèdent également une résistance interne, indiquée sur la prise de sortie.
+[photo:292:Sinusgenerator 50 Ohm:Générateur sinusoïdal avec 50 ohm de résistance interne]
 </indepth>
 
-% GGF muss das woanders hin? 
+% À déplacer éventuellement ailleurs ?
 <indepth>
-Der in der Hochfrequenztechnik häufig verwendete Wert von $\qty{50}{\ohm}$ ist ein technischer Kompromiss zwischen maximaler Leistungsübertragung und möglichst geringen Verlusten in Leitungen.
+La valeur couramment utilisée en haute fréquence de $\qty{50}{\ohm}$ est un compromis technique entre le transfert de puissance maximal et des pertes aussi faibles que possible dans les câbles.
 
-Koaxialkabel mit einem Wellenwiderstand von etwa $\qty{30}{\ohm}$ können besonders hohe Leistungen übertragen, da der Strom im Kabel geringer verteilt wird. Kabel mit etwa $\qty{77}{\ohm}$ besitzen dagegen die geringsten Dämpfungsverluste und eignen sich besonders gut für eine verlustarme Signalübertragung.
+Les câbles coaxiaux avec une impédance caractéristique d'environ $\qty{30}{\ohm}$ peuvent transmettre des puissances particulièrement élevées, car le courant dans le câble est réparti sur une intensité moindre. En revanche, les câbles d'environ $\qty{77}{\ohm}$ présentent les pertes par atténuation les plus faibles et sont particulièrement adaptés à une transmission de signal à faible perte.
 
-Der heute weit verbreitete Wert von $\qty{50}{\ohm}$ liegt zwischen beiden Optima und stellt einen guten Kompromiss aus hoher Leistungsübertragung, moderaten Verlusten und praktikabler Kabelkonstruktion dar. Deshalb haben sich $\qty{50}{\ohm}$ in der Funktechnik als Standard etabliert.
+La valeur aujourd'hui très répandue de $\qty{50}{\ohm}$ se situe entre ces deux optimums et représente un bon compromis entre un transfert de puissance élevé, des pertes modérées et une construction de câble pratique. C'est pourquoi les $\qty{50}{\ohm}$ se sont établis comme standard en technique radio.
 
-Wird ein Sender, ein Kabel und eine Antenne jeweils auf $\qty{50}{\ohm}$ angepasst, dann wird die Leistung optimal übertragen und Reflexionen auf der Leitung werden minimiert.
+Si un émetteur, un câble et une antenne sont chacun adaptés à $\qty{50}{\ohm}$, alors la puissance est transférée de manière optimale et les réflexions sur la ligne sont minimisées.
 
-[picture:1078:a_50ohm:50 Ohm als Kompromiss zwischen maximaler Leistungsübertragung und minimalen Verlusten in der Hochfrequenztechnik]
+[picture:1078:a_50ohm:50 ohm comme compromis entre transfert de puissance maximal et pertes minimales en haute fréquence]
 
-Jetzt weißt du auch, warum unsere Plattform 50ohm.de heißt: Wir wollen dir helfen, die Prüfungsfragen zu meistern und damit die optimale Leistung in der Prüfung zu erreichen 🤓
+Maintenant tu sais aussi pourquoi notre plateforme s'appelle 50ohm.de : Nous voulons t'aider à maîtriser les questions d'examen et ainsi atteindre la puissance optimale lors de l'examen 🤓
 </indepth>
 
 [question:AG401]

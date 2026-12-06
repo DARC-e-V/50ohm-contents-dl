@@ -1,17 +1,17 @@
-Wie wir bereits im Kapitel Netzgerät gelernt haben, sind Sicherungen zum Schutz der Elektronik im Falle eines Kurzschlusses oder Überlast notwendig. Wenn wir nun eine defekte Sicherung ersetzen wollen, ist dies nur nach Reparatur bzw. Überprüfung der abgesicherten Anlagenteile sinnvoll. Bei der Auswahl der Sicherung achten wir dabei auf die gleiche Auslösecharakteristik sowie die Stromstärke.
+Comme nous l’avons déjà appris dans le chapitre sur les blocs d’alimentation, les fusibles sont nécessaires pour protéger l’électronique en cas de court-circuit ou de surcharge. Si nous voulons remplacer un fusible défectueux, cela n’a de sens qu’après réparation ou vérification des parties de l’installation protégées. Lors du choix du fusible, nous veillons à ce qu’il ait la même caractéristique de déclenchement ainsi que la même intensité du courant.
 
 [question:EK204]
 
-Unsere Geräte werden meist mit Feinsicherungen, einer Untergruppe der Schmelzsicherungen, geschützt. Es gibt aber verschiedene Arten von Schmelzsicherungen, wie:
+Nos appareils sont généralement protégés par des fusibles miniatures, une sous-catégorie des fusibles à fusion. Il existe cependant différents types de fusibles à fusion, tels que :
 
-* KFZ-Sicherung Flachstecksicherungen
-* TR5 als Sicherung zum Auflöten auf die Platine
+* Fusibles plats pour automobiles
+* Fusibles TR5 à souder sur la carte
 * Diazed/Neozed
-* Hochspannungssicherungen
+* Fusibles haute tension
 
-Die Abbildung [ref:e_flachstecksicherungen] zeigt Flachstecksicherungen aus dem Motorfahrzeug-Bereich, die auch im Amateurfunk Anwendung finden. Bei kommerziellen Funkgeräten werden diese Sicherungen mit einem Sicherungshalter (vgl. Abbildung [ref:e_sicherungshalter]) direkt ins Kabel integriert.
+L’image [ref:e_flachstecksicherungen] montre des fusibles plats utilisés dans le domaine automobile, qui trouvent également une application en radioamateurisme. Dans les appareils radio commerciaux, ces fusibles sont intégrés directement dans le câble à l’aide d’un porte-fusible (cf. image [ref:e_sicherungshalter]).
 
 <margin>
-[photo:295:e_flachstecksicherungen:Kfz Flachstecksicherungen]
-[photo:294:e_sicherungshalter:Sicherungshalter]
+[photo:295:e_flachstecksicherungen:Fusibles plats pour automobiles]
+[photo:294:e_sicherungshalter:Porte-fusible]
 </margin>

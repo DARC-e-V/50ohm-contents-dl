@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Schaltplan zeigt einen Transformator in der Mitte mit den Anschlüssen 1, 2, 3 und 4. Links ist ein Kondensator C1 zwischen den Punkten L1 und dem Anschluss 2 des Transformators. Rechts sind zwei Kondensatoren C2 und C3 parallel geschaltet zwischen den Punkten L1' und N'. Die Punkte N und PE sind durch eine Linie verbunden.
+Un schéma électrique montre un transformateur au centre avec les connexions 1, 2, 3 et 4. À gauche, un condensateur C1 est branché entre les points L1 et la connexion 2 du transformateur. À droite, deux condensateurs C2 et C3 sont branchés en parallèle entre les points L1' et N'. Les points N et PE sont reliés par une ligne.

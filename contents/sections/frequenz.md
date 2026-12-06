@@ -1,10 +1,10 @@
-Die Wechselspannung in unserem Stromnetz *schwingt* 50 mal in der Sekunde hin und wieder zurück. Die Anzahl der Schwingungen [index:Schwingung] pro Sekunde nennt man Frequenz [index:Frequenz]. Die Frequenz wird in der Einheit Hertz [index:Einheit:Hertz] mit der Abkürzung $\unit{\hertz}$ angegeben. Ein $\unit{\hertz}$ entspricht genau einer Schwingung pro Sekunde. Das Stromnetz hat also eine Frequenz von $\qty{50}{\hertz}$.
+La tension alternative dans notre réseau électrique *oscille* 50 fois par seconde d'avant en arrière. Le nombre d'oscillations [index:oscillation] par seconde s'appelle la fréquence [index:fréquence]. La fréquence est exprimée en hertz [index:unité:Hertz] avec l'abréviation $\unit{\hertz}$. Un $\unit{\hertz}$ correspond exactement à une oscillation par seconde. Le réseau électrique a donc une fréquence de $\qty{50}{\hertz}$.
 
 <unit>
-In der *Einheit Hertz* wird die Frequenz gemessen. Ein Hertz ist gleich einer Schwingung pro Sekunde. Die Einheit wurde nach dem deutschen Physiker Heinrich Rudolf Hertz benannt, der im Jahr 1886 als erster Mensch elektromagnetische Wellen erzeugen und nachweisen konnte.
-  
-$\qty{1}{\hertz} = \frac{1}{\unit{\second}}$
-  
+La fréquence est mesurée en *hertz*. Un hertz est égal à une oscillation par seconde. L'unité a été nommée d'après le physicien allemand Heinrich Rudolf Hertz, qui en 1886 fut le premier à générer et détecter des ondes électromagnétiques.
+
+$$\qty{1}{\hertz} = \frac{1}{\unit{\second}}$$
+
 </unit>
 
 [question:NA206]
@@ -12,36 +12,36 @@ $\qty{1}{\hertz} = \frac{1}{\unit{\second}}$
 
 ---
 
-Im Funk benutzen wir auch elektrische Schwingungen, allerdings mit sehr viel höheren Frequenzen als das Stromnetz, z. B. $\qty{144000000}{\hertz}$. Bei so vielen Ziffern wird es schnell unübersichtlich. Daher verwenden wir den Ausdruck Megahertz ($\unit{\mega\hertz}$) für eine Million Hertz und sagen "144 Megahertz". Wir haben das *Einheitenvorzeichen* "$\unit{\mega\,}$" verwendet und es vor die eigentliche Einheit "$\unit{\hertz}$" gesetzt. Damit drücken wir aus, dass der angegebene Wert mit einer Million multipliziert wird. Weitere Beispiele für Frequenzen mit Einheitenvorzeichen sind in der Tabelle [ref:n_frequenz_einheitenvorzeichen] [index:Einheitenvorzeichen] zusammengestellt.
+En radio, nous utilisons également des oscillations électriques, mais avec des fréquences beaucoup plus élevées que le réseau électrique, par exemple $\qty{144000000}{\hertz}$. Avec autant de chiffres, cela devient rapidement confus. C'est pourquoi nous utilisons l'expression mégahertz ($\unit{\mega\hertz}$) pour un million de hertz et disons « 144 mégahertz ». Nous avons utilisé le *préfixe d'unité* « $\unit{\mega\,}$ » et l'avons placé devant l'unité proprement dite « $\unit{\hertz}$ ». Cela exprime que la valeur donnée est multipliée par un million. D'autres exemples de fréquences avec des préfixes d'unité sont regroupés dans le tableau [ref:n_frequenz_einheitenvorzeichen] [index:préfixes d'unité].
 
 <webmargin>
-| X: Bezeichnung | r: Abkürzung | r: Wert |
-| 1 Kilohertz | $\qty{1}{\kilo\hertz}$ | $\qty{1000}{\hertz}$ |
-| 1 Megahertz | $\qty{1}{\mega\hertz}$ | $\qty{1000000}{\hertz}$ |
-| 1 Gigahertz | $\qty{1}{\giga\hertz}$ | $\qty{1000000000}{\hertz}$ |
-[table:n_frequenz_einheitenvorzeichen:Kurzschreibweise für große Frequenzen]
+| X: Désignation | r: Abréviation | r: Valeur |
+| 1 kilohertz | $\qty{1}{\kilo\hertz}$ | $\qty{1000}{\hertz}$ |
+| 1 mégahertz | $\qty{1}{\mega\hertz}$ | $\qty{1000000}{\hertz}$ |
+| 1 gigahertz | $\qty{1}{\giga\hertz}$ | $\qty{1000000000}{\hertz}$ |
+[table:n_frequenz_einheitenvorzeichen:Écriture abrégée pour les hautes fréquences]
 </webmargin>
 
 [question:NA212]
 
 ---
 
-In Funkgeräten werden elektrische Schwingungen von einem sogenannten Oszillator erzeugt. Wenn man die Sendetaste am Funkgerät betätigt, werden die Schwingungen dann zur Antenne geleitet und dort als Funkwellen abgestrahlt.
+Dans les appareils radio, les oscillations électriques sont générées par un oscillateur. Lorsqu'on appuie sur la touche d'émission de l'appareil radio, les oscillations sont ensuite conduites vers l'antenne et y sont rayonnées sous forme d'ondes radio.
 
 <wordorigin>
-Der Begriff *Oszillator* [index:Oszillator] leitet sich vom lateinischen Wort oscillare ab, das soviel wie schaukeln bedeutet.
+Le terme *oscillateur* [index:oscillateur] dérive du mot latin oscillare, qui signifie balancer.
 </wordorigin>
 
 [question:ND201]
 
 ---
 
-Beim Funkbetrieb müssen wir genau wissen, auf welcher Frequenz wir senden. Für die Messung der Sendefrequenz benutzt man deshalb einen Frequenzzähler [index:Frequenz:Frequenzzähler], wie er beispielsweise in Abbildung [ref:frequenz_frequenzzaehler] zu sehen ist. Beim Bauen und Abgleichen von Funkgeräten benutzt man Frequenzzähler, um zu messen, ob die Sendefrequenz mit der Anzeige am Gerät übereinstimmt.
+Lors des communications radio, nous devons savoir exactement sur quelle fréquence nous émettons. Pour mesurer la fréquence d'émission, on utilise donc un fréquencemètre [index:fréquence:fréquencemètre], comme on peut le voir par exemple sur la figure [ref:frequenz_frequenzzaehler]. Lors de la construction et de l'accord des appareils radio, on utilise des fréquencemètres pour vérifier si la fréquence d'émission correspond à l'affichage de l'appareil.
 
-%Beim Bauen ... Stehen lassen trotz Bauverbot HB3?
+%Lors de la construction ... Laisser malgré l'interdiction de construction HB3?
 
 <margin>
-[photo:150:frequenz_frequenzzaehler:Frequenzzähler, der gerade $\qty{29,6}{\mega\hertz}$ misst und anzeigt]
+[photo:150:frequenz_frequenzzaehler:Fréquencemètre mesurant et affichant actuellement $\qty{29,6}{\mega\hertz}$]
 </margin>
 
 [question:NI301]

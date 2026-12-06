@@ -1,14 +1,14 @@
-### Fernmeldegeheimnis und Abhörverbot
+### Secret des télécommunications et interdiction d'interception
 
-* Geregelt im Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG), ehemals TTDSG, § 5
-* Nur Nachrichten, die an die Allgemeinheit, einen unbestimmten Personenkreis oder an Funkamateure gerichtet sind, dürfen empfangen werden
-* Alles andere ist verboten: bereits der Empfang selbst, aber auch die Verwertung und Weitergabe
+* Régi par la loi sur les télécommunications, les services numériques et la protection des données (LTSDN), anciennement LTSDN, art. 5
+* Seules les communications destinées au public, à un groupe de personnes indéterminé ou aux radioamateurs peuvent être reçues
+* Tout le reste est interdit : l'interception elle-même, mais aussi l'utilisation et la diffusion des informations interceptées
 
 ---
 
-* Empfängt man versehentlich eine solche Nachricht, muss man den Inhalt sowie die Tatsache des Empfangs für immer für sich behalten
-* Einzige Ausnahme: Not- und Katastrophenfälle
-* Formal eine Rechtsgüterabwägung: Rechtsverstoß der Weitergabe gegen die Hilfe im Notfall
+* En cas d'interception accidentelle d'un tel message, il faut garder le contenu ainsi que le fait de l'interception pour soi à jamais
+* La seule exception : les cas d'urgence et de catastrophe
+* Il s'agit formellement d'un équilibre entre les biens juridiques : violation de la loi par la diffusion par rapport à l'aide en cas d'urgence
 
 ---
 [question:VE202]
@@ -18,17 +18,17 @@
 
 ---
 
-* Der Besitz und die Herstellung von Geräten, die einen anderen Gegenstand vortäuschen und dadurch besonders geeignet sind, das nicht öffentlich gesprochene Wort heimlich abzuhören ("Wanzen"), ist verboten
-* Beispiel: ein Kugelschreiber mit eingebautem Mikrofon
-* Dieses Verbot gilt für alle, also auch für Funkamateure
+* La possession et la fabrication d'appareils simulant un autre objet et étant particulièrement adaptés pour écouter secrètement des paroles non publiques (« micros espions ») sont interdites
+* Exemple : un stylo équipé d'un microphone intégré
+* Cette interdiction s'applique à tous, y compris aux radioamateurs
 
 ---
 [question:VE204]
 
 ---
 
-* Das Abhören des nicht-öffentlich gesprochenen Wortes ist ein Straftatbestand
-* Nach § 27 TDDDG droht eine Freiheitsstrafe von bis zu zwei Jahren oder Geldstrafe
+* L'écoute de paroles non publiques constitue une infraction pénale
+* Selon l'art. 27 LTSDN, une peine privative de liberté pouvant aller jusqu'à deux ans ou une amende est encourue
 
 ---
 [question:VE201]

@@ -1,23 +1,23 @@
-Wie wir bereits im Abschnitt [sec:fusspunktimpedanz_1] gelernt haben, besitzt ein in der Mitte gespeister Halbwellendipol im Freiraum einen Speisewiderstand von etwa $\qty{73,1}{\ohm}$. In der Praxis wird der Speisewiderstand jedoch durch die Umgebung und insbesondere durch die Aufbauhöhe über dem Erdboden beeinflusst.
+Comme nous l'avons déjà appris pour la classe E, un dipôle demi-onde alimenté au centre en espace libre possède une impédance d'alimentation d'environ $\qty{73,1}{\ohm}$. En pratique, cette impédance d'alimentation est influencée par l'environnement et notamment par la hauteur de montage au-dessus du sol.
 
-Ab einer Aufbauhöhe von ungefähr einer Wellenlänge nähert sich der Speisewiderstand dem Freiraumwert an. Je nach genauer Aufbauhöhe und Umgebung liegt er typischerweise im Bereich von etwa $\qtyrange{65}{75}{\ohm}$, wie in Abbildung [ref:e_fusspunktimpedanz_dipol] dargestellt.
+À partir d'une hauteur de montage d'environ une longueur d’onde, la impédance d'alimentation se rapproche de la valeur en espace libre. Selon la hauteur de montage exacte et l'environnement, elle se situe typiquement dans la plage d'environ $\qtyrange{65}{75}{\ohm}$, comme illustré dans la figure [ref:e_fusspunktimpedanz_dipol].
 
 <margin>
-[picture:788:e_fusspunktimpedanz_dipol:Fußpolimpedanz eines Dipols in Abhängigkeit von der Aufbauhöhe (Simuliert mit NECPP)]
+[picture:788:e_fusspunktimpedanz_dipol:Impédance d'alimentation d'un dipôle en fonction de la hauteur de montage (simulée avec NECPP)]
 </margin>
 
 ---
 
 [question:AG211]
 
-Bei seiner Resonanzfrequenz besitzt ein Halbwellendipol am Speisepunkt im Wesentlichen einen *Wirkwiderstand*. Der kapazitive und der induktive Blindanteil heben sich gegenseitig auf, sodass die Speiseimpedanz keinen beziehungsweise nur einen sehr kleinen Blindanteil besitzt. Strom und Spannung sind dann am Speisepunkt phasengleich.
+Lors de sa fréquence de résonance, un dipôle demi-onde possède au point d'alimentation principalement une *résistance active*. Les composantes réactive capacitive et inductive s'annulent mutuellement, de sorte que l'impédance d'alimentation ne présente aucune composante réactive ou seulement une très faible. Le courant et la tension sont alors en phase au point d'alimentation.
 
 [question:AG209]
 
-Wird der Halbwellendipol außerhalb seiner Grundresonanz betrieben, besitzt seine Speiseimpedanz zusätzlich einen Blindanteil. Unterhalb der Grundfrequenz ist der Dipol elektrisch zu kurz und die Speiseimpedanz ist *kapazitiv*. Oberhalb der Grundfrequenz ist der Dipol elektrisch zu lang und die Speiseimpedanz ist *induktiv*.
+Si le dipôle demi-onde est utilisé en dehors de sa fréquence de résonance fondamentale, son impédance d'alimentation présente en plus une composante réactive. En dessous de la fréquence fondamentale, le dipôle est électriquement trop court et l'impédance d'alimentation est *capacitive*. Au-dessus de la fréquence fondamentale, le dipôle est électriquement trop long et l'impédance d'alimentation est *inductive*.
 
 <tip>
-Wir erinnern uns: Bei einer kapazitiven Impedanz eilt der Strom der Spannung voraus, bei einer induktiven Impedanz eilt der Strom der Spannung nach.
+Nous nous souvenons : pour une impédance capacitive, le courant est en avance sur la tension, pour une impédance inductive, le courant est en retard sur la tension.
 </tip>
 
 [question:AG210]

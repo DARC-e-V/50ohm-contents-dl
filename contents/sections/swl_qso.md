@@ -1,14 +1,14 @@
-Schon am Anfang des SWL-Kurses haben wir den Begriff QSO kennengelernt. Ein QSO ist ein Funkgespräch zwischen zwei Stationen. 
+Dès le début du cours SWL, nous avons rencontré le terme QSO. Un QSO est une conversation radio entre deux stations.
 
-In der Praxis wird ein QSO in der Regel mit einem kurzen Anruf begonnen, auf den die andere Station antwortet. Danach werden Informationen ausgetauscht, beispielsweise über die verwendete Antenne, die Sendeleistung oder den Standort. Am Ende des QSO wird sich in der Regel verabschiedet. Die nebenstehende Abbildung zeigt ein Beispiel für ein QSO zwischen den Stationen DL1FLO und DL9MJ. Die Station DL1FLO ruft mit einem allgemeinen CQ-Ruf, auf den die Station DL9MJ antwortet. Danach tauschen die beiden Stationen Informationen über die Signalstärke aus und verabschieden sich am Ende des QSO.
+En pratique, un QSO commence généralement par un appel bref auquel l’autre station répond. Ensuite, des informations sont échangées, par exemple sur l’antenne utilisée, la puissance d’émission ou le lieu. À la fin du QSO, on se quitte généralement. L’illustration ci-contre montre un exemple de QSO entre les stations DL1FLO et DL9MJ. La station DL1FLO appelle avec un appel général CQ, auquel la station DL9MJ répond. Ensuite, les deux stations échangent des informations sur l’intensité du signal et se quittent à la fin du QSO.
 
 <qso>
-CQ CQ hier ist DL1FLO mit einem allgemeinen Anruf, hier ist DL1FLO und geht auf Empfang.
-> DL1FLO hier ist DL9MJ 
-DL9MJ von DL1FLO du bist 5 und 9, QSL?
-> DL1FLO, DL9MJ, QSL du bist bei mir 5 und 7, 5 und 7 QSL?
-QSL Vielen Dank für das QSO, 73 bis zum nächsten Mal
+CQ CQ ici DL1FLO avec un appel général, ici DL1FLO et passe en réception.
+> DL1FLO ici DL9MJ
+DL9MJ de DL1FLO tu es 5 et 9, QSL ?
+> DL1FLO, DL9MJ, QSL tu es chez moi 5 et 7, 5 et 7 QSL ?
+QSL Merci pour le QSO, 73 jusqu’à la prochaine fois
 > DL1FLO, DL9MJ 73
 </qso>
 
-Für einen vollständigen SWL-Bericht müssen beide beteiligten Amateurfunkrufzeichen richtig aufgenommen werden: das Rufzeichen der angeschriebenen Station und das Rufzeichen ihrer Gegenstation. Wie genau eine SWL-QSL-Karte ausgefüllt wird, schauen wir uns später an. 
+Pour un rapport SWL complet, il faut noter correctement les deux indicatifs d’appel des stations participantes : l’indicatif de la station appelée et celui de sa station correspondante. Nous verrons plus tard comment remplir exactement une carte QSL SWL.

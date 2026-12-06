@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Schaltplan mit drei Widerständen, R1, R2 und R3. R1 ist in Reihe mit zwei parallel geschalteten Widerständen R2 und R3. R1 ist links platziert, während R2 oben und R3 unten in der parallelen Anordnung angezeigt werden. Links und rechts vom Schaltbild sind offene Enden.
+Schéma électrique avec trois résistances, R1, R2 et R3. R1 est en série avec deux résistances R2 et R3 montées en parallèle. R1 est placé à gauche, tandis que R2 est en haut et R3 en bas dans l'arrangement parallèle. À gauche et à droite du schéma, les extrémités sont ouvertes.

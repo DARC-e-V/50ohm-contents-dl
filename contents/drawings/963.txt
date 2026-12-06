@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Oben im Bild ist ein elektrisches Schaltbild mit einem Transformator und einer Diodenbrücke dargestellt. Beschriftungen umfassen "Ue," "Us," und "Ua", sowie positive und negative Anschlüsse an der Diode. Unten sind zwei Diagramme gezeigt, eines über dem anderen, beide mit einer horizontalen Achse "t" und vertikalen Beschriftungen "Us" und "Ua." Sie zeigen jeweils sinusförmige und gleichgerichtete Wellenverläufe.
+En haut de l'image se trouve un schéma électrique comprenant un transformateur et un pont de diodes. Les légendes incluent "Ue," "Us," et "Ua", ainsi que les bornes positive et négative de la diode. En bas, deux diagrammes sont représentés, l'un au-dessus de l'autre, avec un axe horizontal "t" et des légendes verticales "Us" et "Ua". Ils montrent respectivement des courbes sinusoïdales et redressées.

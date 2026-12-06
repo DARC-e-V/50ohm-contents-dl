@@ -1,15 +1,15 @@
 <left>
-[picture:343:a_Brückenschaltung:Typische Brückenschaltung mit 4 Widerständen]
+[picture:343:a_Brückenschaltung:Pont de Wheatstone typique avec 4 résistances]
   
 $\frac{R_1}{R_2} = \frac{R_3}{R_4}$
 </left>
 <right>
-* Schaltung aus 4 Widerständen zur Widerstandsmessung
-* Zwei parallel geschaltete Spannungsteiler
-* Bei gleich großen Spannungsteilerverhältnissen fließt kein Strom über die Brücke
+* Circuit composé de 4 résistances pour la mesure de résistance
+* Deux diviseurs de tension montés en parallèle
+* Lorsque les rapports des diviseurs de tension sont égaux, aucun courant ne circule dans le pont
 </right>
 <note>
-Messbrücke nach Wheatstone
+Pont de Wheatstone
 </note>
 
 ---
@@ -18,12 +18,12 @@ Messbrücke nach Wheatstone
 [question:AD112]
 ---
 [question:AD113]
---- style="font-size: 0.7em;"
-#### Lösungsweg
-* gegeben: $R_1 = R_4 = \qty{1}{\kilo\ohm}$
-* gegeben: $R_2 = R_3 = \qty{10}{\kilo\ohm}$
-* gegeben: $U = \qty{11}{\volt}$
-* gesucht: $U_{AB}$
+--- style=« font-size: 0.7em; »
+#### Méthode de résolution
+* donné : $R_1 = R_4 = \qty{1}{\kilo\ohm}$
+* donné : $R_2 = R_3 = \qty{10}{\kilo\ohm}$
+* donné : $U = \qty{11}{\volt}$
+* recherché : $U_{AB}$
 
 <fragment>
 $\frac{U_A}{U} = \frac{R_1}{R_1 + R_2} \Rightarrow U_A = \frac{R_1}{R_1 + R_2} \cdot U = \frac{\qty{1}{\kilo\ohm}}{\qty{1}{\kilo\ohm} + \qty{10}{\kilo\ohm}} \cdot \qty{11}{\volt} = \qty{1}{\volt}$

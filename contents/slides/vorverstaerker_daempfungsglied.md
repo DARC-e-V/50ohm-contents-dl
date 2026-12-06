@@ -1,28 +1,28 @@
-## Dämpfungsglied
+## Atténuateur
 
 <left>
-* Kurzwellenempfänger können durch starke Signale übersteuern
-* Insbesondere im Empfangsbereich und 1. Mischer
-* Verzerrrte und unverständliche Wiedergabe der Signale
+* Les récepteurs HF peuvent être saturés par des signaux puissants
+* En particulier dans la bande de réception et le premier mélangeur
+* Distorsion et reproduction incompréhensible des signaux
 </left>
 <right>
-* Zuschalten von Abschwächer (*Attenuator*) im TRX
-* Dämpfen der Eingangssignale um einen vorgegebenen Wert
+* Activation d'un *atténuateur* dans l'émetteur-récepteur
+* Réduction des signaux d'entrée d'une valeur prédéfinie
 </right>
 
 ---
 [question:EF217]
 ---
-## Vorverstärker
+## Préamplificateur
 
 <left>
-* Hohe Signale (UHF und höher) werden durch Antennenleitung abgeschwächt
-* *Vorverstärker* direkt an Empfangsantenne montieren
+* Les signaux élevés (UHF et plus) sont atténués par la ligne d'antenne
+* Monter un *préamplificateur* directement sur l'antenne de réception
 </left>
 <right>
-* Kabelverluste werden ausgeglichen
-* Abschaltbar im Sendefall
-* Deaktivierbar bei starken lokalen Signalen
+* Compensation des pertes de câble
+* Désactivable en émission
+* Déconnectable en cas de signaux locaux puissants
 </right>
 
 ---

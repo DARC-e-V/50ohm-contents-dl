@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Diagramm mit einem Koordinatensystem. Die y-Achse ist mit "Amplitude" beschriftet und die x-Achse mit "f". Sieben vertikale Linien unterschiedlichen Längen stehen auf der x-Achse bei den Positionen "1/T", "2/T", "3/T", "4/T", "5/T", "6/T" und "7/T", beginnend mit der längsten bei "1/T".
+Diagramme avec un système de coordonnées. L'axe des ordonnées est étiqueté « amplitude » et l'axe des abscisses « f ». Sept lignes verticales de longueurs différentes sont placées sur l'axe des abscisses aux positions « 1/T », « 2/T », « 3/T », « 4/T », « 5/T », « 6/T » et « 7/T », la plus longue commençant à « 1/T ».

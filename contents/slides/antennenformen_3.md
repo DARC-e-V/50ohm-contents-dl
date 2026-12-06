@@ -1,111 +1,111 @@
-## Endspeisung des Halbwellendipols
+## Alimentation en bout du dipôle demi-onde
 
 <left>
 [picture:310:a_antennenformen_fuchskreis:Fuchskreis]
 </left>
 
 <right>
-* Eine Halbwellenantenne kann auch an einem Ende gespeist werden
-* Bei einer Drahtlänge von λ/2 (oder Vielfachen) ist der Speisewiderstand hochohmig (ca. $\qtyrange{2000}{2500}{\ohm}$)
-* Als Anpassungsmöglichkeit dient der Fuchskreis
+* Un dipôle demi-onde peut également être alimenté à une extrémité
+* Pour une longueur de fil de λ/2 (ou multiples), l'impédance d'alimentation est élevée (environ $\qtyrange{2000}{2500}{\ohm}$)
+* Le Fuchskreis sert de solution d'adaptation
 </right>
 ---
 [question:AG419]
 
 ---
-### Transformator zur Impedanzanpassung
+### Transformateur pour l'adaptation d'impédance
 
-* Ein Transformator mit einem Übersetzungsverhältnis von 1:7 bewirkt eine 1:49-Impedanztransformation, da das Windungsverhältnis im Quadrat eingeht
-* Dabei werden Spannung und Strom um den Faktor $\num{7}$ multipliziert bzw. dividiert
-* Häufig kommt es zu Verwechslungen, wenn statt des Impedanzverhältnisses das reine Windungsverhältnis angegeben wird
+* Un transformateur avec un rapport de transformation de 1:7 entraîne une transformation d'impédance de 1:49, car le rapport de spires intervient au carré
+* La tension et le courant sont multipliés ou divisés par un facteur de $\num{7}$
+* Il arrive souvent que l'on confonde le rapport d'impédance avec le simple rapport de spires
 
 ---
 [question:AG123]
 
 ---
-### Gegengewicht bei der Impedanzanpassung
+### Contrepoids pour l'adaptation d'impédance
 
 <left>
-[picture:260:a_antennenformen_endfed_multiband:Endgespeiste, resonante Multibandantenne]
+[picture:260:a_antennenformen_endfed_multiband:Antenne multibande à alimentation en bout et résonante]
 </left>
 
 <right>
-* Als Gegengewicht wird oft ein kurzes Drahtende (mindestens 1/20 λ) oder ein Teil der koaxialen Zuleitung verwendet
-* Eine Mantelwellensperre verhindert, dass das weitere Kabel zum Antennenteil wird
+* Un court fil de contrepoids (au moins 1/20 λ) ou une partie de la ligne coaxiale d'alimentation est souvent utilisé comme contrepoids
+* Une self de mode commun empêche que le câble supplémentaire ne devienne une partie de l'antenne
 </right>
 ---
 [question:AG124]
 
 ---
-## Zeppelinantenne als Alternative
+## Antenne Zeppelin comme alternative
 
 <left>
-[picture:314:a_antennenformen_zeppelinantenne:Zeppelinantenne]
+[picture:314:a_antennenformen_zeppelinantenne:Antenne Zeppelin]
 </left>
 
 <right>
-* Anstelle eines Fuchskreises oder Transformators kann auch eine Zweidrahtleitung mit einer Länge von λ/4 verwendet werden
-* Diese Bauweise wird als Zeppelinantenne bezeichnet
+* Au lieu d'un Fuchskreis ou d'un transformateur, on peut utiliser une ligne bifilaire d'une longueur de λ/4
+* Cette conception est appelée antenne Zeppelin
 </right>
 ---
 [question:AG120]
 
---- style="font-size: smaller;"
-## Impedanzanpassung bei Ganzwellen-Schleifen
+--- style=« font-size: smaller; »
+## Adaptation d'impédance pour les boucles demi-onde
 
 <left>
 [picture:311:a_antennenformen_deltaloop:Delta-Loop]
 </left>
 <right>
-* Eine Delta-Loop-Antenne hat bei gleichlangen Schenkeln eine Speiseimpedanz von ca. $\qty{100}{\ohm}$
-* Durch den Einsatz einer λ/4-Leitung mit einem Wellenwiderstand von $\qty{75}{\ohm}$ wird eine Anpassung auf ca. $\qty{50}{\ohm}$ erreicht
-* Optimal ist der Wellenwiderstand als geometrisches Mittel $(\sqrt{\qty{50}{\ohm}\cdot \qty{100}{\ohm}} \approx \qty{70,7}{\ohm})$
+* Une antenne Delta-Loop avec des côtés de longueur égale présente une impédance d'alimentation d'environ $\qty{100}{\ohm}$
+* L'utilisation d'une ligne λ/4 avec une impédance caractéristique de $\qty{75}{\ohm}$ permet une adaptation à environ $\qty{50}{\ohm}$
+* L'impédance caractéristique idéale est la moyenne géométrique $(\sqrt{\qty{50}{\ohm}\cdot \qty{100}{\ohm}} \approx \qty{70,7}{\ohm})$
 </right>
 ---
 [question:AG117]
 
 ---
-## Quadrat-Ganzwellenschleifenantenne
+## Antenne en boucle carrée demi-onde
 
-* Wird die Ganzwellenschleife als Quadrat ausgeführt, so muss die Länge jeder Seite exakt 1/4 λ betragen
+* Si la boucle demi-onde est réalisée sous forme carrée, chaque côté doit avoir une longueur exacte de 1/4 λ
 
 ---
 [question:AG119]
 
 ---
-## Multibandantennen (Teil 1)
+## Antennes multibandes (Partie 1)
 
 <left>
-[picture:313:a_antennenformen_g5rv:G5RV-Antenne]
+[picture:313:a_antennenformen_g5rv:Antenne G5RV]
 </left>
 
 <right>
-* Multibandantennen ermöglichen den Betrieb auf vielen Frequenzbändern
-* Beispiele: G5RV-Antenne (zwei gleichlange Schenkel + Zweidrahtleitung) und asymmetrisch angeregte Windomantenne
+* Les antennes multibandes permettent de fonctionner sur de nombreuses bandes de fréquences
+* Exemples : antenne G5RV (deux côtés de même longueur + ligne bifilaire) et antenne Windom à excitation asymétrique
 </right>
 ---
 [question:AG121]
 
 ---
-## Multibandantennen (Teil 2)
+## Antennes multibandes (Partie 2)
 
 <left>
-[picture:309:a_antennenformen_windom:Windom-Antenne]
+[picture:309:a_antennenformen_windom:Antenne Windom]
 </left>
 
 <right>
-* Durch geschickte Abmessungen werden zahlreiche Resonanzen realisiert, wodurch viele Amateurfunkbänder genutzt werden können
+* Grâce à des dimensions bien choisies, de nombreuses résonances sont réalisées, permettant d'utiliser de nombreuses bandes radioamateur
 </right>
 ---
 [question:AG122]
 
 ---
-## Resonanz und Abstrahlcharakteristik
+## Résonance et diagramme de rayonnement
 
-* Resonanz allein garantiert nicht zwangsläufig eine gute Abstrahlcharakteristik
-* Bei gegenüber Erde erregten Vertikalantennen ist eine Länge von ca. 5/8 λ optimal
-* Da ein einzelner Draht mit Erde als Gegenpol bei 5/8 λ nicht resonant ist, wird meist eine Spule eingesetzt, die die elektrische Länge auf 6/8 λ (also 3/4 λ) verlängert
-* Bei mittengespeisten Dipolen liegt das optimale Verhältnis häufig bei 5/4 λ
+* La résonance seule ne garantit pas nécessairement un bon diagramme de rayonnement
+* Pour les antennes verticales excitées par rapport à la terre, une longueur d'environ 5/8 λ est optimale
+* Comme un simple fil avec la terre comme contrepoids à 5/8 λ n'est pas résonant, on utilise généralement une bobine qui allonge la longueur électrique à 6/8 λ (soit 3/4 λ)
+* Pour les dipôles alimentés au centre, le rapport optimal est souvent de 5/4 λ
 
 ---
 [question:AG223]

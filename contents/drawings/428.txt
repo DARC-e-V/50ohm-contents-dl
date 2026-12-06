@@ -1,14 +1,14 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Kurzfassung: Vertikal ausgerichteter Schaltplan mit Plus-Anschluss oben, in Serie angeordneter Diode, einem rechteckigen Bauteil (Relais-Spule), einem Transistor als Treiber unten und einem rechts separat gezeichneten, über eine gestrichelte Linie mechanisch gekoppelten Schließerkontakt.
+Résumé : Schéma électrique vertical avec une connexion positive en haut, une diode en série, un composant rectangulaire (bobine de relais), un transistor comme étage pilote en bas et un contact de fermeture dessiné séparément à droite, couplé mécaniquement par une ligne en pointillés.
 
-Detailbeschreibung:
-- Links verläuft eine durchgehende vertikale Leitung von oben nach unten.
-- Ganz oben ist ein kleiner Kreis mit der Beschriftung “+”; daran schließt die linke Vertikalleitung an.
-- Etwas darunter liegt in dieser Vertikalleitung ein Diodensymbol (Dreieck mit Querstrich) in Serie.
-- Weiter unten folgt ein Rechteck mit diagonaler Linie darin; von seiner rechten Seite geht eine kurze gestrichelte horizontale Verbindung nach rechts (mechanische Kopplung).
-- Die linke Vertikalleitung führt vom unteren Anschluss des Rechtecks weiter nach unten zu einem Transistor-Symbol in einem Kreis (BJT mit Pfeil).
-- Unter dem Transistor endet die Vertikalleitung an einem kurzen horizontalen Anschlussstrich (Rückleiter/Minus-Anschluss).
-- Rechts im Bild verläuft eine zweite, separate vertikale Leitung; in ihrer Mitte befindet sich ein einpoliger, geöffneter Kontakt (Schließerkontakt) mit schrägem beweglichem Kontaktstück zwischen zwei ausgefüllten Anschlussknoten.
-- Ober- und unterhalb dieses Kontakts ist die rechte Vertikalleitung gestrichelt dargestellt (Anschluss zu weiteren, nicht gezeigten Teilen).
-- Es sind keine Bauteilwerte angegeben; die einzige Text-/Zeichenbeschriftung ist “+” oben.
+Description détaillée :
+- À gauche, une ligne verticale continue s'étend de haut en bas.
+- Tout en haut se trouve un petit cercle avec l'étiquette « + » ; la ligne verticale de gauche y est connectée.
+- Un peu plus bas, dans cette ligne verticale, se trouve un symbole de diode (triangle avec une barre transversale) en série.
+- Plus bas encore suit un rectangle avec une ligne diagonale à l'intérieur ; depuis son côté droit part une courte connexion horizontale en pointillés vers la droite (couplage mécanique).
+- La ligne verticale de gauche continue depuis la connexion inférieure du rectangle vers le bas jusqu'à un symbole de transistor dans un cercle (TBJ avec flèche).
+- Sous le transistor, la ligne verticale se termine par une courte ligne de connexion horizontale (conducteur de retour/borne négative).
+- À droite dans l'image, une deuxième ligne verticale séparée s'étend ; au centre se trouve un contact unipolaire ouvert (contact de fermeture) avec un élément de contact mobile incliné entre deux nœuds de connexion pleins.
+- Au-dessus et en dessous de ce contact, la ligne verticale de droite est représentée en pointillés (connexion vers d'autres composants non représentés).
+- Aucun valeur de composant n'est indiqué ; la seule étiquette textuelle est « + » en haut.

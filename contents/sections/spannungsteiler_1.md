@@ -1,53 +1,66 @@
-Eine Reihenschaltung aus zwei Widerständen wird häufig als Spannungsteiler verwendet. Wir betrachten zunächst den *unbelasteten Spannungsteiler*, wie er auch in den folgenden Aufgaben vorkommt. Bei einem unbelasteten Spannungsteiler verhalten sich die Spannungen proportional zu den Widerständen. Das bedeutet beispielsweise, dass an einem hochohmigen Widerstand eine größere Spannung abfällt, während an einem niederohmigen Widerstand eine entsprechend kleinere Spannung messbar ist.
+Un circuit en série composé de deux résistances est souvent utilisé comme diviseur de tension. Nous considérons d’abord le *diviseur de tension non chargé*, comme il apparaît également dans les exercices suivants. Dans un diviseur de tension non chargé, les tensions sont proportionnelles aux résistances. Cela signifie par exemple qu’une tension plus élevée est mesurée aux bornes d’une résistance de forte valeur, tandis qu’une tension plus faible est mesurée aux bornes d’une résistance de faible valeur.
+
 
 <margin>
-[picture:819:E 63. Spannungsteiler:Spannungsteiler]
+[picture:819:E 63. Spannungsteiler:Diviseur de tension]
 </margin>
 
 <indepth>
-Einen wichtigen Spannungsteiler findet man z.B. an der Basis eines Transistors in einer Verstärkerschaltung. 
-Man spricht deshalb vom Basis-Spannungsteiler. Das Schauen wir uns im Kapitel Verstärker genauer an.
+Un diviseur de tension important se trouve par exemple à la base d’un transistor dans un circuit amplificateur. On parle alors de diviseur de tension de base. Nous l’examinerons plus en détail dans le chapitre sur les amplificateurs.
 </indepth>
 
-Dieser Zusammenhang kann in verschiedenen Formeln dargestellt werden, welche wir in der Formelsammlung finden.:
+Cette relation peut être exprimée par différentes formules, que nous trouvons dans le recueil de formules :
+
 
 $\frac{U_{1}}{U_{2}} = \frac{R_{1}}{R_{2}}$
 
-oder
+
+ou
 
 $\frac{U_{2}}{U_g} = \frac{R_{2}}{R_{1} + R_{2}}$
 
+
 % TODO implementiere Attention in CSS!
 <danger>
-Bei einem belasteten Spannungsteiler gelten diese Formeln nicht. Fragen dazu folgen im Kapitel [sec:spannungsteiler_2].
+Dans le cas d’un diviseur de tension chargé, ces formules ne s’appliquent pas. Des questions à ce sujet suivront dans le chapitre [sec:spannungsteiler_2].
 </danger>
 
-Bei den folgenden Fragen wird der Begriff Spannungsteiler nicht direkt erwähnt, aber durch die Wortwahl : "Wie teilt sich die Spannung an zwei in Reihe geschalteten Widerständen auf ...." sollte man erkennen, dass es sich um einen Spannungsteiler handelt.
+Dans les questions suivantes, le terme diviseur de tension n’est pas mentionné directement, mais la formulation : « Comment la tension se répartit-elle aux bornes de deux résistances montées en série ... » devrait permettre de reconnaître qu’il s’agit d’un diviseur de tension.
 
 [question:ED101]
 
-Es sind keine konkreten Widerstandswerte angegeben, deshalb ist das Ergebnis als allgemeine Formel darzustellen. 
-Laut Fragestellung  ist $R_1$ 5-mal größer als $R_2$, also muss an ihm auch eine 5-mal größere Spannung gemessen werden können, bzw. $R_1 = 5 \cdot R_2$
+Aucune valeur concrète de résistance n’est indiquée, c’est pourquoi le résultat doit être présenté sous forme de formule générale. 
+D’après l’énoncé, $R_1$ est 5 fois plus grand que $R_2$, donc une tension 5 fois plus élevée doit pouvoir être mesurée à ses bornes, ou $R_1 = 5 \cdot R_2$.
 
-Diesen Zusammenhang kann man als Formel angeben.
+
+Cette relation peut être exprimée sous forme de formule :
+
 
 $\frac{U_{1}}{U_{2}} = \frac{5 \cdot R_2}{R_2}$
 
-Die $R_2$ kürzen sich weg und es ergibt sich:
+
+Les $R_2$ s’annulent et on obtient :
+
 
 $\frac{U_{1}}{U_{2}} = \frac{5}{1}$
 
-Nach etwas umformen erhalten wir das Ergebnis:
+
+Après quelques transformations, on obtient le résultat :
+
 
 $U_{1} = U_{2} \cdot \frac{5}{1}$
 
+
 $U_{1} = 5 \cdot U_{2}$
+
 
 [question:ED102]
 
-Bei dieser Frage besteht der umgekehrte Zusammenhang wie bei der Frage ED 101. Laut Fragestellung  ist $R_1$ 6-mal kleiner als $R_2$, also muss an ihm auch eine 6-mal kleinere Spannung gemessen werden können. 
+Dans cette question, la relation est inversée par rapport à la question ED 101. D’après l’énoncé, $R_1$ est 6 fois plus petit que $R_2$, donc une tension 6 fois plus faible doit pouvoir être mesurée à ses bornes.
 
-Dieser Zusammenhang in einer Formel dargestellt lautet nun:
+
+Cette relation exprimée sous forme de formule est la suivante :
+
 
 $\frac{U_{1}}{U_{2}} = \frac{1}{6}$
   
@@ -55,14 +68,18 @@ $U_{1} = U_{2} \cdot {\frac{1}{6}}$
   
 $U_1 = \frac{U_2}{6}$
 
+
 [question:ED103]
 
-Bei dieser Frage sind konkrete Widerstandswerte angegeben, die zur Ermittlung des Spannungsteilerverhältnisses dienen. $R_1$ verhält sich zu $R_2$ wie $\qty{10}{\kilo\ohm}$ zu $\qty{20}{\kilo\ohm}$, also $1$ zu $2$. $U_2$ muss deshalb doppelt so groß sein wie $U_1$. Es ist aber die Gesamtspannung  $U_g$ angegeben. Diese liegt an einem Gesamtwiderstand von $\qty{30}{\kilo\ohm}$ und wird deshalb im Verhältnis $30$ zu $20$ (oder $3$ zu $2$) bezogen auf $R_2$ aufgeteilt. An $R_2$  muss deshalb die Spannung $2/3$ von $U_g$ gemessen werden können.
+Dans cette question, des valeurs concrètes de résistance sont indiquées, qui servent à déterminer le rapport du diviseur de tension. $R_1$ est dans un rapport de $\qty{10}{\kilo\ohm}$ à $\qty{20}{\kilo\ohm}$ avec $R_2$, soit 1 pour 2. $U_2$ doit donc être deux fois plus grande que $U_1$. Cependant, la tension totale $U_g$ est indiquée. Cette dernière est appliquée à une résistance totale de $\qty{30}{\kilo\ohm}$ et est donc répartie dans un rapport de 30 pour 20 (ou 3 pour 2) par rapport à $R_2$. Une tension de $2/3$ de $U_g$ doit donc pouvoir être mesurée aux bornes de $R_2$.
 
-Selbstverständlich kann dieses Ergebnis auch mit der Formel aus der Formelsammlung berechnet werden:
+
+Bien entendu, ce résultat peut également être calculé à l’aide de la formule du recueil de formules :
+
 
 $\frac{U_{2}}{U_g} = \frac{R_{2}}{R_{1} + R_{2}}$
 
-und diese dann nach $U_2$ umgestellt:
+et celle-ci ensuite résolue pour $U_2$ :
+
 
 $U_{2} = \frac{R_{2}}{R_{1} + R_{2}} \cdot U_g$

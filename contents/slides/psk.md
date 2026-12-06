@@ -1,171 +1,199 @@
-## Phasenumtastung (PSK)
+## Modulation par déplacement de phase (PSK)
 
-* Digitales Modulationsverfahren zur Datenübertragung
-* Die Symbole werden durch unterschiedliche Phasenlagen eines Trägers dargestellt
-* Amplitude und Frequenz des Trägers bleiben bei idealer PSK gleich
-* Beim Wechsel des Symbols kann sich die Phasenlage ändern
+* Procédé de modulation numérique pour la transmission de données
+* Les symboles sont représentés par différentes positions de phase d'une porteuse
+* L'amplitude et la fréquence de la porteuse restent identiques en PSK idéale
+* Lors du changement de symbole, la phase peut varier
 
---- style="font-size: smaller;"
 
-## PSK in der Zeitdarstellung
+
+--- style=« font-size: smaller; »
+
+## Représentation temporelle de la PSK
 
 <left>
-[picture:705:a_psk:Phasenumtastung (Phase-Shift Keying)]
+[picture:705:a_psk:Modulation par déplacement de phase (Phase-Shift Keying)]
 </left>
 <right>
-* Die Amplitude bleibt konstant
-* Die Information steckt in der *Phasenlage*
-* Beim Wechsel zwischen zwei Symbolen kann sich die Phase sprunghaft ändern
-* Wird dasselbe Symbol erneut übertragen, bleibt auch die Phasenlage gleich
+* L'amplitude reste constante
+* L'information est contenue dans la *position de phase*
+* Lors du passage entre deux symboles, la phase peut changer brusquement
+* Si le même symbole est transmis à nouveau, la position de phase reste inchangée
 </right>
 
---- style="font-size: smaller;"
 
-## Binäre Phasenumtastung (BPSK)
+
+--- style=« font-size: smaller; »
+
+## Modulation par déplacement de phase binaire (BPSK)
 
 <left>
-[picture:1101:a_psk_mapping:BPSK im Konstellationsdiagramm]
+[picture:1101:a_psk_mapping:BPSK dans le diagramme de constellation]
 </left>
 <right>
-* Zwei verschiedene Phasenlagen
-* Zwei mögliche Symbole
-* Damit kann $\num{1}$ Bit pro Symbol übertragen werden
-* Beispiel: $\qty{0}{\degree}$ → $0$ und $\qty{180}{\degree}$ → $1$
-* Die beiden Signalpunkte liegen sich im Konstellationsdiagramm gegenüber
+* Deux positions de phase différentes
+* Deux symboles possibles
+* Permet de transmettre $\num{1}$ bit par symbole
+* Exemple : $\qty{0}{\degree}$ → $0$ et $\qty{180}{\degree}$ → $1$
+* Les deux points du signal sont opposés dans le diagramme de constellation
 </right>
 
 <note>
-Die einfachste Form der Phasenumtastung ist BPSK. Die beiden möglichen Symbole besitzen die gleiche Amplitude, ihre Phasen unterscheiden sich aber um 180 Grad.
+La forme la plus simple de modulation par déplacement de phase est la BPSK. Les deux symboles possibles possèdent la même amplitude, mais leurs phases diffèrent de 180 degrés.
 
-Randbemerkung: Mathematisch lässt sich BPSK auch dadurch erzeugen, dass der Träger abhängig vom Bitwert mit +1 oder -1 multipliziert wird. Die Multiplikation mit -1 entspricht einer Phasenverschiebung um 180 Grad:
+Remarque : mathématiquement, la BPSK peut aussi être générée en multipliant la porteuse par +1 ou -1 selon la valeur du bit. La multiplication par -1 correspond à un déphasage de 180 degrés :
+
 
 $-\sin(\omega t)=\sin(\omega t+\qty{180}{\degree})$
 
-Die Wahl von 0 Grad und 180 Grad ist dabei nicht zwingend. Ebenso wären beispielsweise 90 Grad und 270 Grad möglich.
+
+Le choix de 0 degré et 180 degrés n'est pas obligatoire. Par exemple, 90 degrés et 270 degrés seraient également possibles.
 </note>
+
+
 
 ---
 
 [question:AE401]
 
+
+
+
 ---
 
-## Mehr Phasenlagen – mehr Symbole
+## Plus de positions de phase – plus de symboles
 
-* Mit mehr Phasenlagen können mehr unterschiedliche Symbole dargestellt werden
-* Dadurch lassen sich mehrere Bits zu einem Symbol zusammenfassen
+* Avec davantage de positions de phase, on peut représenter plus de symboles différents
+* Cela permet de regrouper plusieurs bits en un seul symbole
 
 <fragment>
-* *BPSK*: $\num{2}$ Symbole → $\num{1}$ Bit pro Symbol
-* *QPSK*: $\num{4}$ Symbole → $\num{2}$ Bit pro Symbol
-* *8-PSK*: $\num{8}$ Symbole → $\num{3}$ Bit pro Symbol
+* *BPSK* : $\num{2}$ symboles → $\num{1}$ bit par symbole
+* *QPSK* : $\num{4}$ symboles → $\num{2}$ bits par symbole
+* *8-PSK* : $\num{8}$ symboles → $\num{3}$ bits par symbole
 </fragment>
+
+
 
 ---
 
 [question:AE402]
 
+
+
+
 ---
 
-## Quadraturphasenumtastung (QPSK)
+## Modulation par déplacement de phase en quadrature (QPSK)
 
-* QPSK verwendet vier verschiedene Phasenlagen
-* Damit stehen vier verschiedene Symbole zur Verfügung
-* Jeweils zwei Bits werden zu einem Symbol zusammengefasst: $00$, $01$, $10$, $11$
-* Mit jedem QPSK-Symbol werden somit $\num{2}$ Bits übertragen
+* La QPSK utilise quatre positions de phase différentes
+* Quatre symboles différents sont ainsi disponibles
+* Deux bits sont regroupés en un symbole : $00$, $01$, $10$, $11$
+* Chaque symbole QPSK transmet donc $\num{2}$ bits
 
---- style="font-size: smaller;"
 
-## QPSK im Konstellationsdiagramm
+
+
+--- style=« font-size: smaller; »
+
+## QPSK dans le diagramme de constellation
 
 <left>
-[picture:1059:a_qpsk:I/Q-Diagramm für ein QPSK-Mapping]
+[picture:1059:a_qpsk:Diagramme I/Q pour un mappage QPSK]
 </left>
 <right>
-In diesem Beispiel gilt:
+Dans cet exemple :
 
 * $11$ → $\qty{45}{\degree}$
 * $01$ → $\qty{135}{\degree}$
 * $00$ → $\qty{225}{\degree}$
 * $10$ → $\qty{315}{\degree}$
 
+
 <fragment>
-* Alle Signalpunkte besitzen die gleiche Amplitude
-* Die Phasenlagen sind jeweils um $\qty{90}{\degree}$ gegeneinander versetzt
-* Die vier Punkte liegen auf einem Kreis
+* Tous les points du signal possèdent la même amplitude
+* Les positions de phase sont décalées de $\qty{90}{\degree}$ les unes par rapport aux autres
+* Les quatre points se trouvent sur un cercle
 </fragment>
 </right>
 
 <note>
-Die Zuordnung der Bitkombinationen zu den einzelnen Phasenlagen ist nicht grundsätzlich festgelegt. Sender und Empfänger müssen jedoch dasselbe Mapping verwenden.
+L'attribution des combinaisons de bits aux différentes positions de phase n'est pas fixe. Cependant, l'émetteur et le récepteur doivent utiliser la même cartographie.
 
-Das hier verwendete Mapping entspricht auch der Darstellung im Lehrtext und im folgenden Applet.
+La cartographie utilisée ici correspond également à celle du texte pédagogique et de l'applet suivant.
 </note>
 
---- style="font-size: smaller;"
 
-## Gray-Code bei QPSK
+
+--- style=« font-size: smaller; »
+
+## Code de Gray en QPSK
 
 <left>
-[picture:1059:a_qpsk_gray:I/Q-Diagramm für ein QPSK-Mapping]
+[picture:1059:a_qpsk_gray:Diagramme I/Q pour un mappage QPSK]
 </left>
 <right>
-* Benachbarte Symbole unterscheiden sich jeweils nur in *einem Bit*
-* Eine solche Zuordnung nennt man *Gray-Code*
+* Les symboles adjacents ne diffèrent que par *un seul bit*
+* Une telle attribution est appelée *code de Gray*
+
 
 <fragment>
-Beispiel:
+Exemple :
 
 $11 \leftrightarrow 01 \leftrightarrow 00 \leftrightarrow 10$
 </fragment>
 
+
 <fragment>
-Wird durch Rauschen versehentlich ein benachbartes Symbol erkannt, entsteht dadurch häufig nur ein einzelner Bitfehler.
+Si un symbole adjacent est détecté par erreur à cause du bruit, cela entraîne généralement une seule erreur de bit.
 </fragment>
 </right>
 
 <note>
-Das Mapping ist so gewählt, dass sich benachbarte Punkte im Konstellationsdiagramm nur in einem Bit unterscheiden.
+La cartographie est choisie de telle sorte que les points adjacents dans le diagramme de constellation ne diffèrent que par un seul bit.
 
-Beim Übergang von 11 zu 01 ändert sich beispielsweise nur das erste Bit. Gleiches gilt für die übrigen benachbarten Signalpunkte, einschließlich 10 und 11.
+Par exemple, lors du passage de 11 à 01, seul le premier bit change. Il en va de même pour les autres points adjacents, y compris 10 et 11.
 </note>
 
---- style="font-size: smaller;"
+
+
+--- style=« font-size: smaller; »
 
 <left>
 [include:applet_qpsk]
 </left>
 
 <right>
-### QPSK bei Rauschen
-* Rauschen verändert Amplitude und Phase des empfangenen Signals
-* Empfangswerte streuen um die idealen QPSK-Symbole
-* Der Empfänger entscheidet sich für das nächstgelegene Symbol
-* Wird eine Entscheidungsgrenze überschritten, entsteht ein Symbolfehler
+### QPSK en présence de bruit
+* Le bruit modifie l'amplitude et la phase du signal reçu
+* Les valeurs reçues s'écartent des symboles QPSK idéaux
+* Le récepteur décide du symbole le plus proche
+* Si une limite de décision est franchie, une erreur de symbole se produit
 </right>
 
 <note>
-Das Applet zeigt nicht nur die idealen QPSK-Symbole, sondern auch die Situation am Empfänger.
+L'applet montre non seulement les symboles QPSK idéaux, mais aussi la situation au niveau du récepteur.
 
-Die Kreuze markieren die vier idealen Signalpunkte. Die kleinen farbigen Punkte stellen verrauschte Empfangswerte dar. Durch Rauschen und andere Störungen ändern sich sowohl die Amplitude als auch die Phase des empfangenen Signals.
+Les croix marquent les quatre points de signal idéaux. Les petits points colorés représentent les valeurs reçues bruitées. En raison du bruit et d'autres perturbations, l'amplitude et la phase du signal reçu changent.
 
-Die farbig hinterlegten Bereiche sind die Entscheidungsbereiche des Empfängers. Der Empfänger ordnet einen Empfangswert dem nächstgelegenen idealen Symbol zu.
+Les zones colorées en arrière-plan sont les zones de décision du récepteur. Le récepteur attribue une valeur reçue au symbole idéal le plus proche.
 
-Solange ein verrauschter Punkt im Entscheidungsbereich des ursprünglich gesendeten Symbols liegt, wird das Symbol richtig erkannt. Überschreitet der Punkt durch starkes Rauschen eine Entscheidungsgrenze, wird stattdessen ein anderes Symbol erkannt.
+Tant qu'un point bruité reste dans la zone de décision du symbole initialement émis, il est correctement reconnu. Si le point franchit une limite de décision en raison d'un bruit important, un autre symbole est reconnu à la place.
 
-Mit „Erneut übertragen“ wird derselbe Bitstrom nochmals mit neuem Rauschen übertragen. Dadurch kann man gut erkennen, dass trotz gleicher gesendeter Symbole jedes Mal etwas andere Empfangswerte entstehen.
+Avec « Transmettre à nouveau », le même flux de bits est transmis une nouvelle fois avec un nouveau bruit. Cela permet de bien voir que, malgré des symboles émis identiques, des valeurs reçues différentes apparaissent à chaque fois.
 
-Mit zunehmendem Rauschen steigt die Wahrscheinlichkeit für Symbol- und damit Bitfehler. Durch geeignete Kanalkodierung können viele solcher Fehler erkannt und korrigiert werden.
+Avec l'augmentation du bruit, la probabilité d'erreurs de symbole et donc de bits augmente. Grâce à un codage de canal adapté, de nombreuses erreurs peuvent être détectées et corrigées.
 </note>
+
+
 
 ---
 
-## ASK und PSK im Konstellationsdiagramm
+## ASK et PSK dans le diagramme de constellation
 
-* Bei *ASK* unterscheiden sich die Symbole hauptsächlich durch ihre Amplitude
-  * unterschiedlicher Abstand vom Ursprung
-  * gleiche Phasenlage
-* Bei *PSK* unterscheiden sich die Symbole durch ihre Phasenlage
-  * gleicher Abstand vom Ursprung
-  * unterschiedlicher Winkel
-* Bei PSK liegen die Signalpunkte daher bei gleicher Amplitude auf einem Kreis.
+* En *ASK*, les symboles diffèrent principalement par leur amplitude
+  * distance différente par rapport à l'origine
+  * même position de phase
+* En *PSK*, les symboles diffèrent par leur position de phase
+  * même distance par rapport à l'origine
+  * angle différent
+* En PSK, les points du signal se trouvent donc sur un cercle, car l'amplitude est constante.

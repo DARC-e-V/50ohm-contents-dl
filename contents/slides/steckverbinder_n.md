@@ -1,17 +1,16 @@
-* Einsatz: $\qty{2}{\meter}$-Band bis in den $\unit{\giga\hertz}$-Bereich, auch für hohe Leistungen
-* Schraubverbindung
-* Federkontakte um den Mittelstift für besonders gute Verbindung des Außenleiters
+* Utilisation : bande de $\qty{2}{\meter}$ jusqu'à la gamme des $\unit{\giga\hertz}$, également pour des puissances élevées
+* Connexion à vis
+* Contacts à ressort autour de la broche centrale pour une excellente connexion du conducteur extérieur
 
 <left>
-[photo:73:n_koaxsteckverbinder_n_buchse_und_stecker:N-Einbaubuchse und N-Stecker]
+[photo:73:n_koaxsteckverbinder_n_buchse_und_stecker:Connecteur coaxial N femelle et mâle]
 </left>
 <right>
-[photo:72:n_koaxsteckverbinder_n_stecker:Ein N-Stecker vor seiner Montage]
+[photo:72:n_koaxsteckverbinder_n_stecker:Connecteur coaxial N avant montage]
 </right>
 
 ---
-
-Nie mit PL-Steckverbindern verwechseln! Ein PL-Stecker in einer N-Buchse kann diese zerstören!
+Ne jamais confondre avec les connecteurs PL ! Un connecteur PL dans une prise N peut détruire celle-ci !
 
 ---
 [question:NG204]

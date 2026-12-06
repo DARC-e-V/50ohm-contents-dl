@@ -1,25 +1,25 @@
 <left>
-[picture:905:a_amplitudenmodulation:Amplitudenmoduliertes Signal mit zwei Tönen]
+[picture:905:a_amplitudenmodulation:Signal modulé en amplitude avec deux tons]
 </left>
 <right>
-* Ohne Modulation wird bei AM nur das Trägersignal mit konstanter Amplitude übertragen
-* Durch Modulation wird das Signal beeinflusst
-* Es entstehen stärkere Ausschläge in den positiven und negativen Bereich
+* Sans modulation, en AM seule la porteuse est transmise avec une amplitude constante
+* La modulation modifie le signal
+* Des excursions plus importantes apparaissent dans les domaines positif et négatif
 </right>
 
 ---
-### Modulationsgrad
+### Taux de modulation
 
 <left>
-[picture:24:a_amplitudenmodulation_modulationsgrad1:Amplitudensignal bei einem Modulationsgrad von $\qty{100}{\percent}$]
+[picture:24:a_amplitudenmodulation_modulationsgrad1:Signal d'amplitude pour un taux de modulation de $\qty{100}{\percent}$]
 <fragment>
 $m = \frac{\hat{U}_{mod}}{\hat{U}_{T}}$
 </fragment>
 </left>
 <right>
-* Verhältnis zwischen aufmodulierter NF-Hüllkurve und dem HF-Träger
-* Maximal möglich ist $m=1$ oder $\qty{100}{\percent}$
-* Signal steuert zwischen Träger und maximal möglichem Wert aus
+* Rapport entre l'enveloppe BF modulée et la porteuse HF
+* Le maximum possible est $m=1$ ou $\qty{100}{\percent}$
+* Le signal varie entre la porteuse et la valeur maximale possible
 </right>
 
 ---
@@ -27,27 +27,27 @@ $m = \frac{\hat{U}_{mod}}{\hat{U}_{T}}$
 ---
 [question:AE202]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-Abzulesen aus der Grafik:
-* gegeben: $\hat{U}_{mod} = \qty{1}{\oszidiv} = \qty{3}{\volt}$
-* gegeben: ${\hat{U}_{T}} = \qty{2}{\oszidiv} = \qty{6}{\volt}$
-* gesucht: $m$
+À lire sur le graphique :
+* donné : $\hat{U}_{mod} = \qty{1}{\oszidiv} = \qty{3}{\volt}$
+* donné : ${\hat{U}_{T}} = \qty{2}{\oszidiv} = \qty{6}{\volt}$
+* recherché : $m$
 
 <fragment>
 $m = \frac{\hat{U}_{mod}}{\hat{U}_{T}} = \frac{\qty{3}{\volt}}{\qty{6}{\volt}} = 0,5 = \qty{50}{\percent}$
 </fragment>
 
 ---
-### Übermodulation
+### Surmodulation
 
 <left>
-[picture:28:a_amplitudenmodulation_modulationsgrad2:Amplitudensignal bei einem Modulationsgrad von mehr als $\qty{100}{\percent}$]
+[picture:28:a_amplitudenmodulation_modulationsgrad2:Signal d'amplitude pour un taux de modulation supérieur à $\qty{100}{\percent}$]
 </left>
 <right>
-* Bei $m > 1$
-* Bewirkt zeitweise oder vollständige Unterdrückung des Trägersignals
-* Führt zu Verzerrungen und Seitenband-Splatter
+* Pour $m > 1$
+* Provoque une suppression temporaire ou totale du signal de la porteuse
+* Entraîne des distorsions et un splatter de bande latérale
 </right>
 
 ---

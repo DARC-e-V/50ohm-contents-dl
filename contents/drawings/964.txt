@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Schaltplan, der einen Transformator, eine Brückengleichrichterschaltung mit vier Dioden und einen Lastwiderstand zeigt. Eingangs- und Ausgangsspannungen sind mit \( U_e \), \( U_s \) und \( U_a \) bezeichnet. Darunter befinden sich zwei Graphen, die Spannung \( U_s \) und \( U_a \) über der Zeit \( t \) darstellen. Der obere Graph zeigt eine sinusförmige Wechselspannung, der untere eine gleichgerichtete Spannung.
+Un schéma électrique représentant un transformateur, un circuit redresseur en pont avec quatre diodes et une résistance de charge. Les tensions d'entrée et de sortie sont désignées par \( U_e \), \( U_s \) et \( U_a \). En dessous se trouvent deux graphiques représentant la tension \( U_s \) et \( U_a \) en fonction du temps \( t \). Le graphique supérieur montre une tension alternative sinusoïdale, le graphique inférieur une tension redressée.

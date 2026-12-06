@@ -1,19 +1,19 @@
-* Häufiger Einsatz bei DX-Verbindungen und in Contesten
-* Bewirkt ein starkes, durchdringendes Signal
-* Dazu wird das NF-Signal in einem dynamischen Equalizer verstärkt und gedämpft
-* Auf Übermodulation achten
-* Zu starke Erhöhung führt zu Splatter und schlechterer Verständlichkeit
+* Utilisation fréquente lors des contacts DX et en concours
+* Produit un signal fort et perçant
+* Pour cela, le signal BF est amplifié et atténué dans un égaliseur dynamique
+* Veiller à éviter la surmodulation
+* Une augmentation trop forte entraîne du splatter et une compréhension réduite
 
 ---
 [question:AE211]
 ---
 [question:AE212]
 ---
-### NF-Dynamik-Kompressor
+### Compresseur de dynamique BF
 
-* Unterschiede in der minimalen und maximalen Lautstärke eines NF-Sprachsignals $\rightarrow$ Dynamikumfang
-* NF-Dynamik-Kompressor verringert den Dynamikumfang
-* Mittlere Lautstärke wird angehoben $\rightarrow$ Mittlerer Signalpegel des Ausgangssignals des Sendesignals wird angehoben
+* Les différences entre le volume minimal et maximal d'un signal vocal BF → plage dynamique
+* Le compresseur de dynamique BF réduit la plage dynamique
+* Le volume moyen est relevé → le niveau de signal moyen du signal de sortie de l'émission est augmenté
 
 ---
 [question:AE210]

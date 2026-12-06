@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Schaltplan zeigt eine Schaltung mit einem Transistor, gekennzeichnet durch ein Basissymbol und einen Pfeil im Kreis. Es gibt drei Widerstände, beschriftet als R1, R2 und RC. Zwei Kondensatoren sind in der Schaltung vorhanden, und eine Stromquelle ist durch ein Symbol mit horizontalen Linien dargestellt. Zusätzlich sind Verbindungspunkte durch schwarze Punkte markiert, und der Strom IC ist neben dem Transistor eingezeichnet. Es sind Plus- und Minus-Pol-Anschlüsse zu sehen.
+Un schéma électrique montre un circuit avec un transistor, identifié par un symbole de base et une flèche dans un cercle. Il y a trois résistances, légendées R1, R2 et RC. Deux condensateurs sont présents dans le circuit, et une source de courant est représentée par un symbole avec des lignes horizontales. De plus, des points de connexion sont marqués par des points noirs, et le courant IC est dessiné à côté du transistor. On distingue également des connexions pour les pôles positif et négatif.

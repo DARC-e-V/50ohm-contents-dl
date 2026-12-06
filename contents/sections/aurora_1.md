@@ -1,26 +1,26 @@
 <margin>
-[photo:217:e_aurora:Aurora am Notfunk Ausbildungswochenende im Mai 2024]
+[photo:217:e_aurora:Aurore lors du week-end de formation aux communications d'urgence en mai 2024]
 </margin>
 
-Wenn geladene Teilchen aus dem Sonnenwind in das Erdmagnetfeld einkoppeln, werden sie zu den Polen hin abgeleitet. Dort treffen sie auf die zunehmend dichtere Atmosphäre und ionisieren dort vor allem den Sauerstoff und Stickstoff der Hochatmosphäre bis herunter in eine Höhe von etwa $\qty{90}{\kilo\meter}$, also den Bereich der E-Region. Die so angeregten Atome und Moleküle erzeugen dann zum einen die Lichterscheinungen der Polarlichter, zum anderen brechen sie Funkwellen. Das wird vorwiegend im VHF Bereich ($\qty{6}{\meter}$ und $\qty{2}{\meter}$-Band) für DX-Verbindungen genutzt.
+Lorsque des particules chargées du vent solaire pénètrent dans le champ magnétique terrestre, elles sont déviées vers les pôles. Là, elles rencontrent l'atmosphère de plus en plus dense et ionisent principalement l'oxygène et l'azote de la haute atmosphère jusqu'à une altitude d'environ $\qty{90}{\kilo\meter}$, c'est-à-dire la zone de la couche E. Les atomes et molécules ainsi excités produisent alors d'une part les phénomènes lumineux des aurores polaires, d'autre part ils réfractent les ondes radio. Cela est principalement utilisé dans la bande VHF ($\qty{6}{\meter}$ et bande des $\qty{2}{\meter}$) pour les liaisons DX.
 
 ---
 
-Die brechenden Gebiete sind sehr dynamisch, der Signalweg der Funkwellen ändert sich daher ständig und massiv. Dies sorgt für rapide Signalschwankungen (Fading) und zudem eine frequenzmäßige Verbreiterung des Signals, den sogenannten Doppler-Spread. Deswegen sind Telefonie-Verbindungen schwierig, weil die Sprache dadurch schwer verständlich wird. Telegrafiesignale (CW) eignen sich besser, aber auch sie haben einen sehr rauen Ton, weswegen man im RST Signalrapport das "T" für die Beurteilung der Tonqualität ganz weglässt und stattdessen den Buchstaben "A" für "Aurora" gibt.
+Les zones de réfraction sont très dynamiques, le trajet du signal des ondes radio change donc constamment et massivement. Cela provoque des fluctuations rapides du signal (fading) et également un élargissement fréquentiel du signal, appelé Doppler-Spread. C'est pourquoi les liaisons en téléphonie sont difficiles, car la parole devient difficilement compréhensible. Les signaux télégraphiques (CW) sont plus adaptés, mais ils ont également un ton très rugueux, c'est pourquoi dans le rapport de signal RST, le « T » pour l'évaluation de la qualité du ton est complètement omis et remplacé par la lettre « A » pour « Aurora ».
 
 <webonly>
 <margin>
-Das Ende eines CW-Aurora-QSOs zwischen GM4YXI und OK/DF7TR/P kann hier angehört werden:
+La fin d'un QSO CW-Aurora entre GM4YXI et OK/DF7TR/P peut être écoutée ici :
 
 [include:applet_aurora]
 
-Ein SSB-Aurora-QSO gibt es auch auf [Youtube](https://50ohm.de/assb) zum Anhören.
+Un QSO SSB-Aurora est également disponible sur [Youtube](https://50ohm.de/assb) pour écoute.
 </margin>
 </webonly>
 
 <latexonly>
 <indepth>
-Ein Beispiel eines Aurora-CW-QSOs zwischen OH2MA und OH2LAK auf $\qty{50}{\mega\hertz}$ gibt es auf [Youtube](https://50ohm.de/acw). Hier kann man den sehr rauen und verauschten Ton der Morsezeichen hören. Ein SSB QSO gibt es auch auf [Youtube](https://50ohm.de/assb) zum Anhören.
+Un exemple d'un QSO CW-Aurora entre OH2MA et OH2LAK sur $\qty{50}{\mega\hertz}$ est disponible sur [Youtube](https://50ohm.de/acw). Ici, on peut entendre le ton très rugueux et soufflé des signaux Morse. Un QSO SSB est également disponible sur [Youtube](https://50ohm.de/assb) pour écoute.
 </indepth>
 </latexonly>
 

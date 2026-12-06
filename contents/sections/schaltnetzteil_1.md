@@ -1,23 +1,21 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
-Ein Schaltnetzteil (engl. switched-mode power supply) wandelt eine Wechselspannung in eine stabilisierte Gleichspannung um. Dazu richtet es zunächst die Eingangsspannung gleich, schaltet sie anschließend sehr schnell ein und aus, transformiert sie so effizient auf die gewünschte Spannung und glättet sie abschließend. Wie das im Detail funktioniert werden wir uns im HB9-Kurs im Kapitel [sec:schaltnetzteil_2] genauer anschauen. 
+Une alimentation à découpage (en anglais switched-mode power supply) convertit une tension alternative en une tension continue stabilisée. Pour cela, elle redresse d'abord la tension d'entrée, la découpe ensuite très rapidement, la transforme ainsi efficacement à la tension souhaitée et la lisse enfin. Nous verrons comment cela fonctionne en détail dans le cours HB9, au chapitre [sec:schaltnetzteil_2].
 
 <margin>
-[photo:308:e_Ferritkerntrafo im Schaltnetzteils:Innenansicht eines Schaltnetzteils für $\qty{13,8}{\volt}$ und $\qty{35}{\ampere}$ mit einem kleinen Ferritkernübertrager zwischen den beiden Kühlkörpern, Gewicht $\qty{2}{\kilo\gram}$]
-</margin> 
+[photo:308:e_Ferritkerntrafo im Schaltnetzteils:Vue intérieure d'une alimentation à découpage pour $\qty{13,8}{\volt}$ et $\qty{35}{\ampere}$ avec un petit transformateur à noyau de ferrite entre les deux dissipateurs thermiques, poids $\qty{2}{\kilo\gram}$]
+</margin>
 
-Das Schaltnetzteil besitzt mehrere positive Eigenschaften gegenüber einem linear geregelten Netzteil:
+L'alimentation à découpage présente plusieurs avantages par rapport à une alimentation linéaire régulée :
 
-* Hoher Wirkungsgrad auch bei kleinen Nennspannungen und wechselnden Lasten
-* Geringes Gewicht und Volumen, da durch die hohe Frequenz kleinere Transformatoren und sekundäre Siebkondensatoren verwendet werden
-* Gute Regelbarkeit
-* Geringeres Gewicht, kleinere Kühlkörper und dadurch weniger Platzbedarf im Vergleich zu einem linear geregelten Netzteil (siehe Abschnitt: Spannungsstabilisierung)
- 
+* Haut rendement même à basse tension nominale et sous charge variable
+* Poids et volume réduits grâce à l'utilisation de transformateurs plus petits et de condensateurs de filtrage secondaires à haute fréquence
+* Bonne régulation
+* Poids réduit, dissipateurs thermiques plus petits et donc moins d'espace nécessaire par rapport à une alimentation linéaire régulée (voir section : stabilisation de tension)
+
 [question:ED302]
 
-Aber durch die hohen Frequenzen ergeben sich auch negative Eigenschaften:
+Mais les hautes fréquences entraînent aussi des inconvénients :
 
-* Hochfrequente Störungen, durch den Schaltbetrieb mit hohen Frequenzen sind Maßnahmen zur Verbesserung der EMV notwendig
-* Komplexe Schaltung, mehr Bauelemente notwendig, höhere Ausfallwahrscheinlichkeit
+* Perturbations haute fréquence : en raison du découpage à haute fréquence, des mesures d'amélioration de la CEM sont nécessaires
+* Circuit complexe : plus de composants nécessaires, probabilité de défaillance accrue
 
 [question:ED303]

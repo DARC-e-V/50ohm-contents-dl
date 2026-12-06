@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Der Schaltplan zeigt eine Reihe von Komponenten, darunter Kondensatoren, Dioden und Widerstände. Von links nach rechts ist ein 4,7 nF Kondensator mit der Marke "E" verbunden, gefolgt von zwei Dioden, die in entgegengesetzte Richtungen zeigen. Es folgen drei Kondensatoren, zwei mit 1 nF und einer mit 4,7 nF Kapazität, sowie drei Widerstände mit den Werten 1 kΩ und 100 kΩ. Am rechten Ende befindet sich der Anschluss "A".
+Le schéma électrique montre une série de composants, dont des condensateurs, des diodes et des résistances. De gauche à droite, un condensateur de 4,7 nF marqué « E » est connecté, suivi de deux diodes orientées dans des directions opposées. Viennent ensuite trois condensateurs, deux de 1 nF et un de 4,7 nF de capacité, ainsi que trois résistances de valeurs 1 kΩ et 100 kΩ. À l'extrémité droite se trouve la connexion « A ».

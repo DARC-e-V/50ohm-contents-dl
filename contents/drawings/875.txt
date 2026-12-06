@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Graph zeigt eine Wellenform, die sich horizontal erstreckt. Die horizontale Achse ist mit „t“ beschriftet, die vertikale Achse mit „Amplitude“. Die Wellenform beginnt links stärker, schwächt sich ab, wird dann wieder stark und klingt erneut ab. In der Mitte hebt sich ein rotes Segment der Welle hervor.
+Un graphique montre une forme d'onde s'étendant horizontalement. L'axe horizontal est étiqueté « t », l'axe vertical est étiqueté « amplitude ». La forme d'onde commence plus forte à gauche, s'affaiblit, devient à nouveau forte puis s'atténue. Au centre, un segment rouge de l'onde est mis en évidence.

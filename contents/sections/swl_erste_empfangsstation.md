@@ -1,47 +1,47 @@
-Eine einfache Empfangsstation besteht aus drei Teilen:
+Une station de réception simple se compose de trois éléments :
 
-* einem Empfänger oder einem Transceiver, der nur zum Empfang benutzt wird
-* einer passenden Antenne
-* einer Verbindung zwischen Antenne und Gerät
+* un récepteur ou un émetteur-récepteur utilisé uniquement pour la réception
+* une antenne adaptée
+* une connexion entre l’antenne et l’appareil
 
-Für erste Versuche genügt oft schon ein vorhandener Weltempfänger, ein kleiner SDR-USB-Stick oder ein Handfunkgerät. Wichtig ist, dass das Gerät die gewünschten Amateurfunkbänder und die dort benutzten Modulationsarten empfangen kann.
+Pour les premiers essais, un poste ondes courtes existant, un petit adaptateur SDR-USB ou un talkie-walkie suffisent souvent. Il est important que l’appareil puisse recevoir les bandes de radioamateurisme et les types de modulation utilisés dans celles-ci.
 
 <margin>
-[photo:346:swl_sdr:Empfang von Satellitenfunk mit einem SDR-Stick und einem Computer]
+[photo:346:swl_sdr:Réception de signaux satellites avec un adaptateur SDR et un ordinateur]
 </margin>
 
-Ein moderner SDR stellt einen größeren Frequenzbereich gleichzeitig als Spektrum und Wasserfall dar (vgl. [ref:swl_sdr]). Dadurch lassen sich aktive Stationen leichter finden. Ein klassischer Empfänger wird dagegen schrittweise über das Band abgestimmt. Beide Wege trainieren das genaue Hinhören.
+Un SDR moderne affiche une plus grande plage de fréquences simultanément sous forme de spectre et de chute d’eau (cf. [ref:swl_sdr]). Cela permet de repérer plus facilement les stations actives. Un récepteur classique, en revanche, est accordé pas à pas sur la bande. Les deux méthodes entraînent à une écoute précise.
 
 ---
 
-Der Empfänger wählt aus allen an der Antenne anliegenden Signalen einen kleinen Frequenzbereich aus und macht die darin enthaltene Information hör- oder sichtbar. Ein *Transceiver* vereint Empfänger und Sender in einem Gerät. Das Wort setzt sich aus *Transmitter* und *Receiver* zusammen.
+Le récepteur sélectionne parmi tous les signaux présents à l’antenne une petite plage de fréquences et rend l’information qu’elle contient audible ou visible. Un *émetteur-récepteur* combine récepteur et émetteur en un seul appareil. Le terme est formé à partir de *Transmitter* (émetteur) et *Receiver* (récepteur).
 
 <tip>
-Auch wenn man kein Funkamateur ist, darf man ein Amateurfunkgerät kaufen. Nur das Senden ist ohne Zulassung nicht erlaubt. Wer keine Zulassung zum Amateurfunkdienst besitzt, darf mit einem Transceiver also Amateurfunkaussendungen empfangen, aber nicht senden. Die PTT-Taste bleibt unbenutzt.
+Même sans être radioamateur, il est possible d’acheter un appareil de radioamateurisme. Seule l’émission sans autorisation n’est pas autorisée. Une personne non autorisée peut donc recevoir des émissions radioamateur avec un émetteur-récepteur, mais pas émettre. La touche PTT reste inutilisée.
 
-Vor dem Kauf sollte geklärt werden, welche Bänder gehört werden sollen. Ein Kurzwellenempfänger und ein VHF/UHF-Handfunkgerät erfüllen unterschiedliche Aufgaben. Auch hier können erfahrene Funkamateure im Ortsverband bei der Auswahl helfen.
+Avant l’achat, il convient de vérifier quelles bandes doivent être écoutées. Un récepteur ondes courtes et un talkie-walkie VHF/UHF remplissent des fonctions différentes. Les radioamateurs expérimentés de la section locale peuvent également aider au choix.
 
-[Jetzt Mitglied im DARC werden!](https://50ohm.de/mw)
+[Devenir membre de l’USKA !](https://50ohm.de/mw)
 </tip>
 
-Für die SWL-Tätigkeit sind vor allem folgende Eigenschaften wichtig:
+Pour l’activité d’écoute (SWL), les propriétés suivantes sont particulièrement importantes :
 
-* Empfang der gewünschten Frequenzbereiche
-* Unterstützung von AM, SSB, CW und gegebenenfalls FM
-* fein einstellbare Frequenz und passende Filterbandbreiten
-* Anschluss für eine externe Antenne
-* gut ablesbare Signalstärkeanzeige
-
----
-
-Ein Empfänger muss nicht teuer sein. Wichtiger ist, das vorhandene Gerät sicher bedienen zu können. Dazu gehören die Wahl von Frequenz und Modulationsart, die Einstellung der Verstärkung sowie der sinnvolle Einsatz von Filtern. Zu breite Filter lassen benachbarte Stationen durch, zu schmale Filter können Sprache oder digitale Signale unverständlich machen.
+* Réception des bandes de fréquences souhaitées
+* Prise en charge de l’AM, BLU, CW et éventuellement FM
+* Fréquence réglable finement et largeurs de filtre adaptées
+* Connexion pour une antenne externe
+* Indicateur de niveau de signal bien lisible
 
 ---
 
-Die Antenne hat großen Einfluss auf das Ergebnis. Für Kurzwelle können bereits einige Meter Draht gute Signale liefern. Auf VHF und UHF sind abgestimmte Vertikal- oder Richtantennen üblich. Eine Außenantenne empfängt meist besser als eine Zimmerantenne, muss aber sicher montiert und gegen Witterungseinflüsse geschützt werden.
+Un récepteur n’a pas besoin d’être coûteux. Il est plus important de pouvoir utiliser l’appareil existant en toute sécurité. Cela inclut le choix de la fréquence et du type de modulation, le réglage du gain ainsi que l’utilisation judicieuse des filtres. Des filtres trop larges laissent passer les stations voisines, tandis que des filtres trop étroits peuvent rendre la parole ou les signaux numériques incompréhensibles.
+
+---
+
+L’antenne a une grande influence sur le résultat. Pour les ondes courtes, quelques mètres de fil peuvent déjà fournir de bons signaux. En VHF et UHF, on utilise généralement des antennes verticales ou directives accordées. Une antenne extérieure reçoit généralement mieux qu’une antenne d’intérieur, mais elle doit être montée de manière sûre et protégée contre les intempéries.
 
 <attention>
-Auch wenn nur empfangen wird, gelten bei Außenantennen die Regeln für Blitzschutz, Abstände zu Energieleitungen, standsichere Montage und das Baurecht.
+Même en mode réception uniquement, les règles de protection contre la foudre, les distances par rapport aux lignes électriques, la fixation stable et la réglementation en matière de construction s’appliquent aux antennes extérieures.
 </attention>
 
-Für die ersten Hörversuche werden das passende Band und die richtige Modulationsart gewählt und die Lautstärke angenehm eingestellt. Danach wird langsam über das Band gedreht oder man schaut im Wasserfall auf die Signale. Papier und Stift sollten von Anfang an bereitliegen. 
+Pour les premiers essais d’écoute, on choisit la bande et le type de modulation appropriés, puis on règle le volume de manière agréable. Ensuite, on tourne lentement sur la bande ou on observe les signaux dans la chute d’eau. Il est conseillé d’avoir du papier et un stylo à portée de main dès le début.

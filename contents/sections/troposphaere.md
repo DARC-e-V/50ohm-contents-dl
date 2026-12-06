@@ -1,13 +1,12 @@
-Im VHF-Bereich führt manchmal ein besonderer Effekt zu sogenannten Überreichweiten [index:Überreichweiten]. Es können dann erheblich größere Reichweiten erzielt werden. Die Ursache dafür findet in der Troposphäre [index:Troposphäre] statt. Das ist die unterste Schicht der Atmosphäre der Erde. Sie reicht bis in rund $\qty{15}{\kilo\meter}$ Höhe und wird auch als Wetterschicht bezeichnet, da sich hier der Großteil des Wetters abspielt.
+Dans le domaine VHF, un effet particulier conduit parfois à des portées exceptionnelles [index:Überreichweiten]. Des portées considérablement plus grandes peuvent alors être atteintes. La cause se trouve dans la troposphère [index:Troposphäre]. C'est la couche la plus basse de l'atmosphère terrestre. Elle s'étend jusqu'à environ $\qty{15}{\kilo\meter}$ de hauteur et est également appelée couche météorologique, car c'est là que se déroule la majeure partie des phénomènes météorologiques.
 
-Insbesondere im Frühjahr und Herbst kommt es vor, dass sich warme über kalte Luftschichten legen. In diesem Fall spricht man von einer *Inversionswetterlage*. Am Übergang zwischen den Luftschichten mit unterschiedlicher Temperatur werden die Funkwellen zur Erde hin reflektiert (Abbildung [ref:n_tropo]).
+En particulier au printemps et en automne, il arrive que des couches d'air chaud se superposent à des couches d'air froid. Dans ce cas, on parle d'une *situation météorologique d'inversion*. À la transition entre les couches d'air de températures différentes, les ondes radio sont réfléchies vers la terre (figure [ref:n_tropo]).
 
 <margin>
-[picture:734:n_tropo:Inversionswetterlage, Schichten unterschiedlicher Temperatur liegen aufeinander, an der Grenze der Schichten werden Funkwellen im VHF-Bereich reflektiert]
+[picture:734:n_tropo:Situation d'inversion, couches de températures différentes se superposent, à la limite des couches, les ondes radio dans le domaine VHF sont réfléchies]
 </margin>
 
-Die auftretenden Überreichweiten ermöglichen Funkverbindungen mit Stationen in rund $\num{800}$ bis über $\qty{1000}{\kilo\meter}$ Entfernung. Im VHF-Bereich ist dies ein häufiger Ausbreitungsweg für Weitverbindungen.
+Les portées exceptionnelles qui se produisent permettent des liaisons radio avec des stations situées à des distances d'environ $\num{800}$ à plus de $\qty{1000}{\kilo\meter}$. Dans le domaine VHF, c'est un mode de propagation fréquent pour les liaisons à grande distance.
 
 [question:NH304]
-
 

@@ -1,72 +1,72 @@
-Bei der Phasenumtastung (Phase-Shift Keying, PSK) werden die verschiedenen Symbole durch unterschiedliche Phasenlagen eines Trägers dargestellt. Die Amplitude und die Frequenz des Trägers bleiben dabei gleich. Beim Wechsel von einem Symbol zum nächsten kann sich dagegen die Phasenlage ändern.
+Dans la modulation par déplacement de phase (Phase-Shift Keying, PSK), les différents symboles sont représentés par des décalages de phase distincts d'une porteuse. L'amplitude et la fréquence de la porteuse restent inchangées. En revanche, lors du passage d'un symbole à l'autre, la phase peut varier.
 
-Die Abbildung [ref:a_psk] zeigt ein PSK-Signal im zeitlichen Verlauf. An den Symbolgrenzen erkennt man, dass die Schwingung mit einer anderen Phasenlage fortgesetzt wird.
+L'illustration [ref:a_psk] montre un signal PSK dans le domaine temporel. Aux limites des symboles, on observe que l'oscillation se poursuit avec une autre phase.
 
 <margin>
-[picture:705:a_psk:Phasenumtastung (Phase-Shift Keying)]
+[picture:705:a_psk:Modulation par déplacement de phase (Phase-Shift Keying)]
 </margin>
 
 ---
 
-Die einfachste Form ist die binäre Phasenumtastung (Binary Phase-Shift Keying, BPSK). Dabei stehen zwei verschiedene Phasenlagen und damit zwei mögliche Symbole zur Verfügung. Beispielsweise können die Phasenlagen $\qty{0}{\degree}$ und $\qty{180}{\degree}$ verwendet und den Bitwerten $0$ und $1$ zugeordnet werden. Die Abbildung [ref:a_psk_mapping] zeigt ein mögliches Mapping der beiden Bitwerte auf die beiden BPSK-Symbole.
+La forme la plus simple est la modulation par déplacement de phase binaire (Binary Phase-Shift Keying, BPSK). Elle utilise deux décalages de phase distincts et donc deux symboles possibles. Par exemple, les décalages de phase à $\qty{0}{\degree}$ et $\qty{180}{\degree}$ peuvent être associés aux valeurs de bits $0$ et $1$. L'illustration [ref:a_psk_mapping] montre une association possible des deux valeurs de bits aux deux symboles BPSK.
 
-Da sich die beiden Symbole nur durch ihre Phasenlage unterscheiden und ihre Amplitude gleich ist, liegen die beiden Punkte im Konstellationsdiagramm gegenüberliegend auf einem Kreis.
+Comme les deux symboles ne diffèrent que par leur phase et que leur amplitude est identique, les deux points du diagramme de constellation sont situés en opposition sur un cercle.
 
 <margin>
-[picture:1101:a_psk_mapping:BPSK im Konstellationsdiagramm]
+[picture:1101:a_psk_mapping:BPSK dans un diagramme de constellation]
 </margin>
 
 <indepth>
-Spitzfindigkeit: Genaugenommen kann BPSK mit den Winkeln $\qty{0}{\degree}$ und $\qty{180}{\degree}$ auch als ein ASK-Verfahren betrachtet werden, bei dem die Amplitude des Trägersignals zwischen einem negativen und einem positiven Wert umgeschaltet wird. Eine Multiplikation mit $-1$ resultiert bei einem Sinus-Signal zu einer Phasenverschiebung um $\qty{180}{\degree}$:
+Précision : techniquement, la BPSK avec les angles $\qty{0}{\degree}$ et $\qty{180}{\degree}$ peut aussi être considérée comme une modulation ASK où l'amplitude du signal porteur est commutée entre une valeur négative et une valeur positive. La multiplication par $-1$ d'un signal sinusoïdal équivaut à un décalage de phase de $\qty{180}{\degree}$ :
 
 $-\sin(\omega t)=\sin(\omega t+\qty{180}{\degree})$
 
-Dies ist ein Spezialfall. Es wären übrigens auch andere Phasenwinkel wie z. B. $\qty{90}{\degree}$ und $\qty{270}{\degree}$ möglich, deren beide Symbolphasen ebenfalls um $\qty{180}{\degree}$ voneinander getrennt wären.
+Il s'agit d'un cas particulier. D'autres angles de phase, comme $\qty{90}{\degree}$ et $\qty{270}{\degree}$, seraient également possibles, leurs deux phases de symbole étant séparées de $\qty{180}{\degree}$.
 </indepth>
 
 [question:AE401]
 
 ---
 
-Mit mehr als zwei unterschiedlichen Phasenlagen können entsprechend mehr Symbole dargestellt werden. Dadurch lassen sich mehrere Bits zu einem Symbol zusammenfassen.
+Avec plus de deux décalages de phase distincts, il est possible de représenter davantage de symboles. Cela permet de regrouper plusieurs bits en un seul symbole.
 
 ---
 
-Bei der Quadraturphasenumtastung (Quadrature Phase-Shift Keying, QPSK) stehen vier unterschiedliche Phasenlagen und damit vier mögliche Symbole zur Verfügung. Da es vier mögliche Bitkombinationen aus zwei Bits gibt, können mit jedem Symbol zwei Bits übertragen werden.
+Dans la modulation par déplacement de phase en quadrature (Quadrature Phase-Shift Keying, QPSK), quatre décalages de phase distincts sont utilisés, offrant ainsi quatre symboles possibles. Comme il existe quatre combinaisons de bits possibles à partir de deux bits, chaque symbole permet de transmettre deux bits.
 
-Zum Vergleich:
+Pour comparaison :
 
-* BPSK: $\num{2}$ Symbole → $\num{1}$ Bit pro Symbol
-* QPSK: $\num{4}$ Symbole → $\num{2}$ Bit pro Symbol
-* 8-PSK: $\num{8}$ Symbole → $\num{3}$ Bit pro Symbol
+* BPSK : $\num{2}$ symboles → $\num{1}$ bit par symbole
+* QPSK : $\num{4}$ symboles → $\num{2}$ bits par symbole
+* 8-PSK : $\num{8}$ symboles → $\num{3}$ bits par symbole
 
 [question:AE402]
 
-Schauen wir uns QPSK nun im Konstellationsdiagramm an. Die vier möglichen Symbole besitzen die gleiche Amplitude, unterscheiden sich aber durch ihre Phasenlage. Deshalb liegen alle vier Signalpunkte auf einem Kreis. Die Abbildung [ref:a_qpsk] zeigt ein mögliches Mapping der vier Bitkombinationen $00$, $01$, $10$ und $11$ auf die vier QPSK-Symbole.
+Examinons maintenant la QPSK dans un diagramme de constellation. Les quatre symboles possibles ont la même amplitude, mais diffèrent par leur phase. C'est pourquoi les quatre points du signal se trouvent sur un cercle. L'illustration [ref:a_qpsk] montre une association possible des quatre combinaisons de bits $00$, $01$, $10$ et $11$ aux quatre symboles QPSK.
 
 <margin>
-[picture:1059:a_qpsk:I/Q-Diagramm für ein QPSK-Mapping]
+[picture:1059:a_qpsk:Diagramme I/Q pour une association QPSK]
 </margin>
 
 ---
 
-In diesem Beispiel werden folgende Phasenlagen verwendet:
+Dans cet exemple, les décalages de phase suivants sont utilisés :
 
-* $11$ entspricht $\qty{45}{\degree}$
-* $01$ entspricht $\qty{135}{\degree}$
-* $00$ entspricht $\qty{225}{\degree}$
-* $10$ entspricht $\qty{315}{\degree}$
+* $11$ correspond à $\qty{45}{\degree}$
+* $01$ correspond à $\qty{135}{\degree}$
+* $00$ correspond à $\qty{225}{\degree}$
+* $10$ correspond à $\qty{315}{\degree}$
 
 <margin>
-Das folgende Applet veranschaulicht die digitale QPSK-Modulation. In einem echten System wird das Signal durch Rauschen und andere Störungen beeinflusst. Dadurch liegen die empfangenen Signalpunkte nicht exakt auf den idealen Positionen, sondern weichen sowohl in ihrer Amplitude als auch in ihrer Phase davon ab. Das Applet simuliert dies, indem es Rauschen hinzufügt. Die Kreuze markieren die vier idealen QPSK-Symbole. Jeder farbige Punkt ist ein verrauschter Empfangswert. Der Empfänger ordnet ihn dem nächstgelegenen Symbol zu. Die farbig hinterlegten Bereiche sind die Entscheidungsbereiche des Empfängers. Solange ein verrauschter Empfangswert im Bereich des ursprünglich gesendeten Symbols liegt, wird es richtig erkannt. Überschreitet ein Punkt durch starkes Rauschen eine Grenze zu einem benachbarten Bereich, entscheidet sich der Empfänger für das falsche Symbol. Durch Kanalkodierung können diese Fehler jedoch korrigiert werden. Damit beschäftigen wir uns in einem späteren Abschnitt.
+L'applet suivant illustre la modulation numérique QPSK. Dans un système réel, le signal est affecté par le bruit et d'autres perturbations. Les points du signal reçu ne se trouvent donc pas exactement sur les positions idéales, mais s'écartent à la fois en amplitude et en phase. L'applet simule cela en ajoutant du bruit. Les croix marquent les quatre symboles QPSK idéaux. Chaque point coloré représente une valeur de réception bruitée. Le récepteur l'attribue au symbole le plus proche. Les zones colorées en arrière-plan sont les zones de décision du récepteur. Tant qu'une valeur de réception bruitée reste dans la zone du symbole initialement émis, elle est correctement reconnue. Si un point dépasse une limite vers une zone voisine en raison d'un bruit important, le récepteur choisit le mauvais symbole. Cependant, ces erreurs peuvent être corrigées par un codage de canal. Nous aborderons ce sujet dans une section ultérieure.
 
 [include:applet_qpsk]
 </margin>
 
-Die vier Phasenlagen sind jeweils um $\qty{90}{\degree}$ gegeneinander versetzt. Der Empfänger kann anhand der erkannten Phasenlage bestimmen, welches Symbol und damit welche Bitkombination übertragen wurde.
+Les quatre décalages de phase sont chacun décalés de $\qty{90}{\degree}$ les uns par rapport aux autres. Le récepteur peut déterminer le symbole, et donc la combinaison de bits transmise, en fonction de la phase détectée.
 
-Die Zuordnung der Bitkombinationen zu den einzelnen Phasenlagen ist nicht eindeutig festgelegt. Entscheidend ist zunächst nur, dass jedem Symbol eine eindeutige Bitkombination zugeordnet wird.
+L'attribution des combinaisons de bits aux différents décalages de phase n'est pas définie de manière unique. L'essentiel est d'abord que chaque symbole soit associé à une combinaison de bits unique.
 
-In der Praxis wird das Mapping häufig so gewählt, dass sich die Bitkombinationen benachbarter Signalpunkte nur in einem Bit unterscheiden. Eine solche Zuordnung wird als *Gray-Code* bezeichnet. Wird durch Rauschen versehentlich ein benachbarter Signalpunkt erkannt, führt dies dadurch häufig nur zu einem einzelnen Bitfehler.
+En pratique, l'attribution est souvent choisie de manière à ce que les combinaisons de bits de symboles voisins ne diffèrent que par un seul bit. Une telle attribution est appelée *code de Gray*. Si un point de signal voisin est détecté par erreur en raison du bruit, cela ne conduit souvent qu'à une seule erreur de bit.
 
-Das Konstellationsdiagramm macht damit einen wesentlichen Unterschied zwischen ASK und PSK unmittelbar sichtbar: Bei ASK unterscheiden sich die Symbole durch ihren Abstand vom Ursprung und liegen in der Regel nur auf der positiven I-Achse, bei PSK dagegen durch ihren Winkel. Bei PSK liegen die Signalpunkte daher bei gleicher Amplitude auf einem Kreis.
+Le diagramme de constellation met ainsi en évidence une différence essentielle entre l'ASK et la PSK : dans l'ASK, les symboles diffèrent par leur distance par rapport à l'origine et se trouvent généralement uniquement sur l'axe I positif, tandis que dans la PSK, ils diffèrent par leur angle. Avec la PSK, les points du signal se trouvent donc sur un cercle si l'amplitude est identique.

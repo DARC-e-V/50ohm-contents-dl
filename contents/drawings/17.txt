@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „t“ und einer vertikalen Achse „U_2“; sinusähnliche Kurve mit jeweils 2 plateauähnlich abgeflachten Maxima und Minima.
+1) Description succincte : Diagramme avec un axe horizontal « t » et un axe vertical « U_2 » ; courbe sinusoïdale avec deux maxima et deux minima aplatis de manière similaire à des plateaux.
 
-2) Ausführliche Beschreibung: Die Abbildung zeigt ein Koordinatensystem mit einer horizontalen Achse „t“ und einer vertikalen Achse „U_2“. Eine sinusähnliche Kurve beginnt im Nullpunkt, sie weist jeweils zwei plateauähnlich abgeflachte Maxima und Minima auf.
+2) Description détaillée : L’illustration montre un système de coordonnées avec un axe horizontal « t » et un axe vertical « U_2 ». Une courbe sinusoïdale part de l’origine et présente deux maxima et deux minima aplatis de manière similaire à des plateaux.

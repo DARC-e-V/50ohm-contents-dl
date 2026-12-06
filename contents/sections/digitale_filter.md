@@ -1,26 +1,28 @@
-Ein wesentlicher Vorteil der digitalen Verarbeitung von Signalen besteht darin, dass die digital vorliegenden Informationen nahezu beliebig bearbeitet werden können. Eine Folge von Eingangssamples wird mittels mathematischer Funktionen in eine Folge von Ausgangssamples umgerechnet. Einfache digitale Filter, wie Tief-, Band- oder Hochpässe, lassen sich dabei auf zwei unterschiedliche Arten ausführen: als FIR- und als IIR-Filter. Dabei steht FIR für *Finite Impulse Response* und IIR für *Infinite Impulse Response*.
+Un avantage essentiel du traitement numérique des signaux réside dans le fait que les informations disponibles sous forme numérique peuvent être traitées presque arbitrairement. Une séquence d'échantillons d'entrée est convertie en une séquence d'échantillons de sortie à l'aide de fonctions mathématiques. Des filtres numériques simples, comme les filtres passe-bas, passe-bande ou passe-haut, peuvent être exécutés de deux manières différentes : en tant que filtres FIR et filtres IIR. FIR signifie *Finite Impulse Response* (réponse impulsionnelle finie) et IIR signifie *Infinite Impulse Response* (réponse impulsionnelle infinie).
 
-Hauptmerkmal der FIR-Filter ist, wie auch schon die Bezeichnung "finite" (zu Deutsch endlich) besagt, dass nur eine begrenzte Anzahl an Eingangssamples für die Berechnung eines Ausgangssamples herangezogen wird. IIR-Filter verwenden hingegen zusätzlich bereits berechnete Ausgangssamples, die auf den Eingang der Berechnung zurückgeführt werden. Durch diese Rückkopplung kann ein einzelnes Eingangssample theoretisch unbegrenzt lange Einfluss auf die folgenden Ausgangssamples haben.
+La caractéristique principale des filtres FIR est, comme l'indique déjà la désignation « finite » (en allemand : fini), que seul un nombre limité d'échantillons d'entrée est utilisé pour le calcul d'un échantillon de sortie. Les filtres IIR utilisent en revanche également des échantillons de sortie déjà calculés, qui sont réinjectés à l'entrée du calcul. Grâce à cette rétroaction, un seul échantillon d'entrée peut théoriquement avoir une influence pendant une durée illimitée sur les échantillons de sortie suivants.
 
-Digitale Filter können sowohl in Software auf einem DSP als auch in programmierbarer Hardware auf einem FPGA implementiert werden. Darüber hinaus gibt es sogenannte Mixed Signal Frontends, die verschiedene Signalverarbeitungsfunktionen, wie beispielsweise Dezimationsfilter, zusammen mit AD/DA-Wandlern in einem Chip realisieren, um sie möglichst energieeffizient auszuführen und nachfolgende Signalverarbeitungsstufen zu entlasten.
+Les filtres numériques peuvent être implémentés à la fois en logiciel sur un DSP et en matériel programmable sur un FPGA. En outre, il existe des frontends dits à signaux mixtes, qui réalisent diverses fonctions de traitement du signal, comme par exemple des filtres de décimation, avec des convertisseurs AD/DA dans une seule puce, afin de les exécuter de manière aussi économe en énergie que possible et de soulager les étapes de traitement du signal suivantes.
 
 [question:AF631]
 
 <indepth>
-[picture:1133:a_fir:FIR-Filter]
+[picture:1133:a_fir:Filtre FIR]
 
-Abbildung [ref:a_fir] zeigt schematisch den Aufbau eines FIR-Filters. Ein Eingangssample wird in einen Eingangsspeicher geschrieben. In jedem Takt werden die gespeicherten Werte wie bei einem Schieberegister um einen Speicherplatz weitergeschoben. Die Abgriffe der einzelnen Speicherplätze werden mit den entsprechenden Filterkoeffizienten multipliziert und anschließend summiert. Das Ergebnis wird als Ausgangssample ausgegeben.
+La figure [ref:a_fir] montre schématiquement la structure d'un filtre FIR. Un échantillon d'entrée est écrit dans une mémoire d'entrée. À chaque cycle, les valeurs stockées sont décalées d'un emplacement de mémoire comme dans un registre à décalage. Les prélèvements des différents emplacements de mémoire sont multipliés par les coefficients de filtre correspondants puis sommés. Le résultat est délivré en tant qu'échantillon de sortie.
 
-Angenommen, die vier Filterkoeffizienten haben jeweils den Wert $\frac{1}{4}$, so werden die letzten vier Eingangssamples jeweils mit $\frac{1}{4}$ multipliziert und anschließend summiert. Das Ausgangssample ist damit der Mittelwert der letzten vier Eingangssamples. Ein solches Filter wird auch als *gleitender Mittelwert* bezeichnet.
+Supposons que les quatre coefficients de filtre aient chacun la valeur $\frac{1}{4}$, alors les quatre derniers échantillons d'entrée sont chacun multipliés par $\frac{1}{4}$ puis sommés. L'échantillon de sortie est donc la moyenne des quatre derniers échantillons d'entrée. Un tel filtre est également appelé *moyenne mobile*.
 
-Eine Eingangsfolge $0,0,0,4,0,0,0,0$ führt damit zur Ausgangsfolge $0,0,0,1,1,1,1,0$.
+Une séquence d'entrée $0,0,0,4,0,0,0,0$ conduit ainsi à la séquence de sortie $0,0,0,1,1,1,1,0$.
 
-Das Filter glättet somit schnelle Änderungen, also hohe Frequenzanteile des Eingangssignals. Langsame Änderungen beziehungsweise niedrige Frequenzen werden weitgehend durchgelassen, während schnelle Änderungen beziehungsweise hohe Frequenzanteile abgeschwächt werden. Ein gleitender Mittelwert wirkt daher als sehr einfaches digitales Tiefpassfilter.
+Le filtre lisse ainsi les changements rapides, c'est-à-dire les composantes haute fréquence du signal d'entrée. Les changements lents ou les basses fréquences sont largement transmis, tandis que les changements rapides ou les composantes haute fréquence sont atténués. Une moyenne mobile agit donc comme un filtre passe-bas numérique très simple.
 
-Das Filter führt eine sogenannte Faltungsoperation aus, diese ist übrigens auch die Grundlage vieler neuronaler Netze welche die Künstliche Intelligenz antreiben.
+Le filtre effectue une opération dite de convolution, qui est d'ailleurs aussi la base de nombreux réseaux neuronaux qui alimentent l'intelligence artificielle.
 </indepth>
 
 <indepth>
-Definition des *FPGA*: Siehe Vertiefung im
-Abschnitt [sec:sende_empfangsketten].
+*FPGA*
+désigne un circuit intégré du nom de **F**ield **P**rogrammable **G**ate **A**rray. Il s'agit d'un composant matériel programmable.
 </indepth>
+%TODO: FPGA est déjà apparu plus tôt -> déplacer là-bas
+

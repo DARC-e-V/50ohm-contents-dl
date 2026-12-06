@@ -1,10 +1,10 @@
-## Wellenlänge
+## Longueur d’onde
 
-* Der Abstand zwischen zwei gleichen Durchläufen einer Welle heißt *Wellenlänge*
-* Je größer die Frequenz, desto kleiner die Wellenlänge
+* La distance entre deux passages identiques d’une onde s’appelle *longueur d’onde*
+* Plus la fréquence est élevée, plus la longueur d’onde est courte
 
 <fragment>
-Die Wellenlänge wird mit dem griechischen Buchstaben $\lambda$ (Lambda) angegeben und in Meter ($\unit{\meter}$) gemessen.
+La longueur d’onde est notée par la lettre grecque $\lambda$ et mesurée en mètres ($\unit{\meter}$).
 </fragment>
 
 ---
@@ -13,32 +13,32 @@ Die Wellenlänge wird mit dem griechischen Buchstaben $\lambda$ (Lambda) angegeb
 [question:NA205]
 ---
 
-## Zusammenhang Frequenz – Wellenlänge
+## Relation fréquence – longueur d’onde
 
-* Über die Lichtgeschwindigkeit
-* Eine Welle mit einer Frequenz von $\qty{1}{\hertz}$ breitet sich $\qty{300000}{\kilo\meter}$ aus bevor der nächste Durchlauf beginnt
-* Bei $\qty{1000}{\hertz}$ sind es nur $\qty{300}{\kilo\meter}$
-* Bei $\qty{1}{\mega\hertz}$ sind es $\qty{300}{\meter}$
+* Par l’intermédiaire de la vitesse de la lumière
+* Une onde d’une fréquence de $\qty{1}{\hertz}$ parcourt $\qty{300000}{\kilo\meter}$ avant que le passage suivant ne commence
+* À $\qty{1000}{\hertz}$, cela ne représente que $\qty{300}{\kilo\meter}$
+* À $\qty{1}{\mega\hertz}$, cela donne $\qty{300}{\meter}$
 
 <note>
-Ausbreitung in Lichtgeschwindigkeit gilt nur im Vakuum
+La propagation à la vitesse de la lumière ne s’applique qu’en milieu vide
 </note>
 
 ---
 $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad\quad\quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
 
 <note>
-Die Formeln sind in der Formelsammlung
+Ces formules figurent dans le recueil de formules
 </note>
 ---
-### Beispiele
+### Exemples
 
-Wellenlänge der Frequenz $\qty{145,3}{\mega\hertz}$
+Longueur d’onde pour la fréquence $\qty{145,3}{\mega\hertz}$
 
 $\lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]} = \dfrac{300}{\qty{145,3}{\mega\hertz}} \approx \qty{2,06}{\meter}$
 
 <fragment>
-Frequenz der Wellenlänge $\qty{2,06}{\meter}$
+Fréquence pour la longueur d’onde $\qty{2,06}{\meter}$
 
 $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} = \dfrac{300}{\qty{2,06}{\meter}} \approx \qty{145,3}{\mega\hertz}$
 </fragment>
@@ -47,16 +47,16 @@ $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} = \dfrac{300}{\qty{
 
 [include:applet_lambda_und_f]
 
---- style="font-size: 0.8em;"
-## Band
+--- style=« font-size: 0.8em; »
+## Bande
 
-Statt der Frequenz wird häufig das gerundete Band angegeben
+Souvent, on indique la bande arrondie au lieu de la fréquence
 
-| l: Frequenz | l: Wellenlänge | l: Band |
-| $\qtyrange{28}{29,7}{\mega\hertz}$ | $\qtyrange{10,7}{10,1}{\meter}$ | $\qty{10}{\meter}$-Band |
-| $\qtyrange{144}{146}{\mega\hertz}$ | $\qtyrange{2,08}{2,05}{\meter}$ | $\qty{2}{\meter}$-Band |
-| $\qtyrange{430}{440}{\mega\hertz}$ | $\qtyrange{68}{70}{\centi\meter}$ | $\qty{70}{\centi\meter}$-Band |
-[table:n_funkwellen_baender:Die drei Amateurfunkbänder, die für alle Klassen freigegeben sind]
+| l: Fréquence | l: Longueur d’onde | l: Bande |
+| $\qtyrange{28}{29,7}{\mega\hertz}$ | $\qtyrange{10,7}{10,1}{\meter}$ | Bande des $\qty{10}{\meter}$ |
+| $\qtyrange{144}{146}{\mega\hertz}$ | $\qtyrange{2,08}{2,05}{\meter}$ | Bande des $\qty{2}{\meter}$ |
+| $\qtyrange{430}{440}{\mega\hertz}$ | $\qtyrange{68}{70}{\centi\meter}$ | Bande des $\qty{70}{\centi\meter}$ |
+[table:n_funkwellen_baender:Les trois bandes de radioamateur accessibles à toutes les classes]
 ---
 [question:NB302]
 ---

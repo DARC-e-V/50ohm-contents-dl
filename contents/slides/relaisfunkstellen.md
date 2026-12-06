@@ -1,166 +1,237 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alte Fragen gelöscht, neue Fragen eingefügt 
-
 <left>
-[picture:648:n_relaisfunkstellen_aufbau:Schematische Darstellung einer Relaisfunkstelle mit Nutzern]
+[picture:648:n_relaisfunkstellen_aufbau:Représentation schématique d’une station relais avec utilisateurs]
 </left>
 <right>
-* Ermöglicht eine größere Reichweite als bei direkter Verbindung
-* Meist an exponierten Standorten, z.B. Berggipfeln, Hochhäusern, (Kirch-)Türmen
-* Oder in Satelliten
+* Permet une portée plus grande qu’un contact direct
+* Généralement installée à des emplacements exposés, par exemple des sommets de montagne, des gratte-ciels, des clochers (d’église)
+* Ou encore à bord de satellites
 </right>
 
 <note>
-* Durch den Berg lässt sich nicht durchfunken
-* Mit dem Relais können beide Funkamateure eine Verbindung aufbauen
-* Mehr zu Satelliten später
+* La montagne ne permet pas de transmettre directement
+* Grâce au relais, les deux radioamateurs peuvent établir une liaison
+* Les satellites seront abordés plus tard
 </note>
 
----
 
-## Definition Relais
-eine fernbediente Amateurfunkstation (auch in Satelliten), die empfangene Amateurfunkaussendungen, Teile davon oder sonstige eingespeiste oder eingespeicherte Signale fernausgelöst aussendet und dabei zur Erhöhung der Erreichbarkeit von Amateurfunkstationen dient
 
 ---
+
+## Définition d’une station relais
+station radioamateur télécommandée (y compris les satellites), qui émet à distance les émissions radioamateurs reçues, des parties de celles-ci ou d’autres signaux injectés ou mémorisés, et qui sert ainsi à augmenter la portée des stations radioamateurs
+
+
+
+
+---
+
 <left>
-* Auch kurz genannt: Relais oder Repeater
-* Senden regelmäßig ihr Rufzeichen aus
+* Surnommée aussi relais ou répéteur
+* Émet régulièrement son indicatif d’appel
+* L’indicatif commence généralement par DB0, DM0 ou DO0
 </left>
 <fragment>
 <right>
-* Relais werden nicht mit persönlichen Rufzeichen betrieben.
-* Relais sind üblicherweise nicht ständig besetzt.
-* Relais müssen nicht zwingend an geografisch exponierten Standorten betrieben werden.
-* Geografisch exponierte Standorte erhöhen die Reichweite beträchtlich
+* Les stations relais ne sont pas exploitées avec des indicatifs personnels.
+* Les stations relais ne sont généralement pas occupées en permanence.
+* Les stations relais ne sont pas obligatoirement installées à des emplacements géographiquement exposés.
 </right>
 </fragment>
 
----
-[question:VN007]
+
+
 ---
 
-## Funktionsweise
+[question:VD118]
+
+
+---
+
+## Fonctionnement
 <left>
-* Empfängt auf der Eingabefrequenz das Signal einer Amateurfunkstation
-* Strahlt es zeitgleich auf der Ausgabefrequenz aus
-* Damit der Sender nicht stört, sind die Frequenzen unterschiedlich
+* Reçoit sur la fréquence d’entrée le signal d’une station radioamateur
+* Le retransmet simultanément sur la fréquence de sortie
+* Pour éviter les interférences, les fréquences sont généralement différentes
 </left>
 <right>
 <fragment>
-Den Abstand nennt man *Frequenzablage* oder kurz *Ablage*
+L’écart entre ces fréquences est appelé *décalage* ou *écart*
 
-| r: Band | r: Ablage |
+
+| r: Bande | r: Décalage |
 | $\qty{10}{\meter}$ | $\qty{100}{\kilo\hertz}$ |
 | $\qty{2}{\meter}$ | $\qty{600}{\kilo\hertz}$ |
 | $\qty{70}{\centi\meter}$ | $\qty{7,6}{\mega\hertz}$ |
 | $\qty{23}{\centi\meter}$ | $\qty{28}{\mega\hertz}$ |
-[table:n_relaisfunkstellen_ablage:Frequenzablage]
+[table:n_relaisfunkstellen_ablage:Décalage des fréquences]
 </fragment>
 </right>
 
----
-Beispiel eines $\qty{70}{\centi\meter}$-Relais:
-* Eingabefrequenz: $\qty{431,275}{\mega\hertz}$
-* Ablage: $\qty{+7,600}{\mega\hertz}$
-* Ausgabefrequenz: $\qty{438,875}{\mega\hertz}$
 
 ---
+
+Exemple d’un relais $\qty{70}{\centi\meter}$ :
+* Fréquence d’entrée : $\qty{431,275}{\mega\hertz}$
+* Décalage : $\qty{+7,600}{\mega\hertz}$
+* Fréquence de sortie : $\qty{438,875}{\mega\hertz}$
+
+
+
+---
+
 [question:BE401]
+
+
 ---
+
 [question:BE402]
+
+
 ---
+
 [question:BE403]
 
+
 ---
 
-## Crossband-Betrieb
-* Sendet und empfängt gleichzeitig auf zwei verschiedenen Bändern, z.B. $\qty{10}{\meter}$ und $\qty{70}{\centi\meter}$
-* Umsetzung der Sendeart auch möglich, z.B. SSB auf FM
+## Fonctionnement en crossband
+* Émet et reçoit simultanément sur deux bandes différentes, par exemple $\qty{2}{\meter}$ et $\qty{70}{\centi\meter}$
+* Conversion du mode d’émission possible, par exemple BLU vers FM
+
+
 
 ---
 
 ## Digipeater
-* Vermittelt Daten statt Sprache
-* Empfängt und sendet Datenpakete
-* Aussendung kann nur in Teilen oder zeitversetzt geschehen
-* Datenpakete können wiederholt werden
-* Einzelne Datenfelder können geändert werden
+* Achemine des données au lieu de la voix
+* Reçoit et émet des paquets de données
+* L’émission peut se faire par parties ou avec un décalage temporel
+* Les paquets de données peuvent être répétés
+* Certains champs de données peuvent être modifiés
 
 <note>
-* Für Packet Radio, was in den 90ern vor dem Internet beliebt war
-* Kommt später etwas ausführlicher
+* Utilisé pour le Packet Radio, populaire dans les années 1990 avant l’ère d’Internet
+* Abordé plus en détail ultérieurement
 </note>
 
+
+
 ---
+
 [question:NF118]
+
+
 ---
 
-## Besondere Einstellungen
-* Ggf. sind weitere Einstellungen (z. B. Subton mit CTCSS) für die Verbindung zum Relais notwendig
-* Diese Informationen sind in Repeaterverzeichnissen, auf Webseiten oder beim Relaisverantwortlichen erhältlich
-* Neben FM-Repeatern gibt es welche für digitale Sprache wie DMR oder D-Star
+## Paramètres particuliers
+* Des réglages supplémentaires peuvent être nécessaires pour établir la liaison avec le relais
+* Ces informations sont disponibles dans les annuaires de répéteurs, sur des sites web ou auprès du responsable du relais
+* En plus des répéteurs FM, il existe des répéteurs pour les modes numériques comme le DMR ou le D-Star
 
 <note>
-Ein Beispiel für weitere Einstellungen ist ein Subton mit CTCSS
+Un exemple de réglage supplémentaire est un sous-ton avec CTCSS
 </note>
 
+
+
 ---
+
 [question:NE309]
+
+
 ---
+
 [question:NE308]
----
 
-## Kanalbandbreite
-* Der benötigte Platz im Frequenzspektrum
-* Wide-FM: $\qty{25}{\kilo\hertz}$
-* Narrow-FM: $\qty{12,5}{\kilo\hertz}$
-* Repeater mögen Narrow-FM, da sonst Signale verzerrt sind und benachbarte Frequenzen gestört werden
 
 ---
+
+## Largeur de canal
+* L’espace nécessaire dans le spectre de fréquences
+* FM large : $\qty{25}{\kilo\hertz}$
+* FM étroite : $\qty{12,5}{\kilo\hertz}$
+* Les répéteurs privilégient la FM étroite, car sinon les signaux sont déformés et les fréquences voisines sont perturbées
+
+
+
+---
+
 [question:BE407]
----
 
-## Störungsfreier Betrieb
-* Grundsätzlich können alle Funkamateure mit ihrem zugeteilten Rufzeichen Relais nutzen
-%* Betreiber kann zur Sicherstellung des störungsfreien Betriebs Funkamateure ausschließen
-%* Das BAKOM ist hiervon zu unterrichten
 
 ---
-[question:BE417]
----
 
-## Funkbetrieb auf Repeatern
-* Kurze Durchgänge
-* keine CQ-Rufe, nur das eigene Rufzeichen nennen
-* beim Auftasten zum Testen immer das eigene Rufzeichen nennen
-* Mobile und portable Stationen sind oft nur kurzzeitig in Empfangsreichweite
-* Pause zwischen den Durchgängen zum Reinmelden anderer Stationen
+## Exploitation sans interférences
+* En principe, tout radioamateur peut utiliser les stations radioamateurs télécommandées avec son indicatif attribué
+* L’exploitant peut exclure des radioamateurs pour garantir un fonctionnement sans interférences
+* La BNetzA doit en être informée
+
+
 
 ---
+
+[question:VD504]
+
+
+---
+
+## Exploitation radio sur les répéteurs
+* Échanges courts
+* Les stations mobiles ou portables sont souvent à portée de réception pendant une courte durée
+* Pause entre les échanges pour permettre aux autres stations de se signaler
+
+
+
+---
+
 [question:BE406]
+
+
 ---
+
 [question:BE404]
----
 
-## Doppeln
-* Bei gleichzeitiger Spracheingabe wird die Aussendung bis zur Unlesbarkeit gestört
-* "Doppeln" durch ordentliche Übergabe vermeiden
-* Aussendung erst dann beginnen, wenn die vorige Station beendet hat
 
 ---
+
+## Double appel
+* Si deux stations émettent simultanément, l’émission est brouillée au point de devenir inaudible
+* Éviter le « double appel » en assurant une bonne transition
+* Ne commencer l’émission qu’une fois la station précédente terminée
+
+
+
+---
+
 [question:NE310]
+
+
 ---
+
 [question:BE405]
 
-%## Sendeleistung
-%* Nach Anlage 1 der AFuV
-%* Für automatische Station oberhalb von $\qty{30}{\mega\hertz}$ mit $\qty{50}{\watt}$ ERP
 
 ---
-[question:BE408]
+
+## Puissance d’émission
+* Selon l’annexe 1 de l’AFuV
+* Pour les stations automatiques au-dessus de $\qty{30}{\mega\hertz}$ : $\qty{50}{\watt}$ de puissance rayonnée apparente (ERP)
+
+
+
+---
+
+[question:VD503]
+
+
 ---
 
 ## Rapport
-* Empfangene Signalstärke (S) ist die des Relais
-* Es wird darauf verzichtet
-* Nur die Lesbarkeit (R) wird im Rapport beurteilt
-* Es ist nicht üblich, QSOs über Relais mit einer QSL zu bestätigen
+* L’intensité du signal (S) reçue est celle du relais
+* Elle n’est pas prise en compte
+* Seul le niveau de lisibilité (R) est évalué dans le rapport
+
+
+---
+
+[question:BE408]

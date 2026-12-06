@@ -88,7 +88,7 @@
 
 <section class="iq-pointer-applet" aria-label="Zeiger mit Sinus- und Cosinusprojektion">
   <div class="iq-pointer-controls">
-    <label>Amplitude <var>A</var></label>
+    <label>amplitude <var>A</var></label>
     <input data-iq-amplitude type="range" min="0" max="1" step="0.01" value="0.75"
            aria-label="Amplitude A">
     <output data-iq-amplitude-output>0,75</output>
@@ -99,11 +99,11 @@
     <output data-iq-phase-output>0&deg;</output>
 
     <button data-iq-toggle type="button" class="btn btn-outline-primary btn-sm iq-pointer-toggle"
-            aria-pressed="false">Zeiger drehen lassen</button>
+            aria-pressed="false">Faire tourner le vecteur</button>
   </div>
 
   <figure>
-    <figcaption data-iq-caption>Anfangszustand des Symbols bei <var>t</var> = 0</figcaption>
+    <figcaption data-iq-caption>État initial du symbole à <var>t</var> = 0</figcaption>
     <canvas data-iq-diagram aria-label="Zeiger sowie daraus entstehende Sinus- und Cosinusschwingung"></canvas>
   </figure>
 
@@ -111,11 +111,11 @@
     <span><var>I</var> = <strong data-iq-i-value>0,75</strong></span>
     <span><var>Q</var> = <strong data-iq-q-value>0,00</strong></span>
     <span><var>A</var> = <strong data-iq-a-value>0,75</strong></span>
-    <span><var>&phi;</var> = <strong data-iq-phi-value>0&deg;</strong></span>
+    <span><var>φ</var> = <strong data-iq-phi-value>0°</strong></span>
   </div>
 
   <p class="iq-pointer-note" data-iq-note>
-    Bei <var>t</var> = 0 ist die waagerechte Projektion der I-Anteil und die senkrechte Projektion der Q-Anteil.
+    Pour <var>t</var> = 0, la projection horizontale correspond à la composante I et la projection verticale à la composante Q.
   </p>
 
   <script>

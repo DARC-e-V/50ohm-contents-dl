@@ -1,33 +1,51 @@
-# Inhalte 50ohm.de
+# FR learning-material review
 
-Dieses Repository enthält die Inhalte der Plattform 50ohm.de. Der Plattform-Code findet sich in einem gesonderten [Repository](https://github.com/DARC-e-V/50ohm). Die Lernplattform ist ein Angebot des AJW-Referats des DARC (Deutscher Amateur-Radio-Club e. V.). Viele ehrenamtlichen Mitarbeiterinnen und Mitarbeiter sind daran beteiligt.
+This branch contains the FR generator inputs exported from the Swiss
+canonical content. Edit `contents/sections/<section-ident>.md` through the review
+site. Questions and generated media are supporting inputs, not question-review
+targets. The canonical repository remains authoritative outside this review.
 
-# Lizenz und Pull-Requests
+## Review eligibility
 
-Die Inhalte stehen unter der [CC BY 4.0 Lizenz](LICENSE). Um zu diesem Repository beizutragen, musst du die entsprechenden Hinweise in unserer Datei [CONTRIBUTING](CONTRIBUTING.md) beachten.
+Only sections whose German review has reached `1F`, `2W`, `2A` or `2F` are
+eligible. Blank, `1W`, `1A`, missing and unknown German states are blocked.
+The gate applies per section, never to an entire chapter. This snapshot contains
+343 eligible and 37 blocked sections.
+FR/IT review stages start blank; German approvals are not copied as approvals.
+`review/manifest.json` lists each section and the reason for its status.
 
-## Hinweis zur Namensnennung (CC BY)
+The German workflow snapshot is dated 2026-12-06T14:27:52.092154+00:00. It records a
+workflow state, not proof that the current German canonical bytes were reviewed.
+It is refreshed explicitly when preparing a later synchronization. It is not a
+live connection to German progress.
 
-Bei jeder Verwendung der Materialien dieses Repositorys müssen angemessene Urheber- und Rechteangaben gemacht werden. Zudem ist anzugeben, ob Änderungen an den Materialien vorgenommen wurden. Details finden sich in der [CC BY 4.0 Lizenz](LICENSE).
+## Builds and workflow
 
-Diese Angaben dürfen in jeder angemessenen Art und Weise erfolgen, jedoch nicht so, dass der Eindruck entsteht, der Lizenzgeber unterstütze oder befürworte die jeweilige Nutzung in besonderer Weise.
+Use the normal `50ohm-generator` at the commit recorded in the manifest.
+`review/build-config.json` contains the language-specific configuration; resolve
+input and output paths before building from a separate generator checkout.
+The review widgets expect `/review_workflow/fr/`, the diff expects
+`/50ohm-diff-worktrees/fr/original/` and `/review/`, and edit links target
+`review/fr/main`. No automatic deployment workflow is enabled in this
+test branch. Publishing the branch does not activate an ISQ service.
 
-Bitte nenne als Urheber (Mitwirkendenliste):
+Initialize a separate workflow database using the manifest-aware
+`initialize_content_review.py` in `50ohm-review-workflow-tool`. Its normal
+reservation API rejects blocked sections; chapter reservations only include
+eligible sections. Do not use the unrestricted `load_items.py` for this export.
+Administrators and direct GitHub write access can bypass application controls.
+Static previews alone do not provide authentication or a working review service.
 
-> 50ohm.de–Autorenteam, koordiniert durch das AJW-Referat des DARC e. V.
-> 
-> Matthias Amberg (DG4MA), Henrik Bartels (DL6OCH), Jan Behrens (DL9JBE), Helmut Berka (DL2MAJ), Mathias Dahlke (DJ9MD), Michael Danowski (DK6QW), Christian Dasch (DO1CMD), Sabrina Deharde (DO7XK), Lucas Ebersberger (DA1EE), Dennis Eisold (DN9KGB), Klaus Finkenzeller (DL5MCC), Christoph Fischer (DC6GF), Michael Funke (DL4EAX), Tim Grelka (DA2TG), Michael Groni (DB7YI), Prof. Dr. Michael Hartje (DK5HH), Christian Hillmer (DM7EE), Ronny Jerke (DG2RON), Prof. Dr. Matthias Jung (DL9MJ), Thomas Kamp (DF5JL), Erich Kless (DD4UQ), Karlheinz Krause (DL4DBY), Stephan Kregel (DG1HXJ), Dr. Andreas Krüger (DJ3EI), Michael Lowack (DK1KC), Rüdiger Maaß (DF7LYN), Ralf Mahler (DF1RM), Daniel Mittendorf (DK5WP), Michael Moller (DG9NDT), Felix Pfannkuch (DF3LX), Christian Reiber (DL8MDW), Harald Rode (DL4HR), Florian Schmid (DL1FLO), Prof. Dr. Herrmann Schumacher (DF2DR), Alexander Schumacher (DL1ASN), Marco Schwan (DC8WAN), Prof. Dr. Klaus Solbach (DK3BA), Caspar Heinrich Nicolas Spethmann, Björn Swierczek (DL1PZ), Aaron Thielmann (DB9TT), Carmen Weber (DM4EAX), Lars Weiler (DC4LW), Daniel Wendt-Fröhlich (DL2AB), Severin Wiedemann (DL9SW), Emile Hansmaennel
+## Updates and provenance
 
-## Prüfungsfragen
+`review/initial-export.json` is the immutable initial baseline. The identical
+initial `review/manifest.json` is the last accepted synchronization baseline.
+Both record source commits, per-file SHA-256 values and canonical mappings.
+Never regenerate this branch in place or reset it from the canonical.
 
-Die Prüfungsfragen in `contents/questions/fragenkatalog3b.json` sind dem amtlichen Fragenkatalog entnommen: Prüfungsfragen zum Erwerb von Amateurfunkprüfungsbescheinigungen, Bundesnetzagentur, 3. Auflage, März 2024, (www.bundesnetzagentur.de/amateurfunk), [Datenlizenz Deutschland – Namensnennung – Version 2.0](https://www.govdata.de/dl-de/by-2-0)
-
-`contents/questions/fragenkatalog_swl.json` enthält die zusätzlichen Fragen aus dem DARC-Fragenkatalog für die DE-Prüfung, die keine Entsprechung im amtlichen Fragenkatalog der Bundesnetzagentur haben.
-
-Am Fragenkatalog, welcher in Kooperation mit der Bundesnetzagentur entstand, waren und sind folgende Personen von Seiten des DARC e. V. beteiligt:
-
-> Fabian Amann (DC1SAF), Matthias Amberg (DG4MA), Henrik Bartels (DL6OCH), Jan Behrens (DL9JBE), Michael Berger (DF7SA), Helmut Berka (DL2MAJ), Dr.-Ing. Hartmut Büttig (DL1VDL), Mathias Dahlke (DJ9MD), Michael Danowski (DK6QW), Sabrina Deharde (DO7XK), Hendrik Dietrich (DG3HDA), Marcus Engelmann (DL2DCX), Klaus Finkenzeller (DL5MCC), Christian Frieß (DL2MDU), Michael Funke (DL4EAX), Michael Gebhardt (DM1CHL), Lukas Greiner (KN6PSU), Michael Groni (DB7YI), Prof. Dr.-Ing. Michael Hartje (DK5HH), Gerrit Herzig (DH8GHH), Thomas Hillen (DF2TH), Christian Hillmer (DM7EE), Martin Jerabek (DK1MJ), Ronny Jerke (DG2RON), Prof. Dr.-Ing. Matthias Jung (DL9MJ), Klaus Jung (DL5KJ), Thomas Kamp (DF5JL), Erich Kless (DD4UQ), Peter Kornherr (DK4KP), Karlheinz Krause (DL4DBY), Stephan Kregel (DG1HXJ), Dr. Andreas Krüger (DJ3EI), Martin Kuhn (DL3SFB), Stefan Lampprecht (DL1SL), Manfred Lauterborn (DK2PZ), Markus Lör (DO2MLS), Michael Lowack (DK1KC), Jürgen Lutz (DK3OL), Hannes Matuschek (DM3MAT), Günther Mildenberger (DL4BX), Daniel Mittendorf (DK5WP), Michael Moller (DG9NDT), Roy Muselick (DM4ET), Andreas Nützel (DG4MIC), Ralph Oppelt (DL2NDO), Dr.-Ing. Henning Paul (DC4HP), Marei Peischl, Peter Pfann (DL2NBU), Christian Reiber (DL8MDW), LL.B. Lukas Reinhardt (DO7VLR), Harald Rode (DL4HR), Uwe Rüdiger (DG2DBF), Paul Schimanski (DF4ZL), Florian Schmid (DL1FLO), Werner Schmidt (DL4YBZ), Malte Schmitz (DE7LMS), Stefan Scholl (DC9ST), Alexander Schumacher (DL1ASN), Marco Schwan (DC8WAN), Björn Swierczek (DL1PZ), Aaron Thielmann (DB9TT), Jann Traschewski (DG8NGN), Alexander Vidoni (DK6AV), Werner Vollmer (DF8XO), Carmen Weber (DM4EAX), Michael Weber (DL1XMW), Lars Weiler (DC4LW), Wolfgang Welter (DL2KBJ), Daniel Wendt-Fröhlich (DL2AB), Severin Wiedemann (DL9SW), Udo Witte (DJ4FV), Dipl.-Ing. Claus-Dieter Wittek (DF8QJ), Bernhard Zimmermann (DG3BZ)
-
-# Kontakt
-
-Verantwortlich für das Betreiben von 50ohm.de ist das AJW-Referat des DARC e. V. in Baunatal, Deutschland. Für Anfragen bitte die Email-Adresse [50ohm@darc.de](mailto:50ohm@darc.de) nutzen. Weiterhin findet man viele der Beitragenden im Matrix-Kanal [50ohm Contribution](https://matrix.to/#/#50ohm-contribution:darc.de).
+The update planner compares baseline, reviewer branch and a fresh canonical
+export. Reviewer-only changes are preserved. Concurrent changes are reported as
+conflicts; a changed German source with unchanged target translation is reported
+as requiring translation. Removals and structure changes require examination.
+Do not advance the synchronization baseline until the proposed update has been
+accepted. No FR/IT canonical importer is part of this test.

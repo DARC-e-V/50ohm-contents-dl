@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Schaltplan mit drei in Reihe geschalteten Widerständen, beschriftet mit R1, R2 und R3. Links und rechts der Widerstände befinden sich Anschlusspunkte.
+Schéma électrique avec trois résistances montées en série, étiquetées R1, R2 et R3. Des points de connexion se trouvent à gauche et à droite des résistances.

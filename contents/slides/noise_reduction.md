@@ -1,13 +1,13 @@
 <left>
-* Empfangssignal gestört durch Rauschen oder Impulse
-* Schwaches Signal mit Rauschanteilen
-* Zündfunken, Schaltnetzteile, Maschinen etc.
+* Signal reçu perturbé par du bruit ou des impulsions
+* Signal faible avec composantes de bruit
+* Étincelles d’allumage, alimentations à découpage, machines, etc.
 </left>
 <right>
-* Noise Reduction (*NR*)
-* $\rightarrow$ Aktive Differenzierung von Nutzsignal und Rauschen
-* Noise Blanker (*NB*)
-* $\rightarrow$ Tastet impulsförmige Störungen aus
+* Réduction du bruit (*NR*)
+* → Différenciation active entre signal utile et bruit
+* Réducteur de bruit impulsionnel (*NB*)
+* → Élimine les perturbations de type impulsif
 </right>
 
 ---

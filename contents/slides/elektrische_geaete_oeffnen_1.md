@@ -1,7 +1,7 @@
-* Als Funkamateure dürfen wir Geräte öffnen und verändern
-* Zum Eigenschutz das *Gerät vom Netz trennen!*
-* Kondensatoren können längere Zeit Energie speichern, die gefährlich werden können
-* Auch ohne Netzanschluss besteht weiterhin *Lebensgefahr bei der Berührung von Kondensatoren!*
+* En tant que radioamateurs, nous avons le droit d'ouvrir et de modifier des appareils
+* Pour notre protection personnelle, *débrancher l'appareil du secteur !*
+* Les condensateurs peuvent stocker de l'énergie pendant une longue durée, ce qui peut devenir dangereux
+* Même sans connexion au secteur, il existe toujours un *danger de mort en cas de contact avec des condensateurs !*
 
 ---
 [question:EK203]

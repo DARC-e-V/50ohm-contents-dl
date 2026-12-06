@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Schaltplan eines Dämpfungsglieds mit vier Widerständen: ein variabler Widerstand \(R_L\) mit 50 Ohm, sowie feste Widerstände \(R_1\), \(R_2\) und \(R_3\). Zwei Pfeile zeigen auf den Ein- (\(P_\text{IN}\)) und Ausgang (\(P_\text{OUT}\)).
+Schéma électrique d’un atténuateur à quatre résistances : une résistance variable \(R_L\) de 50 ohm, ainsi que des résistances fixes \(R_1\), \(R_2\) et \(R_3\). Deux flèches indiquent l’entrée (\(P_\text{IN}\)) et la sortie (\(P_\text{OUT}\)).

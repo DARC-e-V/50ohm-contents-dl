@@ -1,152 +1,152 @@
-## Symmetrie
+## Symétrie
 
-* Mittengespeiste Dipole sind *symmetrische Antennen*
-* Weist an beiden Polen (z.B. den Einspeisepunkten) bis auf das Vorzeichen die gleiche Spannung gegenüber Erde auf
-* Bei Dipolen und darauf basierenden Yagi-Uda-Antennen der Fall
-* Die Groundplane-Antenne ist *unsymmetrisch*, da sie am Anschlusspunkt der Radiale Erdpotential hat
+* Les dipôles alimentés au centre sont des *antennes symétriques*
+* Ils présentent aux deux pôles (par exemple aux points d’alimentation) la même tension par rapport à la terre, à un signe près
+* C’est le cas des dipôles et des antennes Yagi-Uda qui en sont dérivées
+* L’antenne à plan de sol (Groundplane) est *asymétrique*, car elle a un potentiel de terre au point de connexion des radiales
 
 <note>
-* Erdpotential: Spannung von Null gegenüber der Erde
-* Symmetrische und unsymmetrische Kabel kommen später bei den Kabeln dran
+* Potentiel de terre : tension nulle par rapport à la terre
+* Les câbles symétriques et asymétriques seront abordés plus tard dans le chapitre sur les câbles
 </note>
 ---
 [question:EG213]
 ---
-## Schleifenantennen
+## Antennes en boucle
 
-* Draht von insgesamt etwa einer Wellenlänge
-* In Form eines Kreises, Quadrats, Dreiecks, …
-* Beliebt: Delta-Loop-Antenne in Form eines Delta (Δ), da nur ein Mast benötigt wird
+* Fil d’une longueur totale d’environ une longueur d’onde
+* Sous forme de cercle, de carré, de triangle, etc.
+* Très répandue : l’antenne Delta-Loop en forme de delta (Δ), car elle ne nécessite qu’un seul mât
 
 ---
 [question:EG101]
 ---
-## Magnetic-Loop
+## Antenne magnétique en boucle
 
-* Magnetische Ringantenne, da Abstrahlung im Nahfeld über das Magnetfeld erfolgt
-* Ca. $\frac{\lambda}{10}$ Umfang
-* Wirkungsgrad bei $\qtyrange{1}{10}{\percent}$ im Sendebetrieb
-* Weniger Störungen bei elektrisch leitfähigen oder dämpfenden Gegenständen im Nahfeld
+* Antenne en boucle magnétique, car le rayonnement dans le champ proche s’effectue via le champ magnétique
+* Circonférence d’environ $\frac{\lambda}{10}$
+* Rendement de $\qtyrange{1}{10}{\percent}$ en fonctionnement en émission
+* Moins de perturbations en présence d’objets conducteurs ou atténuants dans le champ proche
 
 <note>
-* Einsatz im Innenraum möglich
-* Trotzdem sollte man bei dem starken magnetische Feld nicht direkt daneben sitzen
+* Peut être utilisée en intérieur
+* Il est cependant conseillé de ne pas s’asseoir directement à côté en raison du champ magnétique intense
 </note>
 ---
 [question:EG105]
 ---
-## Endgespeiste Antennen
+## Antennes alimentées en bout
 
-* Speisung vom Ende her
-* Länge häufig $\frac{\lambda}{2}$
-* Benötigt eine höhere Spannung
+* Alimentation depuis l’extrémité
+* Longueur souvent égale à $\frac{\lambda}{2}$
+* Nécessite une tension plus élevée
 
 ---
-### Fuchs-Antenne
+### Antenne Fuchs
 <left>
-* Verwendung eines Anpassglieds (Transformator)
-* Oft verwendet: Fuchskreis
+* Utilisation d’un élément d’adaptation (transformateur)
+* Souvent utilisé : le circuit Fuchs
 </left>
 <right>
-[picture:310:e_antennenformen_fuchskreis:Schematische Darstellung einer Fuchs-Antenne mit Fuchskreis]
+[picture:310:e_antennenformen_fuchskreis:Représentation schématique d’une antenne Fuchs avec circuit Fuchs]
 </right>
 
 <note>
-* Nach Dr. Josef Fuchs (OE1JF, UO1JF und EAAA) aus dem Jahr 1927
+* D’après le Dr Josef Fuchs (OE1JF, UO1JF et EAAA), 1927
 </note>
 ---
 [question:EG104]
 ---
 [question:EG103]
 ---
-## Richtwirkung
+## Directivité
 
-* Darstellung als *Strahlungsdiagramm*
-* Für eine Ebene wird in jede Richtung der Gewinn bzw. Feldstärke oder Strahlungsleistung aufgetragen
-* Je weiter der Graphenverlauf vom Mittelpunkt entfernt ist, umso größer der Gewinn bzw. umso höher die Feldstärke und Strahlungsleistung im Fernfeld
-* Oft wird Antenne mit darin dargestellt
+* Représentation sous forme de *diagramme de rayonnement*
+* Pour un plan donné, le gain ou l’intensité de champ ou la puissance rayonnée est tracée dans chaque direction
+* Plus la courbe s’éloigne du centre, plus le gain est élevé ou plus l’intensité de champ et la puissance rayonnée dans le champ lointain sont importantes
+* L’antenne est souvent représentée dans le diagramme
 
 ---
-### Richtwirkung eines Dipols
+### Directivité d’un dipôle
 
 <left>
-* Strahlt rechtwinklig vom Draht ab
-* In einer Ebene betrachtet ergeben sich Keulen neben dem Dipol
-* Ein vertikaler Dipol strahlt rund herum ab
+* Rayonnement perpendiculaire au fil
+* Dans un plan donné, on obtient des lobes de part et d’autre du dipôle
+* Un dipôle vertical rayonne dans toutes les directions
 </left>
 <right>
-[picture:261:e_antennenformen_strahlungsdiagramm_dipol:Strahlungsdiagramm eines Dipols]
+[picture:261:e_antennenformen_strahlungsdiagramm_dipol:Diagramme de rayonnement d’un dipôle]
 </right>
 ---
 [question:EG215]
 ---
 [question:EG214]
 ---
-### Vertikaler Halbwellendipol
+### Dipôle demi-onde vertical
 
-* Ein vertikal montierter Halbwellendipol hat eine flache Abstrahlung
-* Beliebt im DX-Betrieb oder Kontakten über Direkt- oder Bodenwelle
+* Un dipôle demi-onde monté verticalement présente un rayonnement plat
+* Très utilisé en trafic DX ou pour des contacts via onde directe ou onde de sol
 
 ---
 [question:EG219]
 ---
-### 5/8$\lambda$-Antenne
+### Antenne 5/8$\lambda$
 
-* Gegen Erde oder Fahrzeugkarosserie erregte 5/8$\lambda$-Antenne
-* Spezialfall einer Vertikalantenne
-* Die Länge ist so gewählt, damit sich ein optimaler Gewinn ergibt
+* Antenne verticale de 5/8$\lambda$ excitée par rapport à la terre ou à la carrosserie d’un véhicule
+* Cas particulier d’une antenne verticale
+* Sa longueur est choisie pour obtenir un gain optimal
 
 ---
 [question:EG108]
 ---
-### Groundplane-Antenne
+### Antenne à plan de sol (Groundplane)
 
 <left>
-* Strahlt rechtwinklig zum Strahler ab
-* Strahlungsdiagramm wird von oben betrachtet
-* Nahezu ein Rundstrahler, bis auf den Bereich der Radiale
+* Rayonnement perpendiculaire au radiateur
+* Diagramme de rayonnement vu de dessus
+* Antenne quasi omnidirectionnelle, à l’exception de la zone des radiales
 </left>
 <right>
-[picture:268:e_antennenformen_strahlungsdiagramm_groundplane:Strahlungsdiagramm einer Groundplane-Antenne von oben betrachtet]
+[picture:268:e_antennenformen_strahlungsdiagramm_groundplane:Diagramme de rayonnement d’une antenne à plan de sol vu de dessus]
 </right>
 <note>
-* Die Beulen der Groundplane sind in der Praxis nicht so stark wie auf der Grafik dargestellt
+* En pratique, les lobes de l’antenne à plan de sol ne sont pas aussi marqués que sur le graphique
 </note>
 ---
 [question:EG216]
 ---
-### Richtantenne
+### Antenne directionnelle
 
 <left>
-* Gewinn ist in eine Richtung deutlich höher als in andere Richtungen
+* Le gain est nettement plus élevé dans une direction que dans les autres
 </left>
 <right>
-[picture:262:e_antennenformen_strahlungsdiagramm_richtantenne:Strahlungsdiagramm einer Richtantenne]
+[picture:262:e_antennenformen_strahlungsdiagramm_richtantenne:Diagramme de rayonnement d’une antenne directionnelle]
 </right>
 ---
 [question:EG217]
 ---
-## Antennen für UHF/VHF/SHF
+## Antennes pour UHF/VHF/SHF
 
 <left>
-* Nur für hohe Frequenzen geeignet
-* Im Kurzwellenbereich unüblich, da sie unhandliche Größen erreichen würden
+* Réservées aux hautes fréquences
+* Peu utilisées en ondes courtes, car elles atteindraient des dimensions peu pratiques
 </left>
 <right>
-* Hornstrahler
-* Parabolantennen
-* Patchantennen auf Leiterplatten
-* Sperrtopfantenne
+* Antenne cornet
+* Antennes paraboliques
+* Antennes patch sur circuits imprimés
+* Antenne à manchon
 </right>
 <note>
-* Antennen werden nur genannt, da sie in der nächsten Prüfungsfrage für den Ausschluss geeignet sind
+* Les antennes sont uniquement citées car elles sont pertinentes pour la question d’examen suivante, afin d’exclure d’autres options
 </note>
 
 ---
-## Weitere Antennen für Kurzwelle
+## Autres antennes pour ondes courtes
 
-* Die *Windom-Antenne* ist eine Mehrbandantenne, die aufgrund zwei unterschiedlich langer Schenkel eine Anpassung für mehrere Frequenzen erlaubt
-* Die *W3DZZ-Antenne* ist ein Dipol für $\qty{40}{\meter}$ und $\qty{80}{\meter}$, deren Enden sich durch Sperrkreise bei $\qty{40}{\meter}$ verkürzen
+* L’antenne *Windom* est une antenne multibande qui, grâce à ses deux branches de longueurs différentes, permet une adaptation sur plusieurs fréquences
+* L’antenne *W3DZZ* est un dipôle pour $\qty{40}{\meter}$ et $\qty{80}{\meter}$, dont les extrémités se raccourcissent par des circuits bouchons à $\qty{40}{\meter}$
 
 ---
 [question:EG106]

@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Schaltplan mit drei Widerständen, bezeichnet als \( R_1 \), \( R_2 \) und \( R_3 \). Rechts ist ein N-Channel-MOSFET platziert, der von \( R_3 \) gespeist wird. Die obere Verbindung hat die Beschriftung \( U_B \).
+Schéma électrique avec trois résistances, désignées par \( R_1 \), \( R_2 \) et \( R_3 \). À droite se trouve un MOSFET à canal N, alimenté par \( R_3 \). La connexion supérieure porte l’étiquette \( U_B \).

@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Lange vertikale Linie mit drei horizontalen parallelen, sich nach unten verjüngenden Linien am unteren Ende.
+1) Description courte : Ligne verticale longue avec trois lignes horizontales parallèles, se rétrécissant vers le bas à l'extrémité inférieure.
 
-2) Ausführliche Beschreibung: Das Schaltzeichen besteht aus einer durchgehenden vertikalen Linie. Am unteren Ende sind drei horizontale, parallele Linien zu sehen, deren Länge im Verhältnis zueinander nach unten hin jeweils abnimmt. Es gibt keine Achsen, Maßstäbe, Text- oder Zahlenbeschriftungen und keine weiteren Bauteilsymbole.
+2) Description détaillée : Le symbole de circuit se compose d'une ligne verticale continue. À l'extrémité inférieure, trois lignes horizontales parallèles sont visibles, dont la longueur diminue respectivement vers le bas. Il n'y a ni axes, ni échelles, ni étiquettes textuelles ou numériques, ni autres symboles de composants.

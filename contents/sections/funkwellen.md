@@ -1,17 +1,17 @@
-Leitet man eine elektrische Schwingung an eine Antenne, dann strahlt diese eine Funkwelle ab. Funkwellen gehören genauso wie das Licht zu den elektromagnetischen Wellen [index:Elektromagnetische Welle] und breiten sich daher mit Lichtgeschwindigkeit [index:Lichtgeschwindigkeit] aus. Diese beträgt - im sogenannten Freiraum, wo es keine Hindernisse gibt - annähernd $\num{300000}$ Kilometer pro Sekunde.
+Si l'on applique une oscillation électrique à une antenne, celle-ci émet une onde radio. Les ondes radio, tout comme la lumière, appartiennent aux ondes électromagnétiques [index:Onde électromagnétique] et se propagent donc à la vitesse de la lumière [index:vitesse de la lumière]. Cette vitesse atteint environ $\num{300000}$ kilomètres par seconde dans ce que l'on appelle l'espace libre, c'est-à-dire en l'absence d'obstacles.
 
 [question:NB301]
 
 ---
 
-Funkwellen bestehen aus Wellenbergen und Wellentälern. Je höher die Wellenberge und je tiefer die Wellentäler sind, umso stärker ist das Funksignal. Man spricht in diesem Zusammenhang von der Feldstärke [index:Feldstärke]. Die Höhe eines Wellenberges bzw. die Tiefe eines Wellentals nennt man wie bei der elektrischen Schwingung auch hier Amplitude.
+Les ondes radio sont composées de crêtes et de creux. Plus les crêtes sont hautes et les creux profonds, plus le signal radio est fort. On parle alors d'intensité de champ [index:intensité de champ]. La hauteur d'une crête ou la profondeur d'un creux s'appelle, comme pour l'oscillation électrique, amplitude.
 
 <attention>
-Elektromagnetische Wellen stellt man gerne als *Momentaufnahme* dar. Momentaufnahmen sehen erstmal genauso aus wie die Oszillogramme, die wir bereits besprochen haben. Sie stellen aber etwas anderes dar! Während man bei einem Oszillogramm die Änderung der Spannung im zeitlichen Verlauf sieht, zeigen Momentaufnahmen nur einen einzigen Zeitpunkt, eben einen Moment. Man kann die Änderung der Feldstärke über die Entfernung ablesen. Es ist genau auf die Beschriftung der horizontalen X-Achse zu achten. Beim Oszillogramm steht dort $t$ für die Zeit (lateinisch tempus), bei der Momentaufnahme steht dort hingegen "Ort".
+On représente souvent les ondes électromagnétiques sous forme d'*instantané*. Les instantanés ressemblent à première vue aux oscillogrammes que nous avons déjà abordés. Pourtant, ils représentent des choses différentes ! Alors qu'un oscillogramme montre l'évolution de la tension dans le temps, un instantané ne représente qu'un seul moment, un instant précis. On peut y lire la variation de l'intensité de champ en fonction de la position. Il est crucial de prêter attention à l'étiquette de l'axe horizontal X. Dans un oscillogramme, on y trouve $t$ pour le temps (du latin tempus), tandis que dans un instantané, on trouve « position ».
 </attention>
 
 <attention>
-Man darf sich von der Darstellung der *Momentaufnahme* nicht verleiten lassen zu glauben, dass die elektromagnetische Welle im Raum auf- und abtanzt. Auf der vertikalen Y-Achse ist keine räumliche Auslenkung nach oben oder unten, sondern die Feldstärke dargestellt. Ist die Kurve weiter von der Nulllinie entfernt, ist die Feldstärke größer.
+Ne vous laissez pas tromper par la représentation de l'*instantané* et croyez que l'onde électromagnétique danse de haut en bas dans l'espace. Sur l'axe vertical Y, il ne s'agit pas d'un déplacement spatial vers le haut ou vers le bas, mais de l'intensité de champ. Plus la courbe s'éloigne de la ligne zéro, plus l'intensité de champ est grande.
 </attention>
 
 [question:NB402]

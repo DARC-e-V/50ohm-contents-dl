@@ -1,51 +1,51 @@
-Idealerweise sind die Ströme durch den Innen- und Außenleiter eines Koaxialkabels genau gleich groß und in der Richtung entgegengesetzt. Deren Summe ist also Null und man spricht dann von einem reinen *Gegentaktsignal*. Genau dann treten keine Mantelwellen auf.
+Idéalement, les courants circulant dans le conducteur intérieur et le conducteur extérieur d’un câble coaxial sont de même amplitude et de sens opposé. Leur somme est donc nulle, et on parle alors d’un *signal en mode différentiel pur*. Dans ce cas, il n’y a pas de courants de gaine.
 
-Ist die Summe des Signals hingegen ungleich Null, dann ist ein sogenanntes *Gleichtaktsignal* vorhanden. Der Gleichtaktanteil eines Stroms im Koaxialkabel fließt stets auf der Außenseite des Außenleiters und ist damit ein Mantelstrom mit zugehöriger Mantelwelle um das Koaxialkabel herum.
+Si la somme du signal n’est pas nulle, il y a alors un *signal en mode commun*. La composante en mode commun d’un courant dans le câble coaxial circule toujours sur la face externe du conducteur extérieur et constitue donc un courant de gaine avec une onde de gaine associée autour du câble coaxial.
 
 [question:AG425]
 
-Dass ein um einen Ferritkern gewickeltes Koaxialkabel zur Unterdrückung von Mantelwellen geeignet sind, haben wir bereits gelernt. Dies ist eine Form der sogenannten *stromkompensierten Drossel*.
+Nous avons déjà appris qu’un câble coaxial enroulé autour d’un noyau en ferrite permet de supprimer les courants de gaine. Il s’agit d’une forme de *self de mode commun*.
 
-Eine Drossel ist eine Spule, die hochfrequente Ströme blockieren soll. Die stromkompensierte Drossel ist eine Bauform der Drosselspule, bei der zwei getrennte Wicklungen auf den selben Magnetkern gewickelt werden. Hierbei wird die stromkompensierte Drossel so beschaltet, dass Gegentaktsignale, d. h. Signale bei denen der Strom in der einen Wicklung genau entgegengesetzt der anderen Wicklung sind und ansonsten die gleiche Größe aufweisen, kein Magnetfeld in den Kern induzieren. Die stromkompensierte Drossel lässt also Gegentaktsignale ungehindert hindurch. Gleichtaktanteile jedoch, also z. B. Ströme die nur auf dem Außenleiter und damit nur in einer Wicklung fließen, werden durch die Induktivität blockiert.
+Une bobine d’arrêt est une bobine conçue pour bloquer les courants haute fréquence. La self de mode commun est une variante de bobine d’arrêt dans laquelle deux enroulements séparés sont bobinés sur le même noyau magnétique. Cette self de mode commun est câblée de telle sorte que les signaux en mode différentiel, c’est-à-dire les signaux pour lesquels le courant dans un enroulement est exactement opposé à celui de l’autre enroulement et de même amplitude par ailleurs, n’induisent pas de champ magnétique dans le noyau. La self de mode commun laisse donc passer les signaux en mode différentiel sans entrave. En revanche, les composantes en mode commun, par exemple les courants qui ne circulent que sur le conducteur extérieur et donc uniquement dans un enroulement, sont bloquées par l’inductance.
 
 [question:AG426]
 
 <margin>
-[picture:633:e_mantelwellen:Mantelwellen]
+[picture:633:e_mantelwellen:Ondes de gaine]
 </margin>
 
 ---
 
-Eine Alternative zur stromkompensierten Drossel stellt ein HF-Trenntrafo dar. Da die Primär- und die Sekundärwicklung nicht miteinander verbunden sind, muss ein Strom der an einem Pol in den Trenntrafo hineinfließt (zumindest näherungsweise) auch in gleicher Größe aus dem anderen Pol wieder hinausfließen. Ein Gleichtaktanteil ist damit ausgeschlossen.
+Une alternative à la self de mode commun est un transformateur HF d’isolement. Comme les enroulements primaire et secondaire ne sont pas connectés entre eux, un courant entrant par un pôle dans le transformateur d’isolement (au moins approximativement) doit également ressortir par l’autre pôle avec la même amplitude. Une composante en mode commun est donc exclue.
 
 <indepth>
-Da zwischen den Windungen der Spule eines Trenntrafos eine Kapazität entsteht und die Spule auch eine Kapazität gegenüber der anderen Spule ausbildet, unterdrückt auch ein Trenntrafo den Gleichtaktanteil eines Signals nicht vollständig.
+Comme il existe une capacité entre les spires de la bobine d’un transformateur d’isolement et que la bobine forme également une capacité par rapport à l’autre bobine, un transformateur d’isolement ne supprime pas complètement la composante en mode commun d’un signal.
 </indepth>
 
 [question:AJ115]
 
-Wenn ein Koaxialkabel frei von HF-Gleichtaktsignalen ist, dann weist der Außenleiter keine hochfrequente Spannung gegenüber der Erde auf. Dies liegt daran, dass sich bei einem Gegentaktsignal, also entgegengesetzten Strömen im Innen- und Außenleiter, ein elektrisches Feld ausschließlich zwischen Innen- und Außenleiter ausbildet. Von außen betrachtet heben sich die Wirkungen der beiden Ströme auf, da sie in der Summe Null ergeben. Das Vorhandensein von Mantelwellen hängt also unmittelbar mit dem Vorhandensein von HF-Spannungen auf dem Außenleiter zusammen.
+Si un câble coaxial est exempt de signaux HF en mode commun, le conducteur extérieur ne présente alors aucune tension haute fréquence par rapport à la terre. En effet, dans le cas d’un signal en mode différentiel, c’est-à-dire de courants opposés dans le conducteur intérieur et le conducteur extérieur, un champ électrique ne se forme qu’entre ces deux conducteurs. De l’extérieur, les effets des deux courants s’annulent, car leur somme est nulle. La présence de courants de gaine est donc directement liée à la présence de tensions HF sur le conducteur extérieur.
 
-Genau solche Spannungen am Außenleiter entstehen z. B., wenn wir eine symmetrische Antenne an das Kabel anschließen, denn am Speisepunkt weist jeder Dipolschenkel eine Spannung gegenüber Erde auf. Verbinden wir die Schenkel jeweils mit einem Leiter des Koaxialkabels, so wird auch der Außenleiter eine Spannung gegenüber Erde aufweisen.
+De telles tensions sur le conducteur extérieur apparaissent par exemple lorsque l’on connecte une antenne symétrique au câble, car à son point d’alimentation, chaque branche du dipôle présente une tension par rapport à la terre. Si l’on connecte chaque branche à un conducteur du câble coaxial, le conducteur extérieur présentera également une tension par rapport à la terre.
 
-Gut geerdete Antennen hingegen, z. B. eine Groundplane Antenne mit vielen gut abgestimmten oder vergrabenen Radialen, weisen am Speisepunkt der Radiale eine Spannung von nahezu Null gegenüber der Erde auf. Schlecht geerdete Groundplane-Antennen hingegen können anfällig für Mantelwellen sein.
+En revanche, les antennes bien mises à la terre, par exemple une antenne groundplane avec de nombreux radiaux bien accordés ou enterrés, présentent au point d’alimentation des radiaux une tension quasi nulle par rapport à la terre. Les antennes groundplane mal mises à la terre sont en revanche sensibles aux courants de gaine.
 
-Eine weitere Möglichkeit, wie Mantelwellen entstehen können, ist durch kontaktlose Einkopplung in den Koax-Schirm. Führt man beispielsweise ein Speisekabel parallel zu einem Dipolschenkel, so entsteht eine Kopplung über das elektromagnetische Nahfeld der Antenne.
+Une autre cause possible de courants de gaine est leur couplage sans contact dans le blindage du câble coaxial. Par exemple, si l’on fait passer un câble d’alimentation parallèlement à une branche de dipôle, il se produit un couplage via le champ proche électromagnétique de l’antenne.
 
 [question:AG427]
 
-Bei vollständig symmetrischen Antennen kann ein sogenannter Spannungsbalun eingesetzt werden, um die Ströme im Koaxkabel zu symmetrieren. Eine beliebte Bauform ist ein Spartransformator, bei dem das Koaxialkabel in der Mitte und am Ende einer Spule angeschlossen wird, und die Antenne mit den beiden Enden der Spule verbunden wird.
+Pour les antennes parfaitement symétriques, on peut utiliser un balun de tension pour symétriser les courants dans le câble coaxial. Une forme populaire est un autotransformateur, dans lequel le câble coaxial est connecté au milieu et à l’extrémité d’une bobine, et l’antenne est reliée aux deux extrémités de la bobine.
 
-% TODO: Bild Spannungsbalun / Spartransformator
+% TODO: Image balun de tension / autotransformateur
 
-Bei dieser Bauform kommt es neben der gewünschten Symmetrierung zusätzlich zu einer Verdoppelung der Spannung ($ü = 2$) sowie einer entsprechenden Halbierung des Stroms, was einer 1:4 Impedanztransformation entspricht, d. h. an ein $\qty{50}{\ohm}$ Koaxialkabel ist eine Antenne mit einem Speisewiderstand von möglichst $\qty{200}{\ohm}$ anzuschließen.
+Avec cette configuration, en plus de la symétrisation souhaitée, la tension est doublée ($r = 2$) et le courant est divisé en conséquence, ce qui correspond à une adaptation d’impédance de 1:4, c’est-à-dire qu’une antenne avec une impédance d’alimentation de $\qty{200}{\ohm}$ doit être connectée à un câble coaxial de $\qty{50}{\ohm}$.
 
 [question:AG421]
 [question:AG422]
 
-Diese Bauform ist jedoch nur geeignet Mantelwellen zu unterdrücken, wenn sich die angeschlossene Antenne tatsächlich symmetrisch verhält und sie nicht aufgrund von Umgebungseinflüssen asymmetrisch belastet wird.
+Cette configuration ne permet de supprimer les courants de gaine que si l’antenne connectée est effectivement symétrique et n’est pas chargée de manière asymétrique en raison d’influences extérieures.
 
-Allen Bauteilen, die der Unterdrückung von Mantelwellen dienen, ist gemein, dass dennoch eine "kontaktlose" Einkopplung über die elektromagnetischen Nahfelder der Antennen direkt auf den Koaxschirm, also hinter der Mantelwellensperre, erfolgen kann. Hier kann z. B. eine weitere, zusätzliche Mantelwellensperre mit etwas Entfernung zur Antenne helfen.
+Tous les composants servant à supprimer les courants de gaine ont en commun le fait qu’un couplage « sans contact » via les champs proches électromagnétiques des antennes peut toujours se produire directement sur le blindage du câble coaxial, c’est-à-dire en aval de la self de mode commun. Dans ce cas, une self de mode commun supplémentaire placée à une certaine distance de l’antenne peut aider.
 
 [question:AG428]
 [question:AG429]

@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Schematische Zeichnung mit einer Antenne auf der linken Seite mit nach rechts abgehenden Funkwellen und der Frequenzangabe „f = 21 MHz“; auf der rechten Seite ein „TV“-Gerät mit Antenne und der Frequenzangabe „f = 470–690 MHz“.
+1) Résumé succinct : Dessin schématique avec une antenne du côté gauche émettant des ondes radio vers la droite, avec la fréquence indiquée « f = 21 MHz » ; du côté droit, un appareil « TV » avec antenne et la fréquence indiquée « f = 470–690 MHz ».
 
-2) Ausführliche Beschreibung: Auf der linken Seite steht eine Antenne mit der Beschriftung „f = 21 MHz“. Von ihr gehen nach rechts Funkwellen aus. Auf der rechten Seite gibt es ein „TV“-Gerät mit Antenne und der Beschriftung „f = 470–690 MHz“.
+2) Description détaillée : Du côté gauche se trouve une antenne avec l'étiquette « f = 21 MHz ». Des ondes radio en partent vers la droite. Du côté droit se trouve un appareil « TV » avec antenne et l'étiquette « f = 470–690 MHz ».

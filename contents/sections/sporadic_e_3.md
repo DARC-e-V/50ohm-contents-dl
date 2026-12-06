@@ -1,12 +1,12 @@
 <margin>
-[picture:733:a_sporadic_e:Refraktion bei Sporadic-E]
+[picture:733:a_sporadic_e:Réfraction lors de l'E sporadique]
 </margin>
 
-In den Abschnitten [sec:sporadic_e_1] und [sec:sporadic_e_2] haben wir ja bereits gelernt, dass Funkverbindungen über Sporadic E (Besonders stark ionisierten Bereichen der E-Region) vor allem vom oberen Kurzwellenbereich bis zum $\qty{2}{\meter}$-Band durchgeführt werden. 
+Dans les sections [sec:sporadic_e_1] et [sec:sporadic_e_2], nous avons déjà appris que les liaisons radio via l'E sporadique (zones particulièrement fortement ionisées de la couche E) sont principalement réalisées de la partie supérieure des ondes courtes jusqu'à la bande des $\qty{2}{\meter}$.
 
 [question:AH301]
 
-Je höher die Frequenz ist, desto seltener ist die Ausbreitung von Sporadic E. In Zeiten mittlerer bis hoher Sonnenaktivität, wenn also insbesondere auf dem $\qty{10}{\meter}$-Band Ausbreitung über die F-Region möglich ist, ist Sporadic E auf der Kurzwelle eher von Nachteil, da es verhindert, dass die Funkwellen zur F-Region durchdringen und so die Sprungdistanzen auf höchstens $\qty{2200}{\kilo\meter}$ limitiert sind und auch die Tote Zone verschwinden kann.
+Plus la fréquence est élevée, plus la propagation par E sporadique est rare. Pendant les périodes d'activité solaire moyenne à élevée, lorsque la propagation via la couche F est possible, notamment sur la bande des $\qty{10}{\meter}$, l'E sporadique sur ondes courtes est plutôt un désavantage, car il empêche les ondes radio de pénétrer jusqu'à la couche F, limitant ainsi les distances de saut à au plus $\qty{2200}{\kilo\meter}$ et pouvant également faire disparaître la zone morte.
 
 [question:AH214]
 [question:AH220]

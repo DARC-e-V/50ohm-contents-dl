@@ -1,6 +1,6 @@
-* Stehwellenverhältnis: Vorlaufende zu rücklaufender Energie
-* SWR von $\num{3}$ bei $\qty{100}{\watt}$: $\qty{75}{\watt}$ werden abgestrahlt, $\qty{25}{\watt}$ laufen zurück
-* Oder auch: $\qty{75}{\percent}$ gehen auf die Antenne, $\qty{25}{\percent}$ werden reflektiert
+* Rapport d’ondes stationnaires : énergie incidente par rapport à l’énergie réfléchie
+* ROS de $\num{3}$ à $\qty{100}{\watt}$ : $\qty{75}{\watt}$ sont rayonnés, $\qty{25}{\watt}$ reviennent en arrière
+* Ou encore : $\qty{75}{\percent}$ sont transmis à l’antenne, $\qty{25}{\percent}$ sont réfléchis
 
 ---
 [question:EG401]

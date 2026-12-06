@@ -1,73 +1,73 @@
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificateur en montage à collecteur commun d'un transistor bipolaire]
 </left>
 <right>
-* Verstärkerschaltungen von Bipolartransistoren werden nach dem Anschluss benannt, der vom Eingangs- und Ausgangssignal durchflossen wird
-* Oder andersrum: Der Anschluss, an dem weder Eingang noch Ausgang direkt angeschlossen sind
+* Les montages amplificateurs à transistors bipolaires sont nommés d'après la borne qui est traversée par le signal d'entrée et de sortie
+* Ou, inversement : la borne à laquelle ni l'entrée ni la sortie ne sont directement connectées
 </right>
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificateur en montage à collecteur commun d'un transistor bipolaire]
 </left>
 <right>
-* Eingangssignal: Quelle $\rightarrow$ Basis $\rightarrow$ Kollektor $\rightarrow$ Versorgungspannung $\rightarrow$ Quelle
-* Ausgangsignal: Kollektor $\rightarrow$ Last $\rightarrow$ Versorgungsspannung $\rightarrow$ Kollektor
+* Signal d'entrée : source $\rightarrow$ base $\rightarrow$ collecteur $\rightarrow$ tension d'alimentation $\rightarrow$ source
+* Signal de sortie : collecteur $\rightarrow$ charge $\rightarrow$ tension d'alimentation $\rightarrow$ collecteur
 </right>
 ---
 [question:AD401]
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificateur en montage à collecteur commun d'un transistor bipolaire]
 </left>
 <right>
-* Transistor benötigt definierten Arbeitspunkt (BIAS)
-* Wird durch den Spannungsteiler an der Basis festgelegt
-</right>
---- 
-<left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
-</left>
-<right>
-* Der Emitterwiderstand erzeugt eine Spannung, wenn Strom durch den Transistor fließt.
-* Der Strom fließt vom Emitter durch den Widerstand zur Masse.
-* Je mehr Strom fließt, desto höher wird die Spannung am Emitter.
+* Le transistor nécessite un point de fonctionnement défini (BIAS)
+* Il est déterminé par le diviseur de tension sur la base
 </right>
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificateur en montage à collecteur commun d'un transistor bipolaire]
 </left>
 <right>
-* Die Emitterspannung bremst den Stromfluss und verhindert starke Schwankungen.
-* Temperaturänderungen beeinflussen den Transistor weniger.
-* $\rightarrow$ Der Transistor bleibt zuverlässig und arbeitet gleichmäßig.
+* La résistance d'émetteur génère une tension lorsque le courant traverse le transistor.
+* Le courant circule de l'émetteur à travers la résistance vers la masse.
+* Plus le courant est élevé, plus la tension à l'émetteur augmente.
 </right>
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificateur en montage à collecteur commun d'un transistor bipolaire]
 </left>
 <right>
-* Ein- und Auskopplung der Signale an Basis und Emitter über *Koppelkondensatoren*
-* Halten Gleichspannungsanteile von der Verstärkerstufe fern
-* Arbeitspunkt wird stabilisiert
+* La tension d'émetteur freine le flux de courant et empêche de fortes variations.
+* Les variations de température influencent moins le transistor.
+* $\rightarrow$ Le transistor reste fiable et fonctionne de manière uniforme.
 </right>
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificateur en montage à collecteur commun d'un transistor bipolaire]
 </left>
 <right>
-* Abblockkondensator in der Betriebsspannung führt unerwünschte HF- und NF-Signale auf Masse ab
-* Rückkopplungseffekte in der Stufe und auf die Versorungsspannung werden vermieden
-* Kollektor wird auf Masse gelegt $\rightarrow$ Ausgang ist auf gleichem Potenzial wie Eingang
+* Couplage des signaux à la base et à l'émetteur via des *condensateurs de couplage*
+* Écartent les composantes continues de la tension de l'étage amplificateur
+* Le point de fonctionnement est stabilisé
 </right>
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificateur en montage à collecteur commun d'un transistor bipolaire]
 </left>
 <right>
-* Phasenverschiebung ist $\qty{0}{\degree}$
-* Eingangsimpedanz relativ hoch
-* $\rightarrow$ Spannungsverstärkung ca. $\num{0,9}$ bis $\num{0,98}$ (immer etwas kleiner als $1$)
-* Ausgangsimpedanz sehr niedrig gegenüber Eingangsimpedanz
+* Le condensateur de découplage sur la tension de service évacue les signaux HF et BF indésirables vers la masse
+* Les effets de rétroaction dans l'étage et sur la tension d'alimentation sont évités
+* Le collecteur est mis à la masse $\rightarrow$ la sortie est au même potentiel que l'entrée
+</right>
+---
+<left>
+[picture:140:a_kollektorschaltung_schaltbild:Amplificateur en montage à collecteur commun d'un transistor bipolaire]
+</left>
+<right>
+* Le déphasage est de $\qty{0}{\degree}$
+* L'impédance d'entrée est relativement élevée
+* $\rightarrow$ Gain en tension d'environ $\num{0,9}$ à $\num{0,98}$ (toujours légèrement inférieur à $1$)
+* L'impédance de sortie est très faible par rapport à l'impédance d'entrée
 </right>
 
 ---
@@ -77,13 +77,13 @@
 ---
 [question:AD403]
 ---
-### Pufferstufe
+### Étage tampon
 
-* Häufig Anwendung als Pufferstufe zwischen Oszillator und weiteren Schaltungsteilen
-* Belastet den Oszillator hochohmig
-* $\rightarrow$ Weniger Strom vom Oszillator
-* $\rightarrow$ Entkopplung
-* $\rightarrow$ Bessere Frequenzstabilisierung des Oszillators
+* Utilisation fréquente en tant qu'étage tampon entre l'oscillateur et d'autres parties du circuit
+* Charge l'oscillateur avec une impédance élevée
+* $\rightarrow$ Moins de courant prélevé de l'oscillateur
+* $\rightarrow$ Découplage
+* $\rightarrow$ Meilleure stabilité en fréquence de l'oscillateur
 
 ---
 [question:AD404]

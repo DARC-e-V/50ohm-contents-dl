@@ -1,14 +1,14 @@
-Mit dem folgenden Applet kann man beide Schaltzustände des Ringmodulators getrennt betrachten. Dabei werden die Schwellspannungen der Diode vernachlässigt und angenommen, dass die Übertrager 1:1 übertragen. Außerdem wird für $U_2$ eine rechteckförmige Spannung angenommen. Das führt dazu, dass hart umgeschaltet wird. Ein Ausgangsfilter muss die hohen Frequenzen, die dadurch entstehen, später filtern.<br><br>
+Avec l'applet suivante, on peut observer séparément les deux états de commutation du modulateur en anneau. Les tensions de seuil des diodes sont négligées et l'on suppose que les transformateurs ont un rapport de transformation de 1:1. De plus, on suppose que la tension $U_2$ est une tension rectangulaire. Il en résulte une commutation brutale. Un filtre de sortie devra ensuite filtrer les hautes fréquences ainsi générées.<br><br>
 
 <html>
-    <button id="button0">Keine Aktion</button>
-    <button id="button1">Fall 1: U₂ &gt; 0, U₃ = U₁</button>
-    <button id="button2">Fall 2: U₂ &lt; 0, U₃ = −U₁</button>
+    <button id="button0">Aucune action</button>
+    <button id="button1">Cas 1 : U₂ &gt; 0, U₃ = U₁</button>
+    <button id="button2">Cas 2 : U₂ &lt; 0, U₃ = −U₁</button>
 
     <img id="ringmodulator" width="100%" style="display: block; margin-top: 1rem;" alt="Schaltzustände des Ringmodulators"/>
 
     <div id="ringmodulator-formula1" class="ringmodulator-formula" style="display: none; margin-top: 1rem;">
-        Die Ausgangsspannung ergibt sich also zu: 
+        On obtient donc la tension de sortie suivante :
         
         <br>
         <br>
@@ -18,11 +18,11 @@ Mit dem folgenden Applet kann man beide Schaltzustände des Ringmodulators getre
         <br>
         <br>
 
-        Die Multiplikation von $U_1$ und $U_2$ funktioniert!
+        La multiplication de $U_1$ et $U_2$ fonctionne !
     </div>
 
     <div id="ringmodulator-formula2" class="ringmodulator-formula" style="display: none; margin-top: 1rem;">
-        Die Ausgangsspannung ergibt sich also zu:
+        La tension de sortie s'exprime donc par :
 
         <br>
         <br>
@@ -32,7 +32,7 @@ Mit dem folgenden Applet kann man beide Schaltzustände des Ringmodulators getre
         <br>
         <br>
 
-        Die Multiplikation von $U_1$ und $U_2$ funktioniert!
+        La multiplication de $U_1$ et $U_2$ fonctionne !
     </div>
 
     <script>

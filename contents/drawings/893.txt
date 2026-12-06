@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein rechteckiger Schaltkreis mit einer Spule links, gekennzeichnet durch den Buchstaben "H" und grünen Linien, die vom oberen und unteren Ende ausgehen. Rechts befindet sich ein paralleles Plattenpaar mit Pfeilen sowie Plus- und Minuszeichen. Über dem Schaltkreis ist ein Pfeil mit der Bezeichnung "I" abgebildet.
+Un circuit rectangulaire avec une bobine à gauche, marquée par la lettre « H » et des lignes vertes partant de ses extrémités supérieure et inférieure. À droite se trouve une paire de plaques parallèles avec des flèches ainsi que des signes plus et moins. Au-dessus du circuit est représenté une flèche avec l'étiquette « I ».

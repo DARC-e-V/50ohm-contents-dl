@@ -1,12 +1,12 @@
 <left>
-Problem:
-* Leitfähige Gegenstände können unerwünschte Potentiale (Spannungen) aufweisen
-* Z.B. elektrische Aufladung, Blitz oder Fehler im Gerät
+Problème :
+* Des objets conducteurs peuvent présenter des potentiels (tensions) indésirables
+* Par exemple, charge électrique, foudre ou défaut dans l'appareil
 </left>
 <right>
-Maßnahmen:
-* Elektrisch leitende Teile miteinander verbinden
-* Bei Koaxialkabeln die Schirme miteinander verbinden und an der Haupterdungsschiene anschließen
+Mesures :
+* Relier entre eux les parties conductrices
+* Pour les câbles coaxiaux, relier les blindages entre eux et les connecter à la barre de terre principale
 </right>
 
 ---

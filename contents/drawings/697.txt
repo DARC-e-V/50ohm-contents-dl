@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Konstellationsdiagramm mit zwei Achsen, beschriftet mit "I" für die horizontale und "Q" für die vertikale Achse. Die Punkte sind symmetrisch um den Ursprung angeordnet. Oben steht "8QAM". Markierungen sind in blau, mit verschiedenen Beschriftungen wie "1 | 90°", "0,5 | 45°", "1 | 0°" und anderen entlang der Punkte. Zwei konzentrische Kreise umgeben die Punkte.
+Diagramme de constellation avec deux axes, étiquetés « I » pour l'axe horizontal et « Q » pour l'axe vertical. Les points sont disposés symétriquement autour de l'origine. En haut est écrit « 8QAM ». Des marqueurs sont en bleu, avec diverses étiquettes comme « 1 | 90° », « 0,5 | 45° », « 1 | 0° » et d'autres le long des points. Deux cercles concentriques entourent les points.

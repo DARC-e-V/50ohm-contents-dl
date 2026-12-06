@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung: Eine horizontale Leitung wird in der Mitte von einer senkrechten Linie mit zwei schrägen Pfeilen darauf gekreuzt; rechts an der Leitung sitzt ein kleines, schwarzes Rechteck.
+1) Résumé succinct : Une ligne horizontale est croisée en son milieu par une ligne verticale avec deux flèches obliques dessus ; à droite, sur la ligne horizontale, se trouve un petit rectangle noir.
 
-2) Detaillierte Beschreibung: Auf weißem Hintergrund verläuft eine dünne horizontale Linie von links nach rechts. In der Bildmitte steht eine dünne senkrechte Linie, die die horizontale Leitung kreuzt; die Senkrechte ragt oben und unten etwas über die Waagerechte hinaus. Von rechts oben kommen zwei kurze, schräg nach links unten gerichtete Pfeile und zeigen auf den oberen Bereich der senkrechten Linie. Direkt rechts neben der Senkrechten befindet sich auf der horizontalen Leitung ein kurzes, schmaleres, schwarzes, vertikales Rechteck. Weitere Symbole, Beschriftungen oder Werte sind nicht vorhanden.
+2) Description détaillée : Sur fond blanc, une fine ligne horizontale s'étend de gauche à droite. Au centre de l'image, une fine ligne verticale croise la ligne horizontale ; la ligne verticale dépasse légèrement la ligne horizontale en haut et en bas. Deux courtes flèches obliques, partant du haut à droite et orientées vers le bas à gauche, pointent vers la partie supérieure de la ligne verticale. Directement à droite de la ligne verticale, sur la ligne horizontale, se trouve un court rectangle noir vertical, plus étroit. Aucun autre symbole, libellé ou valeur n'est présent.

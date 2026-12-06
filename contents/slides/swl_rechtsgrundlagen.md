@@ -1,13 +1,13 @@
-# Gesetzliche Grundlagen
+# Bases légales
 
-Grundlage des Amateurfunks in Deutschland sind vor allem:
+Les fondements du radioamateurisme en Allemagne sont principalement :
 
-- das Amateurfunkgesetz (AFuG)
-- die Amateurfunkverordnung (AFuV)
+- la loi sur le radioamateurisme (AFuG)
+- le règlement sur le radioamateurisme (AFuV)
 
 <note>
 
-Das Gesetz legt den rechtlichen Rahmen fest. Die Verordnung regelt viele Einzelheiten, etwa Prüfungen, Zulassungen und Rufzeichen.
+La loi définit le cadre juridique. Le règlement précise de nombreux détails, comme les examens, les autorisations et les indicatifs d’appel.
 
 </note>
 
@@ -17,11 +17,11 @@ Das Gesetz legt den rechtlichen Rahmen fest. Die Verordnung regelt viele Einzelh
 
 ---
 
-# Zuständige Behörde
+# Autorité compétente
 
-Die **Bundesnetzagentur** ist in Deutschland für den Amateurfunk zuständig.
+L’autorité compétente en Allemagne pour le radioamateurisme est la **Bundesnetzagentur**.
 
-Sie führt unter anderem die staatlichen Amateurfunkprüfungen durch und erteilt Zulassungen zur Teilnahme am Amateurfunkdienst.
+Elle organise notamment les examens d’État pour le radioamateurisme et délivre les autorisations pour participer au service d’amateur.
 
 ---
 
@@ -29,11 +29,11 @@ Sie führt unter anderem die staatlichen Amateurfunkprüfungen durch und erteilt
 
 ---
 
-# Funkamateur oder SWL?
+# Radioamateur ou SWL ?
 
-Als Funkamateur gilt rechtlich, wer ein Amateurfunkzeugnis oder eine anerkannte ausländische Prüfungsbescheinigung besitzt.
+D’un point de vue juridique, est considéré comme radioamateur toute personne titulaire d’un certificat de capacité pour le service radioamateur ou d’une attestation d’examen étrangère reconnue.
 
-Eine bestandene DE-Prüfung macht dich zum geprüften SWL, ist aber **kein staatliches Amateurfunkzeugnis**.
+Avoir réussi l’examen DE fait de toi un SWL certifié, mais **ce n’est pas un certificat de capacité officiel pour le service radioamateur**.
 
 ---
 
@@ -41,13 +41,13 @@ Eine bestandene DE-Prüfung macht dich zum geprüften SWL, ist aber **kein staat
 
 ---
 
-# Teilnahme am Amateurfunkdienst
+# Participation au service d’amateur
 
-Amateurfunkverkehr wird nur mit anderen Amateurfunkstellen abgewickelt.
+Les communications radioamateur ne s’effectuent qu’avec d’autres stations radioamateur.
 
 <fragment>
 
-Als SWL empfängst und beobachtest du diesen Funkverkehr. Zum Senden benötigst du ein Amateurfunkzeugnis, eine Zulassung und ein zugeteiltes Rufzeichen.
+En tant que SWL, tu reçois et observes ces communications radio. Pour émettre, il te faut un certificat de capacité pour le service radioamateur, une autorisation et un indicatif d’appel attribué.
 
 </fragment>
 
@@ -57,8 +57,8 @@ Als SWL empfängst und beobachtest du diesen Funkverkehr. Zum Senden benötigst 
 
 ---
 
-# Das DE-Kennzeichen
+# L’indicatif DE
 
-Das DE-Kennzeichen bestätigt deine DARC- oder VFDB-interne SWL-Prüfung und kennzeichnet deine Empfangsberichte.
+L’indicatif DE atteste de la réussite à l’examen interne SWL du DARC ou du VFDB et identifie tes rapports de réception.
 
-Es ist **kein Amateurfunkrufzeichen** und berechtigt nicht zum Senden.
+Il ne s’agit **pas d’un indicatif d’appel de radioamateur** et il n’autorise pas à émettre.

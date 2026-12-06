@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Horizontale Linie mit dem Symbol für eine Diode in der Mitte zwischen den mit 1 und 2 beschrifteten Anschlüssen.
+1) Description courte : Ligne horizontale avec le symbole d'une diode au centre entre les bornes numérotées 1 et 2.
 
-2) Ausführliche Beschreibung: Eine durchgehende horizontale Linie, an deren linken Ende die Ziffer „1“ und am rechten Ende die Ziffer „2“ steht. Etwa in der Mitte der Linie ist ein Diodensymbol eingezeichnet: ein Dreieck, das nach rechts zeigt und dessen Spitze an einen vertikalen Strich stößt. Weitere Bauteile, Beschriftungen oder Achsen sind nicht vorhanden.
+2) Description détaillée : Une ligne horizontale continue, à l'extrémité gauche de laquelle se trouve le chiffre « 1 » et à l'extrémité droite le chiffre « 2 ». Environ au centre de la ligne est dessiné un symbole de diode : un triangle pointant vers la droite dont la pointe touche une ligne verticale. Aucun autre composant, étiquette ou axe n'est présent.

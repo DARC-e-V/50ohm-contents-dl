@@ -1,3 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Schaltplan mit einem Sinusgenerator links, gekennzeichnet als \( R_i \) mit 50 Ω. Drei rechteckige Widerstände, \( R_1 \), \( R_2 \) und \( R_3 \), sind verbunden. Der Widerstand \( R_2 \) ist vertikal ausgerichtet. Rechts befindet sich ein weiterer Widerstand, bezeichnet als \( R_L \). Verbindungen sind mit Punkten an verschiedenen Knoten markiert. Der Bereich ist beschrieben als "Dämpfungsglied". Verbindungen reichen von Punkt a bis b.
+Schéma électrique avec un générateur sinusoïdal à gauche, marqué \( R_i \) avec 50 Ω. Trois résistances rectangulaires, \( R_1 \), \( R_2 \) et \( R_3 \), sont connectées. La résistance \( R_2 \) est orientée verticalement. À droite se trouve une autre résistance, désignée par \( R_L \). Les connexions sont marquées par des points à différents nœuds. La zone est décrite comme un « atténuateur ». Les connexions s'étendent du point a au point b.

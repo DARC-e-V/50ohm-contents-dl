@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Horizontale Linie mit einem Symbol aus zwei vertikalen Linien in der Mitte.
+1) Description succincte : ligne horizontale avec un symbole composé de deux lignes verticales au centre.
 
-2) Ausführliche Beschreibung: Eine horizontale Linie ist in der Mitte durch ein Symbol aus zwei nicht miteinander verbundenen vertikalen Linien unterbrochen. Es sind keine Beschriftungen, Maße, Achsen oder weiteren Bauteile vorhanden.
+2) Description détaillée : Une ligne horizontale est interrompue au centre par un symbole composé de deux lignes verticales non reliées entre elles. Aucune annotation, mesure, axe ou autre composant n’est présent.

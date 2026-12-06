@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Kurzfassung: Ein Koordinatendiagramm mit fallender Geraden zwischen der Spannungsachse U (mit Uq) und der Stromachse I (mit Ik) sowie der Formel Ri = -ΔU/ΔI.
+Résumé : Un graphique à coordonnées avec une droite descendante entre l'axe de tension U (avec Uq) et l'axe de courant I (avec Ik), ainsi que la formule Ri = -ΔU/ΔI.
 
-Detaillierte Beschreibung: Das Bild zeigt ein zweiachsiges Diagramm mit Pfeilen an beiden Achsen; die vertikale Achse ist mit U beschriftet, die horizontale mit I. Auf der vertikalen Achse nahe dem Ursprung steht Uq. Eine schwarze, gerade Linie beginnt links oben nahe Uq und verläuft schräg abfallend nach rechts, bis sie die horizontale Achse schneidet; am Schnittpunkt auf der I-Achse steht Ik. In der Mitte über der Linie ist die Gleichung Ri = -ΔU/ΔI platziert. Es gibt keine Zahlen, Einheiten, Gitterlinien oder weiteren Markierungen; die Grafik ist als einfache Strichzeichnung gehalten.
+Description détaillée : L'image montre un graphique à deux axes avec des flèches sur les deux axes ; l'axe vertical est étiqueté U, l'axe horizontal I. Près de l'origine sur l'axe vertical figure Uq. Une ligne droite noire commence en haut à gauche près de Uq et descend en diagonale vers la droite jusqu'à couper l'axe horizontal ; au point d'intersection sur l'axe I figure Ik. Au centre, au-dessus de la ligne, est placée l'équation Ri = -ΔU/ΔI. Il n'y a ni chiffres, ni unités, ni lignes de grille, ni autres marquages ; le graphique est dessiné sous forme de simple trait.

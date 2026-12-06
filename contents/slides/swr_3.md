@@ -1,63 +1,80 @@
 <left>
-[picture:978:a_swr:Stehende Welle]
+[picture:978:a_swr:Onde stationnaire]
 </left>
 <right>
-* Das Stehwellenverhältnis (SWR) kann oft direkt anhand des Speisewiderstands einer Antenne angegeben werden
-* Bei einem reinen Wirkwiderstand (ohne induktive oder kapazitive Anteile) berechnet sich das SWR aus dem Verhältnis von Lastwiderstand zu Kabelwellenwiderstand (sodass SWR ≥ $\num{1}$ ist)
+* Le rapport d’ondes stationnaires (ROS) peut souvent être indiqué directement à partir de l’impédance d’alimentation d’une antenne
+* Dans le cas d’une résistance active pure (sans composantes inductives ou capacitives), le ROS se calcule à partir du rapport entre la résistance de charge et l’impédance caractéristique du câble (de sorte que ROS ≥ 1)
 </right>
 
----
 
-* Beispiel: Eine Antenne mit $\qty{100}{\ohm}$ an einem $\qty{50}{\ohm}$ Kabel führt zu einem SWR von $\num{2}$, während eine mit $\qty{10}{\ohm}$ zu einem SWR von $\num{5}$ führt
-* Zur Erinnerung: Der Widerstand eines Faltdipols liegt bei knapp $\qty{300}{\ohm}$
 
 ---
+
+* Exemple : une antenne de résistance 100 Ω sur un câble de 50 Ω donne un ROS de 2, tandis qu’une antenne de 10 Ω donne un ROS de 5
+* Pour rappel : la résistance d’un dipôle replié est d’environ 300 Ω
+
+
+---
+
 [question:AG405]
+
 ---
-#### Lösungsweg
-* gegeben: $Z = \qty{75}{\ohm}$
-* gegeben: $R_2 \approx \qty{300}{\ohm}$ Widerstand Faltdipol
-* gesucht: $s$
+
+#### Méthode de résolution
+* données : $Z = \qty{75}{\ohm}$
+* données : $R_2 \approx \qty{300}{\ohm}$ (résistance du dipôle replié)
+* recherché : $s$
 
 <fragment>
 $s = \frac{R_2}{Z} = \frac{\qty{300}{\ohm}}{\qty{75}{\ohm}} = 4$
 </fragment>
----
 
-### Einfluss der Leitungsdämpfung auf das Stehwellenverhältnis
-
-* Leitungsdämpfung reduziert sowohl die vorlaufende als auch die rücklaufende Leistung
-* Selbst wenn am Kabelende $\qty{100}{\percent}$ der Energie reflektiert werden, kann am Sender ein niedrigeres (besseres) SWR gemessen werden
-* Beispiel: Geht in Hin- und Rückrichtung jeweils die Hälfte der Leistung verloren, so verbleibt nur ein Viertel der ursprünglichen Leistung – dies entspricht einem gemessenen SWR von $\num{3}$ ($\qty{25}{\percent}$ reflektierte Leistung)
 
 ---
+
+### Influence de l’atténuation de la ligne sur le ROS
+
+* L’atténuation de la ligne réduit à la fois la puissance incidente et la puissance réfléchie
+* Même si 100 % de l’énergie est réfléchie à l’extrémité du câble, un ROS plus faible (meilleur) peut être mesuré à l’émetteur
+* Exemple : si la moitié de la puissance est perdue dans les deux sens (aller et retour), il ne reste qu’un quart de la puissance initiale – cela correspond à un ROS mesuré de 3 (25 % de puissance réfléchie)
+
+
+---
+
 [question:AG402]
+
 ---
+
 [question:AG403]
+
+
 ---
 
-### Auswirkung von Leitungsdämpfung auf gemessenes SWR
+### Effet de l’atténuation de la ligne sur le ROS mesuré
 
-* Bei einer Leitungsdämpfung von $\qty{5}{\dB}$ in Hin- und Rückrichtung (insgesamt $\qty{10}{\dB}$) entspricht die rücklaufende Leistung nur einem Zehntel der vorlaufenden
-* Das gemessene SWR lässt sich mit der Formel berechnen:
-  
+* Avec une atténuation de 5 dB dans les deux sens (soit 10 dB au total), la puissance réfléchie ne représente qu’un dixième de la puissance incidente
+* Le ROS mesuré peut être calculé avec la formule :
+
 <fragment>
 $s = \frac{\sqrt{P_\mathrm{v}}+\sqrt{P_\mathrm{r}}}{\sqrt{P_\mathrm{v}}-\sqrt{P_\mathrm{r}}}$
 </fragment>
 
----
-[question:AG404]
+
 ---
 
-#### Lösungsweg
-* gegeben: $P_V = \qty{10}{\watt}$
-* gegeben: $a = \qty{5}{\dB}$
-* gesucht: $s$
+[question:AG404]
+
+---
+
+#### Méthode de résolution
+* données : $P_V = \qty{10}{\watt}$
+* données : $a = \qty{5}{\dB}$
+* recherché : $s$
 
 <fragment>
-Dämpfung auf gesamtes Kabel für Hin- und Rückweg: $\qty{10}{\dB}$
+Atténuation sur l’ensemble du câble (aller-retour) : $\qty{10}{\dB}$
 $P_R = \qty{-10}{\dB} \cdot P_V = \dfrac{\qty{10}{\watt}}{10} = \qty{1}{\watt}$
 </fragment>
 <fragment>
-$s = \dfrac{\sqrt{P_\mathrm{v}}+\sqrt{P_\mathrm{r}}}{\sqrt{P_\mathrm{v}}-\sqrt{P_\mathrm{r}}} = \dfrac{\sqrt{\qty{10}{\watt}}+\sqrt{\qty{1}{\watt}}}{\sqrt{\qty{10}{\watt}}-\sqrt{\qty{1}{\watt}}} = 1,92$
+$s = \dfrac{\sqrt{P_\mathrm{v}}+\sqrt{P_\mathrm{r}}}{\sqrt{P_\mathrm{v}}-\sqrt{P_\mathrm{r}}}} = \dfrac{\sqrt{\qty{10}{\watt}}+\sqrt{\qty{1}{\watt}}}{\sqrt{\qty{10}{\watt}}-\sqrt{\qty{1}{\watt}}}} = 1,92$
 </fragment>

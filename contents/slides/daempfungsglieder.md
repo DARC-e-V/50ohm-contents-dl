@@ -1,45 +1,45 @@
 <left>
-[picture:342:daempfungsglied_pi:Dämpfungsglied in PI-Konfiguration mit Quelle und Lastwiderstand]
+[picture:342:daempfungsglied_pi:Atténuateur en configuration PI avec source et résistance de charge]
 </left>
 <right>
-* Schwächen Signalpegel definiert ab
-* Vermeidung von Übersteuerung oder Beschädigung von Messgeräten
-* Eingangspegel für Verstärker und Empfänger auf ein definiertes Maß reduzieren
+* Affaiblir le niveau du signal de manière définie
+* Éviter la surmodulation ou l'endommagement des appareils de mesure
+* Réduire le niveau d'entrée pour les amplificateurs et récepteurs à une valeur définie
 </right>
 <note>
-Der Name PI-Konfiguration stammt vom Aufbau der Widerstände als &Pi;
+Le nom de configuration PI provient de la structure des résistances en forme de &Pi;
 </note>
 
 ---
 <left>
-[picture:342:daempfungsglied_pi:Dämpfungsglied in PI-Konfiguration mit Quelle und Lastwiderstand]
+[picture:342:daempfungsglied_pi:Atténuateur en configuration PI avec source et résistance de charge]
 </left>
 <right>
-* Dämpfung über Widerstände und Umwandlung in Wärme
-* Bei symmetrischen Dämpfungsgliedern sind Ein- und Ausgangsimpedanzen gleich
-* Üblicherweise $\qty{50}{\ohm}$
+* Affaiblissement par les résistances et conversion en chaleur
+* Pour les atténuateurs symétriques, les impédances d'entrée et de sortie sont identiques
+* Généralement $\qty{50}{\ohm}$
 </right>
 
 ---
 <left>
-[picture:341:daempfungsglied_t:Dämpfungsglied in T-Konfiguration mit Quelle und Lastwiderstand]
+[picture:341:daempfungsglied_t:Atténuateur en configuration T avec source et résistance de charge]
 </left>
 <right>
-* Dämpfung wird in $\unit{\dB}$ angegeben
-* z.B. $\qty{20}{\dB}$ = Faktor $\num{100}$
-* $\qty{100}{\watt}$ Eingangsleistung $\rightarrow\qty{1}{\watt}$ Ausgangsleistung
+* L'affaiblissement est indiqué en $\unit{\dB}$
+* Par exemple $\qty{20}{\dB}$ = facteur $\num{100}$
+* $\qty{100}{\watt}$ de puissance d'entrée $\rightarrow\qty{1}{\watt}$ de puissance de sortie
 </right>
 <note>
-Der Name T-Konfiguration stammt vom Aufbau der Widerstände als T
+Le nom de configuration T provient de la structure des résistances en forme de T
 </note>
 
 ---
 [question:AD806]
---- style="font-size: smaller;"
-#### Lösungsweg
-* gegeben: $P_1 = \qty{100}{\watt}$
-* gegeben: $a = \qty{20}{\dB}$
-* gesucht: $\Delta P = P_2 - P_1$
+--- style=« font-size: smaller; »
+#### Méthode de résolution
+* donné : $P_1 = \qty{100}{\watt}$
+* donné : $a = \qty{20}{\dB}$
+* recherché : $\Delta P = P_2 - P_1$
 
 <fragment>
 $\begin{split} a &= \qty{10 \cdot \log_{10}{\left(\frac{P_1}{P_2}\right)}}{\dB}\\ \Rightarrow \frac{a}{\qty{10}{\dB}} &= \log_{10}{\left(\frac{P_1}{P_2}\right)}\\ \Rightarrow 10^{\frac{a}{\qty{10}{\dB}}} &= \frac{P_1}{P_2}\\ \Rightarrow P_2 &= \frac{P_1}{10^{\frac{a}{\qty{10}{\dB}}}}\end{split}$
@@ -54,24 +54,23 @@ $\Delta P = P_2 - P_1 = \qty{100}{\watt} - \qty{1}{\watt} = \qty{99}{\watt}$
 ---
 [question:AD803]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* $\qty{20}{\dB}$ entsprechen einer Leistungsdämpfung mit dem Faktor $\num{100}$
+* $\qty{20}{\dB}$ correspondent à un affaiblissement de puissance d'un facteur $\num{100}$
 
 ---
 [question:AD804]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* $\qty{6}{\dB}$ entsprechen einer Leistungsdämpfung mit dem Faktor $\num{4}$
+* $\qty{6}{\dB}$ correspondent à un affaiblissement de puissance d'un facteur $\num{4}$
 
 ---
 [question:AD805]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* Die Impedanz für die Gesamtschaltung ändert sich nicht – also $\qty{50}{\ohm}$
-
+* L'impédance du circuit complet ne change pas – donc $\qty{50}{\ohm}$
 
 ---
 [question:AD801]

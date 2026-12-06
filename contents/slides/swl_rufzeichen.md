@@ -1,33 +1,33 @@
-## Amateurfunkrufzeichen
+## Indicatif d’appel de radioamateur
 
 <left>
-[picture:654:swl_rufzeichen_aufbau:Aufbau der Amateurfunkrufzeichen K4EAX, WZ6Y und DL1FLO]
+[picture:654:swl_rufzeichen_aufbau:Structure des indicatifs d’appel K4EAX, WZ6Y et DL1FLO]
 </left>
 <right>
-Ein Rufzeichen besteht aus
+Un indicatif d’appel est composé de
 
-* Präfix,
-* Ziffer und
-* Suffix.
+* Préfixe,
+* Chiffre et
+* Suffixe.
 
-Beispiel: *DL* – *1* – *FLO*
+Exemple : *DL* – *1* – *FLO*
 </right>
 
 <note>
-Ein Amateurfunkrufzeichen identifiziert eine Amateurfunkstelle weltweit eindeutig. Das Präfix lässt häufig das Land erkennen.
+Un indicatif d’appel de radioamateur identifie une station radioamateur de manière unique dans le monde. Le préfixe permet souvent de reconnaître le pays.
 </note>
 
 ---
 
-### Rufzeichenplan und Rufzeichenarten
+### Plan d’attribution des indicatifs et types d’indicatifs
 
-* Der Rufzeichenplan der Bundesnetzagentur regelt die Bildung deutscher Rufzeichen
-* personengebundene Rufzeichen
-* Klubstationsrufzeichen
-* Rufzeichen für fernbediente und automatisch arbeitende Amateurfunkstellen
+* Le plan d’attribution des indicatifs de l’Agence fédérale des réseaux régit la formation des indicatifs allemands
+* Indicatifs personnels
+* Indicatifs de stations de club
+* Indicatifs pour stations radioamateurs télécommandées ou fonctionnant automatiquement
 
 <note>
-Der Rufzeichenplan ist eine wichtige Hilfe, um den Verwendungszweck eines deutschen Rufzeichens zu erkennen.
+Le plan d’attribution des indicatifs est une aide importante pour reconnaître l’usage d’un indicatif allemand.
 </note>
 
 ---
@@ -38,18 +38,18 @@ Der Rufzeichenplan ist eine wichtige Hilfe, um den Verwendungszweck eines deutsc
 
 [question:VD202]
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-### Häufige deutsche Rufzeichenbereiche
+### Domaines d’indicatifs allemands fréquents
 
-| l: Beginn | X: Verwendung |
-| DL0 | Klubstation der Klasse A |
-| DL1 bis DL9 | personengebundenes Rufzeichen der Klasse A |
-| DO1 bis DO9 oder DA6 | personengebundenes Rufzeichen der Klasse E |
-| DN9 | personengebundenes Rufzeichen der Klasse N |
+| l: Début : | X: Utilisation : |
+| DL0 | Station de club de classe A |
+| DL1 à DL9 | Indicatif personnel de classe A |
+| DO1 à DO9 ou DA6 | Indicatif personnel de classe E |
+| DN9 | Indicatif personnel de classe N |
 
 <note>
-Die vollständige Zuordnung steht im Rufzeichenplan. Für die SWL-Prüfung werden vor allem diese Beispiele benötigt.
+L’attribution complète est indiquée dans le plan d’attribution des indicatifs. Pour l’examen SWL, ces exemples sont principalement requis.
 </note>
 
 ---
@@ -59,28 +59,25 @@ Die vollständige Zuordnung steht im Rufzeichenplan. Für die SWL-Prüfung werde
 ---
 
 [question:BD104]
-
 ---
 
 [question:BD106]
-
 ---
 
 [question:BD105]
-
 ---
 
-### DE-Kennzeichen
+### Marqueurs DE
 
-* Auch *DE* ist Deutschland zugeteilt
-* Ein DE-Kennzeichen sieht einem Rufzeichen ähnlich
-* Es kennzeichnet eine deutsche Empfangsstation
-* Es wird nicht von der Bundesnetzagentur als Amateurfunkrufzeichen zugeteilt
+* Le préfixe *DE* est également attribué à l’Allemagne
+* Une marque DE ressemble à un indicatif d’appel
+* Elle identifie une station de réception allemande
+* Elle n’est pas attribuée par l’Agence fédérale des réseaux en tant qu’indicatif d’appel de radioamateur
 
 <fragment>
-Ein DE-Kennzeichen berechtigt nicht zum Senden.
+Une marque DE ne donne pas le droit d’émettre.
 </fragment>
 
 <note>
-Die DE-Kennzeichen und ihre Beantragung werden später ausführlich behandelt.
+Les marques DE et leur demande seront traitées en détail plus tard.
 </note>

@@ -1,10 +1,8 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Résumé : Une grille 4×4 avec des lignes noires épaisses ; les cellules contiennent partiellement les signes p1–p4 et les lettres a–k, une cellule est vide.
 
-Kurzbeschreibung: Ein 4×4-Raster mit dicken schwarzen Linien; die Zellen enthalten teils die Zeichen p1–p4 und die Buchstaben a–k, eine Zelle ist leer.
-
-Detailbeschreibung: Das Raster hat vier Zeilen und vier Spalten. Von oben nach unten, jeweils von links nach rechts gelesen:
-- Zeile 1: Zelle 1 leer; Zelle 2 „p1“ (kursiv); Zelle 3 „p2“ (kursiv); Zelle 4 „a“.
-- Zeile 2: Zelle 1 „p3“ (kursiv); Zelle 2 „b“; Zelle 3 „c“; Zelle 4 „d“.
-- Zeile 3: Zelle 1 „p4“ (kursiv); Zelle 2 „e“; Zelle 3 „f“; Zelle 4 „g“.
-- Zeile 4: Zelle 1 „h“; Zelle 2 „i“; Zelle 3 „j“; Zelle 4 „k“.
-Die Buchstaben a–k sind in normaler, aufrechter Schrift gesetzt.
+Description détaillée : La grille compte quatre lignes et quatre colonnes. De haut en bas, de gauche à droite :
+- Ligne 1 : cellule 1 vide ; cellule 2 « p1 » (en italique) ; cellule 3 « p2 » (en italique) ; cellule 4 « a ».
+- Ligne 2 : cellule 1 « p3 » (en italique) ; cellule 2 « b » ; cellule 3 « c » ; cellule 4 « d ».
+- Ligne 3 : cellule 1 « p4 » (en italique) ; cellule 2 « e » ; cellule 3 « f » ; cellule 4 « g ».
+- Ligne 4 : cellule 1 « h » ; cellule 2 « i » ; cellule 3 « j » ; cellule 4 « k ».
+Les lettres a–k sont en police normale et droite.

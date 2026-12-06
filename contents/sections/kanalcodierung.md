@@ -1,24 +1,24 @@
-Abbildung [ref:kanal] zeigt einen Sender und einen Empfänger, welche über einen Kanal miteinander verbunden sind. Beispielsweise durch das Wetter, andere atmosphärische Einflüsse oder Aussendungen anderer Stationen kann es zu Störungen auf dem Kanal kommen. Diese können zu Fehlern bei der Übertragung führen. 
+La figure [ref:kanal] montre un émetteur et un récepteur connectés par un canal. Par exemple, des perturbations sur le canal peuvent survenir en raison des conditions météorologiques, d'autres influences atmosphériques ou des émissions d'autres stations. Celles-ci peuvent entraîner des erreurs lors de la transmission.
 
 <margin>
-[picture:674:kanal:Kanal]
+[picture:674:kanal:Canal]
 </margin>
 
-Im Gegensatz zur Quellencodierung fügt die Kanalcodierung der zu übertragenden Information gezielt Redundanz hinzu, beispielsweise Wiederholungen oder Prüfsummen. Anders als die bei der Quellencodierung entfernte Redundanz kann diese systematisch hinzugefügte Redundanz zur automatischen Erkennung oder Korrektur von Übertragungsfehlern verwendet werden.
+Contrairement au codage de source, le codage de canal ajoute délibérément de la redondance à l'information à transmettre, par exemple des répétitions ou des sommes de contrôle. Contrairement à la redondance supprimée lors du codage de source, cette redondance ajoutée systématiquement peut être utilisée pour la détection ou la correction automatique des erreurs de transmission.
 
 ---
 
-Abbildung [ref:kanalcodierer] zeigt ein Symbol für einen Kanalcodierer. Der Block stellt dar, dass Redundanz den Daten hinzugefügt wird.
+La figure [ref:kanalcodierer] montre un symbole pour un codeur de canal. Le bloc représente l'ajout de redondance aux données.
 
 <margin>
-[picture:676:kanalcodierer:Kanalcodierer]
+[picture:676:kanalcodierer:Codeur de canal]
 </margin>
 
 [question:AE409]
 
-Wir unterscheiden zwei Arten der Kanalcodierung:
+Nous distinguons deux types de codage de canal :
 
-* Fehlererkennung: Man kann erkennen, dass bei der Übertragung ein Fehler aufgetreten ist, und dann z. B. eine erneute Übertragung anfordern.
-* Vorwärtsfehlerkorrektur: Fehler, die bei der Übertragung entstehen, werden mit Hilfe der Redundanz beim Empfänger korrigiert. 
+* Détection d'erreurs : On peut détecter qu'une erreur s'est produite lors de la transmission, et demander par exemple une retransmission.
+* Correction d'erreurs par anticipation : Les erreurs survenant lors de la transmission sont corrigées au niveau du récepteur à l'aide de la redondance.
 
-Im den folgenden beiden Abschnitten [sec:fehlererkennung] und [sec:fehlerkorrektur] wollen wir uns diese beiden Arten genauer anschauen.
+Dans les deux sections suivantes [sec:fehlererkennung] et [sec:fehlerkorrektur], nous allons examiner ces deux types plus en détail.

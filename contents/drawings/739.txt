@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „t“ und einer vertikalen Achse „U“; eine rot gezeichnete Kurve mit unregelmäßigem Verlauf um die Nulllinie.
+1) Description courte : diagramme avec un axe horizontal « t » et un axe vertical « U » ; une courbe rouge à l'allure irrégulière autour de la ligne zéro.
 
-2) Ausführliche Beschreibung: Ein Koordinatensystem hat eine horizontale Achse mit der Beschriftung „t“ und eine vertikale Achse mit der Beschriftung „U“. Eine rot gezeichnete Kurve startet am Nullpunkt und verläuft von links nach rechts mit unregelmäßigem Verlauf um die Nulllinie.
+2) Description détaillée : un système de coordonnées a un axe horizontal avec l'étiquette « t » et un axe vertical avec l'étiquette « U ». Une courbe rouge commence au point zéro et s'étend de gauche à droite avec un tracé irrégulier autour de la ligne zéro.

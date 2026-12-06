@@ -1,50 +1,50 @@
-Die Q-Gruppen sind etwas Besonderes in der Welt des Funks. Sie wurden schon sehr früh festgelegt und sind entsprechend tief in vielen Funkdiensten verwurzelt, nicht nur im Amateurfunk. Sie wurden vor allem geschaffen, um immer wiederkehrende Begriffe schnell und einfach übermitteln zu können.
+Les codes Q sont quelque chose de particulier dans le monde de la radio. Ils ont été établis très tôt et sont donc profondément ancrés dans de nombreux services radio, pas seulement dans le radioamateurisme. Ils ont surtout été créés pour permettre de transmettre rapidement et simplement des termes récurrents.
 
-Das wichtigste internationale Regelwerk für den Funk sind die Radio Regulations (RR). Die Q-Gruppen wurden dort festgelegt, aber der Amateurfunk hat sie teilweise für seine Bedürfnisse angepasst.
+Le règlement international le plus important pour la radio est le règlement des radiocommunications (RR). Les codes Q y ont été définis, mais le radioamateurisme les a partiellement adaptés à ses besoins.
 
-Alle Q-Gruppen sind 3 Zeichen lang und beginnen immer mit dem Buchstaben Q. Sie können als Frage, als Antwort oder als Aufforderung genutzt werden.
+Tous les codes Q comportent 3 caractères et commencent toujours par la lettre Q. Ils peuvent être utilisés comme question, comme réponse ou comme instruction.
 
-Oft ist es möglich, ein Fragezeichen anzuhängen und damit aus einer Aussage eine Frage zu machen. Während beispielsweise "QRV" bedeutet, dass man empfangsbereit ist, stellt "QRV?" der Gegenstation die Frage, ob diese empfangsbereit ist.
+Il est souvent possible d’ajouter un point d’interrogation pour transformer une affirmation en question. Par exemple, alors que « QRV » signifie que l’on est prêt à recevoir, « QRV ? » pose à la station correspondante la question de savoir si elle est prête à recevoir.
 
-Bei einigen Q-Gruppen muss eine konkrete Angabe folgen. Beispielsweise muss nach "QTH", das soviel bedeutet wie "Mein Standort ist...", im Anschluss die eigene Ortsangabe gesendet werden. Eine korrekte Verwendung wäre also beispielsweise "QTH Berlin".
+Pour certains codes Q, il est nécessaire de fournir une indication concrète. Par exemple, après « QTH », qui signifie « Ma position est… », il faut indiquer sa propre localisation. Une utilisation correcte serait donc par exemple « QTH Berlin ».
 
 [question:VA407]
 
-Im Folgenden besprechen wir alle Q-Gruppen, die in der Prüfung vorkommen, geben Merkhilfen und erläutern auch die übliche Verwendung im Amateurfunk, wenn diese von der ursprünglichen Bedeutung abweicht. In der Tabelle [ref:n_q_gruppen] sind diese Informationen zusätzlich kompakt zusammengefasst.
+Nous allons examiner ci-dessous tous les codes Q qui apparaissent à l’examen, donner des moyens mnémotechniques et expliquer leur utilisation habituelle dans le radioamateurisme, lorsqu’elle diffère de la signification originale. Ces informations sont également résumées de manière concise dans le tableau [ref:n_q_gruppen].
 
-* QRV: Ich bin bereit (ich bin *v*orbereitet)
-* QRM: Störung, bzw. als Frage: Werden Sie gestört? Werden Sie durch "*M*enschengemachte" Störungen gestört? Damit sind Störungen gemeint, die von Menschen bzw. durch von Menschen betriebene Geräte hervorgerufen werden, z. B. eine Photovoltaikanlage oder eine Sendung durch einen Funkamateur auf einer benachbarten Frequenz.
-* QTH: Mein Standort ("*H*ome") ist ..., z. B. bedeutet "QTH Berlin" soviel wie "Mein Standort ist Berlin".
+* QRV : Je suis prêt (je suis *v*raiment prêt)
+* QRM : Perturbation, ou en question : Êtes-vous perturbé ? Êtes-vous perturbé par des perturbations *m*an-made ? Cela désigne les perturbations causées par l’homme ou par des appareils exploités par l’homme, par exemple une installation photovoltaïque ou une émission d’un radioamateur sur une fréquence voisine.
+* QTH : Ma position (« *H*ome ») est…, par exemple « QTH Berlin » signifie « Ma position est Berlin ».
 
 [question:BB204]
 
-* QRT: Stellen Sie die Übermittlung ein (*t*erminate = beenden)! Im Amateurfunkalltag beenden viele Funkamateure ihre Aussendung mit dem Hinweis "ich mache QRT".
-* QRZ?: Damit fragt man, wer einen gerufen hat (Aufforderung an die Gegenstation: bitte nenne das Rufzeichen ein *z*weites Mal)
-* QSL: bedeutet Empfangsbestätigung bzw. als Frage: Bitte um Empfangsbestätigung (alles ge*l*oggt?)
- 
+* QRT : Arrêtez la transmission (*t*erminate = mettre fin) ! Dans la pratique du radioamateurisme, de nombreux radioamateurs terminent leur émission en indiquant « je fais QRT ».
+* QRZ ? : Cela permet de demander qui a appelé (instruction à la station correspondante : veuillez indiquer l’indicatif d’appel une *z*ième fois)
+* QSL : signifie accusé de réception ou, en question : demande d’accusé de réception (tout est-il *l*oggé ?)
+
 [question:BB203]
 
-"QRZ?" steht eigentlich für die Frage "Von wem werde ich gerufen?". Auf den Amateurfunkbändern hört man es allerdings häufiger anstelle von "CQ". Meistens geschieht dies bei einem sogenannten "Pile Up", wenn viele Stationen versuchen, eine begehrte Station zu erreichen. Nachdem die begehrte Station einen Anrufer "abgearbeitet" hat, sendet sie kurz "QRZ?", um weitere Stationen aufzurufen.
+« QRZ ? » signifie en principe la question « Qui m’appelle ? ». Sur les bandes radioamateur, on l’entend cependant plus souvent à la place de « CQ ». Cela se produit généralement lors d’un所谓 « pile-up », lorsque de nombreuses stations tentent d’atteindre une station très demandée. Après avoir traité un appelant, la station très demandée envoie brièvement « QRZ ? » pour inviter d’autres stations à appeler.
 
 [question:BE115]
 
-* QRO: steht für gr*o*ße Leistung. Beziehungsweise als Frage: Soll ich die Sendeleistung erhöhen? Leichter merken kann man sich das vielleicht mit: "Soll ich noch ein paar Watt *o*bendrauf legen?"
-* QSO: Im Alltag wird die Abkürzung für eine Funkverbindung gebraucht. Das ist eine freizügige, aber übliche Interpretation. Korrekt bedeutet "QSO?": "Können Sie direkt Funkverkehr aufnehmen mit ...?"
-* QRX: Ich rufe Sie wieder. Als Frage (QRX?): Wann werden Sie mich wieder rufen? Werden Sie mich zum Zeitpunkt *X* wieder rufen?
+* QRO : signifie *g*rande puissance. Ou, en question : Dois-je augmenter la puissance d’émission ? On peut peut-être mieux retenir : « Dois-je ajouter encore quelques watts *o*ver ? »
+* QSO : Dans la pratique, l’abréviation est utilisée pour désigner une liaison radio. C’est une interprétation libre, mais courante. Correctement, « QSO ? » signifie : « Pouvez-vous établir une communication radio directe avec… ? »
+* QRX : Je vous rappellerai. En question (QRX ?) : Quand me rappellerez-vous ? Me rappellerez-vous au moment *X* ?
 
 [question:BB202]
 
 <margin>
-Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Regel weniger als $\qty{5}{\watt}$ - möglichst große Distanzen zu überbrücken. Dabei spricht man nach der gleich lautenden Q-Gruppe von *QRP-Betrieb*. Telegrafie mittels CW oder digitalen Übertragungsverfahren ist für QRP-Betrieb besonders gut geeignet.
+Certains radioamateurs tentent de couvrir de longues distances avec une puissance d’émission particulièrement faible – généralement moins de 5 W. On parle alors, selon le code Q correspondant, de *fonctionnement QRP*. La télégraphie en CW ou les procédés de transmission numériques sont particulièrement adaptés au fonctionnement QRP.
 </margin>
 
-* QRP: Selbst wenn man sich erst seit kurzem mit dem Amateurfunk befasst, hat man den Begriff "QRP" vielleicht schon gehört. Wenn wir von QRP-Geräten oder QRP-Verbindungen reden, meinen wir Geräte beziehungsweise Funkverbindungen mit kleiner Sendeleistung. Der ursprüngliche Sinn ist naheliegend. "QRP" ist die Aufforderung, die Sendeleistung zu verringern.
+* QRP : Même si l’on s’intéresse depuis peu au radioamateurisme, on a peut-être déjà entendu parler du terme « QRP ». Lorsque nous parlons d’appareils QRP ou de liaisons QRP, nous entendons des appareils ou des liaisons radio avec une faible puissance d’émission. Le sens original est évident. « QRP » est l’instruction de réduire la puissance d’émission.
 
 [question:BB205]
 
-* QRN: Atmosphärische Störungen. *N*atürliche Störungen ist eine gute Gedächtnisstütze und eine gute Abgrenzung zu QRM, den menschengemachten Störungen.
-* QSB: bedeutet Fading beziehungsweise schwankende Zeichen. Denke an "*b*ergauf und *b*ergab".
-* QSY: Frequenzwechsel, "Change Frequenc*y*"
+* QRN : Perturbations atmosphériques. *N*aturelles est un bon moyen mnémotechnique et une bonne distinction avec QRM, les perturbations d’origine humaine.
+* QSB : signifie fading ou variations d’intensité. Pensez à « *b*as en haut et *b*as en bas ».
+* QSY : Changement de fréquence, « Change Frequenc*y* »
 
 [question:BB201]
 [question:BB207]
@@ -53,19 +53,19 @@ Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Reg
 [question:BE107]
 
 <webmargin>
-| l: | l: Bedeutung | X: Merkhilfe |
-| QRN | Atmosphärische Störungen | *N*atürliche Störung |
-| QRM | Ich werde gestört | *M*enschengemachte Störung |
-| QRO | Erhöhen Sie die Sendeleistung! | Ein paar Watt *o*bendrauf legen |
-| QRP | Senken Sie die Sendeleistung! | *P*iano (sanft, leise), *P*ssst!|
-| QRT | Stellen Sie die Übermittlung ein! | *T*erminate (Beenden) |
-| QRV | Ich bin bereit | *v*orbereitet |
-| QRX? | Wann rufen Sie mich wieder? | Zeitpunkt *X* |
-| QRZ? | Wer hat mich gerufen? | Bitte nenne das Rufzeichen ein *z*weites Mal! |
-| QSB | Fading, Schwankungen | *B*ergauf, *B*ergab |
-| QSL | Ich bestätige den Empfang | Ich habe ge*l*oggt |
-| QSO? | Erreichen Sie Station ... ? |  |
-| QSY | Frequenzwechsel | Change Frequenc*y* |
-| QTH | Mein Standort | *H*ome, *H*eimat |
-[table:n_q_gruppen:Alle prüfungsrelevanten Q-Gruppen in der Übersicht mit Merkhilfen]
+| l: l : | l: l : Signification | X: X : Moyen mnémotechnique |
+| QRN | Perturbations atmosphériques | Perturbation *n*aturelle |
+| QRM | Je suis perturbé | Perturbation *m*an-made |
+| QRO | Augmentez la puissance d’émission ! | Ajouter encore quelques watts *o*ver |
+| QRP | Réduisez la puissance d’émission ! | *P*iano (doucement, silencieux), *P*ssst ! |
+| QRT | Arrêtez la transmission ! | *T*erminate (mettre fin) |
+| QRV | Je suis prêt | *v*raiment prêt |
+| QRX ? | Quand me rappellerez-vous ? | Moment *X* |
+| QRZ ? | Qui m’a appelé ? | Veuillez indiquer l’indicatif d’appel une *z*ième fois ! |
+| QSB | Fading, variations | *B*as en haut, *b*as en bas |
+| QSL | J’accuse réception | J’ai *l*oggé |
+| QSO ? | Pouvez-vous contacter la station… ? |  |
+| QSY | Changement de fréquence | Change Frequenc*y* |
+| QTH | Ma position | *H*ome, *p*atrie |
+[table:n_q_gruppen:Tous les codes Q pertinents pour l’examen, avec moyens mnémotechniques]
 </webmargin>

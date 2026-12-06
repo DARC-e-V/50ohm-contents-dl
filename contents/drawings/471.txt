@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Spektrum-Diagramm mit einer farbigen Skala von Blau bis Rot oben und einer Skala von 380 nm bis 780 nm. Darunter ist eine logarithmische Skala für Längen von 1 fm bis 1 Mm [m] und Frequenzen von 1 ZHz bis 1 kHz [Hz]. Beschriftungen für verschiedene Wellenlängen wie Röntgenstrahlung, Radar und Funkwellen sind sichtbar.
+Diagramme spectral avec une échelle de couleurs allant du bleu au rouge en haut, et une échelle de 380 nm à 780 nm. En dessous, une échelle logarithmique pour les longueurs de 1 fm à 1 Mm [m] et les fréquences de 1 ZHz à 1 kHz [Hz]. Des légendes pour différentes longueurs d’onde sont visibles, comme les rayons X, le radar et les ondes radio.

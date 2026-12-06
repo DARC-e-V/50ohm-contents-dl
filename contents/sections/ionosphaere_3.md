@@ -1,8 +1,8 @@
-Mit den Grundlagen zur Ionosphäre, der Sonnenfleckenaktivität, der sogenannten „Toten Zone“ sowie den wichtigsten ionosphärischen Regionen haben wir uns bereits in den Fragen zur Prüfung für HB3 beschäftigt. Das grundlegende Prinzip dabei war, dass die von der Sonne ausgesandte UV-Strahlung Moleküle in der Ionosphäre ionisiert.
+Nous avons déjà abordé les bases de l'ionosphère, de l'activité des taches solaires, de la soi-disant « zone morte » ainsi que des principales régions ionosphériques dans les questions d'examen pour HB3. Le principe fondamental était que le rayonnement UV émis par le soleil ionise les molécules dans l'ionosphère.
 
 [question:AH101]
 
-In den Prüfungsfragen für HB3 wurden die wichtigsten Regionen der Ionosphäre – die D-, E- und F-Region – sowie ihre Eigenschaften bereits vorgestellt. Für die HB9-Prüfung ist es nun zusätzlich wichtig zu wissen, in welchen Höhenbereichen sich diese Regionen in der Erdatmosphäre befinden. Abbildung [ref:a_schichten_jahreszeiten] zeigt diese wichtigen Höhenangaben die man sich gut einprägen muss. Dabei ist auch die Abhängigkeit von Tageszeit und Jahreszeit zu berücksichtigen.
+Dans les questions d'examen pour HB3, les principales régions de l'ionosphère – les couches D, E et F – ainsi que leurs propriétés ont déjà été présentées. Pour l'examen HB9, il est maintenant important de savoir également dans quelles plages d'altitude ces régions se situent dans l'atmosphère terrestre. La figure [ref:a_schichten_jahreszeiten] montre ces importantes indications d'altitude qu'il faut bien mémoriser. Il faut également tenir compte de la dépendance au moment de la journée et à la saison.
 
 [question:AH103]
 [question:AH104]
@@ -11,20 +11,20 @@ In den Prüfungsfragen für HB3 wurden die wichtigsten Regionen der Ionosphäre 
 [question:AH108]
 
 <margin>
-[picture:874:a_schichten_jahreszeiten:Mögliche Höhen der Regionen in Abhängigkeit von der Jahres- und Tageszeit]
+[picture:874:a_schichten_jahreszeiten:Altitudes possibles des régions en fonction de la saison et de l'heure de la journée]
 </margin>
 
-Diese Abhängigkeit von der Tageszeit hat eine große Auswirkung auf die Ausbreitung unserer Funkwellen. Im Sonnenfleckenmaximum funktioniert das $\qty{10}{\meter}$-Band auch tagsüber gut. Im Sonnenfleckenminimum dagegen ist das $\qty{10}{\meter}$-Band tagsüber kaum nutzbar. Deshalb wird in dieser Zeit für Weitverbindungen tagsüber häufig auf das $\qty{20}{\meter}$-Band zurückgegriffen.
+Cette dépendance à l'heure de la journée a un grand impact sur la propagation de nos ondes radio. Au maximum des taches solaires, la bande des $\qty{10}{\meter}$ fonctionne bien même en journée. En revanche, au minimum des taches solaires, la bande des $\qty{10}{\meter}$ est à peine utilisable en journée. C'est pourquoi, pendant cette période, on a souvent recours à la bande des $\qty{20}{\meter}$ pour les liaisons à grande distance en journée.
 
 [question:AH202]
 
-Ein Band, das für DX-Verbindungen eigentlich fast immer gut und zuverlässig funktioniert, ist das $\qty{20}{\meter}$-Band, das genauso wie das $\qty{40}{\meter}$-Band den HB9-ern vorbehalten ist. Für DX-Verbindungen sind Antennen, die flach abstrahlen, vorteilhaft.
+Une bande qui fonctionne presque toujours bien et de manière fiable pour les liaisons DX est la bande des $\qty{20}{\meter}$, qui, tout comme la bande des $\qty{40}{\meter}$, est réservée aux HB9. Pour les liaisons DX, les antennes qui rayonnent à plat sont avantageuses.
 
-Gerade für innerschweizerische Verbindungen, zum Beispiel von St. Gallen nach Genève, zeigt das $\qty{80}{\meter}$-Band in den Nachtstunden und am frühen Vormittag, insbesondere bei geringer ionosphärischer Absorption, eine verlässliche Performance. Antennen, die senkrecht nach oben strahlen, sind dann vorteilhaft. Man arbeitet dabei mit einer Funktechnik, die man **Near Vertical Incidence Skywave (NVIS)** nennt und die im Abschnitt [sec:nvis] vertieft behandelt wird. 
+Pour les liaisons intra-suisses, par exemple de St. Gallen à Genève, la bande des $\qty{80}{\meter}$ montre une performance fiable pendant les heures nocturnes et tôt le matin, en particulier lorsque l'absorption ionosphérique est faible. Les antennes qui rayonnent verticalement vers le haut sont alors avantageuses. On utilise alors une technique radio appelée **Near Vertical Incidence Skywave (NVIS)**.
 
 [question:AH201]
 
-Tagsüber sind aufgrund der stark ionisierten D-Schicht das $\num{80}$ und das $\qty{160}{\meter}$-Band kaum nutzbar, doch sobald die Sonne untergeht, ermöglichen auch diese Bänder eine zuverlässige Kommunikation. Mit dem $\qty{40}{\meter}$-Band sind sogar noch größere Reichweiten möglich, da die Ausbreitung dann ausschließlich über die höhere F2-Schicht erfolgt und nicht mehr durch die niedrigere F1-Schicht. Letztere führt aufgrund ihrer geringeren Höhe zu kürzeren Sprungdistanzen und ist deshalb meist unerwünscht.
+En journée, en raison de la couche D fortement ionisée, les bandes des $\num{80}$ et $\qty{160}{\meter}$ sont à peine utilisables, mais dès que le soleil se couche, ces bandes permettent également une communication fiable. Avec la bande des $\qty{40}{\meter}$, des portées encore plus grandes sont possibles, car la propagation se fait alors exclusivement via la couche F2 plus élevée et non plus via la couche F1 plus basse. Cette dernière, en raison de sa hauteur moindre, entraîne des distances de saut plus courtes et est donc généralement indésirable.
 
 
 [question:AH203]
@@ -33,16 +33,15 @@ Tagsüber sind aufgrund der stark ionisierten D-Schicht das $\num{80}$ und das $
 
 ---
 
-Zur Messung der Sonnenaktivität gibt es zwei verbreitete Methoden: Die Zählung der Sonnenflecken (für die wir seit Mitte des 18. Jahrhunderts zuverlässige Werte haben) und die Messung des solaren Flux, der Strahlung der Sonne auf $\qty{2,8}{\giga\hertz}$ (Wellenlänge von $\qty{10,7}{\centi\meter}$), die seit Mitte des 20. Jahrhunderts durchgeführt wird. Beide Angaben korrelieren stark miteinander. Der solare Flux ist weniger sprunghaft und reicht von etwa 65 im Aktivitätsminimum bis über 300 bei sehr starken Maxima. Fluxwerte über 100 führen zu einem stark erhöhten Ionisationsgrad in der Ionosphäre und zu einer erheblich verbesserten Fernausbreitung auf den höheren Kurzwellenbändern.
+Pour mesurer l'activité solaire, il existe deux méthodes courantes : le comptage des taches solaires (pour lequel nous avons des valeurs fiables depuis le milieu du 18e siècle) et la mesure du flux solaire, le rayonnement du soleil à $\qty{2,8}{\giga\hertz}$ (longueur d’onde de $\qty{10,7}{\centi\meter}$), qui est effectuée depuis le milieu du 20e siècle. Ces deux indications sont fortement corrélées. Le flux solaire est moins erratique et varie d'environ 65 au minimum d'activité à plus de 300 lors de maxima très forts. Des valeurs de flux supérieures à 100 entraînent une augmentation importante du degré d’ionisation dans l'ionosphère et une propagation à distance considérablement améliorée sur les bandes d'ondes courtes supérieures.
 
 <margin>
-[picture:988:a_flux:Solarer Flux und Anzahl der Sonnenflecken von 2005 bis 2025]
+[picture:988:a_flux:Flux solaire et nombre de taches solaires de 2005 à 2025]
 </margin>
 
 [question:AH102]
 
-Ein weiterer Aspekt, der bei der Refraktion an den genannten Regionen eine Rolle spielt, ist die Polarisation. Die Polarisation einer elektromagnetischen Welle verändert sich bei der Raumwellen-Ausbreitung insbesondere durch Faraday-Rotation, Reflexionsphänomene in der Ionosphäre und Multipath-Effekte. Dies führt dazu, dass die empfangene Polarisation oft nicht mehr der ursprünglich ausgesendeten entspricht.
+Un autre aspect qui joue un rôle dans la réfraction au niveau des régions mentionnées est la polarisation. La polarisation d'une onde électromagnétique change lors de la propagation par onde spatiale, notamment en raison de la rotation de Faraday, des phénomènes de réflexion dans l'ionosphère et des effets de trajets multiples. Cela fait que la polarisation reçue ne correspond souvent plus à celle émise à l'origine.
 
 [question:AH219]
-
 

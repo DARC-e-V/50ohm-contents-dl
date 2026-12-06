@@ -1,24 +1,29 @@
-Der Titel *Deutscher Empfangsmeister* (DEM) ist eine offizielle Auszeichnung des DARC. Er baut auf längerer SWL-Aktivität, dem DLD-SWL und bestätigten Hörberichten aus verschiedenen Bändern und Kontinenten auf.
+Le titre *Maître réceptionniste allemand* (DEM) est une distinction officielle décernée par le DARC. Il repose sur une activité SWL prolongée, le DLD-SWL et des rapports d’écoute confirmés couvrant différentes bandes et continents.
 
 <margin>
-[photo:349:DEM-Urkunde:Urkunde Deutscher Empfangsmeister (Kategorie Gold)]
+[photo:349:DEM-Urkunde:Diplôme Maître réceptionniste allemand (catégorie Argent)]
 </margin>
 
-Für die Grundstufe DEM (Bronze) gehören nach den veröffentlichten Bedingungen unter anderem dazu:
+Pour obtenir le DEM de base (Bronze), les conditions publiées exigent notamment :
 
-* Mitgliedschaft im DARC oder einem korporativen Verband
-* mindestens ein Jahr aktive SWL-Tätigkeit
-* ein DE-Kennzeichen
-* ein auf mindestens fünf Amateurfunkbändern betriebsbereiter Kurzwellenempfänger
-* das als SWL erarbeitete DLD-SWL 100
-* die geforderten bestätigten Hörberichte auf mehreren Bändern
 
-Für DEM Silber und Gold steigen die Anforderungen an DLD-SWL-Klasse und Zahl der bestätigten Hörberichte deutlich. Jedes Rufzeichen wird pro Band nur einmal gewertet.
+* Être membre du DARC ou d’une association affiliée
+* Avoir exercé une activité SWL pendant au moins un an
+* Posséder un indicatif DE
+* Disposer d’un récepteur ondes courtes opérationnel sur au moins cinq bandes radioamateurs
+* Avoir obtenu le DLD-SWL 100 en tant que SWL
+* Avoir collecté les rapports d’écoute confirmés requis sur plusieurs bandes
 
-Wer den Titel erhält, kann ein Kennzeichen aus dem Bereich *DE0...* beantragen. Nach Möglichkeit bleibt das bisherige Suffix erhalten, ein Anspruch darauf besteht nicht.
+
+Pour les niveaux Argent et Or, les exigences en matière de classe DLD-SWL et de nombre de rapports d’écoute confirmés augmentent considérablement. Chaque indicatif n’est comptabilisé qu’une seule fois par bande.
+
+
+Les lauréats peuvent demander un indicatif dans la série *DE0...*. Dans la mesure du possible, le suffixe existant est conservé, mais cela n’est pas une obligation.
+
 
 <attention>
-Vor Beginn einer gezielten DEM-Sammlung und vor dem Antrag müssen die aktuellen [Ausschreibungsbedingungen](https://50ohm.de/swl/) geprüft werden.
+Avant de commencer une collecte ciblée de rapports DEM et avant de faire une demande, il est impératif de vérifier les [conditions de participation actuelles](https://50ohm.de/swl/).
 </attention>
 
-Der Weg zum DEM verlangt Geduld. Gerade darin liegt sein Reiz: Die Sammlung dokumentiert praktische Empfangserfahrung über viele Bänder, Länder und Ausbreitungsbedingungen.
+
+L’obtention du titre DEM demande de la patience. C’est précisément ce qui en fait son attrait : la collection témoigne d’une expérience pratique de réception sur de nombreuses bandes, pays et conditions de propagation.

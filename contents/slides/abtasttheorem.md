@@ -1,33 +1,33 @@
-## Der Prozess des Samplings
+## Le processus d’échantillonnage
 
-* Analoge Signale werden in diskrete Samples umgewandelt  
-* Sampling: Abtastung eines kontinuierlichen Signals in festgelegten Zeitabständen  
-* Vergleichbar mit einer Kamera, die in regelmäßigen Intervallen Bilder aufnimmt
-
----
-
-### Sampling – Das Kamerabeispiel
-
-* Eine Kamera nimmt z. B. $\num{24}$ Bilder pro Sekunde auf
-* Zwischen den Bildern können schnelle Bewegungen auftreten, die nicht erfasst werden  
-* Wie bei der Kamera kann ein plötzliches Ereignis (z. B. eine Fliege) zwischen zwei Aufnahmen verloren gehen  
-* Dadurch entsteht ein Verlust an zeitlicher Information
+* Les signaux analogiques sont convertis en échantillons discrets
+* Échantillonnage : conversion d’un signal continu en échantillons à intervalles de temps réguliers
+* Comparable à un appareil photo qui prend des images à intervalles réguliers
 
 ---
 
-### Informationsverlust und Rekonstruktionsgrenze
+### L’échantillonnage – L’exemple de l’appareil photo
 
-* Zwischen den Samples können schnelle Signaländerungen unentdeckt bleiben  
-* Für eine fehlerfreie Rekonstruktion muss vor und nach jedem Signalwechsel ein Sample vorliegen  
-* Ist dies nicht der Fall, gehen Details verloren – Aliasing tritt auf
+* Un appareil photo prend par exemple $\num{24}$ images par seconde
+* Entre les images, des mouvements rapides peuvent se produire sans être capturés
+* Comme avec un appareil photo, un événement soudain (par exemple une mouche) peut disparaître entre deux prises de vue
+* Cela entraîne une perte d’informations temporelles
 
 ---
 
-## Das Nyquist-Shannon-Abtasttheorem
+### Perte d’informations et limite de reconstruction
 
-* Für ein Signal mit maximaler Frequenz $f_{\mathrm{max}}$ muss die Abtastrate $\gt 2 \cdot f_{\mathrm{max}}$ betragen
-* Nur so können alle Signalwechsel korrekt erfasst und rekonstruiert werden  
-* Wird diese Grenze unterschritten, entstehen Alias-Effekte
+* Entre les échantillons, des variations rapides du signal peuvent passer inaperçues
+* Pour une reconstruction sans erreur, il doit y avoir un échantillon avant et après chaque changement de signal
+* Si ce n’est pas le cas, des détails sont perdus – l’aliasing se produit
+
+---
+
+## Le théorème d’échantillonnage de Nyquist-Shannon
+
+* Pour un signal de fréquence maximale $f_{\mathrm{max}}$, la fréquence d’échantillonnage doit être $\gt 2 \cdot f_{\mathrm{max}}$
+* Seule cette condition permet de capturer et de reconstruire correctement toutes les variations du signal
+* Si cette limite n’est pas respectée, des effets d’aliasing apparaissent
 
 ---
 
@@ -35,12 +35,12 @@
 
 ---
 
-### Praktisches Beispiel: CD-Player
+### Exemple pratique : Lecteur CD
 
-* CD-Player arbeiten typischerweise mit $\qty{44,1}{\kilo\sps}$ ($\num{44100}$ Samples pro Sekunde)
-* Daraus folgt: Frequenzen bis ca. $\qty{22}{\kilo\hertz}$ können korrekt abgebildet werden
-* Dies entspricht dem HiFi-Frequenzbereich guter Stereoanlagen  
-* Merke: Die Abtastfrequenz sollte stets knapp über dem Doppelten der maximal zu verarbeitenden Frequenz liegen
+* Les lecteurs CD fonctionnent généralement avec une fréquence d’échantillonnage de $\qty{44,1}{\kilo\sps}$ ($\num{44100}$ échantillons par seconde)
+* Il en résulte que des fréquences jusqu’à environ $\qty{22}{\kilo\hertz}$ peuvent être correctement représentées
+* Cela correspond à la bande passante HiFi des bonnes installations stéréo
+* À retenir : La fréquence d’échantillonnage doit toujours être légèrement supérieure au double de la fréquence maximale à traiter
 
 ---
 

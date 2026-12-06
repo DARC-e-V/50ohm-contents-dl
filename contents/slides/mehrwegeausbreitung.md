@@ -1,20 +1,20 @@
 <left>
-* Funksignal gelangt auf mehr als einem Weg vom Sender zum Empfänger
-* Reflexion an Gebäude, Gelände, Flugzeuge etc.
-* Refraktion an Ionosphäre bei Kurzwelle
-* Führt zu Interferenz mit Verstärkung oder Auslöschung des Signals
+* Le signal radio parvient au récepteur par plus d'un chemin
+* Réflexion sur des bâtiments, le relief, des avions, etc.
+* Réfraction dans l'ionosphère en ondes courtes
+* Conduit à des interférences avec amplification ou annulation du signal
 </left>
 <right>
-[picture:1064:a_mehrwegeausbreitung_reflexion:Mehrwegeausbreitung durch Reflexion]
+[picture:1064:a_mehrwegeausbreitung_reflexion:Propagation par trajets multiples par réflexion]
 </right>
 
 ---
 
 <left>
-* Funksignal gelangt auf mehr als einem Weg vom Sender zum Empfänger
-* Reflexion an Gebäude, Gelände, Flugzeuge etc.
-* Refraktion an Ionossphäre bei Kurzwelle
-* Führt zu Interferenz mit Verstärkung oder Auslöschung des Signals
+* Le signal radio parvient au récepteur par plus d'un chemin
+* Réflexion sur des bâtiments, le relief, des avions, etc.
+* Réfraction dans l'ionosphère en ondes courtes
+* Conduit à des interférences avec amplification ou annulation du signal
 </left>
 <right>
 [include:applet_interferenz]
@@ -22,9 +22,9 @@
 
 ---
 
-* Bei zusätzlicher Bewegung (Betrieb im Auto, Brechung am Flugzeug, Veränderung in der Ionosphäre) verändert sich ständig das Summensignal im Empfänger
-* Schwankende Signalstärke $\rightarrow$ *Schwund*, *Fading* oder *QSB*
-* Verzerrungen des Signals und schlechtere Verständlichkeit
+* En cas de mouvement supplémentaire (utilisation en voiture, réfraction dans un avion, variation dans l'ionosphère), le signal reçu au récepteur change constamment
+* Intensité du signal fluctuante $\rightarrow$ *affaiblissement*, *fading* ou *QSB*
+* Distorsions du signal et compréhension altérée
 
 ---
 

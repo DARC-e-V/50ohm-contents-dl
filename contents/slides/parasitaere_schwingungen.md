@@ -1,30 +1,40 @@
-## Parasitäre Schwingungen in HF-Leistungsverstärkern
+## Oscillations parasites dans les amplificateurs de puissance HF
 
-* Entstehen durch unerwünschte Rückkopplungen
-* Ursachen: Kapazitive oder induktive Kopplungen zwischen Elementen
-* Keine direkte Verbindung zur Betriebsfrequenz des Senders
-* Äußern sich durch Leistungsschwankungen beim Abstimmen des Senders (TX-Anzeige)
+* Résultent de rétroactions indésirables
+* Causes : couplages capacitifs ou inductifs entre les éléments
+* Aucune relation directe avec la fréquence de fonctionnement de l’émetteur
+* Se manifestent par des variations de puissance lors de l’accord de l’émetteur (affichage en mode TX)
+
 
 ---
+
 [question:AJ212]
 
+
 ---
+
 [question:AJ213]
 
---- style="font-size: 0.7em;"
-### Maßnahmen zur Unterdrückung parasitärer Schwingungen
+
+--- style=« font-size: 0.7em; »
+
+### Mesures pour supprimer les oscillations parasites
 
 <left>
-[picture:767:a_parasitaere_schwingungen_parallelwiderstand:Parallel-Widerstand am Transformatur zur Verhinderung von parasitären Schwingungen]
+[picture:767:a_parasitaere_schwingungen_parallelwiderstand:Résistance en parallèle sur le transformateur pour éviter les oscillations parasites]
 </left>
 <right>
-* In VHF-Sendern: Ferrit-Perlen am Emitter des Leistungstransistors (nah am Transistor)
-* In breitbandigen Kurzwellen-Endstufen: Parallel-Widerstand am Transformator zur Bedämpfung
-* Ziel: Verringerung der Schwingneigung des Verstärkers
+* Dans les émetteurs VHF : perles de ferrite sur l’émetteur du transistor de puissance (à proximité du transistor)
+* Dans les étages finals HF à large bande : résistance en parallèle sur le transformateur pour l’amortissement
+* Objectif : réduction de la tendance à osciller de l’amplificateur
 </right>
 
----
-[question:AJ217]
 
 ---
+
+[question:AJ217]
+
+
+---
+
 [question:AF416]

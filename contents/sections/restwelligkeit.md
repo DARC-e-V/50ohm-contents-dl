@@ -1,5 +1,7 @@
-Da keine Schaltung ideal arbeitet, liegt am Lastwiderstand $R_L$ eines Gleichrichters keine vollkommen konstante Gleichspannung an, sondern eine pulsierende Spannung. Sie entsteht aus den aufeinanderfolgenden positiven sinusförmigen Halbwellen und der Glättungswirkung der Kondensatoren. Diesen verbleibenden Wechselspannungsanteil bezeichnet man als Restwelligkeit.
-Ihre Frequenz beträgt $f=\qty{100}{\hertz}$, da auch die negative Halbwelle in den positiven Bereich gespiegelt wird und sich so die Netzfrequenz von $\qty{50}{\hertz}$ verdoppelt. Würde man diese pulsierende Gleichspannung über einen Spannungsteiler in einen Verstärker mit Lautsprecher einspeisen, dann könnte man einen $\qty{100}{\hertz}$ Brummton hören.
+Comme aucun circuit ne fonctionne de manière idéale, une tension continue parfaitement constante ne s'applique à la résistance de charge $R_L$ d'un redresseur, mais une tension pulsatoire. Elle résulte des demi-ondes sinusoïdales positives successives et de l'effet de lissage des condensateurs. Cette composante de tension alternative résiduelle est appelée ondulation résiduelle.
+
+Sa fréquence est de $f=\qty{100}{\hertz}$, car la demi-onde négative est également réfléchie dans la zone positive, doublant ainsi la fréquence du réseau de $\qty{50}{\hertz}$. Si l'on injectait cette tension continue pulsatoire dans un amplificateur avec haut-parleur via un diviseur de tension, on pourrait entendre un bourdonnement à $\qty{100}{\hertz}$.
+
 
 <webonly>
 <margin>
@@ -9,15 +11,18 @@ Ihre Frequenz beträgt $f=\qty{100}{\hertz}$, da auch die negative Halbwelle in 
 
 [question:AD310]
 
-Diese Spannung kann mit einem Oszilloskop betrachtet werden, indem man nur den Wechselspannungsanteil oszilloskopiert (siehe Abbildung [ref:a_AC-Kopplung]: AC-Kopplung des Eingangs).
+
+Cette tension peut être visualisée à l'oscilloscope en n'affichant que la composante alternative (voir figure [ref:a_AC-Kopplung] : couplage AC de l'entrée).
+
 
 <indepth>
-[photo:306:a_AC-Kopplung:AC - DC Kopplung des Oszilloskopeingangs]
-Mit der Taste "GD" wird der Eingang des Oszilloskops auf Null Volt geschaltet.
-Bei nicht gedrückter Taste AC/DC erfolgt eine kapazitive Kopplung des Oszilloskopeingangs und es wird nur der Wechselspannungsanteil des Eingangssignals angezeigt.
-Bei gedrückter Taste AC/DC erfolgt eine galvanische Kopplung des Oszilloskopeingangs und der Gleichspannungsanteil einer Wechselspannung wird auch angezeigt.
+[photo:306:a_AC-Kopplung:Couplage AC - DC de l'entrée de l'oscilloscope]
+Avec la touche « GD », l'entrée de l'oscilloscope est mise à zéro volt.
+En position non enfoncée de la touche AC/DC, un couplage capacitif de l'entrée de l'oscilloscope est activé et seule la composante alternative du signal d'entrée est affichée.
+En position enfoncée de la touche AC/DC, un couplage galvanique de l'entrée de l'oscilloscope est activé et la composante continue d'une tension alternative est également affichée.
 </indepth>
 
-In der Folgenden Frage muss Frequenz als auch die Amplitude der Restwelligkeit bestimmt werden. 
+
+Dans la question suivante, il faut déterminer la fréquence ainsi que l'amplitude de l'ondulation résiduelle.
 
 [question:AD309]

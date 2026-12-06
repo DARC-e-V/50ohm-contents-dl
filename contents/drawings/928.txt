@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Rechteck, das mit einer kreisförmigen Schleife verbunden ist. Rechts von der Verbindungslinie sind mehrere gelbe, abgerundete Linien parallel zueinander dargestellt, die nach rechts strahlen. Auf der Verbindungslinie sind kleine gelbe Pfeile nach links gerichtet.
+Un rectangle relié par une ligne circulaire. À droite de la ligne de connexion sont représentées plusieurs lignes jaunes arrondies parallèles entre elles, rayonnant vers la droite. Sur la ligne de connexion, de petites flèches jaunes pointent vers la gauche.

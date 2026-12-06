@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-1) Kurzfassung: Leeres Koordinatendiagramm mit Zeitachse links und Frequenzachse unten, nur Achsen und Beschriftungen, ohne eingezeichnete Daten.
+1) Résumé : Diagramme de coordonnées vide avec un axe temporel à gauche et un axe de fréquence en bas, ne contenant que les axes et leurs étiquettes, sans données tracées.
 
-2) Detaillierte Beschreibung: Links verläuft eine senkrechte Achse mit drei Beschriftungen: oben „0 s“, in der Mitte „6,5 s“ und unten „13 s“. Unten verläuft eine waagrechte Achse mit drei Beschriftungen: links „f_t + 1 kHz“, mittig „f_t + 5 kHz“ und rechts „f_t + 9 kHz“. Beide Achsen sind als dünne Linien mit kurzen Ticks gezeichnet. Das Innere des Diagramms ist leer; es sind keine Kurven, Balken, Punkte, Symbole oder weiteren Textelemente zu sehen. Hintergrund ist einfarbig hell.
+2) Description détaillée : Un axe vertical est tracé à gauche avec trois étiquettes : en haut « 0 s », au milieu « 6,5 s » et en bas « 13 s ». Un axe horizontal est tracé en bas avec trois étiquettes : à gauche « f_t + 1 kHz », au centre « f_t + 5 kHz » et à droite « f_t + 9 kHz ». Les deux axes sont représentés par de fines lignes avec de courtes marques. L’intérieur du diagramme est vide ; aucune courbe, barre, point, symbole ou autre élément textuel n’est visible. L’arrière-plan est d’une couleur claire uniforme.

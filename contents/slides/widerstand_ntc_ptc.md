@@ -1,15 +1,15 @@
-## Heißleiter
+## Thermistance à coefficient de température négatif (CTN)
 <left>
-* Heißleiter ist ein temperaturabhängiger Widerstand
-* Englisch: Negative Temperature Coefficient Thermistor (*NTC*)
-* Leitet bei *hohen Temperaturen* elektrischen Strom besser
+* Une thermistance à coefficient de température négatif est une résistance dépendant de la température
+* En anglais : Negative Temperature Coefficient Thermistor (*NTC*)
+* Conduit mieux le courant électrique à *hautes températures*
 </left>
 <right>
-[picture:125:e_ntc:Schaltzeichen eines NTC-Widerstands]
+[picture:125:e_ntc:symbole de circuit d'une résistance CTN]
 </right>
 <note>
-* Merkhilfe: Der erste Pfeil die Temperatur an, der zweite Pfeil die Leitfähigkeit
-* Hier: Hohe Temperatur, hohe Leitfähigkeit
+* Astuce : La première flèche indique la température, la deuxième la conductivité
+* Ici : Haute température, haute conductivité
 </note>
 
 ---
@@ -17,19 +17,19 @@
 ---
 [question:EC110]
 ---
-## Kaltleiter
+## Thermistance à coefficient de température positif (CTP)
 
 <left>
-* Kaltleiter ist ein temperaturabhängiger Widerstand
-* Englisch: Positive Temperature Coefficient Thermistor (*PTC*)
-* Leitet bei *tiefen Temperaturen* elektrischen Strom besser
+* Une thermistance à coefficient de température positif est une résistance dépendant de la température
+* En anglais : Positive Temperature Coefficient Thermistor (*PTC*)
+* Conduit mieux le courant électrique à *basses températures*
 </left>
 <right>
-[picture:126:e_ptc:Schaltzeichen eines PTC-Widerstands]
+[picture:126:e_ptc:symbole de circuit d'une résistance CTP]
 </right>
 <note>
-* Merkhilfe: Der erste Pfeil die Temperatur an, der zweite Pfeil die Leitfähigkeit
-* Hier: Tiefe Temperatur, hohe Leitfähigkeit
+* Astuce : La première flèche indique la température, la deuxième la conductivité
+* Ici : Basse température, haute conductivité
 </note>
 ---
 [question:EC111]

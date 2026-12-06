@@ -1,23 +1,22 @@
-Erinnern wir uns zurück. Wir haben zwei wichtige Eigenschaften einer elektrischen Schwingung kennengelernt:
-* *Amplitude:* Der maximale Abstand von der Nulllinie bis zum höchsten oder tiefsten Punkt der Schwingung
-* *Frequenz:* Die Anzahl der Schwingungen pro Zeit, die sich aus der Periodendauer ergibt
+Retournons en arrière. Nous avons appris deux propriétés importantes d’une oscillation électrique :
+* *Amplitude* : l’écart maximal entre la ligne zéro et le point le plus haut ou le plus bas de l’oscillation
+* *Fréquence* : le nombre d’oscillations par unité de temps, qui résulte de la durée d’une période
 
 <margin>
-[picture:790:n_schwingung:Schwingung]
+[picture:790:n_schwingung:Oscillation]
 </margin>
 
 ---
-Beide Eigenschaften kann man beeinflussen, um Träger zu modulieren und so Informationen zu übertragen. Beide Modulationsarten werden im Amateurfunk verwendet, um Sprache, Bilder oder Texte zu übertragen:
-* Amplitudenmodulation (AM), bei der die Amplitude verändert wird
-* Frequenzmodulation (FM), bei der die Frequenz verändert wird
+On peut modifier ces deux propriétés pour moduler une porteuse et ainsi transmettre des informations. Les deux types de modulation sont utilisés en radioamateurisme pour transmettre de la voix, des images ou des textes :
+* la modulation d'amplitude (AM), où l’amplitude est modifiée
+* la modulation de fréquence (FM), où la fréquence est modifiée
 
 <margin>
-[picture:905:n_modulationsarten_am:Bei der Amplitudenmodulation (AM) wird die Amplitude einer elektrischen Schwingung verändert.]
+[picture:905:n_modulationsarten_am:Dans la modulation d'amplitude (AM), l'amplitude d'une oscillation électrique est modifiée.]
 </margin>
 
 <margin>
-[picture:906:n_modulationsarten_fm:Bei der Frequenzmodulation (FM) wird die Schwingungsdauer und somit die Frequenz verändert.]
+[picture:906:n_modulationsarten_fm:Dans la modulation de fréquence (FM), la durée d’une période et donc la fréquence sont modifiées.]
 </margin>
 
-Es gibt auch noch weitere Modulationsarten und Übertragungsverfahren. Auf einige davon werden wir im weiteren Verlauf des Kurses noch eingehen.
-
+Il existe également d’autres types de modulation et procédés de transmission. Nous en aborderons certains au cours de la suite de la formation.

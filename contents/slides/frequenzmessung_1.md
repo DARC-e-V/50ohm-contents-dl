@@ -1,38 +1,38 @@
 <left>
-* Abgleich von Funkgeräten
-* Nach Reparatur oder durch Veränderungen durch Alterung
-* *Frequenzzähler* zur Messung von Oszillatorfrequenzen
+* Réglage des appareils radio
+* Après une réparation ou en raison de modifications dues au vieillissement
+* *Fréquencemètre* pour mesurer les fréquences d'oscillateur
 </left>
 <right>
-[photo:189:e_frequenzzaehler2:Multimeter, das im Frequenzmessbereich $\qty{455}{\kilo\hertz}$ anzeigt. Darüber erscheinen ein Symbol für niedrige Batteriespannung, die Luftfeuchtigkeit und die Temperatur. Diese Werte haben nichts mit der Frequenzmessung zu tun.]
+[photo:189:e_frequenzzaehler2:Multimètre en mode mesure de fréquence affichant $\qty{455}{\kilo\hertz}$. Au-dessus apparaissent un symbole de batterie faible, l'humidité de l'air et la température. Ces valeurs n'ont rien à voir avec la mesure de fréquence.]
 </right>
 
 ---
 [question:EI501]
 ---
 <left>
-* Anzeige der Frequenz
-* Bei älteren Geräten steht hinten ein $10^x$-Multiplikator
+* Affichage de la fréquence
+* Sur les anciens appareils, un multiplicateur $10^x$ est indiqué à l'arrière
 </left>
 <right>
-[photo:187:e_frequenzzaehler1:Display eines Frequenzzählers, der $455 \cdot \qty{10^3}{\hertz}$ anzeigt]
+[photo:187:e_frequenzzaehler1:Écran d'un fréquencemètre affichant $455 \cdot \qty{10^3}{\hertz}$]
 </right>
 <note>
-* $\qty{455}{\kilo\hertz}$ ist häufig eine Zwischenfrequenz von Überlagerungsempfängern
-* Die wird gemessen, wenn der Empfänger auf ein starkes Signal abgestimmt ist
+* $\qty{455}{\kilo\hertz}$ est souvent une fréquence intermédiaire de récepteurs à superhétérodyne
+* Elle est mesurée lorsque le récepteur est accordé sur un signal fort
 </note>
 
 ---
 
 <left>
-* Abgleichanleitung verlangt oft Einstellung bis auf eine bestimmte Abweichung
-* z.B. $\pm\qty{10}{\hertz}$
-* Stellenwert der Ziffern kennen
-* Auf Komma und Einheitenpräfix oder Multiplikator achten
+* Les instructions de réglage demandent souvent un ajustement jusqu'à une certaine tolérance
+* Par exemple $\pm\qty{10}{\hertz}$
+* Connaître la valeur des chiffres
+* Faire attention à la virgule, au préfixe d'unité ou au multiplicateur
 </left>
 <right>
-[picture:793:e_frequenzzaehler_stellen:Diese Anzeige stellt eine Frequenz in $\unit{\mega\hertz}$ dar. Das ist zugleich der Stellenwert der Ziffer vor dem Komma.]
-[picture:104:e_frequenzzaehler_weniger_stellen:Manche Anzeigen eines Frequenzzählers haben weniger Nachkommastellen]
+[picture:793:e_frequenzzaehler_stellen:Cet affichage représente une fréquence en $\unit{\mega\hertz}$. C'est également la valeur de position du chiffre avant la virgule.]
+[picture:104:e_frequenzzaehler_weniger_stellen:Certains affichages de fréquencemètres ont moins de décimales]
 </right>
 
 ---
@@ -41,14 +41,14 @@
 [question:EI503]
 ---
 
-## Wertebereich
+## Plage de valeurs
 
-* Außerhalb des angegebenen Wertebereichs messen Frequenzzähler ungenau oder gar nicht
-* Für höhere Frequenzen gibt es Frequenzteiler
-* Angelegte Frequenz wird durch einen festen Wert geteilt
-* Ergebnis wird als elektrische Schwingung ausgegeben
-* *Vorteiler* genannt, da zwischen Messobjekt und Zähler geschaltet
-* 10:1-Teiler bei $\qty{2,4}{\giga\hertz} \rightarrow \qty{240}{\mega\hertz}$
+* En dehors de la plage de valeurs spécifiée, les fréquencemètres mesurent de manière imprécise ou ne mesurent pas du tout
+* Pour les fréquences élevées, on utilise des diviseurs de fréquence
+* La fréquence appliquée est divisée par une valeur fixe
+* Le résultat est restitué sous forme d'oscillation électrique
+* Appelé *prédiviseur*, car placé entre l'objet mesuré et le fréquencemètre
+* Diviseur 10:1 pour $\qty{2,4}{\giga\hertz} \rightarrow \qty{240}{\mega\hertz}$
 
 ---
 

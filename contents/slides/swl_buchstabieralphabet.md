@@ -1,18 +1,18 @@
-## Internationales Buchstabieralphabet
+## Alphabet phonétique international
 
-* Rufzeichen müssen auch bei schwachen Signalen eindeutig verstanden werden
-* Jedem Buchstaben ist ein festes Wort zugeordnet
-* Im Amateurfunk wird das internationale Buchstabieralphabet verwendet
+* Les indicatifs d’appel doivent être compris sans ambiguïté même avec des signaux faibles
+* Chaque lettre est associée à un mot fixe
+* En radioamateurisme, on utilise l’alphabet phonétique international
 
 <fragment>
-*DL1FLO* wird zu *Delta Lima Eins Foxtrot Lima Oscar*.
+*DL1FLO* devient *Delta Lima Un Foxtrot Lima Oscar*.
 </fragment>
 
---- style="font-size: 0.65em;"
+--- style=« font-size: 0.65em; »
 
-### Das internationale Buchstabieralphabet
+### L’alphabet phonétique international
 
-| c: Buchstabe | l: Wort | c: Buchstabe | l: Wort |
+| c: lettre | l: mot | c: lettre | l: mot |
 | A | Alfa | N | November |
 | B | Bravo | O | Oscar |
 | C | Charlie | P | Papa |
@@ -33,14 +33,14 @@
 
 ---
 
-### Rufzeichenzusätze
+### Compléments d’indicatifs d’appel
 
-* Der Schrägstrich wird als *stroke* gesprochen
-* `/p` wird als *stroke portable* buchstabiert
+* La barre oblique se prononce *stroke*
+* `/p` se prononce *stroke portable*
 
-Beispiel:
+Exemple :
 
-*DN9RO/p* $\rightarrow$ *Delta November Neun Romeo Oscar Stroke portable*
+*DN9RO/p* $\rightarrow$ *Delta November Neuf Romeo Oscar Stroke portable*
 
 ---
 

@@ -13,17 +13,17 @@
     \draw[dotted, gray] (h3) -- (3*\base,3.5) coordinate(hh3) node[midway](caption){};
     \draw[dotted, gray] (h4) -- (4*\base,3.5) coordinate(hh4);
 
-    \draw[DARCorange](caption) node[](){Oberwellen (OW)};
+    \draw[DARCorange](caption) node[](){Harmoniques supérieures (HS)};
 
     \draw[gray, Triangle-Triangle] (hh1) -- (hh2) node[midway, above](){$f_{0}$};
     \draw[gray, Triangle-Triangle] (hh2) -- (hh3) node[midway, above](){$f_{0}$};
     \draw[gray, Triangle-Triangle] (hh3) -- (hh4) node[midway, above](){$f_{0}$};
 
     \draw(5.25,0.0) ;
-    \draw(1*\base,0) node[align=center, anchor=north] () {$f_\text{0}$\\1 Harm.};
-    \draw(2*\base,0) node[align=center, anchor=north] () {1. OW\\2 Harm.};
-    \draw(3*\base,0) node[align=center, anchor=north] () {2. OW\\3 Harm.};
-    \draw(4*\base,0) node[align=center, anchor=north] () {3. OW\\4 Harm.};
+    \draw(1*\base,0) node[align=center, anchor=north] () {$f_\text{0}$\\H1};
+    \draw(2*\base,0) node[align=center, anchor=north] () {1ère HS\\H2};
+    \draw(3*\base,0) node[align=center, anchor=north] () {2ème HS\\H3};
+    \draw(4*\base,0) node[align=center, anchor=north] () {3ème HS\\H4};
 
 	\draw[-Triangle](0.0,0.0) -- (9.0,0.0) node[anchor=west] () {$f$};
 	\draw[-Triangle](0.0,0.0) -- (0.0,4.0) node[anchor=south] () {$A$};

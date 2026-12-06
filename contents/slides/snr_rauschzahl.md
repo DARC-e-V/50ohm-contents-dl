@@ -1,18 +1,18 @@
-## SNR (Signal-to-Noise Ratio)
+## SNR (rapport signal/bruit)
 
-* Verhältnis von Nutzsignal zu Rauschsignal (Noise)
-* Je höher das SNR, desto mehr hebt sich das Signal vom Rauschen ab
+* Rapport entre le signal utile et le signal de bruit
+* Plus le SNR est élevé, plus le signal se distingue du bruit
 
 ---
 [question:AF227]
 ---
-## Rauschzahl
+## Facteur de bruit
 
-* Wird häufig bei HF-Vorverstärkern angegeben
-* Verschlechterung des SNR bei Durchgang des Signals durch den Verstärker
-* Verhältnis von eingehendem SNR zu ausgehendem SNR
-* Rauschmaß: Angabe der Rauschzahl in $\unit{\dB}$
-* Rauschzahl $\num{2}\rightarrow$ Rauschmaß $\qty{3}{\dB}$
+* Souvent indiqué pour les préamplificateurs HF
+* Dégradation du SNR lors du passage du signal dans l'amplificateur
+* Rapport entre le SNR à l'entrée et le SNR à la sortie
+* Mesure du bruit : indication du facteur de bruit en $\unit{\dB}$
+* Facteur de bruit $\num{2}\rightarrow$ mesure du bruit $\qty{3}{\dB}$
 
 ---
 [question:AF228]

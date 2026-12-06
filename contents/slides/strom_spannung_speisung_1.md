@@ -1,56 +1,56 @@
-## Speisewiderstand
+## Résistance d'alimentation
 
-* Eine Antenne wird mit Spannung und Strom gespeist
-* Deren Verhältnis zueinander ergibt den Speisewiderstand
-* Für Leistung müssen immer Spannung <u>und</u> Strom vorhanden sein
-* Wäre eines von beiden 0, erfolgt keine Leistungsabgabe
-* Speisewiderstand hängt vom Ort der Einspeisung ab
+* Une antenne est alimentée en tension et en courant
+* Leur rapport donne la résistance d'alimentation
+* Pour la puissance, il faut toujours que la tension <u>et</u> le courant soient présents
+* Si l'un des deux est égal à 0, il n'y a pas de dissipation de puissance
+* La résistance d'alimentation dépend de la position du point d'alimentation
 
 <note>
-* Ohmsches Gesetz
+* Loi d'Ohm
 </note>
 
 ---
 
-## Stromgespeiste Antennen
+## Antennes alimentées en courant
 
-* Hoher Strom bei vergleichsweise geringer Spannung am Speisepunkt
-* Niedriger Speisewiderstand
-* ca. $\qtyrange{36}{100}{\ohm}$
-* Niederohmiges Verhalten
-
----
-
-## Spannungsgespeiste Antenne
-* Hohe Spannung bei vergleichsweise geringem Strom am Speisepunkt
-* Hoher Speisewiderstand
-* ca. $\qtyrange{1500}{4000}{\ohm}$
-* Hochohmiges Verhalten
+* Courant élevé avec une tension relativement faible au point d'alimentation
+* Faible résistance d'alimentation
+* env. $\qtyrange{36}{100}{\ohm}$
+* Comportement à basse impédance
 
 ---
 
-## Einspeisung am Halbwellendipol
+## Antenne alimentée en tension
+* Tension élevée avec un courant relativement faible au point d'alimentation
+* Résistance d'alimentation élevée
+* env. $\qtyrange{1500}{4000}{\ohm}$
+* Comportement à haute impédance
 
-* Ladungsträger schwingen hin und her
-* In der Mitte werden besonders viele Ladungsträger bewegt $\rightarrow$ Strombauch
-* An den Enden entstehen besonders hohe Spannungen $\rightarrow$ Spannungsbauch
-* Wenige Ladungsträger $\rightarrow$ Stromknoten
-* Keine Spannung $\rightarrow$ Spannungsknoten
+---
+
+## Alimentation d'un dipôle demi-onde
+
+* Les porteurs de charge oscillent d'avant en arrière
+* Au centre, un grand nombre de porteurs de charge se déplacent $\rightarrow$ ventre de courant
+* Aux extrémités, il se produit des tensions particulièrement élevées $\rightarrow$ ventre de tension
+* Peu de porteurs de charge $\rightarrow$ nœud de courant
+* Aucune tension $\rightarrow$ nœud de tension
 
 <note>
-* Grafik auf folgender Seite verdeutlicht es
+* Un graphique sur la page suivante le clarifie
 </note>
 
 ---
 
 <left>
-* Strombauch in der Mitte
-* Spannungsbauch an den Enden
-* Stromknoten an den Enden
-* Spannungsknoten in der Mitte
+* Ventre de courant au centre
+* Ventre de tension aux extrémités
+* Nœud de courant aux extrémités
+* Nœud de tension au centre
 </left>
 <right>
-[picture:787:e_strom_spannung_speisung_dipol:Halbwellendipol mit Spannungs- und Stromverteilung]
+[picture:787:e_strom_spannung_speisung_dipol:Dipôle demi-onde avec répartition de la tension et du courant]
 </right>
 
 ---
@@ -63,17 +63,16 @@
 
 ---
 
-## Endgespeister Halbwellendipol
+## Dipôle demi-onde alimenté à l'extrémité
 
 
 <left>
-* Spannungsgespeiste Antenne
-* Hoher Speisewiderstand
+* Antenne alimentée en tension
+* Résistance d'alimentation élevée
 </left>
 <right>
-[picture:851:e_strom_spannung_speisung_dipol_ende:Halbwellendipol Endgespeist]
+[picture:851:e_strom_spannung_speisung_dipol_ende:Dipôle demi-onde alimenté à l'extrémité]
 </right>
 
 ---
 [question:EG205]
-

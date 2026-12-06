@@ -1,23 +1,23 @@
-## Auswirkung von Reflektoren und Direktoren
+## Effets des réflecteurs et des directeurs
 
-* Reflektoren und Direktoren beeinflussen nicht nur die Richtwirkung, sondern auch den Speisewiderstand einer Yagi‑Uda‑Antenne.
-* Ein Teil der vom Strahler ausgestrahlten Welle wird zurückreflektiert, wodurch sich der Speisewiderstand in Abhängigkeit vom Abstand der Elemente verändert.
+* Les réflecteurs et les directeurs influencent non seulement la directivité, mais aussi l’impédance d’alimentation d’une antenne Yagi‑Uda.
+* Une partie de l’onde émise par le radiateur est réfléchie, ce qui modifie l’impédance d’alimentation en fonction de la distance entre les éléments.
 
 ---
 [question:AG212]
 ---
-### Gewinn und Öffnungswinkel einer Yagi‑Uda‑Antenne
+### Gain et angle d’ouverture d’une antenne Yagi‑Uda
 
-* Mit zunehmender Länge (und damit höherem Gewinn) wird der Öffnungswinkel der Antenne schmaler.
-* Dies folgt dem Energieerhaltungssatz – es kann keine Energie "aus dem Nichts" erzeugt werden.
+* Plus l’antenne est longue (et donc plus son gain est élevé), plus son angle d’ouverture devient étroit.
+* Cela découle du principe de conservation de l’énergie – il n’est pas possible de créer de l’énergie « à partir de rien ».
 
 ---
 [question:AG222]
 ---
-### Kreuzyagi – Erzeugung zirkularer Polarisation
+### Antenne Yagi croisée – génération de polarisation circulaire
 
-* Bei der Kreuzyagi werden zwei Yagi‑Uda‑Antennen um $\qty{90}{\degree}$ zueinander verdreht (z. B. eine horizontal, eine vertikal).
-* Durch Einspeisung eines um $\qty{90}{\degree}$ phasenverschobenen Signals oder Verschiebung einer Antenne um eine Viertelwellenlänge wird zirkulare Polarisation erzeugt.
+* Dans une antenne Yagi croisée, deux antennes Yagi‑Uda sont tournées de $\qty{90}{\degree}$ l’une par rapport à l’autre (par exemple, l’une horizontale, l’autre verticale).
+* En alimentant un signal déphasé de $\qty{90}{\degree}$ ou en décalant une antenne d’un quart de longueur d’onde, on obtient une polarisation circulaire.
 
 ---
 [question:AG126]

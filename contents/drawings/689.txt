@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Das Bild zeigt vier LED-Komponenten unterschiedlicher Größe und Farbe: eine winzige SMD-LED, eine kleine grüne LED, eine mittelgroße gelbe LED und eine große rote LED. Links oben ist ein Schaltsymbol einer Diode mit Pfeil und Text "D" abgebildet. Horizontale und vertikale Linien messen Abstände mit Beschriftungen "1 cm" und "3 mm". Am oberen Rand stehen die Begriffe "Rot", "Gelb" und "Grün"; unten rechts "10 mm".
+L'image montre quatre composants LED de tailles et couleurs différentes : une LED CMS minuscule, une petite LED verte, une LED jaune de taille moyenne et une grande LED rouge. En haut à gauche, un symbole de circuit d'une diode avec une flèche et le texte "D" est représenté. Des lignes horizontales et verticales mesurent des distances avec les annotations "1 cm" et "3 mm". En haut, les termes "Rouge", "Jaune" et "Vert" sont indiqués ; en bas à droite, "10 mm".

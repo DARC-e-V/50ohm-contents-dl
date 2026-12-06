@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Positive Anteile einer sinusförmigen Kurve in einem Koordinatensystem ohne Achsenbeschriftung.
+1) Description brève : Parties positives d'une courbe sinusoïdale dans un système de coordonnées sans étiquetage des axes.
 
-2) Ausführliche Beschreibung: Das Bild zeigt ein Koordinatensystem ohne Achsenbeschriftung. Eine Sinuskurve verläuft von links nach rechts: Sie startet am linken Rand auf der Nulllinie, steigt zu einem Maximum, fällt bis zur Nulllinie zurück, verläuft dort, bis sie wieder zu einem zweiten Maximum ansteigt und wieder zur Nulllinie zurückfällt.
+2) Description détaillée : L'image montre un système de coordonnées sans étiquetage des axes. Une courbe sinusoïdale s'étend de gauche à droite : elle commence à gauche sur la ligne zéro, monte jusqu'à un maximum, redescend à la ligne zéro, reste à ce niveau jusqu'à remonter vers un deuxième maximum, puis redescend à nouveau vers la ligne zéro.

@@ -1,14 +1,14 @@
 <left>
-[picture:734:n_tropo:Troposphärische Inversionsbildung, Schichten unterschiedlicher Temperatur liegen aufeinander, an der Grenze der Schichten werden Funkwellen im VHF-Bereich reflektiert]
+[picture:734:n_tropo:Formation d’inversion troposphérique, couches de températures différentes superposées, les ondes radio sont réfléchies à la frontière entre les couches dans la bande VHF]
 </left>
 <right>
-* Besonderer Effekt in der Troposphäre (ca. $\qty{15}{\kilo\meter}$)
-* *Troposphärische Inversionsbildung* zwischen warmen und kalten Luftschichten
-* Führt zu erheblich größeren Reichweiten im VHF-Bereich ($\qtyrange{800}{1000}{\kilo\meter}$)
-* Tritt hauptsächlich im Frühjahr und Herbst auf
+* Effet particulier dans la troposphère (environ $\qty{15}{\kilo\meter}$)
+* *Formation d’inversion troposphérique* entre couches d’air chaudes et froides
+* Permet d’atteindre des portées considérablement plus grandes dans la bande VHF ($\qtyrange{800}{1000}{\kilo\meter}$)
+* Se produit principalement au printemps et en automne
 </right>
 <note>
-* Ähnlich einer Fata Morgana
+* Similaire à un mirage
 </note>
 
 ---

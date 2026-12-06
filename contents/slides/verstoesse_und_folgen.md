@@ -1,42 +1,42 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alte Fragen entfernt
-%ARK: neue Fragen provisorisch gemäss Kommentar auf der Webseite von YPA eingefügt
-%ARK: Die rechtlichen Aspekte sollten mit Quellen belegt werden.
+### Infractions et conséquences
 
-### Verstöße und Folgen
-
-* Verstöße gegen BAKOM Vorschriften können geahndet werden.
-* Mögliche Massnahmen sind Verwarnungen, Bussen, Beschlagnahmung von Geräten
-* Betriebseinschränkungen oder gar ein Betriebsverbot
+* Les infractions à la loi sur le radioamateurisme (AFuG) ou à l’ordonnance sur le radioamateurisme (AFuV) ne sont pas toujours sanctionnées par des amendes
+* Les radioamateurs sont plus sévèrement touchés lorsque des restrictions d’exploitation, voire une interdiction d’exploitation, leur sont imposées
 
 ---
 
-* Bei fortgesetzten Verstößen kann sogar die Sendekonzession widerrufen werden - die schärfste Waffe des BAKOM
-* Auch nach Widerruf der Zulassung darf man sich weiter Funkamateur nennen, ist aber vom Amateurfunkbetrieb ausgeschlossen
-* Eine Aberkennung des Amateurfunkzeugnisses selbst ist nicht vorgesehen - wer die Prüfung bestanden hat, bleibt Funkamateur
-% ARK: Bitte diese Aussagen überprüfen
----
-[question:VQ001]
----
-[question:VQ002]
----
-[question:VQ003]
----
+* En cas de récidive d’infractions à l’AFuG et à l’AFuV, l’autorisation peut même être révoquée – la mesure la plus radicale de l’OFCOM
+* Même après la révocation de l’autorisation, on peut continuer à se désigner comme radioamateur, mais on est exclu de toute activité radioamateur
+* La suppression du certificat de radioamateur n’est pas prévue – quiconque a réussi l’examen reste radioamateur
 
-Ordnungswidrigkeiten sind:
+---
+[question:VC122]
 
-* Betrieb ohne Zulassung und damit ohne Rufzeichen ("Pirat")
-* Geschäftsmäßiges Erbringen von Telekommunikationsdienstleistungen
-* Nachrichtenübermittlung für und an Dritte
-* Nutzung von Frequenzen ohne Frequenzzuteilung
-* Nutzung von Frequenzen außerhalb der zugeteilten Amateurfunkbänder
-* Überschreiten der zulässigen maximalen Sendeleistung
+---
+[question:VC123]
 
 ---
 
-[question:VQ004]
+Les infractions administratives au sens de la loi sur le radioamateurisme (AFuG), § 9, sont :
+
+* Exploitation sans autorisation et donc sans indicatif d’appel
+* Prestation de services de télécommunications à titre professionnel
+* Transmission de messages pour des tiers ou en provenance de tiers
+
+<fragment>
+L’Office fédéral de la communication peut sanctionner une infraction par une amende.
+</fragment>
+
 ---
-[question:VQ005]
+[question:VC124]
+
 ---
-[question:VQ006]
+[question:VC125]
+
 ---
-[question:VQ007]
+
+* Une infraction administrative au sens de la loi sur les télécommunications (TKG) consiste à utiliser des fréquences sans attribution de fréquence
+* Si un radioamateur émet avec son installation de radioamateur en dehors des bandes de radioamateur qui lui sont attribuées, il utilise la fréquence sans attribution et commet une infraction administrative
+
+---
+[question:VE103]

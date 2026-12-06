@@ -1,36 +1,36 @@
-Die grundsätzliche Idee hinter der Morsetelegrafie, einzelne Zeichen eines Textes zu übermitteln, wird als Telegrafie bezeichnet und wurde stetig weiterentwickelt. Ein Meilenstein war es, Fernschreiber mittels Modem an Funkgeräte anzuschließen. Somit war der Funkfernschreiber erfunden, um automatisiert Texte per Funk zu senden und zu empfangen. Die Abkürzung RTTY des englischen Begriffes radio teletype findet sich immer noch als Bezeichnung wieder. Heute hat die Aufgabe des Funkfernschreibers in der Regel der Computer übernommen. Damit kann man neben dem klassischen RTTY-Verfahren viele andere digitale Übertragungsverfahren benutzen, die auch als Digimodes bezeichnet werden.
+L'idée fondamentale derrière la télégraphie Morse, qui consiste à transmettre des caractères d'un texte, est appelée télégraphie et a été constamment développée. Une étape importante a été l'interconnexion de téléimprimeurs à des appareils radio via un modem. Ainsi, le téléimprimeur radio était né, permettant d'envoyer et de recevoir automatiquement des textes par radio. L'abréviation RTTY, issue de l'anglais radio teletype, est encore utilisée aujourd'hui. Aujourd'hui, c'est généralement l'ordinateur qui a pris en charge la tâche du téléimprimeur radio. Grâce à cela, on peut utiliser, en plus de la méthode classique RTTY, de nombreux autres procédés de transmission numérique, également appelés Digimodes.
 
 <indepth>
-Ein *Fernschreiber* ist ein Gerät, um Nachrichten in Textform mittels elektrischer Signale zu übermitteln.
+Un *téléimprimeur* est un appareil permettant de transmettre des messages sous forme de texte au moyen de signaux électriques.
 </indepth>
 
 <margin>
-[photo:92:n_computersteuerung_funkfernschreiber:Funkfernschreiber]
+[photo:92:n_computersteuerung_funkfernschreiber:Téléimprimeur radio]
 </margin>
 
 ---
 
-Zunächst muss dafür ein geeigneter Computer mit dem Funkgerät verbunden werden. Die Verbindung kann im einfachsten Fall direkt über den Audioanschluss oder die USB-Schnittstelle erfolgen. Man benötigt grundsätzlich eine Audio-Verbindung sowie gegebenenfalls Steuersignale. In Abbildung [ref:n_computersteuerung_verbindungen] sind einige Varianten dargestellt. Ein häufig an Transceivern vorhandener Anschluss für Steuersignale ist die sogenannte CAT-Schnittstelle. CAT steht für Computer Aided Tuning oder Computer Aided Transceiver. Über diese Schnittstelle kannst du den Transceiver steuern und Werte abfragen, beispielsweise Frequenz, Sendeleistung und PTT-Zustand.
+Pour cela, il faut d'abord relier un ordinateur adapté à l'appareil radio. La connexion peut se faire, dans le cas le plus simple, directement via la prise audio ou l'interface USB. Il faut généralement une connexion audio ainsi que, le cas échéant, des signaux de commande. Dans l'illustration [ref:n_computersteuerung_verbindungen], plusieurs variantes sont représentées. Une interface souvent présente sur les émetteurs-récepteurs pour les signaux de commande est l'interface dite CAT. CAT signifie Computer Aided Tuning ou Computer Aided Transceiver. Grâce à cette interface, vous pouvez contrôler l'émetteur-récepteur et interroger des valeurs, par exemple la fréquence, la puissance d'émission et l'état du PTT.
 
 <margin>
-[picture:630:n_computersteuerung_verbindungen:Beispiele für Verbindungen zwischen Computer und Funkgerät]
+[picture:630:n_computersteuerung_verbindungen:Exemples de connexions entre ordinateur et appareil radio]
 </margin>
 
-Durch die Verbindung zwischen Computer und Transceiver kann es aber zu Störungen der übertragenen Signale oder Rückwirkungen des Funkgeräts auf den PC kommen. Verschiedene Digimode-Interfaces als Hardwarelösung vereinfachen den Anschluss und enthalten Maßnahmen gegen derartige Probleme. Solche Interfaces kann man auch für andere Zwecke verwenden, zum Beispiel für Remote-Betrieb oder zum Aufzeichnen des Funkverkehrs mit passender Software. Für einige Verfahren gibt es auch Hardware-Modems, bei denen die Umsetzung zwischen Daten und Audio-Signalen in einem eigenen Gerät erfolgt.
+Cependant, la connexion entre l'ordinateur et l'émetteur-récepteur peut entraîner des perturbations des signaux transmis ou des rétroactions de l'appareil radio sur le PC. Diverses interfaces Digimode en tant que solution matérielle simplifient la connexion et intègrent des mesures contre de tels problèmes. Ces interfaces peuvent également être utilisées à d'autres fins, par exemple pour l'exploitation à distance ou pour enregistrer le trafic radio avec un logiciel adapté. Pour certaines méthodes, il existe également des modems matériels dans lesquels la conversion entre données et signaux audio est effectuée dans un appareil dédié.
 
 [question:NF114]
 [question:NF116]
 
-Es gibt auch noch andere unbeabsichtigte Effekte. Der Computer könnte unerwartet auf Sendung schalten oder Benachrichtigungstöne anderer laufender Programme aussenden. Manchmal hört man beispielsweise, wie andere Funkamateure versehentlich den Startsound des Betriebssystems aussenden. Wenn das Funkgerät unerwartet sendet, können eventuell Menschen gefährdet werden, die gerade an der Antennenanlage arbeiten oder sich zufällig in deren direkter Umgebung befinden.
+Il existe également d'autres effets involontaires. L'ordinateur pourrait passer en émission de manière inattendue ou émettre des sons de notification d'autres programmes en cours d'exécution. Parfois, on entend par exemple d'autres radioamateurs émettre accidentellement le son de démarrage du système d'exploitation. Si l'appareil radio émet de manière inattendue, des personnes travaillant sur l'installation d'antenne ou se trouvant par hasard dans son environnement direct pourraient être mises en danger.
 
 [question:NF117]
 
 ---
 
-Für einige Übertragungsverfahren ist der Mikrofonanschluss des Funkgeräts ungeeignet, da die nachfolgenden Verstärker- und Filterstufen für Sprache optimiert sind und verschieden hohe bzw. tiefe Töne unterschiedlich behandelt werden. Deshalb haben Funkgeräte oft einen eigenen analogen Datenanschluss, der zum Beispiel mit DATA oder 9600 beschriftet ist. Durch die Verwendung dieses speziellen Anschlusses werden bestimmte Verstärker- und Filterstufen umgangen und Signale möglichst verzerrungsfrei übertragen.
+Pour certaines méthodes de transmission, la prise micro de l'appareil radio n'est pas adaptée, car les étages d'amplification et de filtrage suivants sont optimisés pour la parole et traitent différemment les tons aigus ou graves. C'est pourquoi les appareils radio disposent souvent d'une propre prise de données analogique, marquée par exemple par DATA ou *9600*. En utilisant cette prise spécifique, certains étages d'amplification et de filtrage sont contournés et les signaux sont transmis avec un minimum de distorsion.
 
 <indepth>
-Die Bezeichnung *9600* kommt daher, dass dieser Anschluss für das früher viel verwendete Packet-Radio eingeführt wurde, damit Daten mit $\qty{9600}{\baud}$ übertragen werden konnten. Heute wird der Anschluss z. B. für digitale Sprachübertragung benutzt und teils auch mit höherer Geschwindigkeit betrieben.
+La désignation 9600 vient du fait que cette prise a été introduite pour le Packet-Radio, largement utilisé auparavant, afin de transmettre des données à $\qty{9600}{\baud}$. Aujourd'hui, cette prise est par exemple utilisée pour la transmission numérique de la voix et peut également fonctionner à des vitesses plus élevées.
 </indepth>
 
 [question:NF115]

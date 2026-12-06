@@ -1,50 +1,50 @@
-## Erregerantennen im Parabolspiegel
+## Antennes d'excitation dans un réflecteur parabolique
 <left>
-[picture:850:a_parabolspiegel_schnitt:Schnitt durch einen Parabolspiegel mit Antenne]
+[picture:850:a_parabolspiegel_schnitt:Coupe d'un réflecteur parabolique avec antenne]
 </left>
 <right>
-* Im Punkt vor dem Parabolspiegel werden die Erregerantennen platziert
-* Helixantennen, die eine zirkulare Polarisation erzeugen, eignen sich besonders für den Mikrowellenbereich
+* Les antennes d'excitation sont placées au point focal devant le réflecteur parabolique
+* Les antennes hélicoïdales, qui génèrent une polarisation circulaire, sont particulièrement adaptées pour la gamme des micro-ondes
 </right>
 
 ---
-## Hornstrahler und Hohlleiter
+## Antennes cornet et guides d'ondes
 <left>
-Bild eines Hornstrahlers folgt
+Image d'une antenne cornet à suivre
 </left>
 <right>
-* Hornstrahler können mit einem Hohlleiter gespeist werden
-* In Hohlleitern, also Metallrohren, wird die Mikrowellenenergie durch Reflexion an den Außenwänden geführt
+* Les antennes cornet peuvent être alimentées par un guide d'onde
+* Dans les guides d'ondes, c'est-à-dire des tubes métalliques, l'énergie des micro-ondes est guidée par réflexion sur les parois extérieures
 </right>
 
 ---
-## Hohlleiter im Detail
+## Les guides d'ondes en détail
 
-* Hohlleiter leiten Mikrowellen, indem sie diese an ihren metallischen Außenwänden reflektieren
-* Dadurch gelangt die Welle in ein Horn, aus dem sie abgestrahlt oder in den Hohlleiter eingespeist wird
+* Les guides d'ondes guident les micro-ondes en les réfléchissant sur leurs parois métalliques extérieures
+* Ainsi, l'onde parvient dans un cornet, d'où elle est rayonnée ou injectée dans le guide d'onde
 
 ---
 [question:AG225]
 ---
-## Gewinn eines Parabolspiegels
+## Gain d'un réflecteur parabolique
 
 $g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}$
 
-* Berechnung mit der Formel in der Formelsammlung
-* Abhängig vom Durchmesser
-* Üblicherweise sehr hoher Gewinn
+* Calcul à l'aide de la formule dans le recueil de formules
+* Dépend du diamètre
+* Gain généralement très élevé
 
 ---
 [question:AG226]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 <left>
-* gegeben: $d = \qty{30}{\centi\meter}$
-* gegeben: $\eta_{eff} = 1$
+* donné : $d = \qty{30}{\centi\meter}$
+* donné : $\eta_{eff} = 1$
 </left>
 <right>
-* gegeben: $f = \qty{5,7}{\giga\hertz}$
-* gesucht: $g_i$
+* donné : $f = \qty{5,7}{\giga\hertz}$
+* recherché : $g_i$
 </right>
 
 <fragment>
@@ -56,14 +56,14 @@ $\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\
 ---
 [question:AG227]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 <left>
-* gegeben: $d = \qty{80}{\centi\meter}$
-* gegeben: $\eta_{eff} = 1$
+* donné : $d = \qty{80}{\centi\meter}$
+* donné : $\eta_{eff} = 1$
 </left>
 <right>
-* gegeben: $f = \qty{5,7}{\giga\hertz}$
-* gesucht: $g_i$
+* donné : $f = \qty{5,7}{\giga\hertz}$
+* recherché : $g_i$
 </right>
 
 <fragment>
@@ -75,14 +75,14 @@ $\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\
 ---
 [question:AG228]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 <left>
-* gegeben: $d = \qty{80}{\centi\meter}$
-* gegeben: $\eta_{eff} = 1$
+* donné : $d = \qty{80}{\centi\meter}$
+* donné : $\eta_{eff} = 1$
 </left>
 <right>
-* gegeben: $f = \qty{10,4}{\giga\hertz}$
-* gesucht: $g_i$
+* donné : $f = \qty{10,4}{\giga\hertz}$
+* recherché : $g_i$
 </right>
 
 <fragment>
@@ -94,14 +94,14 @@ $\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\
 ---
 [question:AG229]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 <left>
-* gegeben: $d = \qty{120}{\centi\meter}$
-* gegeben: $\eta_{eff} = 1$
+* donné : $d = \qty{120}{\centi\meter}$
+* donné : $\eta_{eff} = 1$
 </left>
 <right>
-* gegeben: $f = \qty{10,4}{\giga\hertz}$
-* gesucht: $g_i$
+* donné : $f = \qty{10,4}{\giga\hertz}$
+* recherché : $g_i$
 </right>
 
 <fragment>

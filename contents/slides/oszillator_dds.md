@@ -1,20 +1,20 @@
-[picture:438:a_oszillator_dds:Blockschaltung zu Direkte digitale Synthese]
+[picture:438:a_oszillator_dds:schéma bloc de la synthèse numérique directe]
 
-* Erzeugung periodischer, bandbegrenzter Signale mit hoher Frequenzauflösung
-* Stand der Technik zur Signalerzeugung
-* Frequenz ist sehr fein einstellbar
-* FM und PM kann direkt erzeugt werden
+* Génération de signaux périodiques à bande limitée avec une haute résolution en fréquence
+* Technique de pointe pour la génération de signaux
+* La fréquence est réglable avec une grande précision
+* La modulation de fréquence (FM) et de phase (PM) peut être générée directement
 
---- style="font-size: smaller;"
-[picture:438:a_oszillator_dds:Blockschaltung zu Direkte digitale Synthese]
+--- style=« font-size: smaller; »
+[picture:438:a_oszillator_dds:schéma bloc de la synthèse numérique directe]
 
-* Taktgenerator mit fester Frequenz lässt einen Adresszähler hochzählen
-* Bei Überlauf startet der Adresszähler von vorne
-* Aus einer Sinus-Lookup-Table wird ein vordefinierter digitaler Sinuswert herausgegeben
-* Dieser Wert wird über ein Register in einem D/A-Wandler in ein analoges Signal umgewandelt
+* Un générateur d'horloge à fréquence fixe incrémente un compteur d'adresses
+* En cas de dépassement, le compteur d'adresses redémarre depuis le début
+* Une table de consultation de sinus fournit une valeur de sinus numérique prédéfinie
+* Cette valeur est convertie en un signal analogique via un registre et un convertisseur numérique-analogique (DAC)
 
 <note>
-Funktionsprinzip nicht prüfungsrelevant, nur das Blockschaltbild ist zu erkennen
+Le principe de fonctionnement n'est pas pertinent pour l'examen, seul le schéma bloc doit être reconnu
 </note>
 
 ---

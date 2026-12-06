@@ -1,13 +1,13 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung:
-Schaltplan mit einem Bipolartransistor, mehreren Widerständen und Kondensatoren, beschrifteten Größen UE, UA, IB, IC und UCE sowie zwei kleinen Zeitdiagrammen für UE(t) und IB(t).
+1) Résumé court :
+Schéma électrique avec un transistor bipolaire, plusieurs résistances et condensateurs, des grandeurs étiquetées UE, UA, IB, IC et UCE ainsi que deux petits diagrammes temporels pour UE(t) et IB(t).
 
-2) Detaillierte Beschreibung:
-- Oben und unten verlaufen horizontale Leitungen; rechts sind offene Klemmen mit den Zeichen „+“ (oben) und „–“ (unten). In der linken und rechten Bildhälfte stehen große, nach unten gerichtete Pfeile mit den Beschriftungen „UE“ (links) und „UA“ (rechts).
-- In der Mitte befindet sich ein Bipolartransistor in einem Kreis. Links am Transistor liegt die Basis; dorthin zeigt ein Pfeil mit der Beschriftung „IB“. Rechts oben am Transistor ist der Kollektor; daneben ein nach unten gerichteter Pfeil mit „IC“. Rechts vom Transistor verläuft ein senkrechter Pfeil nach unten mit der Beschriftung „UCE“.
-- Kollektorzweig: Vom Kollektorknoten führt ein Widerstand nach oben zur positiven Schiene. Vom selben Knoten geht ein Kondensator nach rechts zu einer offenen Klemme (Ausgang).
-- Emitterzweig: Der Emitter ist nach unten über einen Widerstand mit der unteren Schiene verbunden; parallel zu diesem Widerstand ist ein Kondensator zur unteren Schiene geschaltet. Am unteren Knoten ist ein Massesymbol eingezeichnet.
-- Basisbeschaltung: Der Eingang links ist eine offene Klemme; von dort führt ein in Reihe liegender Kondensator zum Basisknoten. Vom Basisknoten gehen zwei Widerstände ab: einer nach oben zur positiven Schiene, einer nach unten zur unteren Schiene (Spannungsteiler).
-- Verbindungspunkte sind als ausgefüllte Knotenpunkte dargestellt.
-- Unten sind zwei kleine Diagramme: links ein sinusförmiger Verlauf mit den Achsenbeschriftungen „UE“ (vertikal, Pfeil nach oben) und „t“ (horizontal, Pfeil nach rechts); rechts ein wellenförmiger Verlauf mit den Achsenbeschriftungen „IB“ (vertikal, Pfeil nach oben) und „t“ (horizontal, Pfeil nach rechts).
+2) Description détaillée :
+- En haut et en bas, des lignes horizontales parcourent le schéma ; à droite, des bornes ouvertes sont marquées par les signes « + » (en haut) et « – » (en bas). Dans la moitié gauche et droite de l'image, de grandes flèches dirigées vers le bas portent les étiquettes « UE » (à gauche) et « UA » (à droite).
+- Au centre se trouve un transistor bipolaire dans un cercle. À gauche du transistor se trouve la base ; une flèche y pointe avec l'étiquette « IB ». En haut à droite du transistor se trouve le collecteur ; à côté, une flèche dirigée vers le bas porte l'étiquette « IC ». À droite du transistor, une flèche verticale dirigée vers le bas porte l'étiquette « UCE ».
+- Branche du collecteur : depuis le nœud du collecteur, une résistance monte vers la barre positive. Depuis ce même nœud, un condensateur part vers la droite vers une borne ouverte (sortie).
+- Branche de l'émetteur : l'émetteur est relié vers le bas à la barre inférieure par une résistance ; un condensateur est monté en parallèle avec cette résistance vers la barre inférieure. Au nœud inférieur, un symbole de masse est dessiné.
+- Circuit de base : l'entrée à gauche est une borne ouverte ; depuis celle-ci, un condensateur en série mène au nœud de la base. Depuis le nœud de la base partent deux résistances : l'une monte vers la barre positive, l'autre descend vers la barre inférieure (diviseur de tension).
+- Les points de connexion sont représentés par des nœuds pleins.
+- En bas, deux petits diagrammes : à gauche, une courbe sinusoïdale avec les étiquettes d'axe « UE » (vertical, flèche vers le haut) et « t » (horizontal, flèche vers la droite) ; à droite, une courbe ondulée avec les étiquettes d'axe « IB » (vertical, flèche vers le haut) et « t » (horizontal, flèche vers la droite).

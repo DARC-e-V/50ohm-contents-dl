@@ -1,24 +1,24 @@
-Die Frequenz eines Oszillators ist stets von der Umgebungstemperatur abhängig, da sich die Eigenschaften der verwendeten Bauelemente mit der Temperatur verändern. Bei Transistoren und Dioden betrifft dies beispielsweise den Verstärkungsfaktor, die Schwellspannung und die Kapazitäten. Auch passive Bauelemente wie Kondensatoren, Widerstände und insbesondere Schwingquarze weisen temperaturabhängige elektrische Eigenschaften auf.
+La fréquence d'un oscillateur dépend toujours de la température ambiante, car les caractéristiques des composants utilisés varient avec la température. Pour les transistors et les diodes, cela concerne par exemple le facteur d'amplification, la tension de seuil et les capacités. Même les composants passifs comme les condensateurs, les résistances et en particulier les oscillateurs à quartz présentent des propriétés électriques dépendant de la température.
 
-Um die Frequenz eines Oszillators möglichst stabil zu halten, sollte er im Gerät gut von anderen Wärme- und Kältequellen möglichst thermisch abgeschirmt werden. Dies kann z.B. durch einen möglichst großen Abstand zu internen und externen Wärme- und Kältequellen sowie Luftströmungen erfolgen. Zudem ist ein Quarzoszillator gegenüber einem RC-, LC- oder VCO-Oszillator vorzuziehen, da er aufgrund der hohen Güte des Quarzes eine deutlich höhere Frequenzstabilität aufweist.
+Pour maintenir la fréquence d'un oscillateur aussi stable que possible, il doit être bien isolé thermiquement des autres sources de chaleur ou de froid dans l'appareil. Cela peut être réalisé, par exemple, en le plaçant à une distance suffisante des sources internes et externes de chaleur ou de froid ainsi que des courants d'air. De plus, un oscillateur à quartz est à privilégier par rapport à un oscillateur RC, LC ou VCO, car il offre une stabilité de fréquence bien supérieure grâce à la haute qualité du quartz.
 
 [question:AF215]
 
-Es gibt verschiedene arten von Quarzoszillatoren, die sich in ihrer Frequenzstabilität unterscheiden:
+Il existe différents types d'oscillateurs à quartz, qui diffèrent par leur stabilité en fréquence :
 
-* Der einfachste Quarzoszillator (vgl. Abbildung [ref:a_xo]) wird als *XO* bezeichnet, kurz für Crystal Oscillator.
-* Ein *TCXO* (Temperature Compensated Crystal Oscillator) gleicht Temperatureinflüsse durch zusätzliche Bauelemente in der Oszillatorschaltung aus, sodass sich deren temperaturabhängige Effekte innerhalb des üblichen Betriebstemperaturbereichs weitgehend gegenseitig kompensieren.
-* Ein *OCXO* (Oven-Controlled Crystal Oscillator) stabilisiert die Temperatur des Quarzoszillators mithilfe einer geregelten Heizung. Dazu befindet sich der Oszillator in einem thermisch isolierten Gehäuse, das ihn weitgehend vor äußeren Wärme- und Kälteeinflüssen schützt. Von den genannten Oszillatortypen bietet der OCXO die höchste Frequenzstabilität. 
+* L'oscillateur à quartz le plus simple (voir figure [ref:a_xo]) est appelé *XO*, abréviation de Crystal Oscillator.
+* Un *TCXO* (Temperature Compensated Crystal Oscillator) compense les effets de la température à l'aide de composants supplémentaires dans le circuit de l'oscillateur, de sorte que leurs effets dépendant de la température s'annulent largement dans la plage de température de fonctionnement habituelle.
+* Un *OCXO* (Oven-Controlled Crystal Oscillator) stabilise la température de l'oscillateur à quartz à l'aide d'un chauffage régulé. Pour cela, l'oscillateur est placé dans un boîtier thermiquement isolé, qui le protège largement des influences thermiques externes. Parmi les types d'oscillateurs mentionnés, l'OCXO offre la plus grande stabilité de fréquence.
 
 <margin>
-[photo:333:a_xo:XO Quarzoszillator mit $\qty{433,75}{\mega\hertz}$]
-[photo:337:a_ocxo:OCXO Quarzoszillator mit $\qty{10}{\mega\hertz}$]
+[photo:333:a_xo:Oscillateur à quartz XO à $\qty{433,75}{\mega\hertz}$]
+[photo:337:a_ocxo:Oscillateur à quartz OCXO à $\qty{10}{\mega\hertz}$]
 </margin>
 
 [question:AD602]
 [question:AD603]
 [question:AD605]
 
-Insbesondere beim Betrieb auf hohen Frequenzen ist die Frequenzstabilität des Referenzoszillators von Transceivern, Transvertern und Konvertern bei Nutzung von Übertragungsverfahren, die empfindlich auf Frequenzabweichungen reagieren, sehr wichtig. Zum Erreichen der hohen Ausgangs- oder Empfangsfrequenzen findet geräteintern eine Frequenzvervielfachung des Referenzoszillators statt. Hierdurch wirken sich Frequenzabweichungen des Referenzoszillators multiplikativ auf die Sende- oder Empfangsfrequenzen aus, was zu hohen Frequenzabweichungen und Frequenzinstabilitäten (z.B. Wandern des Sende- oder Empfangssignals) führen kann. Daher sollte z. B. auf dem $\qty{3}{\centi\meter}$-Band bzw. $\qty{10}{\giga\hertz}$-Band mindestens ein TCXO verwendet werden.
+En particulier lors de l'utilisation de procédés de transmission sensibles aux écarts de fréquence, la stabilité en fréquence de l'oscillateur de référence des émetteurs-récepteurs, des transverters et des convertisseurs est très importante, surtout pour les fréquences élevées. Pour atteindre les fréquences de sortie ou de réception élevées, une multiplication de fréquence de l'oscillateur de référence est effectuée en interne dans l'appareil. Ainsi, les écarts de fréquence de l'oscillateur de référence se répercutent de manière multiplicative sur les fréquences d'émission ou de réception, ce qui peut entraîner des écarts et des instabilités de fréquence élevés (par exemple, dérive du signal d'émission ou de réception). C'est pourquoi, sur la bande des $\qty{3}{\centi\meter}$ (soit $\qty{10}{\giga\hertz}$), il est recommandé d'utiliser au moins un TCXO.
 
 [question:AD604]

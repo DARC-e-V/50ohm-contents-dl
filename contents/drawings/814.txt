@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Schaltplan mit drei Widerständen, bezeichnet als R1, R2 und R3. R1 und R2 sind in Reihe geschaltet, R3 ist parallel zu diesen beiden. Verbindungen sind mit Linien dargestellt, zwei Anschlusspunkte sind links und rechts außen.
+[schéma électrique] avec trois [résistance]s, désignées R1, R2 et R3. R1 et R2 sont montées en série, R3 est montée en parallèle avec ces deux-là. Les connexions sont représentées par des lignes, deux points de connexion sont situés à l’extérieur, à gauche et à droite.

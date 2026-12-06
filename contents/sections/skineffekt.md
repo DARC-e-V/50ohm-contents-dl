@@ -1,7 +1,7 @@
-Nicht nur ein ggf. vorhandenes Dielektrikum, sondern auch ohmsche Verluste im Metall des Leiters tragen zu Verlusten auf Speiseleitungen bei. Diese ohmschen Verluste nehmen bei steigender Frequenz ebenfalls zu, da bei steigender Frequenz der Strom zunehmend nur noch auf der Oberfläche des Leiters fließt. Diesen Effekt nennen wir "Skineffekt" vom englischen Wort "skin" für "Haut". Man spricht auch von einer Stromverdrängung zur Leiteroberfläche. Deshalb verwendet man manchmal versilberten Draht, ein Kupferrohr oder Hochfrequenzlitze, die aus vielen, gegeneinander isolierten Einzeldrähten besteht.
+Ce ne sont pas seulement les matériaux diélectriques éventuellement présents, mais aussi les pertes ohmiques dans le métal du conducteur qui contribuent aux pertes sur les lignes d’alimentation. Ces pertes ohmiques augmentent également avec la fréquence, car à fréquence élevée, le courant ne circule plus que sur la surface du conducteur. Cet effet est appelé « effet de peau » (du mot anglais « skin », qui signifie « peau »).
 
 <indepth>
-Die *Ursache des Skineffekts* ist, dass elektromagnetische Felder hoher Frequenz nicht tief in einen metallischen Leiter eindringen können, da sie dem Feld entgegenwirkende Ströme in den Leiter induzieren. Im Falle idealer Leiter wären diese im Inneren stets vollkommen feldfrei, und der Strom würde nur auf der Oberfläche fließen.
+La *cause de l’effet de peau* réside dans le fait que les champs électromagnétiques à haute fréquence ne peuvent pas pénétrer profondément dans un conducteur métallique, car ils induisent dans le conducteur des courants qui s’opposent au champ. Dans le cas de conducteurs idéaux, le champ à l’intérieur serait toujours nul et le courant ne circulerait que sur la surface.
 </indepth>
 
 [question:AG318]

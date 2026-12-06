@@ -1,1 +1,1 @@
-Unsere Ausbildungspaten sind erfahrene Funkamateure, die dich gerne unterstützen. Sie können mit dir auch praktischen Funkbetrieb üben.
+Nos parrains de formation sont des radioamateurs expérimentés qui se feront un plaisir de t'accompagner et de t'aider à pratiquer la radio.

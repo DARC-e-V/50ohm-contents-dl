@@ -1,16 +1,16 @@
-Die Automatische Verstärkungsregelung *(Automatic-Gain-Control, kurz AGC)* sorgt in Empfängern dafür, dass das NF-Ausgangssignal (Empfangslautstärke) auch bei schwankendem HF-Eingangssignal am Empfänger (z.B. wegen Fading) nahezu konstant bleibt und Lautstärke-Schwankungen verringert werden. Hierbei wird der Empfangspegel am Ausgang des Empfängerzweigs erfasst und die HF-Verstärkung entsprechend geregelt, so dass die Empfangslautstärke nach der Demodulation hierdurch beeinflusst werden kann. Hierbei ist die AGC nicht zu verwechseln mit der ALC (Automatic-Level-Control), welche sich im Sendezweig befindet.
+La régulation automatique du gain *(Automatic Gain Control, AGC)* permet, dans les récepteurs, de maintenir le signal audio de sortie (volume de réception) presque constant malgré les variations du signal HF d'entrée (par exemple dues au fading). Elle réduit ainsi les fluctuations de volume. Pour cela, le niveau de réception est mesuré à la sortie de la branche réceptrice et le gain HF est ajusté en conséquence, influençant ainsi le volume après démodulation. Il ne faut pas confondre l'AGC avec l'ALC (Automatic Level Control), qui se trouve dans la branche d'émission.
 
 <margin>
-[picture:1055:e_agc:AGC im Überlagerungsempfänger]
+[picture:1055:e_agc:AGC dans un récepteur superhétérodyne]
 </margin>
 
 ---
 
-Die AGC kann, je nach Empfängerausstattung, bzgl. Ihres Ansprechverhaltens (Ansprechzeit, Abfallzeit) angepasst werden. Übliche Bezeichnungen hierfür sind AGC Slow, AGC Normal, AGC Fast, welche das zeitliche Ansprechverhalten skizzieren. Die Einstellung AGC-Slow oder Normal ist hierbei normalerweise für SSB-Betrieb sinnvoll. Bei Betrieb in Telegrafie (CW) ist normalerweise die Einstellung AGC-Fast oder Normal sinnvoll, damit hierbei starke Signale nicht schwache Signale überdecken können und die Regelung schnell nachführt. Für digitale Übertragungsverfahren kann es ggf. sinnvoll sein die AGC zu deaktivieren.
+Selon l'équipement du récepteur, l'AGC peut être ajustée en termes de comportement de réponse (temps de montée, temps de descente). Les réglages courants sont AGC Slow, AGC Normal et AGC Fast, qui décrivent le comportement temporel. Le réglage AGC Slow ou Normal est généralement adapté pour le trafic en BLU. Pour la télégraphie (CW), le réglage AGC Fast ou Normal est généralement recommandé afin que les signaux forts n'écrasent pas les signaux faibles et que la régulation suive rapidement. Pour les modes de transmission numériques, il peut être judicieux de désactiver l'AGC.
 
 [question:EF211]
 [question:EF212]
 
 <tip>
-Die AGC kann bei manchen Empfängern auch komplett deaktiviert werden. Dann ist eine Steuerung der HF-Verstärkung z.B. manuell durch Veränderung des RF-Gain-Reglers möglich. Dies ist jedoch nur für besondere Anwendungen (z.b. Übersteuerung des HF-Eingangsteils aufgrund von starken Signalen) sinnvoll, sowie ggf. für digitale Übertragungsverfahren.
+Sur certains récepteurs, l'AGC peut être entièrement désactivée. Il est alors possible de régler manuellement le gain HF via le contrôle RF-Gain. Cette option n'est utile que pour des applications particulières (par exemple, éviter la surmodulation de l'étage d'entrée HF due à des signaux puissants) ou éventuellement pour les modes de transmission numériques.
 </tip>

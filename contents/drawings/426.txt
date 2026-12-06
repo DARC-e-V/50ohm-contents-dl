@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Schaltplan zeigt eine vertikale Anordnung von elektrischen Komponenten: oben ist ein Pluszeichen, gefolgt von einem Knotenpunkt. Eine Diode ist unten links mit der Spitze nach links ausgerichtet. Rechts daneben ist ein Rechteck mit einem Dreieckssymbol, verbunden mit einer gestrichelten Linie nach rechts. Unten ist ein Kreis mit einem Pfeil im Inneren, der nach unten zeigt. Die vertikalen Leitungen verbinden die Komponenten miteinander.
+Un schéma électrique montre une disposition verticale de composants électriques : en haut se trouve un signe plus, suivi d'un nœud. Une diode est située en bas à gauche, orientée vers la gauche. À sa droite se trouve un rectangle avec un symbole triangulaire, relié par une ligne pointillée vers la droite. En bas se trouve un cercle avec une flèche à l'intérieur, orientée vers le bas. Les conducteurs verticaux relient les composants entre eux.

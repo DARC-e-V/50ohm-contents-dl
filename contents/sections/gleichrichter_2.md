@@ -1,47 +1,44 @@
-Wie bereits im Abschnitt [sec:gleichrichter_1] gezeigt, lässt eine einzelne Diode nur die positive Halbwelle durch. Damit daraus eine nutzbare Gleichspannung entsteht, wird zusätzlich mindestens ein Kondensator benötigt, der die pulsierende Ausgangsspannung glättet (siehe Schaltung [ref:a_einweggleichrichtung_c]).
+**EN TRAITEMENT**
+**TODO: Insérer simulation : https://tinyurl.com/22m65xlw**
+
+
+Comme déjà montré dans la section [sec:gleichrichter_1], une seule diode ne laisse passer que la demi-onde positive. Pour qu'une tension continue utilisable en résulte, au moins un condensateur supplémentaire est nécessaire, qui lisse la tension de sortie pulsante (voir le circuit [ref:a_einweggleichrichtung_c]).
 
 <margin>
-[picture:795:a_einweggleichrichtung_c:Einweggleichrichtung mit Kondensator]
+[picture:795:a_einweggleichrichtung_c:Redressement simple alternance avec condensateur]
 </margin>
 
 ---
 
-Bei der positiven Halbwelle leitet die Diode $D$ und lässt Strom fließen. In dieser Zeit lädt sich der Kondensator $C_L$ auf den Spitzenwert der Wechselspannung auf. Zum Zeitpunkt der negativen Halbwelle sperrt die Diode $D$ den Strom und der Kondensator $C_L$ entlädt sich über den Lastwiderstand $R_L$.
+Pendant la demi-onde positive, la diode $D$ conduit et laisse le courant circuler. Pendant ce temps, le condensateur $C_L$ se charge jusqu'à la valeur de crête de la tension alternative. Au moment de la demi-onde négative, la diode $D$ bloque le courant et le condensateur $C_L$ se décharge à travers la résistance de charge $R_L$.
 
-Somit stellt sich am Lastwiderstand $R_L$ eine leicht pulsierende Gleichspannung $U_L$ ein (vgl. Abb.[ref:a_Restwelligkeit]). Um so größer die Kapazität des Kondensator ist, desto gleichmäßiger wird die Gleichspannung am Lastwiderstand geglättet.
+Ainsi, une tension continue légèrement pulsante $U_L$ s'établit aux bornes de la résistance de charge $R_L$ (cf. fig.[ref:a_Restwelligkeit]). Plus la capacité du condensateur est grande, plus la tension continue aux bornes de la résistance de charge est lissée de manière uniforme.
 
 <margin>
-[picture:75:a_Restwelligkeit:Welligkeit der Ausgangsgleichspannung $U_L$]
+[picture:75:a_Restwelligkeit:Ondulation de la tension de sortie continue $U_L$]
 </margin>
 
-Bei der Bemessung von Diode und Kondensator müssen wir jedoch wissen, dass die Trafo-Spannungen als Effektivspannungen $U_{\mathrm{eff}}$ angegeben werden. Somit müssen wir die Spitzenspannung $\hat{U}$ vorher bestimmen.
+Pour le dimensionnement de la diode et du condensateur, nous devons cependant savoir que les tensions du transformateur sont indiquées comme tensions efficaces $U_{\mathrm{eff}}$. Nous devons donc d'abord déterminer la tension de crête $\hat{U}$.
 
 $\hat{U} = \sqrt{2} \cdot U_{\mathrm{eff}}$
 
-Wenn an einem Transformator z. B. die Spannung $U_a = \qty{15}{\volt}$ angegeben ist, rechnen wir:
+Si, par exemple, la tension $U_a = \qty{15}{\volt}$ est indiquée sur un transformateur, nous calculons :
 
 $\hat{U} = \sqrt{2} \cdot U_{\mathrm{eff}} = \sqrt{2} \cdot \qty{15}{\volt} = \qty{21,21}{\volt}$
 
-Somit wird sich ohne Last eine Leerlaufspitzenspannung von ca. $\qty{21}{\volt}$ einstellen.
+Ainsi, sans charge, une tension de crête à vide d'environ $\qty{21}{\volt}$ s'établira.
 
 [question:AD302]
 
-Bei nachfolgender Frage müssen wir das Übersetzungsverhältnis vom Trafo anwenden, um unsere Ausgangsspannung zu ermitteln. Wir setzten also für die effektive Eingangsspannung $U_{\mathrm{eff}}$ ein zwanzigstel der Trafoeingangsspannung von $\qty{230}{\volt}$ ein. Von der Spitzenspannung können wir dann die Hälfte der Spannung nochmal addieren um den Sicherheitsaufschlag zu berücksichtigen.
+Pour la question suivante, nous devons appliquer le rapport de transformation du transformateur pour déterminer notre tension de sortie. Nous substituons donc pour la tension d'entrée efficace $U_{\mathrm{eff}}$ un vingtième de la tension d'entrée du transformateur de $\qty{230}{\volt}$. À partir de la tension de crête, nous pouvons alors ajouter la moitié de la tension à nouveau pour prendre en compte la marge de sécurité.
 
 [question:AD303]
 
-Für die Lösung der folgenden Aufgabe müssen wir erkennen, dass der Spitzenwert der negativen Halbwelle und die Kondensatorspannung sich addieren und die Diode in Sperrrichtung belasten. Dies ist die höchste Spannung, die an der Diode in Sperrrichtung auftreten kann.
+Pour résoudre la tâche suivante, nous devons reconnaître que la valeur de crête de la demi-onde négative et la tension du condensateur s'additionnent et soumettent la diode à une tension inverse. C'est la tension la plus élevée qui peut apparaître aux bornes de la diode en polarisation inverse.
 
-Wir rechnen: $U_{\mathrm{sperr}} = 2 \cdot \hat{u}$
-Zu berücksichtigen sind dann noch das Übersetzungsverhältnis $5 : 1$  des Netztransformators und der Sicherheitsaufschlag von $\qty{20}{\percent}$.
+Nous calculons : $U_{\mathrm{sperr}} = 2 \cdot \hat{u}$
+Il faut ensuite prendre en compte le rapport de transformation $5 : 1$ du transformateur secteur et la marge de sécurité de $\qty{20}{\percent}$.
 
 [question:AD304]
 
-<indepth>
-%TODO Simulation einbauen: https://tinyurl.com/22m65xlw
-%ARK:tinyurl-Link aufgelöst, um direkt - ohne Werbung und Delay - auf die falstad-Simulation zu kommen. 
-%ARK:Der Parameter running=true bewirkt einen sofortigen Start der Simulation.
-%ARK:Der Parameter ctz bezeichnet die simulierte Schaltung. 
-
-Mit der folgenden [Simulation einer Einweggleichrichtung](https://www.falstad.com/circuit/circuitjs.html?ctz=CQAgjCAMB0l3BWcMBMcUHYMGZIA4UA2ATmIxAUgoqoQFMBaMMAKADcQU89OFDPuIACzYUUcDRCikVWdAQsAKgJ4o+wvFRFitUaGIYwhxSpCGRCfQnjD5s4aBjAjLkYmpTZsJYo3IxSYhYAEw0qNX5CFCFefjFgugAzAEMAVwAbABcWAGMQKJiI-OjhUXEYeHso6CFjUS4iShRibz04VgB3MNKxAp6oFgAnEBw49VH+qls4Fi6+oomiyFnimO0R1vXlgAcQTXD1ff77WRWJ9aOts9aio6WWXaFNWO71k4HdsAwx-i-+N-KKz+Ly4qnUyy6wPWoMmD26YHcq3AiPeEKRCN6JXuXSeU0RuJeywA9uBejEtNgEDFCOY9BApiwScx8uTSlTwIQ5BBuYzwEgaeIROywJy6ZxwLyeAKKeznjAIPZWEA&running=true) kann man das Verhalten des Einweggleichrichters aus der Schaltung [ref:a_einweggleichrichtung_c] anschaulich verfolgen. Auch die Restwelligkeit, wie sie in der Abbildung [ref:a_Restwelligkeit] gezeigt ist, lässt sich beobachten. 
-</indepth>
+%TODO Insérer simulation : https://tinyurl.com/22m65xlw

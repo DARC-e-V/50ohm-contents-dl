@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Schaltplan mit einem Transistor in der Mitte, markiert mit einem Pfeil für den Strom IC. Links davon befinden sich zwei vertikale Widerstände, R1 und R2, sowie ein horizontaler Kondensator C1. Rechts oben vom Transistor ist ein weiterer Widerstand RC und rechts daneben ein Kondensator C2. Eine Spannungsquelle ist oben links eingezeichnet und zeigt positive und negative Anschlüsse. Ein Pfeil zeigt 0,6 V an einem Punkt zwischen R2 und dem Transistor.
+Schéma électrique avec un transistor au centre, marqué par une flèche indiquant le courant IC. À gauche se trouvent deux résistances verticales, R1 et R2, ainsi qu'un condensateur horizontal C1. À droite et en haut du transistor se trouve une autre résistance RC et, à côté, un condensateur C2. Une source de tension est dessinée en haut à gauche et montre des bornes positive et négative. Une flèche indique 0,6 V à un point situé entre R2 et le transistor.

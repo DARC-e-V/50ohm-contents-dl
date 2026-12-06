@@ -1,4 +1,4 @@
-Im Abschnitt [sec:verkuerzungsfaktor_1] haben wir den Verkürzungsfaktor kennengelernt. Bei bekanntem Verkürzungsfaktor lässt sich die Antennenlänge eines Halbwellendipols bzw. eines Viertel-Lambda-Schenkels einer Antenne leicht berechnen, in dem man die Hälfte bzw. ein Viertel der Wellenlänge mit dem Verkürzungsfaktor (meist $\num{0,95}$) multipliziert.
+Dans la classe E, nous avons appris à connaître le facteur de vélocité. Lorsque le facteur de vélocité est connu, il est facile de calculer la longueur d’une antenne dipôle demi-onde ou d’un brin quart d’onde d’une antenne en multipliant la moitié ou le quart de la longueur d’onde par le facteur de vélocité (généralement 0,95).
 
 [question:AG101]
 [question:AG102]
@@ -8,36 +8,36 @@ Im Abschnitt [sec:verkuerzungsfaktor_1] haben wir den Verkürzungsfaktor kenneng
 
 ---
 
-Der Verkürzungsfaktor bei Antennen ergibt sich daraus, dass die Drähte nicht unendlich dünn sind und sich somit eine zusätzliche Kapazität zwischen Leiter und Umgebung ausbildet.
+Le facteur de vélocité des antennes s’explique par le fait que les fils ne sont pas infiniment fins et qu’une capacité supplémentaire se forme entre le conducteur et l’environnement.
 
 [question:AG202]
 
 ---
 
-Bei elektrischen Schleifenantennen gibt es im Gegensatz zum Verkürzungsfaktor einen Korrekturfaktor, der überraschenderweise einer *Verlängerung* entspricht.
+Pour les antennes en boucle électrique, il existe, contrairement au facteur de vélocité, un facteur de correction qui, de manière surprenante, correspond à un *allongement*.
 
 <indepth>
-  Ein Verlängerungsfaktor bedeutet <u>nicht</u>, dass sich die Welle mit *Überlichtgeschwindigkeit* ausbreitet, sondern sich nur Punkte gleicher Phase mit entsprechender Geschwindigkeit bewegen (Phasengeschwindigkeit statt Gruppengeschwindigkeit). Die Phasengeschwindigkeit kann im Gegensatz zur Gruppengeschwindigkeit Werte über der Lichtgeschwindigkeit annehmen, da hier keine Informationen übertragen werden, sondern es sich vielmehr um eine Rechengröße handelt.
+  Un facteur d’allongement ne signifie <u>pas</u> que l’onde se propage à une vitesse *supérieure à celle de la lumière*, mais que les points de même phase se déplacent à une vitesse correspondante (vitesse de phase au lieu de vitesse de groupe). La vitesse de phase peut, contrairement à la vitesse de groupe, prendre des valeurs supérieures à la vitesse de la lumière, car il ne s’agit pas ici d’une transmission d’informations, mais d’une grandeur de calcul.
 </indepth>
 
 [question:AG118]
 
 ---
 
-Bei einer Paralleldrahtleitung befindet sich die elektromagnetische Welle weitgehend zwischen den Leitern und dringt aufgrund des Skineffekts auch nicht tief in das Metall ein, so dass der Verkürzungsfaktor annähernd $\num{1}$ entsprechend einer Freiraumausbreitung beträgt.
+Dans une ligne à fils parallèles, l’onde électromagnétique se situe largement entre les conducteurs et ne pénètre pas profondément dans le métal en raison de l’effet de peau, de sorte que le facteur de vélocité est approximativement égal à 1, ce qui correspond à une propagation en espace libre.
 
-% TODO: Komma in Frage Q1636 nicht richtig dargestellt.
+% TODO : La virgule dans la question Q1636 n’est pas correctement affichée.
 [question:AG313]
 
 ---
 
-Im Koaxialkabel befindet sich die elektromagnetische Welle weitgehend zwischen den Leitern im Dielektrikum und dringt ebenfalls aufgrund des Skineffekts nicht tief in den metallischen Leiter ein. Aus diesem Grunde spielt hier nur das Dielektrikum als Medium eine Rolle und die sonstige Geometrie des Kabels (z. B. Durchmesser) ist zu vernachlässigen. Der Verkürzungsfaktor berechnet sich dann wie folgt:
+Dans un câble coaxial, l’onde électromagnétique se situe largement entre les conducteurs dans le diélectrique et ne pénètre pas non plus profondément dans le conducteur métallique en raison de l’effet de peau. C’est pourquoi seul le diélectrique joue ici un rôle en tant que milieu, et la géométrie du câble (par exemple le diamètre) peut être négligée. Le facteur de vélocité se calcule alors comme suit :
 
 $v_\mathrm{k} = \dfrac{1}{\sqrt{\epsilon_\mathrm{r}}}$
 
-Der Formelsammlung können wir für Polyethylen (ältere Schreibweise Polyäthylen) eine relative Dielektrizitätszahl von $\epsilon_\mathrm{r} = 2,29$ entnehmen.
+Dans le recueil de formules, nous pouvons trouver pour le polyéthylène une permittivité relative de $\epsilon_\mathrm{r} = 2,29$.
 
-% TODO: lt. Formelsammlung Polyäthylen, lt. Fragen Polyethylen. ARK: Klammer ergänzt)
+% TODO : Selon le recueil de formules, polyéthylène ; selon les questions, polyéthylène.
 
 [question:AG315]
 [question:AG316]

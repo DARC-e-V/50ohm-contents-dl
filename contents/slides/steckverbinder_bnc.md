@@ -1,12 +1,12 @@
-* Einsatz: Funkgeräte mit kleiner Leistung bis hinauf zum $\qty{70}{\centi\meter}$-Band und in der Messtechnik
-* Besonderheit: *Bajonett-Verschluss*
+* Utilisation : émetteurs-récepteurs de faible puissance jusqu'à la bande des $\qty{70}{\centi\meter}$ et en technique de mesure
+* Particularité : *verrouillage à baïonnette*
 
-[photo:71:n_koaxsteckverbinder_bnc:BNC-Winkeladapter mit Stecker links und Kupplung rechts]
+[photo:71:n_koaxsteckverbinder_bnc:Adaptateur coudé BNC avec fiche à gauche et embase à droite]
 
 ---
 
-* Schneller lösbar als Schraubverbindungen von PL oder N: Verschluss um ca. 90° drehen
-* Federmechanismus schützt vor versehentlichem Lösen
+* Plus rapide à débrancher que les connexions à vis de type PL ou N : rotation d'environ 90°
+* Mécanisme à ressort protège contre un débranchement accidentel
 
 ---
 [question:NG203]

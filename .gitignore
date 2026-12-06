@@ -1,4 +1,5 @@
-.DS_Store
-.envrc
-
-/src/__pycache__
+/build/
+/.venv/
+__pycache__/
+/review.db
+/config.yaml

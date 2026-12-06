@@ -1,79 +1,79 @@
-Trotz aller Maßnahmen zur Vermeidung von unerwünschten Aussendungen und zur Sicherstellung der elektromagnetischen Verträglichkeit kann es zu Störungen oder störenden Beeinflussungen von elektronischen Geräten kommen. Diese können aus drei Gründen auftreten:
+Malgré toutes les mesures prises pour éviter les émissions indésirables et garantir la compatibilité électromagnétique, des perturbations ou des influences perturbatrices sur des appareils électroniques peuvent survenir. Elles peuvent avoir trois origines :
 
-* durch unerwünschte Frequenzanteile, die nicht ausreichend unterdrückt werden
-* durch unzureichend abgeschirmte oder unzureichend geerdete Geräte 
-* durch die gewünschten Aussendungen selber
+* des composantes de fréquence indésirables non suffisamment supprimées
+* des appareils mal blindés ou mal mis à la terre
+* les émissions souhaitées elles-mêmes
 
 <indepth>
-Es wird zwischen Störungen und störenden Beeinflussungen unterschieden.
+On distingue les perturbations des influences perturbatrices.
 
-Eine Störung liegt vor, wenn die Amateurfunkstation unerwünschte Frequenzanteile in einem Maße abstrahlt, dass die Grenzwerte überschritten werden und zu einer Störung führen. Ein Beispiel wäre eine Aussendung einer Oberschwingung von einem Kurzwellentransceiver im UKW-Rundfunkbereich.
+Une perturbation existe lorsque l’installation de radioamateur émet des composantes de fréquence indésirables à un niveau tel que les valeurs limites sont dépassées et entraînent une perturbation. Un exemple serait l’émission d’un harmonique par un transceiver HF dans la bande de radiodiffusion FM.
 
-[picture:745:stoerungen_vermeiden_oberschwingung:Störung des DVB-T2-Empfang eines Fernsehers durch die Oberschwingung einer Amateurfunkaussendung]
+[picture:745:stoerungen_vermeiden_oberschwingung:Perturbation de la réception DVB-T2 d’un téléviseur par l’harmonique d’une émission radioamateur]
 
 </indepth>
 
 ---
 
-Störungen oder störende Beeinflussungen von Geräten können für die betroffenen Personen natürlich mit Unannehmlichkeiten verbunden sein. Wenn die Probleme nur im eigenen Haushalt auftreten, kann man damit vielleicht noch gut umgehen. Wenn es jedoch zu Störungen bei Geräten von Nachbarn kommt, wird es schon schwieriger.
+Les perturbations ou influences perturbatrices sur des appareils peuvent naturellement causer des désagréments aux personnes concernées. Si les problèmes ne surviennent qu’au sein du foyer, il est peut-être encore possible de les gérer. En revanche, si des appareils de voisins sont perturbés, la situation devient plus délicate.
 
-Wenn wir von einem solchen Problem in unserer Umgebung erfahren, sollten wir immer in Betracht ziehen, dass sie mit unserer Amateurfunkanlage im Zusammenhang stehen könnte. Daher sollte ein Funkamateur in solchen Fällen anbieten, zu prüfen, ob er der Verursacher ist.
+Si nous apprenons l’existence d’un tel problème dans notre environnement, nous devons toujours envisager qu’il pourrait être lié à notre installation de radioamateur. Par conséquent, un radioamateur devrait, dans de tels cas, proposer de vérifier s’il en est la cause.
 
 [question:NJ102]
 
 <indepth>
-Bei störenden Beeinflussungen kommt es hingegen - obwohl die Grenzwerte für unerwünschte Aussendungen durch den Funkamateur eingehalten werden -  zu einer negativen Beeinflussung, z. B. des Rundfunkempfangs. Störende Beeinflussungen können auf drei unterschiedlichen Wegen in das betroffene Gerät gelangen, wobei die Wege sowohl einzeln als auch zusammen auftreten können:
-* Einstrahlung über eine Empfangsantenne
-* Direkteinstrahlung in elektrische Geräte
-* Einströmungen über Anschlussleitungen
+En revanche, pour les influences perturbatrices, même si les valeurs limites pour les émissions indésirables sont respectées par le radioamateur, il peut y avoir une influence négative, par exemple sur la réception radio. Les influences perturbatrices peuvent pénétrer dans l’appareil concerné par trois voies différentes, qui peuvent se produire séparément ou simultanément :
+* irradiation par une antenne de réception
+* irradiation directe dans des appareils électriques
+* afflux par les câbles de connexion
 
-% TODO Editionsspezifisch anpassen:
-Diese Wege zu kennen, erleichtert die Analyse der störenden Beeinflussung und die nachfolgende Behebung. Mögliche Maßnahmen werden im Kurs für Klasse E behandelt.
+% TODO À adapter selon l’édition :
+Connaître ces voies facilite l’analyse de l’influence perturbatrice et sa résolution ultérieure. Les mesures possibles sont abordées dans le cours pour la classe E.
 
-[picture:744:stoerungen_vermeiden_einstrahlung:Einstrahlung über die Empfangsantenne]
-[picture:746:stoerungen_vermeiden_direkteinstrahlung:Direkteinstrahlung in ein Gerät]
-[picture:747:stoerungen_vermeiden_einstroemung:Einströmung über Anschlussleitungen]
+[picture:744:stoerungen_vermeiden_einstrahlung:Irradiation par l’antenne de réception]
+[picture:746:stoerungen_vermeiden_direkteinstrahlung:Irradiation directe dans un appareil]
+[picture:747:stoerungen_vermeiden_einstroemung:Afflux par les câbles de connexion]
 </indepth>
 
 ---
 
-Man sollte nun nach der Ursache suchen und prüfen, ob man das Problem mit eigenen Mitteln beheben kann. Möglicherweise kann die Ursache allerdings nicht ermittelt bzw. das Problem nicht beseitigt werden. Dann ist es ratsam, den Nachbarn darauf hinzuweisen, dass er sich an die Funkstörungsannahme der Bundesnetzagentur wenden kann.
+Il convient ensuite de rechercher la cause et de vérifier si le problème peut être résolu avec ses propres moyens. Il est possible que la cause ne puisse pas être identifiée ou que le problème ne puisse pas être éliminé. Dans ce cas, il est conseillé d’informer le voisin qu’il peut s’adresser au service de réception des perturbations de l’Agence fédérale des réseaux (Bundesnetzagentur).
 
 <tip>
-Die Suche nach der Ursache von elektromagnetischen Störungen kann sich kompliziert gestalten. Mitglieder des DARC können sich Unterstützung bei den *Referenten für elektromagnetische Verträglichkeit* holen, die es in den Distrikten und auch vielen Ortsverbänden des DARC gibt.
+La recherche de la cause des perturbations électromagnétiques peut s’avérer complexe. Les membres du DARC peuvent obtenir de l’aide auprès des *référents pour la compatibilité électromagnétique*, qui existent dans les districts et de nombreuses sections locales du DARC.
 
-[Jetzt Mitglied im DARC werden!](https://50ohm.de/mw)
+[Devenir membre du DARC !](https://50ohm.de/mw)
 </tip>
 
 [question:VE302]
 [question:VN006]
 
-Die Ermittlung der Ursache kann einige Zeit in Anspruch nehmen. Zur Wahrung des nachbarschaftlichen Friedens kann es daher sinnvoll sein, die eigene Sendeleistung so weit zu reduzieren, dass es zu keinen Problemen kommt.
+La détermination de la cause peut prendre un certain temps. Pour préserver la paix du voisinage, il peut donc être judicieux de réduire la puissance d’émission de manière à éviter tout problème.
 
 [question:VE301]
 
-Wenn bei der Überprüfung durch die Bundesnetzagentur herauskommt, dass die Probleme mit dem betroffenen Gerät durch die Amateurfunkaussendungen verursacht werden, gibt es drei mögliche Fälle zu unterscheiden.
+Si l’examen mené par l’Agence fédérale des réseaux révèle que les problèmes avec l’appareil concerné sont causés par les émissions radioamateur, trois cas de figure sont à distinguer.
 
-Im ersten Fall wird festgestellt, dass die Amateurfunkanlage nicht vorschriftsmäßig betrieben wird, beispielsweise weil zu starke unerwünschte Aussendungen stattfinden. In diesem Fall ist die Bundesnetzagentur berechtigt, kostenpflichtig eine Betriebseinschränkung anzuordnen. Das kann beispielsweise eine Begrenzung der Sendeleistung sein.
+Dans le premier cas, il est constaté que l’installation de radioamateur n’est pas exploitée conformément aux prescriptions, par exemple parce que des émissions indésirables trop fortes se produisent. Dans ce cas, l’Agence fédérale des réseaux est en droit d’ordonner, moyennant des frais, une restriction d’exploitation. Cela peut par exemple prendre la forme d’une limitation de la puissance d’émission.
 
-Der zweite Fall stellt sich wie folgt dar: Die Amateurfunkstelle wird vorschriftsmäßig betrieben. Eine Messung der erzeugten Feldstärke am Ort des betroffenen Gerätes ergibt, dass die Feldstärke kleiner ist als die Feldstärke, die das betroffene Gerät im Rahmen der Störfestigkeit vertragen können muss.
+Le deuxième cas se présente comme suit : l’installation radioamateur est exploitée conformément aux prescriptions. Une mesure de l’intensité de champ E générée à l’emplacement de l’appareil concerné montre que cette intensité est inférieure à celle que l’appareil concerné doit pouvoir supporter dans le cadre de son immunité aux perturbations.
 
-Die Störung wird also dadurch verursacht, dass das betroffene Gerät die vorgeschriebene Störfestigkeit nicht einhält. In diesem Fall liegt die Verantwortung zur Behebung der Störung alleine beim Betreiber des betroffenen Geräts. Der Funkamateur darf seinen Sendebetrieb unverändert fortsetzen.
+La perturbation est donc causée par le fait que l’appareil concerné ne respecte pas l’immunité aux perturbations prescrite. Dans ce cas, la responsabilité de résoudre la perturbation incombe uniquement à l’exploitant de l’appareil concerné. Le radioamateur peut poursuivre son fonctionnement en émission sans modification.
 
 [question:VE305]
 [question:VE306]
 
-Im dritten Fall wird die Amateurfunkstelle ebenfalls vorschriftsmäßig betrieben. Das betroffene Gerät hält jedoch die vorgeschriebene Störfestigkeit ein. Die Störung ergibt sich also daraus, dass die von der Amateurfunkstation am Ort des betroffenen Geräts erzeugte Feldstärke größer ist als der Grenzwert für die Störfestigkeit des betroffenen Geräts.
+Dans le troisième cas, l’installation radioamateur est également exploitée conformément aux prescriptions. Cependant, l’appareil concerné respecte l’immunité aux perturbations prescrite. La perturbation résulte donc du fait que l’intensité de champ E générée par l’installation radioamateur à l’emplacement de l’appareil concerné est supérieure à la valeur limite d’immunité aux perturbations de cet appareil.
 
 ---
 
-Das bedeutet aber nicht automatisch, dass der Funkamateur seine Sendeleistung absenken muss. Es handelt sich vielmehr um einen Konfliktfall, da sowohl die Amateurfunkstation als auch das betroffene Gerät vorschriftsmäßig betrieben werden. In diesen Fällen ist die Bundesnetzagentur befugt, eine Lösung *in Zusammenarbeit mit allen Beteiligten* herzustellen.
+Cela ne signifie pas automatiquement que le radioamateur doit réduire sa puissance d’émission. Il s’agit plutôt d’un conflit de cas, car tant l’installation radioamateur que l’appareil concerné sont exploités conformément aux prescriptions. Dans ces situations, l’Agence fédérale des réseaux est habilitée à trouver une solution *en collaboration avec toutes les parties concernées*.
 
 <attention>
-Die Bundesnetzagentur ist unter den folgenden Umständen - trotz vorschriftsmäßigem Betrieb einer Amateurfunkanlage - befugt, Maßnahmen auch ohne Zusammenarbeit mit allen Beteiligten anzuordnen:
-* zum Schutz von Empfangs- und Sendegeräten, die Sicherheitszwecken dienen
-* zum Schutz öffentlicher Telekommunikationsnetze, also beispielsweise dem Telefonnetz
-* zum Schutz von Leib und Leben einer Person oder Sachen von bedeutendem Wert
+L’Agence fédérale des réseaux est en droit d’ordonner des mesures, même sans collaboration avec toutes les parties concernées, dans les circonstances suivantes – malgré un fonctionnement conforme aux prescriptions d’une installation de radioamateur :
+* pour protéger les appareils de réception et d’émission servant à des fins de sécurité
+* pour protéger les réseaux de télécommunications publics, par exemple le réseau téléphonique
+* pour protéger la vie ou l’intégrité physique des personnes ou des biens de grande valeur
 </attention>
 
 [question:VE303]

@@ -1,19 +1,19 @@
-Sender und Sendeanlagen benötigen normalerweise eine behördliche Zulassung. Funkamateure sind davon jedoch ausgenommen: Sie sind berechtigt, *im Handel erhältliche, selbst gefertigte oder auf Amateurfunkfrequenzen umgebaute Sendeanlagen* zu betreiben. Dieses Privileg ist auch der Grund dafür, dass Funkamateure ihr Fachwissen in einer technisch anspruchsvollen Prüfung nachweisen müssen.
+Les émetteurs et les installations d’émission nécessitent généralement une autorisation officielle. Les radioamateurs en sont toutefois dispensés : ils sont autorisés à utiliser des *installations d’émission disponibles dans le commerce, fabriquées par eux-mêmes ou modifiées pour les fréquences du radioamateurisme*. Ce privilège explique aussi pourquoi les radioamateurs doivent prouver leurs connaissances techniques lors d’un examen exigeant.
 
 [question:VC109]
 
 %[class:N]
-Wenn man selber ein Funkgerät bauen möchte, braucht man verschiedene elektronische Bauteile, die unterschiedliche Eigenschaften aufweisen. Einige davon haben wir bereits kennengelernt, zum Beispiel die Batterie. In den folgenden Abschnitten werden wir näher auf weitere Bauteile eingehen sowie erste einfache Schaltungen damit entwickeln. Viele dieser Bauteile werden erst in den folgenden Klassen E und A genauer besprochen. Für die Klasse N reicht es aus, dass man die Symbole wiedererkennt.
+Si l’on souhaite construire soi-même un appareil radio, il faut divers composants électroniques aux propriétés variées. Certains d’entre eux nous sont déjà familiers, comme la batterie. Dans les sections suivantes, nous aborderons plus en détail d’autres composants et développerons des circuits simples. Beaucoup de ces composants ne seront traités en détail qu’aux classes E et A. Pour la classe N, il suffit de reconnaître leurs symboles.
 
-Aber jetzt geht es erstmal um einige Fragen zu den Anforderungen, die der Gesetzgeber an Funkgeräte stellt, und den Ausnahmen, die für den Selbstbau von Geräten durch Funkamateure gelten.
+Mais pour l’instant, concentrons-nous sur quelques questions concernant les exigences que le législateur impose aux appareils radio et les exceptions applicables à la construction personnelle d’appareils par les radioamateurs.
 %[/class]
 
 ---
 
-Grundsätzlich gilt, dass alle *im Handel erhältlichen, seriengefertigten Funkanlagen* - also auch sämtliche kommerziell gefertigten Amateurfunkgeräte -  die *grundlegenden Anforderungen und Bestimmungen des Funkanlagengesetzes (FuAG)* einhalten müssen. Das bedeutet praktisch, dass kommerzielle Hersteller von Amateurfunkgeräten eine sogenannte  EU-Konformitätserklärung erstellen müssen, bevor sie die Geräte in Verkehr bringen. Im FuAG sind auch die Aufgaben von Importeuren und Händlern von Funkgeräten beschrieben. Wir Funkamateure dürfen vom Markt bereitgestellte Anlagen nur in Betrieb nehmen und nutzen, wenn sie den Anforderungen des FuAG entsprechen. Dazu müssen die Geräte ein CE-Kennzeichen tragen.
+En principe, toutes les *installations radio disponibles dans le commerce, produites en série* – y compris tous les appareils radioamateurs fabriqués commercialement – doivent respecter les *exigences et dispositions fondamentales de la loi sur les installations radio (FuAG)*. Cela signifie concrètement que les fabricants commerciaux d’appareils radioamateurs doivent établir une déclaration de conformité UE avant de mettre ces appareils sur le marché. La FuAG décrit également les tâches des importateurs et des revendeurs d’appareils radio. En tant que radioamateurs, nous ne pouvons utiliser et exploiter des installations disponibles sur le marché que si elles répondent aux exigences de la FuAG. Pour cela, les appareils doivent porter le marquage CE.
 
 <indepth>
-Mit der *CE-Kennzeichnung* erklärt der Hersteller oder Importeur eines Produkts, dass es den geltenden Anforderungen genügt, die in der Europäischen Union für solche Geräte verlangt werden.
+Avec le *marquage CE*, le fabricant ou l’importateur d’un produit déclare que celui-ci satisfait aux exigences en vigueur dans l’Union européenne pour ce type d’appareils.
 </indepth>
 
 [question:VE401]
@@ -21,12 +21,12 @@ Mit der *CE-Kennzeichnung* erklärt der Hersteller oder Importeur eines Produkts
 [question:VE403]
 [question:VE404]
 
-Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen. Diese müssen weder die Anforderungen des Funkanlagengesetzes erfüllen noch eine CE-Kennzeichnung tragen.
+Il existe cependant une exception pour les installations radio *construites ou modifiées par des radioamateurs*. Celles-ci ne doivent ni respecter les exigences de la loi sur les installations radio ni porter le marquage CE.
 
 [question:VE405]
 
 
-*Die folgenden Fragen müssen am richtigen Ort eingefügt und die Texte angepast werden*
+*Les questions suivantes doivent être insérées au bon endroit et les textes adaptés*
 [question:VN018]
 [question:VN019]
 [question:VN020]

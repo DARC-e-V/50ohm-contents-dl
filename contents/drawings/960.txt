@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein elektrischer Schaltplan zeigt links einen Transformator mit gekennzeichnetem ~Ue. Zwei Dioden, D1 und D2, sind rechts im Schaltplan in einer Brückenschaltung angeordnet. Ein Widerstand R ist mit dem positiven Ausgang verbunden. Darunter sind drei Diagramme mit Spannung gegen Zeit: U1, U2 und Ua. U1 und U2 zeigen Sinuskurven mit blauen Schattierungen, während Ua eine gleichgerichtete Spannung darstellt.
+Un schéma électrique montre à gauche un transformateur avec une tension d'entrée marquée ~Ue. Deux diodes, D1 et D2, sont disposées à droite dans le schéma selon un montage en pont. Une résistance R est connectée à la sortie positive. En dessous, trois graphiques représentent la tension en fonction du temps : U1, U2 et Ua. U1 et U2 montrent des courbes sinusoïdales avec des zones ombrées en bleu, tandis que Ua représente une tension redressée.

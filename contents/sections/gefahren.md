@@ -1,50 +1,49 @@
-Damit es nicht zur Schlagzeile *"Funkamateur erleidet gefährlichen Stromschlag beim Senderbau"* kommt, müssen wichtige Regeln beachtet werden. Beim Aufbau einer Funkstation muss man sich an die anerkannten Regeln der Technik halten. Wie wir noch im Kapitel 21-Sicherheit (Blitzschutz u.ä.) lernen werden, gibt die electrosuisse, Normen heraus, die den jeweils aktuellen Stand der Technik dokumentieren und als anerkannt gelten. Diese Regeln dienen dem Schutz von Menschen, Tieren und Sachen.
+Pour éviter qu’un titre comme *« Un radioamateur victime d’un choc électrique dangereux lors de la construction d’un émetteur »* ne fasse la une des journaux, il est essentiel de respecter des règles importantes. Lors de la construction d’une station radio, il faut se conformer aux règles techniques reconnues. Comme nous l’apprendrons au chapitre 21 – Sécurité (protection contre la foudre, etc.), l’association electrosuisse publie des normes qui reflètent l’état actuel de la technique et sont considérées comme reconnues. Ces règles visent à protéger les personnes, les animaux et les biens.
 
-Hier wird erst auf die allgemeinen Gefahren eingegangen.
+Nous aborderons d’abord les dangers généraux.
 
-Die Hauptgefahr besteht durch Berührung einer elektrischen Spannung. In der Elektrotechnik spricht man von einer gefährlichen Spannung, wenn diese bei Wechselspannung über $\qty{50}{\volt}$ und bei Gleichspannung über $\qty{120}{\volt}$ liegt. Diese Grenzen wurden so gelegt, dass es zu keiner lebensbedrohlichen Beeinträchtigung des menschlichen Körpers kommen kann. Wechselspannung wird auch als "AC" (englisch "alternating current") und Gleichspannung als "DC" (englisch "direct current") abgekürzt.
+Le principal danger réside dans le contact avec une tension électrique. En électrotechnique, on parle de tension dangereuse lorsque celle-ci dépasse $\qty{50}{\volt}$ en tension alternative et $\qty{120}{\volt}$ en tension continue. Ces seuils ont été fixés pour éviter toute atteinte potentiellement mortelle au corps humain. La tension alternative est aussi appelée « AC » (de l’anglais « alternating current ») et la tension continue « DC » (de l’anglais « direct current »).
+
 
 <indepth>
-Der Grund für die *unterschiedlichen Grenzwerte für Gleich- und Wechselspannung* hängt mit den unterschiedlichen Auswirkungen auf den Körper zusammen: Wechselspannung kann den Herzrhythmus beeinflussen, während es bei Gleichspannung eher zu Verbrennungen kommt.
+La raison des *seuils différents pour la tension alternative et continue* tient aux effets distincts sur le corps : la tension alternative peut perturber le rythme cardiaque, tandis que la tension continue provoque plutôt des brûlures.
 </indepth>
 
 [question:NK301]
 
 ---
 
-Bei einer Einwirkung des Stroms auf den Körper kann das Gewebe geschädigt werden. Wie stark die Schädigung ist, hängt von der Stromstärke und Dauer des Stromflusses ab. Auch der Weg, den der Strom durch den Körper nimmt, spielt eine große Rolle. Eine Stromstärke von über $\qty{30}{\milli\ampere}$ kann schon zu lebensgefährlichen Schäden führen (siehe Abbildung [ref:n_fehlerstrom]).
+Lorsqu’un courant traverse le corps, les tissus peuvent être endommagés. L’étendue des lésions dépend de l’intensité du courant et de la durée du passage du courant. Le trajet emprunté par le courant dans le corps joue également un rôle majeur. Une intensité de courant supérieure à $\qty{30}{\milli\ampere}$ peut déjà entraîner des lésions potentiellement mortelles (voir illustration [ref:n_fehlerstrom]).
+
 
 <margin>
-[picture:681:n_fehlerstrom:Stromschlag / Körperdurchströmung]
+[picture:681:n_fehlerstrom:Choc électrique / Passage du courant dans le corps]
 </margin>
 
-Stromunfälle können verschiedene Auswirkungen auf den Körper haben:
-* *Herzrhythmusstörungen*, Herzkammerflimmern oder Herzstillstand, insbesondere bei einem Stromweg im Brustbereich
-* *Verbrennungen*, meist an den Ein- und Austrittstellen des elektrischen Stroms (sogenannte Strommarken)
-* *Gewebezerstörung*, durch Wärmebildung, der elektrische Widerstand des Gewebes erzeugt starke Hitze, die Zellen von innen heraus verbrennt und zerstört
-* *Verkrampfen der Muskulatur*
-* *Sekundärunfälle* wie einen Sturz, verursacht durch den hervorgerufenden Schreck oder eine Muskelverkrampfung
+Les accidents électriques peuvent avoir divers effets sur le corps :
+* *Troubles du rythme cardiaque*, fibrillation ventriculaire ou arrêt cardiaque, notamment si le courant traverse la poitrine
+* *Brûlures*, généralement aux points d’entrée et de sortie du courant électrique (dites marques de courant)
+* *Destruction des tissus*, due à la chaleur générée par la résistance électrique des tissus, qui brûle et détruit les cellules de l’intérieur
+* *Crispation des muscles*
+* *Accidents secondaires* comme une chute, provoquée par la frayeur ou une crispation musculaire
 
 
 <attention>
-Die *5 Sicherheitsregeln der Elektrotechnik* sollten für alle Arbeiten an elektrischen Anlagen beachten werden. Diese sollten auch bei Arbeiten an Funkgeräten oder anderen elektrischen Geräten beachtet werden:
-1. *Freischalten*, z. B. Gerät ausschalten
-2. *Gegen Wiedereinschalten sichern*, z. B.  Stecker ziehen
-3. *Spannungsfreiheit feststellen*, z. B. mit einem Multimeter messen
-4. *Erden und Kurzschließen*, z. B. das Gehäuse und Zuleitungen erden
-5. *Benachbarte, unter Spannung stehende Teile abdecken oder abschranken* (findet bei einzelnen Geräten meist keine Anwendung)
+Les *5 règles de sécurité en électrotechnique* doivent être respectées pour tous les travaux sur des installations électriques. Elles s’appliquent également lors de travaux sur des appareils radio ou d’autres appareils électriques :
+1. *Mise hors tension*, par exemple éteindre l’appareil
+2. *Empêcher toute remise sous tension*, par exemple débrancher la prise
+3. *Vérifier l’absence de tension*, par exemple avec un multimètre
+4. *Mise à la terre et court-circuit*, par exemple relier le boîtier et les câbles d’alimentation à la terre
+5. *Protéger ou isoler les parties voisines sous tension* (s’applique rarement aux appareils individuels)
 </attention>
 
 <danger>
-In vielen Geräten sind Kondensatoren verbaut, die hohe Spannungen speichern können. Es können daher auch in abgeschalteten Geräten noch gefährliche Spannungen anliegen! *Geräte sollten daher nur geöffnet werden, wenn man genau weiß, was man tut.* Im Zweifel sollte man sich von einem erfahreneren Funkamateur oder einer Elektrofachkraft helfen lassen.
+De nombreux appareils contiennent des condensateurs qui peuvent stocker des tensions élevées. Même après mise hors tension, des tensions dangereuses peuvent subsister dans les appareils ! *Les appareils ne doivent être ouverts que si l’on sait exactement ce que l’on fait.* En cas de doute, il est préférable de demander l’aide d’un radioamateur plus expérimenté ou d’un professionnel de l’électricité.
 </danger>
-
 
 <danger>
-Bei einem Kurzschluss kann ein *Lichtbogen* entstehen, also eine elektrische Entladung, bei der Strom durch die eigentlich nicht leitende Luft fliesst. Dabei entstehen sehr hohe Temperaturen und ein sehr helles Leuchten, wodurch *Brandgefahr* besteht und die *Augen geschädigt* werden können.
+En cas de court-circuit, un *arc électrique* peut se produire, c’est-à-dire une décharge électrique où le courant traverse l’air, normalement non conducteur. Cela génère des températures très élevées et une lumière très intense, ce qui présente un *risque d’incendie* et peut *endommager les yeux*.
 </danger>
-
-
 
 [question:NK303]
 
@@ -52,11 +51,12 @@ Bei einem Kurzschluss kann ein *Lichtbogen* entstehen, also eine elektrische Ent
 
 ---
 
-Erste-Hilfe-Maßnahmen sind in den ersten Minuten entscheidend für die Schwere der Unfallfolgen. Trotzdem auf keinen Fall den *Selbstschutz* vergessen. Immer zuerst die Stromquelle abstellen, bzw unterbrechen.
-Nach einem Stromunfall ist in *jedem* Fall *zeitnah* ein Arzt aufzusuchen, da Herzrhythmusstörungen und Herzkammerflimmern, sowie unsichtbare Gewebe- und Organzerstörung, nur durch Ärzte erkannt und behandelt werden können. 
+Les mesures de premiers secours sont déterminantes dans les premières minutes pour limiter la gravité des conséquences de l’accident. Cependant, il ne faut jamais oublier la *protection personnelle*. Commencez toujours par couper ou interrompre la source de courant.
+
+Après un accident électrique, il est *indispensable* de consulter *rapidement* un médecin, car les troubles du rythme cardiaque, la fibrillation ventriculaire ou les lésions invisibles des tissus et organes ne peuvent être détectés et traités que par des professionnels de santé.
 
 <indepth>
-Ein Arzt kann nach einem Stromunfall beispielsweise mit einem *Elektrokardiogramm (EKG)* überprüfen, ob das Herz unregelmäßig schlägt oder andere Störungen aufweist. Eine unsichtbare Gewebe- und Organzerstörung, entstanden durch die Wärmebildung des Stroms (die sogenannte *Joule-Erwärmung*), kann nur in einem Spital durch eine Kombination aus Labordiagnostik, kontinuierlicher Überwachung und bildgebenden Verfahren festgestellt werden. Ein *Spital ist einem Hausarzt vorzuziehen*, da dieses nebst dem EKG auch die Laboruntersuchungen machen und im Bedarfsfall Massnahmen einleiten kann.
+Un médecin peut, après un accident électrique, par exemple grâce à un *électrocardiogramme (ECG)*, vérifier si le cœur bat de manière irrégulière ou présente d’autres anomalies. Une destruction invisible des tissus et organes, causée par la chaleur générée par le courant (appelée *effet Joule*), ne peut être détectée que dans un hôpital grâce à une combinaison d’examens de laboratoire, d’une surveillance continue et d’imagerie médicale. *Un hôpital est préférable à un médecin généraliste*, car il peut réaliser des ECG, des examens de laboratoire et, si nécessaire, prendre des mesures immédiates.
 </indepth>
 
 [question:NK304]

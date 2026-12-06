@@ -1,14 +1,14 @@
 <left>
-[picture:733:e_sporadic_e:Refraktion bei Sporadic-E]
-* Sporadic-E: stark ionisierte Bereiche in der E-Region
-* Reflexion von hohen Kurzwellenbändern und VHF
+[picture:733:e_sporadic_e:Réflexion lors d'E sporadique]
+* E sporadique : zones fortement ionisées dans la couche E
+* Réflexion des bandes ondes courtes élevées et VHF
 </left>
 <right>
-* Mit steigender Frequenz tritt Sporadic E seltener auf
-* Bei hoher Sonnenaktivität: F-Region-Ausbreitung (z. B. $\qty{10}{\meter}$-Band) möglich
-* Sporadic E kann störend wirken: Funkwellen erreichen die F-Region nicht
-* Sprungdistanzen auf ca. $\qty{2200}{\kilo\meter}$ begrenzt
-* Tote Zone kann verschwinden
+* Avec l'augmentation de la fréquence, l'E sporadique apparaît plus rarement
+* En cas d'activité solaire élevée : propagation via la couche F (par ex. bande $\qty{10}{\meter}$) possible
+* L'E sporadique peut être perturbateur : les ondes radio n'atteignent pas la couche F
+* Distances de saut limitées à environ $\qty{2200}{\kilo\meter}$
+* La zone d'ombre peut disparaître
 </right>
 
 ---
@@ -16,7 +16,7 @@
 ---
 [question:AH214]
 <note>
-Hier wird nach Kurzwelle gefragt!
+Ici, la question porte sur les ondes courtes !
 </note>
 ---
 [question:AH220]

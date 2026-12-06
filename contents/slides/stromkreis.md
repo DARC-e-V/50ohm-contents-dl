@@ -1,40 +1,40 @@
-## Analogie: Wasserkreislauf
+## Analogie : circuit hydraulique
 
 <left>
-[picture:667:n_stromkreis_wasserkreislauf:Wasserkreislauf]
+[picture:667:n_stromkreis_wasserkreislauf:Circuit hydraulique]
 </left>
 <right>
-1. Pumpe erzeugt Druck und pumpt das Wasser nach oben
-2. Wasser strömt durch ein offenes Ventil
-3. Wasserrad wird vom fließenden Wasser angetrieben
+1. La pompe génère une pression et fait monter l'eau
+2. L'eau s'écoule à travers une vanne ouverte
+3. La roue hydraulique est entraînée par l'eau en mouvement
 </right>
 <note>
-Schließt man das Ventil, ist der Wasserkreislauf unterbrochen und das Wasserrad läuft nicht mehr. Die Analogie ist nur ein Modell und passt nicht auf alle Sachverhalte der Elektrotechnik, hilft aber beim Verständnis.
+Si l'on ferme la vanne, le circuit hydraulique est interrompu et la roue hydraulique s'arrête. Cette analogie n'est qu'un modèle et ne s'applique pas à tous les cas de l'électrotechnique, mais elle aide à la compréhension.
 </note>
 
 ---
 
 <left>
-* Besteht aus einer Spannungsquelle und einem Verbraucher
-* Die Spannung bringt den Strom zum Fließen
-* Wie die Pumpe, die statt eines Drucks eine Spannung erzeugt
+* Composé d'une source de tension et d'un consommateur
+* La tension fait circuler le courant
+* Comme la pompe, qui génère une tension au lieu d'une pression
 </left>
 <right>
-[picture:662:n_stromkreis_geschlossen:Geschlossener Stromkreis]
+[picture:662:n_stromkreis_geschlossen:Circuit électrique fermé]
 </right>
 
 ---
 
-## Schalter
+## Interrupteur
 
 <left>
-* Unterbricht oder schließt Stromkreis
-* Bei offenem Schalter ist der Stromfluss unterbrochen
+* Interrompt ou ferme le circuit électrique
+* En position ouverte, le flux de courant est interrompu
 
-[picture:663:n_stromkreis_offen:Offener Stromkreis]
+[picture:663:n_stromkreis_offen:Circuit électrique ouvert]
 </left>
 <right>
-[photo:202:n_stromkreis_schalter:Schaltzeichen und Bauformen von Schaltern]
+[photo:202:n_stromkreis_schalter:Symboles et formes de construction des interrupteurs]
 </right>
 
 ---
@@ -43,17 +43,17 @@ Schließt man das Ventil, ist der Wasserkreislauf unterbrochen und das Wasserrad
 
 ---
 
-## Widerstand
+## Résistance
 
 <left>
-* Begrenzt den Stromfluss
-* Wandelt Strom in Wärme um
-* Stromkreis immer mit Widerstand betreiben!
-  * Ansonsten entsteht ein Kurzschluss
-  * Großer Strom kann fließen und Spannungsquelle oder Kabel können überhitzen
+* Limite le flux de courant
+* Convertit le courant en chaleur
+* Toujours utiliser une résistance dans un circuit électrique !
+  * Sinon, un court-circuit peut se produire
+  * Un courant élevé peut circuler et endommager la source de tension ou les câbles
 </left>
 <right>
-[photo:203:n_stromkreis_widerstand:Schaltzeichen und Bauformen von Widerständen]
+[photo:203:n_stromkreis_widerstand:Symboles et formes de construction des résistances]
 </right>
 
 ---
@@ -62,14 +62,14 @@ Schließt man das Ventil, ist der Wasserkreislauf unterbrochen und das Wasserrad
 
 ---
 
-## Stromrichtung
+## Sens conventionnel du courant
 
-[picture:662:n_stromkreis_geschlossen:Geschlossener Stromkreis]
+[picture:662:n_stromkreis_geschlossen:Circuit électrique fermé]
 
-Vom Pluspol zum Minuspol: *technische Stromrichtung*
+Du pôle positif au pôle négatif : *sens conventionnel du courant*
 
 <note>
-In Richtung des Pfeils
+Dans le sens de la flèche
 </note>
 
 ---

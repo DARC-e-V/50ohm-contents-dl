@@ -1,15 +1,15 @@
-Ein einfaches Multimeter ist nicht geeignet, um frequenzabhängige Widerstände zu messen. Stattdessen kann man einen vektoriellen Netzwerkanalysator (VNA) verwenden. Hierbei handelt es sich um ein aktives Messgerät, welches für eine Vielzahl von Frequenzen (einen einstellbaren Frequenzbereich) bestimmt, wie sich Strom und Spannung zu einander Verhalten (Verhältnis der Amplituden und die Phasenverschiebung zwischen Spannung und Strom).
+Un multimètre simple n'est pas adapté pour mesurer des résistances dépendantes de la fréquence. À la place, on peut utiliser un analyseur de réseau vectoriel (VNA). Il s'agit d'un appareil de mesure actif qui détermine, pour une multitude de fréquences (une bande de fréquences réglable), comment le courant et la tension se comportent l'un par rapport à l'autre (rapport des amplitudes et déphasage entre tension et courant).
 
 <margin>
-[photo:201:e_vna_tiefpassmessung:Messung eines Tiefpassfilters von $\qty{0}{\mega\hertz}$ bis $\qty{100}{\mega\hertz}$ mit Grenzfrequenz bei $\qty{30}{\mega\hertz}$]
+[photo:201:e_vna_tiefpassmessung:Mesure d'un filtre passe-bas de $\qty{0}{\mega\hertz}$ à $\qty{100}{\mega\hertz}$ avec une fréquence de coupure à $\qty{30}{\mega\hertz}$]
 </margin>
 
 ---
 
-So lässt sich beispielsweise bestimmen, bei welcher Frequenz ein Schwingkreis oder Filter einen besonders hohen oder besonders niedrigen Widerstand (bzw. Impedanz) aufweist (vgl. Abbildung [ref:e_vna_tiefpassmessung]). Ebenso kann ermittelt werden, bei welcher Frequenz eine Antenne in Resonanz ist, indem man das SWR über einen Frequenzbereich hinweg betrachtet, wie in Abbildung [ref:e_vna_swr] dargestellt.
+On peut ainsi déterminer, par exemple, à quelle fréquence un circuit oscillant ou un filtre présente une impédance particulièrement élevée ou particulièrement faible (cf. illustration [ref:e_vna_tiefpassmessung]). Il est également possible de déterminer à quelle fréquence une antenne est en résonance en observant le ROS sur une bande de fréquences, comme illustré dans l'image [ref:e_vna_swr].
 
 <margin>
-[photo:323:e_vna_swr:SWR-Messung einer Endgespeisten Drahtantenne. Das SWR ist nahezu $1$ bei $\qty{14}{\mega\hertz}$]
+[photo:323:e_vna_swr:Mesure du ROS d'une antenne filaire alimentée en bout. Le ROS est proche de $1$ à $\qty{14}{\mega\hertz}$]
 </margin>
 
 [question:EI201]
@@ -17,18 +17,18 @@ So lässt sich beispielsweise bestimmen, bei welcher Frequenz ein Schwingkreis o
 [question:EI203]
 [question:EI204]
 
-Viele VNAs sollten vor der Benutzung kalibriert werden, um ein möglichst genaues Messergebnis zu erhalten.
+De nombreux VNA doivent être étalonnés avant utilisation pour obtenir un résultat de mesure aussi précis que possible.
 
 [question:EI205]
 
 ---
 
-Zur Kalibrierung als auch zum Funktionstest misst man oft die Zustände "offen" (unendlicher Widerstand), "Kurzschluss" (Widerstand nahe Null) und "angepasst" (Lastwiderstand entsprechend des Ausgangswiderstands des Messgeräts).
+Pour l'étalonnage ainsi que pour les tests de fonctionnement, on mesure souvent les états « ouvert » (résistance infinie), « court-circuit » (résistance proche de zéro) et « adapté » (résistance de charge correspondant à la résistance de sortie de l'appareil de mesure).
 
 <margin>
-[photo:327:e_vna_solt:SOL(T)-Kalibrierkit. Von links nach rechts - Load, Open, Closed]
+[photo:327:e_vna_solt:Kit d'étalonnage SOL(T). De gauche à droite - Load, Open, Closed]
 </margin>
 
-Bei angeschlossenem Leitungsabschluss (z. B. $\qty{50}{\ohm}$ Abschlusswiderstand) sollte der VNA ein SWR von nahe $\num{1}$ anzeigen, da keine Leistung reflektiert wird. Ist nichts am Messanschluss angeschlossen oder wird dieser kurzgeschlossen, so ergibt sich ein SWR von nahe unendlich (vollständige Reflexion).
+Lorsqu'une terminaison de ligne est connectée (par exemple une résistance de terminaison de $\qty{50}{\ohm}$), le VNA doit afficher un ROS proche de $\num{1}$, car aucune puissance n'est réfléchie. Si rien n'est connecté à la prise de mesure ou si celle-ci est court-circuitée, le ROS est proche de l'infini (réflexion totale).
 
 [question:EI206]

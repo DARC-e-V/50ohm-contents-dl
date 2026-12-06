@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Koordinatensystem mit einer horizontalen Achse, die als "Zeit" beschriftet ist, und einer vertikalen Achse, die als "Wert" beschriftet ist. Auf der Grafik sind mehrere Punkte entlang einer sinusförmigen Welle verteilt. Die Punkte verlaufen von links nach rechts auf und ab.
+Un système de coordonnées avec un axe horizontal étiqueté « Temps » et un axe vertical étiqueté « Valeur ». Plusieurs points sont répartis le long d'une onde sinusoïdale sur le graphique. Les points montent et descendent de gauche à droite.

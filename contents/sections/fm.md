@@ -1,39 +1,49 @@
-Bei der Frequenzmodulation (FM) wird ein Modulationssignal durch Änderung der Frequenz auf den Träger aufmoduliert. Die Amplitude des Trägers wird hingegen nicht verändert und bleibt idealerweise konstant. 
+En modulation de fréquence (FM), un signal modulant est superposé au porteur en modifiant sa fréquence. L’amplitude de la porteuse, en revanche, reste inchangée et est idéalement constante.
+
 
 <margin>
-[picture:711:n_fm_wasserfall:Signal einer FM-Amateurfunksendung (Sprache)]
+[picture:711:n_fm_wasserfall:Signal d’une émission radioamateur en FM (voix)]
 </margin>
 
 <margin>
-[picture:357:n_fm_frequenzmodulation:Frequenzmodulation]
+[picture:357:n_fm_frequenzmodulation:Modulation de fréquence]
 </margin>
 
 [question:NE301]
 [question:NE302]
 [question:NE303]
 
-Je lauter in das Mikrofon gesprochen wird, umso größer also die Amplitude des Modulationssignals ist, umso größer ist auch die Änderung der Trägerfrequenz nach oben und unten. In Folge steigt auch die belegte Bandbreite der Aussendung.
+Plus le volume de la voix captée par le microphone est élevé — donc plus l’amplitude du signal modulant est grande — plus l’écart de la fréquence porteuse par rapport à sa valeur centrale augmente, tant vers le haut que vers le bas. Par conséquent, la bande passante occupée par l’émission s’élargit.
+
 
 ---
 
-Der Maximalwert der Änderung der Trägerfrequenz wird als *Frequenzhub* oder kurz *Hub* bezeichnet. Bei manchen Funkgeräten kann er eingestellt werden, bei anderen allerdings nicht. Oftmals kann auch zwischen zwei festen Werten umgeschaltet werden: "Normales" FM und Schmalband-FM (englisch Narrow-FM, kurz NFM), das nur etwa die halbe Bandbreite belegt.
+
+La valeur maximale de cet écart de la fréquence porteuse est appelée *excursion de fréquence porteuse* ou simplement *excursion*. Sur certains émetteurs-récepteurs, cette valeur peut être réglée, tandis que sur d’autres, elle est fixe. Souvent, il est possible de basculer entre deux valeurs prédéfinies : le FM « classique » et le FM à bande étroite (en anglais Narrow-FM, abrégé en NFM), qui occupe environ la moitié de la bande passante.
+
 
 <indepth>
-Der *Frequenzhub* wird genauso wie die Bandbreite in Hz angegeben, darf aber mit dieser nicht verwechselt werden. Der Frequenzhub bezeichnet die maximale Änderung der Trägerfrequenz. Die Bandbreite ist näherungsweise doppelt so groß wie die Summe aus Hub und der Bandbreite des NF-Signals. Beispiel: Ein NF-Signal mit einer Bandbreite von $\qty{3}{\kilo\hertz}$ wird mit einem Hub von $\qty{3}{\kilo\hertz}$ moduliert. Dies ergibt eine Bandbreite von:
+L’*excursion de fréquence porteuse* s’exprime, comme la bande passante, en hertz, mais il ne faut pas la confondre avec celle-ci. L’excursion désigne l’écart maximal de la fréquence porteuse. La bande passante est approximativement égale au double de la somme de l’excursion et de la bande passante du signal BF. Exemple : un signal BF occupant une bande passante de $\qty{3}{\kilo\hertz}$ est modulé avec une excursion de $\qty{3}{\kilo\hertz}$. Cela donne une bande passante totale de :
 $2 \cdot (\qty{3}{\kilo\hertz} + \qty{3}{\kilo\hertz}) = \qty{12}{\kilo\hertz}$
 </indepth>
 
-In diesem Zusammenhang sollte auch der IARU-Bandplan berücksichtigt werden, da er Hinweise auf die jeweils maximal empfohlene Bandbreite einer Aussendung in unterschiedlichen Frequenzbereichen gibt. Beispielsweise sollen im Bereich für FM-Telefonie im $\qty{2}{\meter}$-Band maximal $\qty{12}{\kilo\hertz}$ Bandbreite belegt werden. Dies entspricht NFM. Die folgende Frage kann gut mit diesem Wissen und dem IARU-Bandplan gelöst werden, der bei der Prüfung als Hilfsmittel vorliegt.
+
+Dans ce contexte, il convient également de tenir compte du plan de bandes de l’IARU, qui fournit des indications sur la bande passante maximale recommandée pour une émission selon les différentes bandes de fréquences. Par exemple, dans la bande des $\qty{2}{\meter}$ réservée à la téléphonie FM, la bande passante maximale recommandée est de $\qty{12}{\kilo\hertz}$, ce qui correspond au FM à bande étroite. La question suivante peut être résolue à l’aide de ces connaissances et du plan de bandes de l’IARU, qui est disponible comme outil d’aide lors de l’examen.
+
 
 [question:BC216]
 
-Wenn sich der Hub nicht oder nicht ausreichend klein einstellen lässt, kann dies in der Praxis dazu führen, dass eine Aussendung mehr Bandbreite belegt, als für den Frequenzbereich vorgesehen ist. Gerade viele ältere Handfunkgeräte und Mobil-Transceiver verfügen aber über einen fest eingestellten Hub, der dazu führt, dass bis zu $\qty{25}{\kilo\hertz}$ Bandbreite belegt wird.
 
-In solchen Situationen kann man sich dadurch helfen, leiser in das Mikrofon zu sprechen. Dadurch wird die Amplitude des Modulationssignals und somit auch die Änderung der Trägerfrequenz nicht so groß und in Folge belegt die Aussendung weniger Bandbreite.
+Si l’excursion ne peut pas être réglée ou ne l’est pas suffisamment, cela peut entraîner en pratique une émission occupant une bande passante supérieure à celle autorisée pour la bande de fréquences utilisée. De nombreux émetteurs-récepteurs portables et mobiles plus anciens disposent d’une excursion fixe, ce qui peut conduire à une bande passante occupée allant jusqu’à $\qty{25}{\kilo\hertz}$.
+
+
+Dans de telles situations, il est possible de parler plus doucement dans le microphone. Cela réduit l’amplitude du signal modulant et, par conséquent, l’écart de la fréquence porteuse, ce qui diminue la bande passante occupée par l’émission.
+
 
 [question:NE306]
 
-Da die Amplitude des Trägers nicht verändert wird, ändert sich auch die Sendeleistung durch die Modulation nicht. Solange man die PTT-Taste drückt, ist die Sendeleistung maximal, und zwar unabhängig davon, ob man gar nicht, leise oder laut in das Mikrofon spricht. Dies hat den Vorteil, dass Störungen nicht dazu führen, dass die Lautstärke des Sprachsignals schwankt.
+
+Comme l’amplitude de la porteuse ne varie pas, la puissance d'émission reste également inchangée par la modulation. Tant que la touche PTT est enfoncée, la puissance d'émission est maximale, que l’on parle doucement, fort ou pas du tout dans le microphone. Cela présente l’avantage que les interférences n’entraînent pas de variations du volume du signal vocal.
+
 
 [question:NE304]
-

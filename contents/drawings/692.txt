@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Das Bild zeigt fünf elektrische Bauteile: Eine Spule (47 μH) oben rechts, eine kleine rechteckige Komponente beschriftet mit "PLCC2 100 nH" links daneben, einen zylindrischen Widerstand mit Farbcodierung darunter, eine weitere Spule (150 μH) darunter und eine größere Spule (5 mH) unten rechts. Links ist ein Symbol für eine Spule mit der Beschriftung "L" und ein Maßstab "1 cm" zu sehen.
+L'image montre cinq composants électriques : une bobine (47 μH) en haut à droite, une petite composante rectangulaire étiquetée « PLCC2 100 nH » à côté à gauche, une résistance cylindrique avec codage par couleurs en dessous, une autre bobine (150 μH) en dessous et une bobine plus grande (5 mH) en bas à droite. À gauche, on voit un symbole de bobine avec l'étiquette « L » et une échelle « 1 cm ».

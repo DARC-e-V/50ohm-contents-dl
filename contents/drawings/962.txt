@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Ein Schaltplan zeigt einen Transformator verbunden mit einer Gleichrichterschaltung aus vier Dioden, die als Brückengleichrichter angeordnet sind, einer Seite mit Plus- und Minus-Polen. Ein Widerstand ist parallel zur Stromquelle geschaltet. Oberhalb der Dioden ist ein sinusförmiger Spannungsverlauf mit der vertikalen Achse als Us und der horizontalen Achse als t dargestellt. Darunter befindet sich ein wellenförmiger Spannungsverlauf mit der vertikalen Achse als Ua und ebenfalls der horizontalen Achse als t.
+Un schéma électrique montre un transformateur relié à un circuit redresseur composé de quatre diodes disposées en pont redresseur, avec une sortie présentant des pôles plus et moins. Une résistance est montée en parallèle avec la source de courant. Au-dessus des diodes se trouve une courbe de tension sinusoïdale avec l’axe vertical Us et l’axe horizontal t. En dessous se trouve une courbe de tension ondulée avec l’axe vertical Ua et le même axe horizontal t.

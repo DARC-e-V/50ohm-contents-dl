@@ -1,42 +1,38 @@
-Spannungen kann man mit einem Messgerät ermitteln. Dabei ist es sehr wichtig, das Messgerät richtig einzustellen und an den richtigen Stellen zu messen. Spannungen misst man mit einem Spannungsmessgerät. Da Spannungen in *Volt* ($\unit{V}$) gemessen werden, ist das Schaltsymbol für ein Spannungsmessgerät ein Kreis mit einem V, wie in Abbildung [ref:n_messgeraete_symbol_spannungsmessgerät] gezeigt.
+On peut déterminer les tensions à l’aide d’un appareil de mesure. Il est très important de régler correctement l’appareil et de mesurer aux bons endroits. Les tensions se mesurent avec un voltmètre. Comme les tensions sont mesurées en *volts* (V), le symbole électrique d’un voltmètre est un cercle avec un V, comme illustré dans la figure [ref:n_messgeraete_symbol_spannungsmessgerät].
 
 <margin>
-[picture:625:n_messgeraete_symbol_spannungsmessgerät:Schaltsymbol Spannungsmessgerät]
+[picture:625:n_messgeraete_symbol_spannungsmessgerät:Symbole électrique du voltmètre]
 </margin>
 
 ---
 
-Eine Spannung misst man immer zwischen zwei Punkten. Wenn man die Spannung messen möchte, die an einem Bauteil anliegt, dann schließt man das Messgerät parallel zu diesem Bauteil an. Das heißt, einer der Messpunkte ist auf der einen Seite des Bauteils und der andere Messpunkt auf der anderen Seite des Bauteils. Wenn man z. B. die Spannung einer Batterie messen möchte, muss das Messgerät, wie in der Abbildung [ref:n_messgeraete_spannungsmessung] gezeigt, direkt am Pluspol und am Minuspol der Batterie angeschlossen werden.
+On mesure toujours une tension entre deux points. Si l’on souhaite mesurer la tension aux bornes d’un composant, on branche l’appareil en parallèle à ce composant. Cela signifie qu’un des points de mesure se trouve d’un côté du composant et l’autre point de mesure de l’autre côté. Si l’on veut par exemple mesurer la tension d’une batterie, il faut brancher le voltmètre directement au pôle positif et au pôle négatif de la batterie, comme illustré dans la figure [ref:n_messgeraete_spannungsmessung].
 
 <margin>
-[picture:620:n_messgeraete_spannungsmessung:Spannungsmessung]
+[picture:620:n_messgeraete_spannungsmessung:Mesure de tension]
 </margin>
 
 <margin>
-[photo:11:n_messgeraete_multimeter:Multimeter]
+[photo:11:n_messgeraete_multimeter:Multimètre]
 </margin>
-  
+
 <webtip>
-Meistens verwendet man für Messungen ein Multimeter. Das ist ein kombiniertes Messgerät, um Spannungen, Ströme und auch andere Größen wie beispielsweise Widerstände zu messen. Wenn man an einer Schaltung etwas messen möchte, muss man sich vorher im Klaren darüber sein, welche Größe man eigentlich beobachten möchte, um das Multimeter richtig einstellen zu können.
+On utilise généralement un multimètre pour les mesures. Il s’agit d’un appareil combiné permettant de mesurer les tensions, les courants et d’autres grandeurs comme par exemple les résistances. Avant de mesurer dans un circuit, il faut savoir quelle grandeur on souhaite observer afin de régler correctement le multimètre.
 
-Bevor man mit dem Messen anfangen kann, müssen die beiden Messleitungen an das Messgerät angeschlossen werden. Obwohl sich dies einfach anhört, muss man aufpassen. Meistens haben Multimeter drei oder sogar vier Anschlüsse für Messleitungen. Der gemeinsame Anschluss, in den auf jeden Fall eine Messleitung kommt, ist in der Regel mit "COM" (englisch "common") gekennzeichnet. Hier schließt man üblicherweise die schwarze Messleitung an. Die rote kommt bei der Spannungsmessung in den Anschluss, der meist mit "V" gekennzeichnet ist.
+Avant de commencer les mesures, il faut brancher les deux câbles de mesure à l’appareil. Bien que cela semble simple, il faut faire attention. La plupart des multimètres disposent de trois ou même quatre bornes pour les câbles de mesure. La borne commune, dans laquelle il faut obligatoirement brancher un câble de mesure, est généralement marquée par « COM » (anglais pour « commun »). C’est ici que l’on branche généralement le câble noir. Le câble rouge se branche dans la borne marquée par « V » pour la mesure de tension.
 
-Um Spannungen zu messen, ist am Messgerät die Spannungsmessung auszuwählen. Möchte man Wechselspannung messen, ist bei vielen Multimetern "V ~" auszuwählen, für Gleichspannung hingegen "V =".
+Pour mesurer des tensions, il faut sélectionner la fonction de mesure de tension sur l’appareil. Si l’on souhaite mesurer une tension alternative, il faut généralement choisir « V ~ » sur de nombreux multimètres, et pour une tension continue, « V = ».
 
-Die meisten Multimeter verfügen über unterschiedliche Messbereiche für kleine und große Spannungen. Da vor dem Messen meist unklar ist, welche Größenordnung zu erwarten ist, sollte man am Anfang immer den größtmöglichen Messbereich wählen, um dem Gerät keinen Schaden zuzufügen. Je nach angezeigtem Messwert wird anschließend auf einen Messbereich für kleinere Werte umgeschaltet.
+La plupart des multimètres disposent de différentes plages de mesure pour les petites et grandes tensions. Comme on ignore généralement l’ordre de grandeur de la tension à mesurer, il est conseillé de commencer par la plage de mesure la plus élevée afin d’éviter d’endommager l’appareil. Selon la valeur mesurée, on peut ensuite passer à une plage de mesure plus petite.
 
-Verwechselt man Strom- und Spannungsmessung oder überschreitet die Messbereichseinstellung, kann das Messgerät einen Schaden erleiden. Vor der Messung sollte man außerdem an das denken, was wir zu Gefahren von elektrischem Strom gelernt haben: Wechselspannungen größer $\qty{50}{\volt}$ und Gleichspannungen größer $\qty{120}{\volt}$ können lebensgefährlich sein!
+Si l’on confond la mesure de courant et de tension ou si l’on dépasse la plage de mesure, l’appareil peut être endommagé. Avant la mesure, il faut également se rappeler ce que nous avons appris sur les dangers du courant électrique : les tensions alternatives supérieures à 50 V et les tensions continues supérieures à 120 V peuvent être mortelles !
 </webtip>
 
-
-[question:NI101] 
+[question:NI101]
 [question:NI103]
 
-Wie wir bereits im Kapitel Strom- und Spannungsversorgung gelernt haben, kann man mehrere Batterien in Serie schalten, um eine höhere Spannung zu erhalten. Dazu wird der Pluspol der einen Batterie mit dem Minuspol der anderen Batterie verbunden. Die beiden Einzelspannungen der Batterie addieren sich dann. Schaltet man hingegen zwei Batterien so in Reihe, dass gleiche Pole miteinander verbunden sind, dann subtrahieren sich die Spannungen. Falls beide Batterien die gleiche Spannung haben, wird man keine Spannung, also $\qty{0}{\volt}$, messen.
-
+Comme nous l’avons déjà appris dans le chapitre sur l’alimentation électrique en courant et tension, on peut brancher plusieurs batteries en série pour obtenir une tension plus élevée. Pour cela, on relie le pôle positif d’une batterie au pôle négatif de l’autre. Les tensions individuelles des batteries s’additionnent alors. Si l’on branche en revanche deux batteries en série de manière à relier des pôles identiques entre eux, les tensions se soustraient. Si les deux batteries ont la même tension, on mesurera une tension de 0 V.
 
 [question:NB205]
 
-
 [question:NB206]
-

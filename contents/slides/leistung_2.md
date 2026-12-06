@@ -1,23 +1,20 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Frage EB514 eingefügt
-%ARK: Alle Fragen der Webseite sind jetzt enthalten, aber immer noch in unterschiedlicher Reihenfolge
+## Calcul de la puissance
 
-## Leistungsberechnung
-
-Wir kennen bereits
+Nous connaissons déjà
 
 $P = U\cdot I = \dfrac{U^2}{R} = I^2\cdot R$
 
 <left>
-Nach U umgestellt:
+Résolu pour U :
 $U = \dfrac{P}{I} = \sqrt{P \cdot R}$
 </left>
 <right>
-Nach I umgestellt:
+Résolu pour I :
 $I = \dfrac{P}{U} = \sqrt{\dfrac{P}{R}}$
 </right>
 
 <note>
-* Alle Formeln sind in der Formelsammlung
+* Toutes les formules sont disponibles dans le recueil de formules
 </note>
 
 ---
@@ -39,21 +36,15 @@ $I = \dfrac{P}{U} = \sqrt{\dfrac{P}{R}}$
 ---
 [question:EB512]
 ---
-## Leistung bei Wechselspannung
+## Puissance en tension alternative
 
-* Bei Wechselspannungen muss mit dem Effektivwert gerechnet werden
+* Pour les tensions alternatives, il faut utiliser la valeur efficace
 
 ---
 [question:EB503]
 ---
 [question:EB513]
 <note>
-* Keine Leistungsberechnung, sondern nur Ohmsches Gesetz
-* Die Frage passte aber im HB3-Kurs nirgends anders rein
+* Pas de calcul de puissance, mais seulement la loi d'Ohm
+* La question ne trouvait cependant sa place nulle part ailleurs dans la classe E
 </note>
-
----
-[question:EB514]
-
-
-

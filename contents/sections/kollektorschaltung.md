@@ -1,61 +1,61 @@
-In diesem und im nächsten Abschnitt beschäftigen wir uns mit zwei wichtigen Grundschaltungen eines bipolaren Transistors. Zunächst betrachten wir in diesem Abschnitt die *Kollektorschaltung*, im darauffolgenden Abschnitt die *Emitterschaltung*. Beide Schaltungen sind in Abbildung [ref:a_emitter_collector] dargestellt. Sie besitzen unterschiedliche Eigenschaften und werden daher für verschiedene Anwendungen eingesetzt.
+Dans cette section et la suivante, nous nous intéressons à deux circuits fondamentaux importants d'un transistor bipolaire. Nous examinons d'abord dans cette section le *montage à collecteur commun*, puis dans la section suivante le *montage à émetteur commun*. Les deux circuits sont représentés dans la figure [ref:a_emitter_collector]. Ils possèdent des propriétés différentes et sont donc utilisés pour diverses applications.
 
 <margin>
-[picture:1118:a_emitter_collector:Emitter- und Kollektorschaltung mit Bezeichnugnen Basis (B), Kollektor (C) und Emitter (E)]
+[picture:1118:a_emitter_collector:Montage à émetteur commun et à collecteur commun avec désignations de la base (B), du collecteur (C) et de l’émetteur (E)]
 </margin>
 
-Die Bezeichnung der Grundschaltungen eines bipolaren Transistors richtet sich nach dem Anschluss, der weder als Eingang noch als Ausgang der Schaltung dient und damit den gemeinsamen Bezugspunkt für den Eingangs- und den Ausgangskreis bildet. Bei der Kollektorschaltung ist dies der Kollektor. 
+La désignation des circuits fondamentaux d'un transistor bipolaire est basée sur la borne qui ne sert ni d'entrée ni de sortie du circuit et constitue ainsi le point de référence commun pour le circuit d'entrée et de sortie. Pour le montage à collecteur commun, c'est le collecteur.
 
 ---
 
 [question:AD401]
 
 <tip>
-Verstärkerschaltungen von Bipolartransistoren werden nach dem Anschluss benannt, an dem weder Eingang noch Ausgang direkt angeschlossen sind (vgl. Abbildung [ref:a_emitter_collector]). 
+Les circuits amplificateurs des transistors bipolaires sont nommés d'après la borne à laquelle ni l'entrée ni la sortie ne sont directement connectées (cf. figure [ref:a_emitter_collector]).
 </tip>
 
-Da der Kollektor üblicherweise mit der Versorgungsspannung verbunden ist und für Wechselspannungen näherungsweise auf einem festen Potenzial liegt, folgt die Spannung am Emitter der Spannung an der Basis. Die Kollektorschaltung wird daher auch oft als *Emitterfolger* bezeichnet.
+Comme le collecteur est généralement connecté à la tension d'alimentation et se trouve approximativement à un potentiel fixe pour les tensions alternatives, la tension à l'émetteur suit la tension à la base. Le montage à collecteur commun est donc souvent appelé *émetteur suiveur*.
 
-Steigt die Eingangsspannung an der Basis beispielsweise während einer positiven Halbwelle an, erhöht sich der Emitterstrom. Dadurch nimmt der Spannungsabfall am Emitterwiderstand zu und auch die Ausgangsspannung steigt. Ein- und Ausgangssignal sind daher phasengleich; die Phasenverschiebung beträgt $\qty{0}{\degree}$.
+Si la tension d'entrée à la base augmente par exemple pendant une demi-onde positive, le courant d'émetteur augmente. Cela augmente la chute de tension sur la résistance d'émetteur et la tension de sortie augmente également. Le signal d'entrée et de sortie sont donc en phase ; le déphasage est de $\qty{0}{\degree}$.
 
 [question:AD405]
 
 ---
 
-Die Abbildung [ref:a_collector_circuit] zeigt eine einfache Kollektorschaltung mit Spannungsversorgung, Emitterwiderstand und Koppelkondensatoren. 
+La figure [ref:a_collector_circuit] montre un simple montage à collecteur commun avec alimentation électrique, résistance d'émetteur et condensateurs de couplage.
 
 <margin>
-[picture:140:a_collector_circuit:Kollektorschaltung mit Spannungsversorgung, Emitterwiderstand und Koppelkondensatoren]
+[picture:140:a_collector_circuit:Montage à collecteur commun avec alimentation électrique, résistance d'émetteur et condensateurs de couplage]
 </margin>
 
 ---
 
-Für den Betrieb als linearer Strom-Verstärker benötigt der Transistor in der Kollektorschaltung einen definierten Arbeitspunkt (engl. bias, Vorspannung), der normalerweise durch einen Spannungsteiler an der Basis festgelegt wird.
+Pour fonctionner comme amplificateur de courant linéaire, le transistor dans le montage à collecteur commun nécessite un point de fonctionnement défini (angl. bias, polarisation), qui est normalement fixé par un diviseur de tension à la base.
 
-Abbildung [ref:a_kennlinie] zeigt die Kennlinie eines NPN-Transistors mit dem durch den Spannungsteiler eingestellten Arbeitspunkt. Die Basisvorspannung wird so gewählt, dass auf dem linearen Teil der Eingangskennlinie gearbeitet wird. Dies impliziert auch, dass immer ein gewisser Ruhestrom fließt, auch wenn kein Eingangssignal anliegt. Das werden wir im Kapitel der Verstärkerklassen noch genauer betrachten. 
+La figure [ref:a_kennlinie] montre la caractéristique d'un transistor NPN avec le point de fonctionnement réglé par le diviseur de tension. La polarisation de base est choisie pour travailler sur la partie linéaire de la caractéristique d'entrée. Cela implique également qu'un certain courant de repos circule toujours, même en l'absence de signal d'entrée. Nous examinerons cela plus en détail dans le chapitre sur les classes d'amplificateurs.
 
-Wird ein Eingangssignal, z.B. eine sinusförmige Wechselspannung, wie in dem Bild gezeigt angelegt, so wird dieses Signal durch die Eingangskennlinie verstärkt. Man beachte hier die Beschriftung der Achsen, aus Mikroampere werden Milliampere. Die resultierende Spannung am Ausgang kann auch aus dieser Kennlinie abgelesen werden 
+Lorsqu'un signal d'entrée, par exemple une tension alternative sinusoïdale, est appliqué comme montré dans l'image, ce signal est amplifié par la caractéristique d'entrée. Notez ici l'étiquetage des axes, des microampères deviennent des milliampères. La tension résultante à la sortie peut également être lue sur cette caractéristique.
 
 <margin>
-[picture:1119:a_kennlinie:Kennlinie eines NPN-Transistors mit Arbeitspunkt und Signalüberlagerung]
+[picture:1119:a_kennlinie:Caractéristique d'un transistor NPN avec point de fonctionnement et superposition de signal]
 </margin>
 
-Der Emitterwiderstand wandelt den Strom, der durch die Kollektor-Emitter-Strecke fließt, in einen Spannungsabfall um, der am Emitter abgegriffen wird. Der Emitterstrom des Transistors fließt (gemeinsam mit dem normalerweise vernachlässigbaren Basis-Strom-Anteil) über den Emitter durch den Emitterwiderstand gegen Masse. Der Strom durch den Emitterwiderstand verursacht durch den entstehenden Spannungsabfall an diesem eine Erhöhung des Emitterpotenzials (Emitterspannung) und wirkt somit als Gegenkopplung für die Basis-Spannung. Hierdurch wird der Arbeitspunkt des Transistors zusätzlich stabilisiert, weil thermisch bedingte Änderungen des Kollektorstroms hierdurch ausgeregelt werden.
+La résistance d'émetteur convertit le courant qui traverse la jonction collecteur-émetteur en une chute de tension, qui est prélevée à l'émetteur. Le courant d'émetteur du transistor circule (avec la part généralement négligeable du courant de base) à travers l'émetteur et la résistance d'émetteur vers la masse. Le courant traversant la résistance d'émetteur provoque, par la chute de tension qui en résulte, une augmentation du potentiel de l'émetteur (tension d'émetteur) et agit ainsi comme une contre-réaction pour la tension de base. Cela stabilise en outre le point de fonctionnement du transistor, car les variations thermiques du courant de collecteur sont ainsi compensées.
 
-Die Ein- und Auskopplung der Signale an Basis und Emitter erfolgt über sog. Koppelkondensatoren. Diese haben die Aufgabe, Gleichspannungsanteile von der Verstärkerstufe, die zu einer Veränderung des Arbeitspunktes führen würden, fernzuhalten.
+Le couplage d'entrée et de sortie des signaux à la base et à l'émetteur se fait via des condensateurs de couplage. Leur rôle est d'empêcher les composantes de tension continue d'atteindre l'étage amplificateur, ce qui modifierait le point de fonctionnement.
 
-Der Abblockkondensator in der Betriebsspannung (+) dient der Abführung von unerwünschten HF- und NF-Signalen, damit Rückkopplungseffekte auf die Stufe und die Versorgungsspannung vermieden werden. Zudem wird der Kollektor durch den Abblockkondensator signalmäßig (für Wechselspannung) auf Ein- und Ausgang gelegt.
+Le condensateur de découplage dans la tension de service (+) sert à éliminer les signaux HF et BF indésirables, afin d'éviter les effets de rétroaction sur l'étage et la tension d'alimentation. De plus, le collecteur est connecté du point de vue du signal (pour la tension alternative) à l'entrée et à la sortie via le condensateur de découplage.
 
-Die Spannungsverstärkung der Kollektorschaltung bewegt sich bei entsprechender Auslegung im Bereich von $\num{0,9}$ bis $\num{0,98}$ und ist immer etwas kleiner als $1$. 
+Le gain en tension du montage à collecteur commun se situe, avec une conception appropriée, dans la plage de $\num{0,9}$ à $\num{0,98}$ et est toujours légèrement inférieur à $1$.
 
-Man könnte sich nun fragen, welchen Nutzen ein Verstärker mit einer Spannungsverstärkung kleiner als $1$ hat. Die Kollektorschaltung besitzt jedoch einen entscheidenden Vorteil, den wir im Folgenden betrachten. 
+On pourrait se demander quelle est l'utilité d'un amplificateur avec un gain en tension inférieur à $1$. Cependant, le montage à collecteur commun possède un avantage décisif, que nous examinons ci-dessous.
 
 [question:AD402]
 
-Die Kollektorschaltung besitzt eine deutliche Stromverstärkung. Ihre Eingangsimpedanz ist relativ hoch, weil nur ein kleiner Strom in die Basis fließen kann. Die Ausgangsimpedanz ist hingegen relativ niedrig. Wird die Ausgangsspannung durch eine angeschlossene Last verändert, ändert sich dadurch die Basis-Emitter-Spannung und der Transistor regelt seinen Emitterstrom so nach, dass er dieser Änderung entgegenwirkt. Durch diese Gegenkopplung kann die Kollektorschaltung eine niederohmige Last treiben, ohne dass sich ihre Ausgangsspannung stark verändert.
+Le montage à collecteur commun possède un gain en courant significatif. Son impédance d'entrée est relativement élevée, car seul un faible courant peut circuler dans la base. En revanche, son impédance de sortie est relativement faible. Si la tension de sortie est modifiée par une charge connectée, cela change la tension base-émetteur et le transistor ajuste son courant d'émetteur pour contrer cette variation. Grâce à cette contre-réaction, le montage à collecteur commun peut piloter une charge de faible impédance sans que sa tension de sortie ne change beaucoup.
 
 [question:AD403]
 
-Aus diesem Grund wird die Kollektorschaltung häufig als *Pufferstufe zwischen Oszillator und weiteren Schaltungsteilen*, die den Oszillator ansonsten niederohmig belasten würden, verwendet, um eine Entkopplung und bessere Frequenzstabilisierung des Oszillators zu erreichen.
+Pour cette raison, le montage à collecteur commun est souvent utilisé comme *étage tampon entre un oscillateur et d'autres parties du circuit*, qui chargeraient autrement l'oscillateur avec une faible impédance, afin d'obtenir un découplage et une meilleure stabilisation en fréquence de l'oscillateur.
 
 [question:AD404]

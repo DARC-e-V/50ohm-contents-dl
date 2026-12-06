@@ -1,1 +1,1 @@
-Wir bereiten dich auf die Prüfung zum Funkamateur vor. Unsere erfahrenen Ausbilder unterstützen dich auf dem gesamten Weg!
+Nous te préparons à l'examen pour devenir radioamateur. Nos formateurs expérimentés t'accompagnent tout au long du parcours !

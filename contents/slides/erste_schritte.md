@@ -1,60 +1,78 @@
-## Der erste Schritt
+## La première étape
 
 <left>
-[photo:117:n_erste_schritte_transceiver:Ein Transceiver (Funkgerät) für den Amateurfunk]
+[photo:117:n_erste_schritte_transceiver:Un émetteur-récepteur (appareil radio) pour le radioamateurisme]
 </left>
 <right>
-* Jeder darf Funkgeräte kaufen und besitzen
-* und Amateurfunksendungen empfangen
+* Chacun peut acheter et posséder des appareils radio
+* et recevoir des émissions de radioamateur
 </right>
 <note>
-Wort _Transceiver_ einführen: Kofferwort aus Transmitter (Sender) und Receiver (Empfänger)
+Présentation du terme _émetteur-récepteur_ : mot-valise formé de Transmitter (émetteur) et Receiver (récepteur)
 </note>
 
-%---
 
-%[question:VD102]
 
 ---
 
-### Ein Funkamateur darf senden
+[question:VD102]
+
+
+
+---
+
+### Un radioamateur a le droit d'émettre
 
 <left>
-[photo:118:n_erste_schritte_ptt:Handmikrofon mit PTT-Taste (links oben)]
+[photo:118:n_erste_schritte_ptt:Microphone avec touche PTT (en haut à gauche)]
 </left>
 
 <right>
-Auf Sendung gehen (die PTT-Taste drücken)
+Passer en émission (appuyer sur la touche PTT)
 
-* Taste am Funkgerät oder Mikrofon
-* Schaltet den Transceiver von Empfangs- auf Sendebetrieb um
+* Touche sur l'appareil radio ou le microphone
+* Passe l'émetteur-récepteur du mode réception au fonctionnement en émission
 </right>
 
 <note>
-* PTT: push to talk
-* noch ein Bulletpoint
+* PTT : push to talk
+* un autre point
 </note>
+
+
 
 ---
 
 [question:NF108]
 
+
 ---
 
-### Mathematische Grundkenntnisse
+### Connaissances mathématiques de base
 
-* Im Amateurfunk werden Grundkenntnisse in Mathematik benötigt
-* Insbesondere Grundrechenarten und Dreisatz
-* Je nach Klasse mehr Wissen notwendig
-* Der Lehrgang unterstützt, kann aber nicht alles notwendige Wissen vermitteln
+* Le radioamateurisme nécessite des connaissances de base en mathématiques
+* En particulier, les opérations de base et la règle de trois
+* Selon la classe, des connaissances supplémentaires sont nécessaires
+* Le cours soutient, mais ne peut pas transmettre toutes les connaissances nécessaires
+
+
+
+
+
 
 ---
 
 [question:NA101]
 
+
+
+
 ---
 
 [question:NA103]
+
+
+
 
 ---
 

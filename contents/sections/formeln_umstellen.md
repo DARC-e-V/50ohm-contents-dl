@@ -1,64 +1,64 @@
-Bereits im Kapitel [sec:wellenlaenge] haben wir den Zusammenhang zwischen der Frequenz ($f$) und der Wellenlänge ($\lambda$) kennengelernt. Dort wurden dazu zwei speziell zugeschnittene Größengleichungen angegeben.
-% Diesen Teilsatz in den vorherigen Satz einfügen, wenn die Formeln in der Sammlung drin sind. "... aus der Formelsammlung für die Prüfung..."
+Déjà dans le chapitre [sec:wellenlaenge], nous avons appris la relation entre la fréquence ($f$) et la longueur d’onde ($\lambda$). Deux équations aux grandeurs spécifiquement ajustées y étaient données.
+% Insérer cette subordonnée dans la phrase précédente si les formules sont dans le recueil. "... du recueil de formules pour l'examen..."
 
 $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]}$
 
 $\lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
 
 <indepth>
-Gleichungen, bei denen bereits angegeben wird, in welcher Einheit die Werte zu stehen haben,  nennt man  *zugeschnittene Größengleichungen*. 
+Les équations qui indiquent déjà dans quelle unité les valeurs doivent être exprimées sont appelées *équations aux grandeurs ajustées*.
 </indepth>
 
-In Wirklichkeit ist das aber nur eine Gleichung, die jeweils, im ersten Fall, nach der Frequenz und im zweiten Fall nach der Wellenlänge umgestellt wurde. 
+En réalité, ce n'est qu'une seule équation, qui a été, dans le premier cas, résolue pour la fréquence et dans le second cas pour la longueur d’onde.
 
-In technischen Rechnungen müssen wir immer wieder Gleichungen so umstellen, dass die gesuchte Größe allein auf einer Seite steht. Dazu wenden wir die nötigen mathematischen Operationen (Multiplizieren, Dividieren, Addieren, Subtrahieren, ...) auf beide der Seiten der Gleichung *gleichzeitig* an. Mit etwas Übung ist das viel einfacher, als sich alle nötigen Formen einer Beziehung separat zu merken. In der Formelsammlung sind einfache Gleichungen nur in ihrer Grundform angegeben. Das Umstellen von einfachen Formeln ist Prüfungsstoff.
+Dans les calculs techniques, nous devons constamment réarranger des équations de manière à ce que la grandeur recherchée se trouve seule d'un côté. Pour cela, nous appliquons les opérations mathématiques nécessaires (multiplication, division, addition, soustraction, ...) aux deux côtés de l'équation *simultanément*. Avec un peu de pratique, c'est beaucoup plus simple que de mémoriser séparément toutes les formes nécessaires d'une relation. Dans le recueil de formules, les équations simples ne sont données que sous leur forme de base. Le réarrangement de formules simples fait partie de la matière d'examen.
 
 ---
 
 <indepth>
-In Grundeinheiten ($\unit{\second}$, $\unit{\meter}$) lautet der Zusammenhang zwischen Wellenlänge und Frequenz im Freiraum:
+En unités de base ($\unit{\second}$, $\unit{\meter}$), la relation entre la longueur d’onde et la fréquence dans l'espace libre est :
 
 $\lambda = \dfrac{c_0}{f}$
 
-Dabei ist $c_0$ die Ausbreitungsgeschwindigkeit von elektromagnetischen Wellen im Vakuum ("Lichtgeschwindigkeit"), $c_o \approx \qty{300000000}{\meter\per\second}$
+Ici, $c_0$ est la vitesse de propagation des ondes électromagnétiques dans le vide (« vitesse de la lumière »), $c_o \approx \qty{300000000}{\meter\per\second}$
 </indepth>
 
-Wir betrachten den Zusammenhang zwischen Frequenz und Wellenlänge hier in der abstrakteren Form:
+Nous considérons ici la relation entre la fréquence et la longueur d’onde sous sa forme plus abstraite :
 
 $\lambda = \dfrac{c_0}{f}$
 
-Jetzt wollen wir die Frequenz bestimmen, die einer Wellenlänge von 2,069 m entspricht.
+Nous voulons maintenant déterminer la fréquence qui correspond à une longueur d’onde de 2,069 m.
 
-Um dies zu erreichen, multiplizieren wir zunächst beide Seiten der Gleichung mit der Frequenz.
+Pour y parvenir, nous multiplions d'abord les deux côtés de l'équation par la fréquence.
 
 $\lambda = \dfrac{c_0}{f} \quad\quad\quad | \cdot f$
 
-Dies wird durch "$|~\cdot f$" veranschaulicht, wobei der senkrechte Strich bedeutet, dass die folgende Operation auf beiden Seiten durchgeführt wird.
+Ceci est illustré par « $|~\cdot f$ », où la barre verticale signifie que l'opération suivante est effectuée des deux côtés.
 
-So entsteht eine neue Gleichung:
+Il en résulte une nouvelle équation :
 
 $\lambda\cdot f = \dfrac{c_0 \cdot f}{f}$
 
-wobei sich auf der rechten Seite die Frequenz herauskürzt (denn $f$ geteilt durch $f$ ergibt 1):
+où la fréquence se simplifie à droite (car $f$ divisé par $f$ donne 1) :
 
 $\lambda \cdot f = c_0$
 
-Jetzt steht schon mal die Frequenz auf der linken Seite der Gleichung, wo wir sie hinhaben wollen. Als Nächstes dividieren wir auf beiden Seiten durch die Wellenlänge:
+Maintenant, la fréquence est déjà du côté gauche de l'équation, où nous la voulons. Ensuite, nous divisons les deux côtés par la longueur d’onde :
 
 $\lambda \cdot f = c_0 \quad\quad\quad |: \lambda$
 
-Somit ergibt sich:
+Ainsi, nous obtenons :
 
 $\frac{\lambda\cdot f}{\lambda} = \frac{c_0}{\lambda}$
 
-Auf der linken Seite kürzt sich das Lambda wieder heraus:
+À gauche, le lambda se simplifie à nouveau :
 
 $f = \dfrac{c_0}{\lambda}$
 
-Dies ist die gesuchte Beziehung. Wir setzen die Zahlenwerte ein:
+C'est la relation recherchée. Nous substituons les valeurs numériques :
 
 $f = \dfrac{\qty{300000000}{\meter\per\second}}{\qty{2,069}{\meter}} = \dfrac{\num{300000000}}{\qty{2,069}{\second}}  = \qty{144997583}{\hertz} \approx \qty{145}{\mega\hertz} $
 
-Dabei haben wir berücksichtigt, dass $\frac{1}{\unit{\second}} = \qty{1}{\hertz}$ ist.
+Nous avons tenu compte du fait que $\frac{1}{\unit{\second}} = \qty{1}{\hertz}$.
 
-Wir können Formeln nun mithilfe von Multiplikation und Division umstellen. Später begegnen uns weitere Formeln, bei denen auch Addition und Subtraktion, Potenzen und Wurzeln erforderlich sind. Im Kapitel [sec:dezibel_1] und  [sec:dezibel_2] kommen schließlich sogar Logarithmen hinzu. Keine Angst, an den jeweiligen Stellen werden wir genau erklären, wie diese Formeln Schritt für Schritt umgestellt werden.
+Nous pouvons maintenant réarranger des formules à l'aide de la multiplication et de la division. Plus tard, nous rencontrerons d'autres formules nécessitant également l'addition et la soustraction, les puissances et les racines. Dans les chapitres [sec:dezibel_1] et [sec:dezibel_2], des logarithmes s'ajouteront même. Pas de panique, à chaque endroit, nous expliquerons précisément comment ces formules sont réarrangées étape par étape.

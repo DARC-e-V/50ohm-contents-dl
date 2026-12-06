@@ -1,20 +1,20 @@
-* Signalstärke eines Hochfrequenzsignals nimmt bei zunehmender Kabellänge ab
-* Wird als *Kabeldämpfung* bezeichnet
-* Auch Stecker können das Signal dämpfen
-* Ist unerwünscht
+* L'intensité du signal d'un signal haute fréquence diminue avec l'augmentation de la longueur du câble
+* Cela est appelé *atténuation du câble*
+* Les connecteurs peuvent également atténuer le signal
+* Ce phénomène est indésirable
 
 ---
 <left>
-* Dämpfung wird in der Regel in Dezibel ($\unit{\dB}$) angegeben
-* Wenn von Dämpfung gesprochen wird, bleibt die Zahl positiv
+* L'atténuation est généralement indiquée en décibels ($\unit{\dB}$)
+* Lorsqu'on parle d'atténuation, le chiffre reste positif
 </left>
 <right>
-* Faktor zu $\unit{\dB}$-Umrechnung verwenden
-* Oder in der Formelsammlung nachschlagen
+* Utiliser le facteur de conversion en $\unit{\dB}$
+* Ou consulter le recueil de formules
 </right>
 <note>
-* Ist etwas irritierend, aber sonst sind die Prüfungsantworten falsch
-* Bei einer Gesamtbetrachtung von Gewinnen und Verlusten, zählt die Dämpfung jedoch negativ
+* Cela peut prêter à confusion, mais sans cela, les réponses aux examens seraient incorrectes
+* Dans une évaluation globale des gains et des pertes, l'atténuation est cependant comptée négativement
 </note>
 
 ---
@@ -24,44 +24,44 @@
 ---
 [question:EG308]
 ---
-## Kabelverluste
+## Pertes de câble
 
-* Alle Verluste, die in Kabeln entstehen
-* Antenne und Verstärker verstärken das Signal, verändern jedoch nicht die Kabelverluste
+* Toutes les pertes qui se produisent dans les câbles
+* L'antenne et l'amplificateur amplifient le signal, mais ne modifient pas les pertes de câble
 
 ---
 [question:EG307]
 ---
-## Kabeldämpfungsdiagramm
+## Diagramme d'atténuation du câble
 
 <left>
-* Im Anhang der Formelsammlung
-* Dämpfungen verschiedener Kabel in Abhängigkeit zur Frequenz
-* Bezug auf $\qty{100}{\meter}$ – bei kürzeren Kabeln muss umgerechnet werden
+* Annexe du recueil de formules
+* Atténuations de différents câbles en fonction de la fréquence
+* Référence à $\qty{100}{\meter}$ – pour des câbles plus courts, il faut convertir
 </left>
 <right>
-[picture:202:e_kabeldaempfung_diagramm:Kabeldämpfungsdiagramm im Anhang der Formelsammlung]
+[picture:202:e_kabeldaempfung_diagramm:Diagramme d'atténuation du câble dans le recueil de formules]
 </right>
 <note>
-* ggf. hier zoomen
+* éventuellement zoomer ici
 </note>
 ---
 
 [question:EG312]
 ---
-### Lösungsweg
+### Méthode de résolution
 
-* gesucht: Dämpfung für $\qty{100}{\meter}$ RG58 Kabel bei $\qty{145}{\mega\hertz}$
-* Lösung: Ablesen aus Diagramm
-* Schnittpunkt der RG58 Linie mit $\qty{145}{\mega\hertz}\rightarrow \qty{20}{\dB}$
+* recherché : atténuation pour $\qty{100}{\meter}$ de câble RG58 à $\qty{145}{\mega\hertz}$
+* Solution : lecture sur le diagramme
+* Point d'intersection de la ligne RG58 avec $\qty{145}{\mega\hertz}\rightarrow \qty{20}{\dB}$
 
 ---
 [question:EG311]
 ---
-### Lösungsweg
+### Méthode de résolution
 
-* gesucht: Dämpfung für $\qty{20}{\meter}$ bei $\qty{20}{\dB}$ Dämpfung auf $\qty{100}{\meter}$
-* Lösung: Dreisatz
+* recherché : atténuation pour $\qty{20}{\meter}$ avec une atténuation de $\qty{20}{\dB}$ sur $\qty{100}{\meter}$
+* Solution : règle de trois
 
 $\dfrac{\qty{20}{\dB}}{\qty{100}{\meter}} = \dfrac{x}{\qty{20}{\meter}}$
 $x = \dfrac{\qty{20}{\dB}\cdot \qty{20}{\meter}}{\qty{100}{\meter}} = \qty{4}{\dB}$
@@ -69,11 +69,11 @@ $x = \dfrac{\qty{20}{\dB}\cdot \qty{20}{\meter}}{\qty{100}{\meter}} = \qty{4}{\d
 ---
 [question:EG313]
 ---
-### Lösungsweg
+### Méthode de résolution
 
-* gesucht: Dämpfung für $\qty{15}{\meter}$ RG58 Kabel bei $\qty{145}{\mega\hertz}$
-* Lösung: Ablesen aus Diagramm und Dreisatz
-* Schnittpunkt der RG58 Linie mit $\qty{145}{\mega\hertz}\rightarrow \qty{20}{\dB}$
+* recherché : atténuation pour $\qty{15}{\meter}$ de câble RG58 à $\qty{145}{\mega\hertz}$
+* Solution : lecture sur le diagramme et règle de trois
+* Point d'intersection de la ligne RG58 avec $\qty{145}{\mega\hertz}\rightarrow \qty{20}{\dB}$
 
 $\dfrac{\qty{20}{\dB}}{\qty{100}{\meter}} = \dfrac{x}{\qty{15}{\meter}}$
 $x = \dfrac{\qty{20}{\dB}\cdot \qty{15}{\meter}}{\qty{100}{\meter}} = \qty{3}{\dB}$

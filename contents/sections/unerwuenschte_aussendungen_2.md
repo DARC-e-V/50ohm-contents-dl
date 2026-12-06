@@ -1,58 +1,56 @@
-Im Kapitel [sec:unerwuenschte_aussendungen_1] haben wir bereits unerwünschte Aussendungen kennengelernt. Solche Aussendungen sollten unbedingt vermieden werden, was durch verschiedene technische Maßnahmen erreicht werden kann – auf diese gehen wir in dieser Lektion näher ein. Unerwünschte Aussendungen entstehen bei Funksendern häufig durch *Oberwellen*, also ganzzahlige Vielfache der Grundfrequenz, sowie durch sogenannte *Nebenaussendungen*, wie in der Abbildung [ref:e_unerwuenschte_aussendungen_uebersicht] gezeigt. Zunächst befassen wir uns mit den Oberwellen, da sie andere Funkdienste beeinträchtigen oder stören können. Von einer *Störung* spricht man, wenn unerwünschte Aussendungen den Empfang eines anderen Funksystems beeinträchtigen, etwa durch eine schlechtere Übertragungsqualität oder den Verlust von Informationen. Ein typisches Beispiel ist die Aussendung einer Oberwelle eines Transceivers im UHF-Fernsehbereich, wie in Abbildung [ref:e_unerwuenschte_aussendungen_oberwelle] dargestellt. Hierbei führt die vierfache Frequenz ($\qty{145,9}{\mega\hertz}\cdot 4 = \qty{583,6}{\mega\hertz}$) der Grundfrequenz zu einer Störung. Die Nebenaussendungen betrachten wir am Ende dieser Lektion.
+Dans le chapitre [sec:unerwuenschte_aussendungen_1], nous avons déjà abordé les émissions indésirables. Ces émissions doivent absolument être évitées, ce qui peut être réalisé grâce à différentes mesures techniques – nous allons examiner celles-ci de plus près dans cette leçon. Les émissions indésirables proviennent souvent, dans les émetteurs radio, d’*harmoniques*, c’est-à-dire des multiples entiers de la fréquence fondamentale, ainsi que d’émissions dites *secondaires*, comme illustré dans la figure [ref:e_unerwuenschte_aussendungen_uebersicht]. Nous nous concentrons d’abord sur les harmoniques, car elles peuvent perturber ou interférer avec d’autres services de radiocommunication. On parle d’interférence lorsqu’une station de radioamateur émet des composantes de fréquence indésirables avec une intensité telle que les valeurs limites autorisées sont dépassées. Un exemple typique est l’émission d’une harmonique supérieure d’un transceiver dans la bande de radiodiffusion FM, comme illustré dans la figure [ref:e_unerwuenschte_aussendungen_oberwelle]. Ici, la fréquence quadruple ($\qty{145,9}{\mega\hertz}\cdot 4 = \qty{583,6}{\mega\hertz}$) de la fréquence fondamentale entraîne une perturbation. Les émissions secondaires seront abordées à la fin de cette leçon.
 
-<law>
-[VNF Art. 2](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_2)
-</law>
 
 <margin>
-[picture:1008:e_unerwuenschte_aussendungen_uebersicht:Unerwünschte Aussendungen durch Oberwellen (OW) und Nebenaussendungen (NA)]
+[picture:1008:e_unerwuenschte_aussendungen_uebersicht:Émissions indésirables causées par des harmoniques (OW) et des émissions secondaires (NA)]
 </margin>
 
 <margin>
-[picture:745:e_unerwuenschte_aussendungen_oberwelle:Störung des DVB-T2-Empfangs eines Fernsehers durch die Oberwelle einer Amateurfunkaussendung]
+[picture:745:e_unerwuenschte_aussendungen_oberwelle:Perturbation de la réception DVB-T2 d’un téléviseur par l’harmonique d’une émission de radioamateur]
 </margin>
-
-<tip>
-In der Schweiz wird seit 2019 kein terrestrisches Fernsehen mehr ausgestrahlt. In Grenzregionen kann jedoch DVB-T2 aus den Nachbarländern empfangen werden – und genau dieser Empfang kann durch Oberwellen gestört werden.
-</tip>
 
 ---
 
-Die Messung unerwünschter Aussendungen eines Senders erfolgt – im Gegensatz zur PEP-Messung – immer am Senderausgang unter Einbeziehung des gegebenenfalls verwendeten SWR-Meters, zusätzlicher Anpassgeräte und eventuell eingesetzter Tiefpassfilter (vgl. Abbildung [ref:e_unerwuenschte_aussendungen_trx]).
-Hierdurch wird sichergestellt, dass nur die unerwünschten Aussendungen gemessen werden, die auch die Antenne erreichen können. Als Messgerät eignet sich hierfür am besten ein Spektrumanalysator. Wie genau eine solche Überprüfung durchgeführt wird, wie das Frequenzspektrum von Oberwellen aussieht und welche gesetzlichen und normativen Vorgaben dabei gelten, werden wir erst im Abschnitt [sec:unerwuenschte_aussendungen_3] näher betrachten.
+
+La mesure des émissions indésirables d’un émetteur se fait – contrairement à la mesure de la PEP – toujours à la sortie de l’émetteur, en incluant éventuellement le ROS-mètre utilisé, les dispositifs d’adaptation supplémentaires et les filtres passe-bas éventuellement employés (cf. figure [ref:e_unerwuenschte_aussendungen_trx]).
+Cela permet de s’assurer que seules les émissions indésirables pouvant atteindre l’antenne sont mesurées. L’instrument le plus adapté pour cette mesure est un analyseur de spectre. La manière exacte de réaliser cette vérification, l’aspect du spectre de fréquence des harmoniques et les prescriptions légales applicables seront abordés plus en détail dans la classe A.
 
 <margin>
-[picture:917:e_unerwuenschte_aussendungen_trx:Messung von unerwünschten Aussendungen]
+[picture:917:e_unerwuenschte_aussendungen_trx:Mesure des émissions indésirables]
 </margin>
 
 [question:EJ209]
 
-Ein ideales Sendesignal, welches nur auf einer gewünschten Frequenz aussendet, sollte ein idealer Sinus sein. Dieser enthält außer der Grundfrequenz keine weiteren Frequenzanteile.
+
+Un signal d’émission idéal, qui n’émet que sur une fréquence souhaitée, devrait être un sinus parfait. Ce dernier ne contient, en dehors de la fréquence fondamentale, aucune autre composante de fréquence.
 
 [question:EJ201]
 
-<indepth>
-Signalformen, welche nicht sinusförmig sind und insbesondere scharfe "Ecken und Kanten" enthalten, bestehen aus vielen verschiedenen Sinus-Frequenzanteilen und enthalten viele Oberwellenanteile. Insbesondere wenn Sender übersteuert werden, werden zuvor sinusförmige Signale oft verzerrt bzw. in deren Amplitude beschnitten. Hierdurch entstehen auch massive Oberwellenanteile. Jede Abweichung von der idealen Sinus-Form ist daher bei idealen Sendesignalen zu vermeiden. Diese Thematik werden wir im Abschnitt [sec:unerwuenschte_aussendungen_3] noch genauer betrachten. Mit diesem Applet lässt sich der Sachverhalt jedoch bereits ausprobieren.
 
+<indepth>
+Les formes d’onde qui ne sont pas sinusoïdales et qui présentent notamment des « angles vifs » sont composées de nombreuses sinusoïdes de fréquences différentes et contiennent donc de nombreuses composantes harmoniques. En particulier lorsque les émetteurs sont surmodulés, des signaux auparavant sinusoïdaux sont souvent déformés ou leur amplitude est tronquée. Cela génère également des composantes harmoniques importantes. Toute déviation par rapport à une forme sinusoïdale idéale doit donc être évitée pour des signaux d’émission idéaux. Ce sujet sera examiné plus en détail dans la classe A. Cependant, cette problématique peut déjà être testée avec cette applet.
 [include:fourier]
 
 </indepth>
 
 ---
 
-Zur Unterdrückung von Oberwellen werden im Kurzwellenbereich üblicherweise *Oberwellenfilter* eingesetzt. Ihre Charakteristik ist so ausgelegt, dass Frequenzen unterhalb einer bestimmten Grenzfrequenz das Filter nahezu ungedämpft passieren, während Frequenzen oberhalb dieser Grenze nicht oder nur stark abgeschwächt durchgelassen werden. Ein *Oberwellenfilter* ist somit ein *Tiefpassfilter*, wie wir es bereits im Abschnitt [sec:schwingkreis_1] kennengelernt haben. Der Frequenzgang eines solchen Tiefpasses ist in Abbildung [ref:e_ua_tiefpass] dargestellt. Abbildung [ref:e_ua_tiefpass_selbstbau] zeigt ein selbstgebautes Tiefpassfilter bestehend aus Kondensatoren und Spulen, welche auf Ringkerne gewickelt wurden. Schaltet man bei einem Mehrbandsender das Band um, wird dabei in der Regel auch ein passendes Oberwellenfilter ausgewählt. Oft ist dann das Klicken eines Relais zu hören, das diese Umschaltung vornimmt.
 
-Dass dieses Thema sehr wichtig ist, zeigt sich an der großen Zahl von Prüfungsfragen dazu. Mit dem Wissen über Oberwellen und Tiefpässe lassen sich diese jedoch sehr leicht beantworten.
+Pour supprimer les harmoniques, on utilise généralement des *filtres d’harmoniques* en bande HF. Leur caractéristique est conçue de telle sorte que les fréquences inférieures à une certaine fréquence de coupure passent presque sans atténuation, tandis que les fréquences supérieures à cette limite ne sont pas ou très peu transmises. Un *filtre d’harmoniques* est donc un *filtre passe-bas*, comme nous l’avons déjà vu dans le chapitre sur les circuits oscillants. La réponse en fréquence d’un tel filtre passe-bas est illustrée dans la figure [ref:e_ua_tiefpass]. La figure [ref:e_ua_tiefpass_selbstbau] montre un filtre passe-bas fabriqué maison, composé de condensateurs et de bobines enroulées sur des noyaux toroïdaux. Lorsqu’on change de bande sur un émetteur multibande, on sélectionne généralement un filtre d’harmoniques adapté. Souvent, un clic de relais est audible, indiquant cette commutation.
+
+
+L’importance de ce sujet se reflète dans le grand nombre de questions d’examen qui y sont consacrées. Grâce aux connaissances sur les harmoniques et les filtres passe-bas, ces questions peuvent cependant être facilement résolues.
 
 <margin>
-[picture:591:e_ua_tiefpass:Frequenzgang eines Tiefpassfilters]
+[picture:591:e_ua_tiefpass:Réponse en fréquence d’un filtre passe-bas]
 </margin>
 
 <margin>
-[photo:320:e_ua_tiefpass_selbstbau:Selbstgebautes Tiefpassfilter]
+[photo:320:e_ua_tiefpass_selbstbau:Filtre passe-bas fabriqué maison]
 </margin>
 
 ---
+
 
 [question:EJ202]
 [question:EJ204]
@@ -62,25 +60,31 @@ Dass dieses Thema sehr wichtig ist, zeigt sich an der großen Zahl von Prüfungs
 [question:EJ208]
 [question:EJ203]
 
+
 <indepth>
-[picture:593:bandpass:Frequenzgang eines Bandpassfilters]
-  
-Eine weitere Möglichkeit Oberwellen zu unterdrücken stellt der Einsatz eines Bandpassfilters dar. Bandpassfilter werden häufig bei Einbandsendern sowie bei Sendern für den VHF/UHF/SHF-Bereich verwendet. Hierbei müssen oft auch Signalanteile, welche innerhalb der Aufbereitung des Sendesignals entstehen, und sich auch unterhalb der Sendefrequenz befinden können, unterdrückt werden.
+[picture:593:bandpass:Réponse en fréquence d’un filtre passe-bande]
+
+
+Une autre possibilité de supprimer les harmoniques consiste à utiliser un filtre passe-bande. Les filtres passe-bande sont fréquemment employés dans les émetteurs monobande ainsi que dans les émetteurs pour les bandes VHF/UHF/SHF. Dans ces cas, il faut souvent aussi supprimer les composantes de signal qui apparaissent lors de la préparation du signal d’émission et qui peuvent se situer en dessous de la fréquence d’émission.
 </indepth>
 
-Wie schon zuvor erwähnt sind sinusförmige Signale für die Vermeidung von Oberwellenanteilen essentiell. Dies wird unter anderem dadurch erreicht, dass die Senderstufen, insbesondere die Leistungsendstufen eines Senders verzerrungsfrei arbeiten. Erfolgt eine Neueinstellung des Arbeitspunktes einer Sender-Endstufe, sind im Anschluss auf jeden Fall deren Linearität und die Oberwellenarmut der Aussendung zu prüfen.
+
+Comme mentionné précédemment, les signaux sinusoïdaux sont essentiels pour éviter les composantes harmoniques. Cela est notamment réalisé en veillant à ce que les étages d’émission, en particulier les étages finaux d’un émetteur, fonctionnent sans distorsion. Après un nouveau réglage du point de fonctionnement d’un étage final d’émetteur, il est impératif de vérifier sa linéarité et la qualité de l’émission en termes de faible teneur en harmoniques.
 
 [question:EF404]
 
-Unerwünschte Aussendungen können auch in unmittelbarer Nähe zum eigentlichen Sendesignal auftreten (vgl. Abbildung [ref:e_unerwuenschte_aussendungen_uebersicht]) und betreffen damit oft andere Funkamateure auf demselben Band. Solche Störungen lassen sich mit Filtern nur schwer oder gar nicht unterdrücken und sollten daher bereits am Anfang der Signalaufbereitung durch geeignete Maßnahmen vermieden werden. Häufig entstehen diese *Nebenaussendungen* – auch Nebenprodukte genannt und umgangssprachlich als „Splatter“ bezeichnet – durch eine zu hohe Einstellung des Mikrofonverstärkers im Sender, wodurch sich das Sendesignal ungewollt verbreitert.
+
+Les émissions indésirables peuvent également apparaître à proximité immédiate du signal d’émission proprement dit (cf. figure [ref:e_unerwuenschte_aussendungen_uebersicht]) et concernent ainsi souvent d’autres radioamateurs sur la même bande. Ces interférences sont difficiles, voire impossibles à supprimer avec des filtres et doivent donc être évitées dès la préparation du signal par des mesures appropriées. Ces *émissions secondaires* – aussi appelées produits secondaires et désignées familièrement par le terme « splatter » – sont souvent causées par un réglage trop élevé de l’amplificateur microphonique de l’émetteur, ce qui élargit involontairement le signal d’émission.
 
 [question:EJ213]
 [question:EJ214]
 
-Das Gleiche gilt auch für digitale Übertragungsverfahren, wie zum Beispiel Packet Radio. Um Nebenaussendungen und Überschreitungen der zulässigen Bandbreite zu vermeiden, kann insbesondere bei AFSK-modulierten FM-Sendern entweder der Hub begrenzt oder die NF-Aussteuerung reduziert werden.
+
+Il en va de même pour les procédés de transmission numériques, comme par exemple le Packet Radio. Pour éviter les émissions secondaires et les dépassements de la bande passante autorisée, on peut notamment, dans le cas des émetteurs FM modulés AFSK, limiter l’excursion ou réduire la modulation BF.
 
 [question:EJ212]
 
-Auch die Stabilität des im Sender verwendeten Oszillators kann dazu führen, dass Aussendungen außerhalb der Bandgrenzen liegen oder benachbarte Stationen gestört werden. Besonders bei älteren Selbstbaugeräten ohne quarzstabilisierte Oszillatoren ist dies möglich. Moderne Kurzwellentransceiver, aber auch aktuelle Selbstbaugeräte und Bausätze, verfügen in der Regel über sehr stabile Referenzoszillatoren.
+
+La stabilité de l’oscillateur utilisé dans l’émetteur peut également entraîner des émissions en dehors des limites de bande ou perturber des stations voisines. Cela est particulièrement possible avec les anciens appareils de construction amateur sans oscillateurs stabilisés par quartz. Les émetteurs-transcepteurs modernes en bande HF, mais aussi les appareils et kits de construction récents, disposent généralement d’oscillateurs de référence très stables.
 
 [question:EJ216]

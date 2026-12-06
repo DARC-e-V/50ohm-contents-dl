@@ -1,5 +1,5 @@
-Die *Trennschärfe* eines Empfängers beschreibt dessen Vermögen das gewünschte Signal zu empfangen und naheliegende, unerwünschte Signale, zu unterdrücken.
+La *sélectivité* d’un récepteur décrit sa capacité à recevoir le signal souhaité tout en supprimant les signaux indésirables proches.
 
-Voraussetzung für eine hohe Trennschärfe eines Empfängers ist eine geringe Bandbreite, die idealerweise nur so breit ist wie die Bandbreite des zu empfangenden Signals.
+Pour obtenir une haute sélectivité, un récepteur doit avoir une bande passante faible, idéalement limitée à la largeur de bande du signal à recevoir.
 
 [question:EF210]

@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung: Schaltbild eines Transformators mit der Beschriftung ü 1:4, links mit den Anschlüssen a und b und rechts einer angeschlossenen Last R.
+1) Résumé court : Schéma d'un transformateur avec l'indication de rapport r 1:4, à gauche avec les bornes a et b et à droite une résistance de charge R connectée.
 
-2) Detaillierte Beschreibung: Links sind zwei Anschlussklemmen mit kleinen Kreisen beschriftet „a“ (oben) und „b“ (unten), die zu einer senkrechten Spule (Primärwicklung) führen. Rechts daneben stehen zwei parallele vertikale Linien als Kopplungssymbol, gefolgt von einer zweiten senkrechten Spule (Sekundärwicklung). Über den Spulen steht in zwei Zeilen der Text „ü“ und darunter „1:4“. Von der Sekundärwicklung führen oben und unten lange horizontale Leiter nach rechts und bilden einen rechteckigen Stromkreis. Auf der rechten Seite ist ein Rechtecksymbol zwischen oberem und unterem Leiter eingesetzt und mit „R“ beschriftet (Widerstand).
+2) Description détaillée : À gauche, deux bornes de connexion marquées par de petits cercles sont étiquetées « a » (en haut) et « b » (en bas), menant à une bobine verticale (enroulement primaire). À côté se trouvent deux lignes verticales parallèles comme symbole de couplage, suivies d'une deuxième bobine verticale (enroulement secondaire). Au-dessus des bobines, le texte est indiqué en deux lignes : « r » et en dessous « 1:4 ». Depuis l'enroulement secondaire, de longs conducteurs horizontaux partent vers la droite en formant un circuit rectangulaire. Du côté droit, un symbole rectangulaire est inséré entre les conducteurs supérieur et inférieur et étiqueté « R » (résistance).

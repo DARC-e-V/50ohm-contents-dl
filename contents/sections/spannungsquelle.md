@@ -1,35 +1,35 @@
-Gleichspannungsquellen sind notwendig, um unsere Funkgeräte und das dazugehörige Zubehör mit Spannung und Strom zu versorgen. Bisher haben wir dabei vor allem Batterien betrachtet. Das allgemeine Schaltzeichen für eine ideale Spannungsquelle ist in Abbildung [ref:e_vsource] dargestellt. In der Realität ist eine Spannungsquelle jedoch nicht ideal, da sie stets einen Innenwiderstand $R_i$ besitzt, wie in Abbildung [ref:e_vsource_schematic] gezeigt.
+Les sources de tension continue sont nécessaires pour alimenter nos équipements radio et leurs accessoires en tension et en courant. Jusqu'à présent, nous avons surtout examiné les batteries. Le symbole général de circuit pour une source de tension idéale est représenté dans la figure [ref:e_vsource]. En réalité, une source de tension n'est pas idéale, car elle possède toujours une résistance interne $R_i$, comme illustré dans la figure [ref:e_vsource_schematic].
 
-Es ist wichtig, auch bei Belastung eine konstante Spannung zu erhalten. Diese Eigenschaft wird dann erreicht, wenn der Innenwiderstand sehr klein ist. Dann gibt es an ihm, auch bei großen Lastströmen, keinen großen Spannungsfall, der die Klemmenspannung $U_k$ absinken lässt.
+Il est important de maintenir une tension constante même en charge. Cette propriété est obtenue lorsque la résistance interne est très faible. Dans ce cas, la chute de tension à ses bornes reste faible, même pour des courants de charge élevés, ce qui évite une baisse de la tension aux bornes $U_k$.
 
 <margin>
-[picture:824:e_vsource:Schaltzeichen Spannungsquelle]
-[picture:1018:e_vsource_schematic:Ersatzschaltbild Spannungsquelle $R_i$ niederohmig]
+[picture:824:e_vsource:Symbole de circuit d'une source de tension]
+[picture:1018:e_vsource_schematic:Schéma équivalent d'une source de tension avec résistance interne $R_i$ de faible valeur]
 </margin>
 
 [question:ED301]
 
 ---
-Die Gleichspannungsquellen (Netzgeräte) werden an das bestehende 230 V Wechselspannungsnetz angeschlossen. Beim Stecker mit Schutzkontakt für die Netz-Wechselspannung haben wir einen Außenleiter L, einen Neutralleiter N und einen Schutzleiter PE. 
+Les sources de tension continue (alimentations électriques) sont branchées sur le réseau de tension alternative 230 V existant. Comme nous l'avons déjà vu avec l'exemple de la fiche à contact de protection de classe N, en tension alternative, nous avons le conducteur extérieur L, le neutre N et le conducteur de protection PE.
 
-Bei einer 3-adrigen Leitung mit Schutzleiter z.B. NYM-J $3 \times \qty{1,5}{\milli\meter\squared}$ sind die Aderfarben wie in Abbildung [ref:e_NYM_Aderfarben] festgelegt:
+Pour un câble à 3 conducteurs avec conducteur de protection, par exemple NYM-J $3 \times \qty{1,5}{\milli\meter\squared}$, les couleurs des conducteurs sont définies comme suit dans la figure [ref:e_NYM_Aderfarben] :
 
-* Schutzleiter (PE) = grün/gelb
-* Neutralleiter (N) = blau
-* Außenleiter (L) = braun  
+* Conducteur de protection (PE) = vert/jaune
+* Neutre (N) = bleu
+* Conducteur extérieur (L) = brun
 
 <indepth>
-Die 3-adrige Aderkennzeichnung für Niederspannungsinstallationen folgt in der Schweiz der europäischen Norm SN HD 308 S2, die durch Electrosuisse (früher SEV/ASE) geregelt wird. Standardmässig ist bei einem 3-adrigen Kabel mit Schutzleiter die Belegung wie folgt: 
-  
-* Braun (Phase / Aussenleiter L), 
-* Blau (Neutralleiter N)
-* Grün-Gelb (Schutzleiter PE).
+La norme européenne SN HD 308 S2, régie par Electrosuisse (anciennement SEV/ASE), définit l'identification des conducteurs pour les installations basse tension en Suisse. Pour un câble à 3 conducteurs avec conducteur de protection, la répartition standard est la suivante :
+
+* Brun (phase / conducteur extérieur L),
+* Bleu (neutre N),
+* Vert-jaune (conducteur de protection PE).
 </indepth>
 
 <margin>
-[picture:791:e_NYM_Aderfarben:Aderfarben einer 3-adrigen Leitung]
+[picture:791:e_NYM_Aderfarben:Couleurs des conducteurs d'un câble à 3 conducteurs]
 </margin>
 
-In den folgenden Kapiteln werden wir noch einige weitere Elemente der Spannungsversorgung kennenlernen.
+Dans les chapitres suivants, nous découvrirons d'autres éléments liés à l'alimentation électrique.
 
 [question:EK205]

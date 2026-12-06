@@ -1,49 +1,49 @@
-In den Abschnitten [sec:strommessung], [sec:spannungsmessung] und [sec:strom_spannung_messung_2] haben wir bereits gelernt, wie man Strom und Spannung korrekt misst und welche Eigenschaften die Innenwiderstände der Messgeräte haben. Werden die Messgeräte nicht richtig in die Schaltung eingebaut, erhält man falsche oder unsinnige Anzeigen oder kann im schlimmsten Fall das Messgerät beschädigen. Hier, im Kurs für HB9, gibt es dazu noch zwei weitere Fragen, die die korrekte Strom- und Spannungsmessung prüfen – allerdings in einem etwas komplexeren Kontext.
+Dans les sections [sec:strommessung], [sec:spannungsmessung] et [sec:strom_spannung_messung_2], nous avons déjà appris comment mesurer correctement le courant et la tension, et quelles sont les propriétés des résistances internes des appareils de mesure. Si les appareils de mesure ne sont pas correctement intégrés dans le circuit, on obtient des indications fausses ou absurdes, ou, dans le pire des cas, on peut endommager l'appareil de mesure. Ici, dans le cours pour HB9, il y a deux questions supplémentaires qui testent la mesure correcte du courant et de la tension – mais dans un contexte un peu plus complexe.
 
-Bei der ersten Frage geht es um die Leistungsmessung eines Verstärkers (Power Amplifier, PA). Den Zusammenhang $P = U \cdot I$ kennen wir bereits: Die Leistung lässt sich bestimmen, indem man Spannung und Strom misst und anschließend beide Werte multipliziert. In Abbildung [ref:a_strom_spannung_messung] ist links die Spannungsversorgung in Form eines Netzteils angeschlossen, in der Mitte befindet sich die PA und rechts ist ein weiterer Verbraucher, der Sender (TRX), angeschlossen. Möchten wir nun die Leistung der PA ermitteln, darf ausschließlich der Strom gemessen werden, der in die PA fließt.
+La première question concerne la mesure de la puissance d'un amplificateur (Power Amplifier, PA). Nous connaissons déjà la relation $P = U \cdot I$ : la puissance peut être déterminée en mesurant la tension et le courant, puis en multipliant les deux valeurs. Dans la figure [ref:a_strom_spannung_messung], le bloc d’alimentation est connecté à gauche, l'amplificateur PA est au milieu, et un autre consommateur, l'émetteur (TRX), est connecté à droite. Si nous voulons maintenant déterminer la puissance de l'amplificateur PA, seul le courant qui circule dans l'amplificateur PA peut être mesuré.
 
 <margin>
-[picture:1003:a_strom_spannung_messung:Messen der Leistung eines Verstärkers (PA)]
+[picture:1003:a_strom_spannung_messung:Mesure de la puissance d'un amplificateur (PA)]
 </margin>
 
 [question:AI101]
 
-Für die nächste Frage erinnern wir uns an die Regeln aus dem HB3-Kurs, dass Spannungsmessgeräte immer parallel und Strommessgeräte immer in Reihe geschaltet werden. Dadurch ist die Frage sehr leicht zu lösen. 
+Pour la question suivante, rappelons-nous les règles du cours HB3 : les voltmètres sont toujours connectés en parallèle et les ampèremètres toujours en série. Cela rend la question très facile à résoudre.
 
 [question:AI102]
 
 ---
 
-Im Folgenden wollen wir uns zwei Kenngrößen beim Messen ansehen, die oft verwechselt werden:
+Dans ce qui suit, nous allons examiner deux caractéristiques lors de la mesure, souvent confondues :
 
-- Auflösung
-- Messgenauigkeit (auch Toleranz oder Fehler genannt)
+- Résolution
+- Précision de mesure (également appelée tolérance ou erreur)
 
-Die *Auflösung* bezeichnet die kleinste Änderung der Messgröße, die ein Gerät noch anzeigen kann. Beispiel: Ein Multimeter mit einer Auflösung von $\qty{0,1}{\volt}$ kann zwischen $\qty{10,5}{\volt}$ und $\qty{10,45}{\volt}$ nicht unterscheiden, wenn der Unterschied kleiner ist als die Auflösung. Ein Gerät mit $\qty{0,01}{\volt}$ Auflösung kann hingegen deutlich feiner unterscheiden. Die Auflösung wird in der Regel vom Hersteller des Messgeräts angegeben.
+La *résolution* désigne la plus petite variation de la grandeur mesurée qu'un appareil peut encore afficher. Exemple : un multimètre avec une résolution de $\qty{0,1}{\volt}$ ne peut pas distinguer entre $\qty{10,5}{\volt}$ et $\qty{10,45}{\volt}$ si la différence est inférieure à la résolution. Un appareil avec une résolution de $\qty{0,01}{\volt}$ peut en revanche distinguer beaucoup plus finement. La résolution est généralement indiquée par le fabricant de l'appareil de mesure.
 
 <tip>
-Betrachten wir zunächst die *Auflösung* anhand einer Uhr. Besitzt die Uhr eine Stunden- und Minutenanzeige, so lässt sich die Zeit auf eine Minute genau angeben. Aber ob es nun 13 Uhr 3 Minuten und 10 Sekunden ist oder 13 Uhr 3 Minuten und 59 Sekunden lässt sich nicht ablesen. *Eine Minute* ist also die *kleinste Auflösung* der Uhr (entsprechend hat eine Uhr mit einem Sekundenzeiger eine kleinste Auflösung von einer Sekunde).
+Examinons d'abord la *résolution* à l'aide d'une horloge. Si l'horloge possède une indication des heures et des minutes, le temps peut être donné à la minute près. Mais qu'il soit 13 heures 3 minutes et 10 secondes ou 13 heures 3 minutes et 59 secondes, cela ne peut pas être lu. *Une minute* est donc la *plus petite résolution* de l'horloge (de même, une horloge avec une trotteuse a une plus petite résolution d'une seconde).
 </tip>
 
-Die *Messgenauigkeit* (auch Messfehler oder Toleranz) eines Geräts beschreibt, wie stark der angezeigte Wert höchstens vom tatsächlichen Wert abweichen darf – sowohl nach oben als auch nach unten, zum Beispiel $\pm\qty{5}{\percent}$. Eine einfache Faustregel lautet: Je größer der Messbereich ist, den ein Gerät abdecken soll, desto geringer ist in der Regel die Genauigkeit der Messung.
+La *précision de mesure* (également appelée erreur de mesure ou tolérance) d'un appareil décrit à quel point la valeur affichée peut au maximum s'écarter de la valeur réelle – à la fois vers le haut et vers le bas, par exemple $\pm\qty{5}{\percent}$. Une règle empirique simple est : plus la plage de mesure qu'un appareil doit couvrir est grande, plus la précision de la mesure est généralement faible.
 
-Die Messgenauigkeit hängt unter anderem vom Innenwiderstand des Messgeräts ab, da dieser das Messergebnis beeinflusst.
-Im Abschnitt [sec:strom_spannung_messung_2] haben wir gelernt: Ein Strommessgerät hat einen sehr geringen Innenwiderstand (ideal $\qty{0}{\ohm}$), ein Spannungsmessgerät dagegen einen sehr hohen Innenwiderstand (ideal $\qty{\infty}{\ohm}$). Hier wollen wir uns nun zusätzlich anschauen, wie genau unsere Messgeräte die tatsächlich anliegende Spannung bzw. Stromstärke erfassen können. Der angezeigte Messwert unterscheidet sich nämlich in der Regel vom tatsächlichen Wert – und das liegt an den nicht perfekten Innenwiderständen der Messgeräte, welche die Messung beeinflussen.
+La précision de mesure dépend entre autres de la résistance interne de l'appareil de mesure, car celle-ci influence le résultat de la mesure.
+Dans la classe E, nous avons appris : un ampèremètre a une résistance interne très faible (idéalement $\qty{0}{\ohm}$), un voltmètre en revanche a une résistance interne très élevée (idéalement $\qty{\infty}{\ohm}$). Dans la classe A, nous voulons maintenant examiner en plus comment nos appareils de mesure peuvent capturer avec précision la tension ou l'intensité du courant réellement présente. La valeur mesurée affichée diffère en effet généralement de la valeur réelle – et cela est dû aux résistances internes non parfaites des appareils de mesure, qui influencent la mesure.
 
 ---
 
-Schauen wir uns das Ersatzschaltbild eines realen Spannungsmessgeräts in Abbildung [ref:a_reale_spannungsmessung] zur folgenden Prüfungsfrage an. Neben dem idealen Strommesser enthält ein reales Spannungsmessgerät einen parallelgeschalteten Widerstand, z. B. von $\qty{10}{\mega\ohm}$. Wäre dieser Widerstand unendlich groß, existierte er praktisch nicht – und wir hätten ein ideales Messgerät. Das bedeutet jedoch, dass bei einer realen Spannungsmessung immer ein kleiner Strom durch diesen Widerstand fließt, der unser Messergebnis beeinflusst. Stellen wir uns beispielsweise vor, wir wollen die Spannung an einem Spannungsteiler messen: Durch den Innenwiderstand des Messgeräts wird der Spannungsteiler geringfügig belastet, sodass wir nicht exakt die Spannung messen, die ein ideales Messgerät anzeigen würde. 
+Examinons le schéma équivalent d'un voltmètre réel dans la figure [ref:a_reale_spannungsmessung] pour la question d'examen suivante. Outre l'ampèremètre idéal, un voltmètre réel contient une résistance connectée en parallèle, par exemple de $\qty{10}{\mega\ohm}$. Si cette résistance était infiniment grande, elle n'existerait pratiquement pas – et nous aurions un appareil de mesure idéal. Cela signifie cependant que lors d'une mesure de tension réelle, un petit courant circule toujours à travers cette résistance, ce qui influence notre résultat de mesure. Imaginons par exemple que nous voulions mesurer la tension aux bornes d'un diviseur de tension : la résistance interne de l'appareil de mesure charge légèrement le diviseur de tension, de sorte que nous ne mesurons pas exactement la tension qu'un appareil de mesure idéal afficherait.
 
 <margin>
-[picture:1004:a_reale_spannungsmessung:Ersatzschaltbild reales Spannungsmessgerät]
+[picture:1004:a_reale_spannungsmessung:Schéma équivalent d'un voltmètre réel]
 </margin>
 
 ---
 
-Ähnlich wie beim Spannungsmessgerät verhält es sich auch beim Strommessgerät. Ein reales Strommessgerät besteht aus dem eigentlichen Strommesser und einem kleinen Widerstand, der in Reihe geschaltet ist und an dem immer eine kleine Spannung abfällt. Wäre dieser Widerstand null, würde er praktisch nicht existieren – und wir hätten wieder das ideale Messgerät.
+De même que pour le voltmètre, il en va de même pour l'ampèremètre. Un ampèremètre réel se compose de l'ampèremètre proprement dit et d'une petite résistance connectée en série, aux bornes de laquelle une petite tension chute toujours. Si cette résistance était nulle, elle n'existerait pratiquement pas – et nous aurions à nouveau l'appareil de mesure idéal.
 
 <margin>
-[picture:1007:a_reale_strommessung:Ersatzschaltbild reales Strommessgerät]
+[picture:1007:a_reale_strommessung:Schéma équivalent d'un ampèremètre réel]
 </margin>
 
 ---
@@ -51,25 +51,25 @@ Schauen wir uns das Ersatzschaltbild eines realen Spannungsmessgeräts in Abbild
 [question:AI104]
 
 <tip>
-Bei der Frage AI104 ist der Hinweis "Kleinste Auflösung $\qty{100}{\micro\volt}$" nicht wichtig. Sie kann allein mit Hilfe des Ohmschen Gesetzes gelöst werden.
+Pour cette question, l'indication « Plus petite résolution $\qty{100}{\micro\volt}$ » n'est pas importante. Elle peut être résolue uniquement à l'aide de la loi d'Ohm.
 </tip>
 
 ---
 
-Wie verhält es sich nun mit Kenngrößen, die aus Messwerten berechnet werden – etwa der Leistung in unserem Beispiel vom Anfang ($P = U \cdot I$) nach einer Strom- und Spannungsmessung? Die einzelnen Messgrößen wie Strom und Spannung weichen durch Messfehler jeweils vom tatsächlichen Wert ab, und diese Abweichungen wirken sich in der Berechnung entsprechend fort.
+Comment se comportent les caractéristiques calculées à partir de valeurs mesurées – comme la puissance dans notre exemple du début ($P = U \cdot I$) après une mesure de courant et de tension ? Les grandeurs mesurées individuelles comme le courant et la tension s'écartent chacune de la valeur réelle en raison d'erreurs de mesure, et ces écarts se répercutent dans le calcul.
 
-Schauen wir uns ein konkretes Beispiel an: Angenommen, wir möchten die Leistung bestimmen und messen dazu eine Gleichspannung und einen Gleichstrom. Beide Messgeräte zeigen Werte an, die jeweils um fünf Prozent zu niedrig sind. Man darf nun nicht den Fehler machen und die Abweichungen der Einzelmessgrößen einfach addieren. Durch die Leistungsformel wird deutlich, dass sich die Fehler in diesem Fall multiplizieren. Schauen wir uns das im Detail an:
+Examinons un exemple concret : supposons que nous voulions déterminer la puissance et mesurons pour cela une tension continue et un courant continu. Les deux appareils de mesure affichent des valeurs qui sont chacune inférieures de cinq pour cent. Il ne faut pas commettre l'erreur d'additionner simplement les écarts des grandeurs individuelles. La formule de puissance montre clairement que dans ce cas, les erreurs se multiplient. Examinons cela en détail :
 
-$U_\text{Gemessen}=0,95 \cdot U_\text{Wahr} \qquad \text{und} \qquad I_\text{Gemessen}=0,95 \cdot I_\text{Wahr}$
+$U_\text{Mesurée}=0,95 \cdot U_\text{Vraie}$ et $I_\text{Mesuré}=0,95 \cdot I_\text{Vrai}$
 
-Die Leistung berechnen wir mit unserer bekannten Formel:
+Nous calculons la puissance avec notre formule connue :
 
-$P_\text{Gemessen}=U_\text{Gemessen} \cdot I_{Gemessen}$
+$P_\text{Mesurée}=U_\text{Mesurée} \cdot I_{Mesuré}$
 
-Nun setzen wir die wahren Werte ein: 
+Maintenant, substituons les vraies valeurs :
 
-$P_\text{Gemessen} = 0,95 \cdot U_\text{Wahr} \cdot 0,95 \cdot I_\text{Wahr} = 0,9025 \cdot U_\text{Wahr} \cdot I_\text{Wahr}$
+$P_\text{Mesurée} = 0,95 \cdot U_\text{Vraie} \cdot 0,95 \cdot I_\text{Vrai} = 0,9025 \cdot U_\text{Vraie} \cdot I_\text{Vrai}$
 
-Das heißt, die gemessene Leistung ist etwa $\qty{9,75}{\percent}$ niedriger als die tatsächliche Leistung, denn $1-0,9025 \equiv \qty{9,75}{\percent}$. Mit diesem Wissen ist die folgende Prüfungsfrage lösbar, die konkreten Werte von Strom und Spannung sind für die Lösung nicht relevant.
+Cela signifie que la puissance mesurée est inférieure d'environ $\qty{9,75}{\percent}$ à la puissance réelle, car $1-0,9025 \equiv \qty{9,75}{\percent}$. Avec cette connaissance, la question d'examen suivante est résoluble, les valeurs concrètes du courant et de la tension ne sont pas pertinentes pour la solution.
 
 [question:AI103]

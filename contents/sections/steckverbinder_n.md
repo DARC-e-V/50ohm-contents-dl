@@ -1,15 +1,15 @@
-PL-Steckverbinder sind weder für Frequenzen oberhalb von VHF noch für besonders hohe Leistungen geeignet. Dafür kommen meist die höherwertigen N-Steckverbinder zum Einsatz. Sie werden bis in den Gigahertz-Bereich benutzt. N-Steckverbinder haben wie PL-Steckverbinder eine Schraubverbindung. Charakteristisch sind die Federkontakte um den Mittelstift herum, die eine besonders gute Verbindung des Außenleiters herstellen. 
+Les connecteurs PL ne conviennent ni pour les fréquences supérieures à la VHF ni pour les puissances élevées. Dans ces cas, on utilise généralement des connecteurs N de meilleure qualité. Ils sont utilisés jusqu’à des fréquences de l’ordre du gigahertz (GHz). Les connecteurs N, comme les connecteurs PL, disposent d’un système de vissage. Leur caractéristique principale réside dans les contacts à ressort autour du broche centrale, qui assurent une excellente connexion du conducteur extérieur.
 
 <margin>
-[photo:73:n_koaxsteckverbinder_n_buchse_und_stecker:N-Einbaubuchse und N-Stecker]
+[photo:73:n_koaxsteckverbinder_n_buchse_und_stecker:Connecteur coaxial N femelle et mâle]
 </margin>
 
 <margin>
-[photo:72:n_koaxsteckverbinder_n_stecker:Ein N-Stecker vor seiner Montage]
+[photo:72:n_koaxsteckverbinder_n_stecker:Un connecteur N mâle avant son montage]
 </margin>
 
 <attention>
-PL- und N-Steckverbinder sollten nie miteinander verwechselt werden. Steckt man einen PL-Stecker in eine N-Buchse, kann diese zerstört werden!
+Les connecteurs PL et N ne doivent jamais être confondus. Si l’on branche un connecteur PL dans une prise N, celle-ci peut être endommagée !
 </attention>
 
 [question:NG204]

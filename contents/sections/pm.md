@@ -1,13 +1,13 @@
-Bei der Phasenmodulation wird die Phase einer Trägerwelle in Abhängigkeit vom Modulationssignal verändert. Das bedeutet, dass die Phasenverschiebung der Trägerwelle direkt proportional zur Amplitude des Modulationssignals variiert. Diese Veränderung der Phase bleibt im Verlauf des Signals erhalten und variiert im Vergleich zur ursprünglichen Trägerwelle in einem bestimmten Muster. Das Resultat ist ein sinusförmiges Signal, dessen „Versatz“ (Phase) sich laufend anpasst, ohne dass sich dabei die Amplitude des Signals ändert.
+En modulation de phase, la phase d'une onde porteuse est modifiée en fonction du signal de modulation. Cela signifie que le déphasage de l'onde porteuse varie directement proportionnellement à l'amplitude du signal de modulation. Cette modification de la phase est conservée tout au long du signal et varie par rapport à l'onde porteuse initiale selon un motif déterminé. Le résultat est un signal sinusoïdal dont le « décalage » (phase) s'adapte en continu sans que l'amplitude du signal ne change.
 
-Die Phasenmodulation kann man sich bildlich als das Verschieben der Sinuskurve entlang der Zeitachse vorstellen, wobei jede Veränderung der Phase durch das Modulationssignal gesteuert wird. Je stärker die Amplitude des Modulationssignals, desto mehr verschiebt sich die Phase des Trägersignals.
+On peut se représenter la modulation de phase comme le déplacement de la courbe sinusoïdale le long de l'axe temporel, chaque modification de la phase étant contrôlée par le signal de modulation. Plus l'amplitude du signal de modulation est forte, plus la phase du signal porteur se décale.
 
-Phasenmodulation und Frequenzmodulation gehören beide zur Gruppe der Winkelmodulationstechniken, da sie beide den Winkel der Trägerwelle beeinflussen. Der Unterschied liegt darin, dass bei der Frequenzmodulation die Frequenz und bei der Phasenmodulation die Phase direkt beeinflusst wird.
+La modulation de phase et la modulation de fréquence appartiennent toutes deux au groupe des techniques de modulation angulaire, car elles influencent toutes deux l'angle de l'onde porteuse. La différence réside dans le fait que, dans la modulation de fréquence, c'est la fréquence qui est directement influencée, tandis que dans la modulation de phase, c'est la phase.
 
-Dies zeigt sich besonders deutlich bei einem Rechtecksignal als Nutzsignal: Bei der Phasenmodulation bewirkt jede Flanke des Rechtecks einen sofortigen Phasensprung des Trägersignals, während bei der Frequenzmodulation die Signalflanke lediglich einen Frequenzwechsel auslöst – die daraus resultierende Phasenänderung entsteht erst indirekt, indem sie sich kontinuierlich über die Zeit aufakkumuliert.
+Cela se voit particulièrement bien avec un signal utile en forme d'onde rectangulaire : en modulation de phase, chaque front de l'onde rectangulaire provoque un saut de phase immédiat du signal porteur, tandis qu'en modulation de fréquence, le front du signal ne fait que déclencher un changement de fréquence – la modification de phase qui en résulte n'apparaît qu'indirectement, en s'accumulant de manière continue dans le temps.
 
 <margin>
-[picture:907:a_phasenmodulation:Phasenmodulation mit Umkehrung der Phase]
+[picture:907:a_phasenmodulation:Modulation de phase avec inversion de phase]
 </margin>
 
 <webonly>
@@ -17,27 +17,27 @@ Dies zeigt sich besonders deutlich bei einem Rechtecksignal als Nutzsignal: Bei 
 </webonly>
 
 <indepth>
-Für mathematisch Interessierte: Bei der Phasenmodulation hat das Nutzsignal $m(t)$ einen direkten Einfluss auf die Phase, z. B.: 
+Pour les personnes intéressées par les mathématiques : dans la modulation de phase, le signal utile $m(t)$ a une influence directe sur la phase, par exemple :
 
 $\varphi(t) = m(t)$
 
-Das Trägersignal wird als Sinusschwingung der Form
+Le signal porteur est généré sous la forme d'une oscillation sinusoïdale :
 
 $s(t) = A_c \cos(2\pi f_c t + \varphi(t))$
 
-erzeugt, wobei $A_c$ die Amplitude, $f_c$ die Trägerfrequenz und $\varphi(t)$ die modulierte Phase ist.
+où $A_c$ est l'amplitude, $f_c$ la fréquence porteuse et $\varphi(t)$ la phase modulée.
 
-Die beiden Modulationsarten FM und PM stehen in einem engen Zusammenhang: Die Phasenmodulation eines Signals hat indirekt eine Veränderung der Frequenz zur Folge, und umgekehrt erzeugt die Frequenzmodulation eine Änderung der Phase. Mathematisch kann man den Zusammenhang zwischen Frequenz und Phase durch die folgende Beziehung ausdrücken:
+Les deux types de modulation FM et PM sont étroitement liés : la modulation de phase d'un signal entraîne indirectement une modification de la fréquence, et inversement, la modulation de fréquence produit une modification de la phase. Mathématiquement, le lien entre fréquence et phase peut s'exprimer par la relation suivante :
 
 $f_i(t) = \frac{1}{2\pi} \cdot \frac{d\varphi(t)}{dt}$
 
-Das bedeutet die Frequenz ist die zeitliche Ableitung der Phase.
+Cela signifie que la fréquence est la dérivée temporelle de la phase.
 
-Es ist also möglich, die Frequenzmodulation durch Phasenmodulation zu realisieren, indem das Nutzsignal $m(t)$ integriert wird:
+Il est donc possible de réaliser une modulation de fréquence par modulation de phase en intégrant le signal utile $m(t)$ :
 
 $\varphi(t) = 2\pi \int m(t) \, dt$
 
-Das Ergebnis wird anschließend als $\varphi(t)$ in die Trägerfunktion eingesetzt.
+Le résultat est ensuite utilisé comme $\varphi(t)$ dans la fonction porteuse.
 </indepth>
 
 [question:AE313]

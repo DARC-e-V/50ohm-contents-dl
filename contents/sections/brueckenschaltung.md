@@ -1,49 +1,70 @@
-Die Brückenschaltung ist eine Anordnung aus vier Widerständen, die unter anderem zur präzisen Widerstandsmessung eingesetzt wird. Ein bekanntes praktisches Beispiel ist die Wheatstone-Messbrücke. Die Schaltung besteht aus zwei parallel geschalteten Spannungsteilern. Zwischen den Mittelpunkten der beiden Spannungsteiler befindet sich der sogenannte Brückenzweig, an dem die Brückenspannung $U_\mathrm{AB}$ gemessen werden kann.
+Le circuit en pont est un montage composé de quatre résistances, utilisé notamment pour la mesure précise de résistances. Un exemple pratique bien connu est le pont de Wheatstone. Le circuit se compose de deux diviseurs de tension montés en parallèle. Entre les points milieux des deux diviseurs de tension se trouve la branche de pont, où l’on peut mesurer la tension de pont $U_\mathrm{AB}$.
+
 
 <margin>
-[picture:343:a_Brückenschaltung:Typische Brückenschaltung mit 4 Widerständen]
+[picture:343:a_Brückenschaltung:Montage typique d'un circuit en pont avec 4 résistances]
 </margin>
 
-Besonders interessant ist der Fall der abgeglichenen Brücke. Dieser liegt vor, wenn die Spannungsteilerverhältnisse auf beiden Seiten gleich groß sind. Dann besitzen die beiden Mittelpunkte dasselbe elektrische Potential und es fließt kein Strom durch den Brückenzweig beziehungsweise das angeschlossene Messinstrument.
+Un cas particulièrement intéressant est celui du pont équilibré. Il se produit lorsque les rapports des diviseurs de tension sont égaux des deux côtés. Les deux points milieux présentent alors le même potentiel électrique et aucun courant ne circule dans la branche de pont ou l’instrument de mesure connecté.
 
-Dabei müssen die einzelnen Widerstände nicht denselben Wert besitzen. Entscheidend ist lediglich, dass das Verhältnis der Widerstände auf beiden Seiten übereinstimmt.
 
-Für den abgeglichenen Zustand gilt daher:
+Les résistances individuelles n’ont pas besoin d’avoir la même valeur. Il suffit que le rapport des résistances soit identique des deux côtés.
+
+
+Pour l’état équilibré, on a donc :
+
 
 $ U_\mathrm{AB} = \qty{0}{\volt} $
 
-und damit:
+
+et par conséquent :
+
 
 $ \frac{R_1}{R_2} = \frac{R_3}{R_4} $
 
-Die Wheatstone-Brücke eignet sich deshalb besonders gut zur Bestimmung unbekannter Widerstände oder kleiner Widerstandsänderungen. Wie genau das funktioniert, wird in der nebenstehenden Vertiefung beschrieben.
+
+Le pont de Wheatstone est donc particulièrement adapté pour déterminer des résistances inconnues ou de faibles variations de résistance. La manière dont cela fonctionne précisément est décrite dans l’approfondissement ci-contre.
+
 
 <indepth>
-Der Sonderfall, dass die Spannungsteilerverhältnisse in der Brückenschaltung links und rechts gleich groß sind, wird zur Messung unbekannter Widerstände angewendet. Charles Wheatstone (britischer Physiker) erkannte bereits 1833 die Bedeutung der Brückenschaltung für die Messung unbekannter Widerstände. 
+Le cas particulier où les rapports des diviseurs de tension dans le circuit en pont sont égaux à gauche et à droite est utilisé pour mesurer des résistances inconnues. Charles Wheatstone (physicien britannique) a reconnu dès 1833 l’importance du circuit en pont pour la mesure de résistances inconnues.
 
-Bei der Messung wird ein einstellbarer Präzisionswiderstand so lange verändert, bis das empfindliche Messwerk im Brückenzweig keinen Stromfluss mehr anzeigt. Dann ist die Brücke abgeglichen, und man kann den Wert des unbekannten Widerstandes mithilfe der Skala und des Messbereichsmultiplikators ermitteln.
 
-Ein Beispiel sieht man in der Abbildung [ref:a_pontavi]. Hier gibt es einen Multiplikator der Werte von 0,1/1/10/100 annehmen kann. Für die Feineinstellung gibt es den Großen Drehknopf. 
-[photo:286:a_pontavi:Widerstandsmessbrücke nach Wheatstone (Pontavi)]
+Pour la mesure, on fait varier une résistance de précision réglable jusqu’à ce que l’instrument de mesure sensible dans la branche de pont n’indique plus de courant. Le pont est alors équilibré, et on peut déterminer la valeur de la résistance inconnue à l’aide de l’échelle et du multiplicateur de plage de mesure.
 
-Die Abbildung [ref:a_pontavi_schaltung] zeigt den verinfachten Schaltplan dieses Messgeräts. An der Stelle $X$ wird der unbekannte Widerstand angeschlossen. Zunächst stellt man mit dem Multiplikator die geschätzte Größenordnung des unbekannten Widerstandes ein. Dann wird mit dem Großen Drehknopf der Präzisionswiderstand so lange verändert, bis die Brücke abgeglichen ist. Das Messwerk zeigt dann an, dass kein Strom mehr durch den Brückenzweig fließt.
 
-[picture:1076:a_pontavi_schaltung:Schaltplan Widerstandsmessbrücke (Pontavi)]
+Un exemple est visible dans l’image [ref:a_pontavi]. Il y a un multiplicateur dont les valeurs peuvent être 0,1/1/10/100. Pour le réglage fin, il y a le grand bouton rotatif.
+
+[photo:286:a_pontavi:Pont de mesure de résistance selon Wheatstone (Pontavi)]
+
+
+L’image [ref:a_pontavi_schaltung] montre le schéma électrique simplifié de cet appareil de mesure. À l’emplacement $X$, on connecte la résistance inconnue. On commence par régler le multiplicateur sur l’ordre de grandeur estimé de la résistance inconnue. Ensuite, avec le grand bouton rotatif, on fait varier la résistance de précision jusqu’à ce que le pont soit équilibré. L’instrument de mesure indique alors qu’aucun courant ne circule plus dans la branche de pont.
+
+
+[picture:1076:a_pontavi_schaltung:Schéma électrique du pont de mesure de résistance (Pontavi)]
 </indepth>
+
 
 [question:AD111]
 
-Da bei der folgenden Aufgabe alle Widerstände gleich groß sind, müssen auch die Spannungsteilerverhältnisse gleich sein. Dies entspricht dem beschriebenen Sonderfall.
+
+Dans la tâche suivante, toutes les résistances sont de même valeur, donc les rapports des diviseurs de tension sont également égaux. Cela correspond au cas particulier décrit.
+
 
 [question:AD112]
 
-In der folgenden Frage trifft der Sonderfall nicht zu, da die Spannungsteilerverhältnisse ungleich sind. Es sind zwar ähnliche Widerstände vorhanden, jedoch von oben nach unten betrachtet vertauscht. Die Aufgabe kann mit dem Wissen zum unbelasteten Spannungsteiler gelöst werden.
+
+Dans la question suivante, le cas particulier ne s’applique pas, car les rapports des diviseurs de tension ne sont pas égaux. Bien que des résistances similaires soient présentes, elles sont inversées de haut en bas. La tâche peut être résolue avec les connaissances sur le diviseur de tension non chargé.
+
 
 [question:AD113]
 
-Auf der linken Seite finden wir das Verhältnis $\qty{1}{\kilo\ohm}$ zu $\qty{10}{\kilo\ohm} = 1/10$.
-Unter der Voraussetzung, dass das Messwerk sehr hochohmig oder abgeklemmt ist, messen wir bei einer Betriebsspannung von $\qty{11}{\volt}$ auf der linken Seite am oberen Widerstand ($R_1$) genau $\qty{1}{\volt}$ und am unteren Widerstand ($R_2$) $\qty{10}{\volt}$. Das Potenzial am Messpunkt A beträgt somit $\qty{10}{\volt}$ gegen Masse gemessen.
 
-Auf der rechten Seite finden wir das Verhältnis $\qty{10}{\kilo\ohm}$ zu $\qty{1}{\kilo\ohm} = 10/1$ und messen deshalb $\qty{10}{\volt}$ am oberen Widerstand ($R_3$) und $\qty{1}{\volt}$ am unteren Widerstand ($R_4$). Das Potenzial am Messpunkt B beträgt somit $\qty{1}{\volt}$ gegen Masse gemessen.
+Du côté gauche, nous avons le rapport $\qty{1}{\kilo\ohm}$ à $\qty{10}{\kilo\ohm} = 1/10$.
+En supposant que l’instrument de mesure est très haute impédance ou déconnecté, avec une tension de service de $\qty{11}{\volt}$, nous mesurons du côté gauche sur la résistance supérieure ($R_1$) exactement $\qty{1}{\volt}$ et sur la résistance inférieure ($R_2$) $\qty{10}{\volt}$. Le potentiel au point de mesure A est donc de $\qty{10}{\volt}$ par rapport à la masse.
 
-Der Potenzialunterschied zwischen A und B beträgt damit $\qty{9}{\volt}$, wobei der Messpunkt A um $\qty{9}{\volt}$ positiver als der Messpunkt B ist.
+
+Du côté droit, nous avons le rapport $\qty{10}{\kilo\ohm}$ à $\qty{1}{\kilo\ohm} = 10/1$ et mesurons donc $\qty{10}{\volt}$ sur la résistance supérieure ($R_3$) et $\qty{1}{\volt}$ sur la résistance inférieure ($R_4$). Le potentiel au point de mesure B est donc de $\qty{1}{\volt}$ par rapport à la masse.
+
+
+La différence de potentiel entre A et B est donc de $\qty{9}{\volt}$, le point de mesure A étant $\qty{9}{\volt}$ plus positif que le point de mesure B.

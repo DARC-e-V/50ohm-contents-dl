@@ -1,15 +1,15 @@
-Einen Spannungswandler benötigt man immer dann, wenn eine elektrische Spannung in eine andere Spannung umgewandelt werden soll. Im Amateurfunk kann dies beispielsweise die Erzeugung von $\qty{5}{\volt}$ für einen Mikrocontroller aus einer $\qty{13,8}{\volt}$-Versorgung sein oder die Versorgung eines Laptops mit $\qty{19}{\volt}$ aus einer $\qty{12}{\volt}$-Batterie. Solche Schaltungen bezeichnet man als DC/DC-Wandler. Wird die Spannung erhöht, spricht man von einem Step-UP-Wandler (Hochsetzsteller), wird sie verringert, von einem Step-DOWN-Wandler (Tiefsetzsteller).
+Un convertisseur de tension est nécessaire chaque fois qu'une tension électrique doit être convertie en une autre tension. En radioamateurisme, cela peut par exemple consister à générer $\qty{5}{\volt}$ pour un microcontrôleur à partir d'une alimentation $\qty{13,8}{\volt}$, ou à alimenter un ordinateur portable avec $\qty{19}{\volt}$ à partir d'une batterie $\qty{12}{\volt}$. Ces circuits sont appelés convertisseurs DC/DC. Si la tension est augmentée, on parle de convertisseur élévateur (Step-UP), si elle est réduite, de convertisseur abaisseur (Step-DOWN).
 
-Bei jeder Spannungswandlung entstehen Verluste. Deshalb ist die abgegebene Leistung stets kleiner als die zugeführte Leistung. Das Verhältnis aus Ausgangsleistung und Eingangsleistung bezeichnet man als Wirkungsgrad $\eta$:
+Toute conversion de tension entraîne des pertes. C'est pourquoi la puissance fournie est toujours inférieure à la puissance absorbée. Le rapport entre la puissance de sortie et la puissance d'entrée est appelé rendement $\eta$ :
 
 $ \eta = \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}} $
 
-Für die folgenden Fragen muss die Leistungsformel $P = U \cdot I$ angewendet werden, um die Eingangs- und Ausgangsleistung zu berechnen. Anschließend kann der Wirkungsgrad bestimmt werden.
+Pour répondre aux questions suivantes, il faut appliquer la formule de puissance $P = U \cdot I$ afin de calculer les puissances d'entrée et de sortie. Le rendement peut ensuite être déterminé.
 
 [question:AB213]
 [question:AB214]
 
 <indepth>
-[photo:300:StepUpWandler: Abwärts- (Buck) Aufwärts- (Boost) Wandler. Hier als Aufwärtsspannungswandler von $\qty{7,2}{\volt}$ auf $\qty{24}{\volt}$ eingestellt]
-Dieser Buck-Boost Converter kann von $\qty{0,5}{\volt}$ bis $\qty{25}{\volt}$ am Ausgang eingestellt werden. Die maximale Leistung beträgt $\qty{25}{\watt}$. Da der Wirkungsgrad sehr hoch ist, kommen die Schalttransistoren ohne Kühlkörper aus.  Die Betriebsart Abwärtswandler (Step Down = Buck Mode) oder Aufwärtswandler (Step Up = Boost Mode) kann mit dem rechten Minischalter aktiviert werden.
+[photo:300:StepUpWandler: Convertisseurs abaisseur (Buck) et élévateur (Boost). Ici réglé en convertisseur élévateur de $\qty{7,2}{\volt}$ à $\qty{24}{\volt}$]
+Ce convertisseur Buck-Boost peut être réglé pour fournir une tension de sortie de $\qty{0,5}{\volt}$ à $\qty{25}{\volt}$. La puissance maximale est de $\qty{25}{\watt}$. Grâce à son rendement très élevé, les transistors de commutation fonctionnent sans dissipateur thermique. Le mode de fonctionnement abaisseur (Step Down = Buck Mode) ou élévateur (Step Up = Boost Mode) peut être activé à l'aide du petit interrupteur de droite.
 </indepth>

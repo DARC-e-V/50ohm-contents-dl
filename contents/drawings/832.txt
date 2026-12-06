@@ -1,11 +1,11 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung:
-Blockdiagramm mit Signalfluss von links nach rechts durch Verstärker, DSB‑Mischer und SSB‑Filter, mit darunterliegender Umschaltung zwischen zwei 9‑MHz‑Zweigen (LSB/USB) und mehreren Frequenzangaben.
+1) Résumé court :
+Diagramme en blocs avec un flux de signal allant de gauche à droite à travers un amplificateur, un mélangeur DSB et un filtre SSB, avec en dessous une commutation entre deux branches à 9 MHz (LSB/USB) et plusieurs indications de fréquences.
 
-2) Detaillierte Beschreibung:
-- Links ein Kreis; ein Pfeil führt nach rechts in einen rechteckigen Block mit einem Dreieck (Verstärker‑Symbol). Von dort ein Pfeil in einen rechteckigen Block mit Mixer‑Symbol (Kreis mit Kreuz), beschriftet „DSB“. Rechts davon ein weiterer rechteckiger Block mit drei wellenförmigen Linien, beschriftet „SSB“, aus dem ein Pfeil nach rechts herausführt.
-- Textbeschriftungen oberhalb des DSB‑/SSB‑Bereichs: „a) 8995,5–8998,2 kHz“ und darunter „b) 8998,8–9001,5 kHz“. Rechts oben neben dem SSB‑Ausgang steht erneut „8998,8–9001,5 kHz“. Zwischen DSB und SSB steht „9000 kHz ± 1,5 kHz“.
-- Unterhalb des DSB‑Blocks befindet sich ein rechteckiger Block mit der Aufschrift „G“. Ein Pfeil von „G“ zeigt nach oben zum DSB‑Block und ist mit „fosz“ beschriftet.
-- Von „G“ verläuft eine Leitung nach links unten und bildet eine U‑förmige Schleife nach rechts, an der zwei vertikale Abzweige mit offenen Schalter‑Symbolen liegen, links „LSB“, rechts „USB“.
-- Unter dem linken Abzweig („LSB“) ist ein kleines rechteckiges Kästchen, darunter die Beschriftung „9001,5 kHz“. Auf der horizontalen Leitung darunter ein schwarzer Punkt. Unter dem rechten Abzweig („USB“) ist ein gleichartiges Kästchen, darunter „8998,5 kHz“. Alle diese Elemente sind mit der unteren Leitung verbunden, die zurück zum Block „G“ führt.
+2) Description détaillée :
+- À gauche, un cercle ; une flèche mène vers la droite dans un bloc rectangulaire avec un triangle (symbole de l'amplificateur). De là, une flèche mène dans un bloc rectangulaire avec le symbole du mélangeur (cercle avec une croix), portant la légende « DSB ». À droite se trouve un autre bloc rectangulaire avec trois lignes ondulées, portant la légende « SSB », d'où une flèche sort vers la droite.
+- Légendes de texte au-dessus de la zone DSB/SSB : « a) 8995,5–8998,2 kHz » et en dessous « b) 8998,8–9001,5 kHz ». En haut à droite, à côté de la sortie SSB, figure à nouveau « 8998,8–9001,5 kHz ». Entre DSB et SSB figure « 9000 kHz ± 1,5 kHz ».
+- Sous le bloc DSB se trouve un bloc rectangulaire portant l'inscription « G ». Une flèche part de « G » vers le haut en direction du bloc DSB et est légendée « fosz ».
+- De « G », une ligne descend vers la gauche puis forme une boucle en U vers la droite, avec deux dérivations verticales portant des symboles d'interrupteur ouverts, à gauche « LSB », à droite « USB ».
+- Sous la dérivation de gauche (« LSB ») se trouve un petit rectangle, en dessous la légende « 9001,5 kHz ». Sur la ligne horizontale en dessous se trouve un point noir. Sous la dérivation de droite (« USB ») se trouve un rectangle similaire, en dessous « 8998,5 kHz ». Tous ces éléments sont reliés à la ligne inférieure, qui retourne au bloc « G ».

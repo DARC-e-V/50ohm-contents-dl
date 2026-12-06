@@ -1,17 +1,17 @@
-## Periode
+## Période
 
 <left>
-* Dauer einer vollständigen Schwingung
-* Wird zur Ermittlung der Frequenz benötigt, z.B. Oszilloskop
+* Durée d’une oscillation complète
+* Nécessaire pour déterminer la fréquence, par exemple avec un oscilloscope
 </left>
 <right>
-[picture:790:e_periode_amplitude:Periode und Amplitude in einer Sinusschwingung]
+[picture:790:e_periode_amplitude:Période et amplitude dans une oscillation sinusoïdale]
 </right>
 
 ---
 
-* Periode steht im umgekehrten Verhältnis zur Frequenz
-* Formelzeichen T, Einheit Sekunde (s)
+* La période est en relation inverse avec la fréquence
+* Symbole T, unité seconde (s)
 
 <fragment>
 $T = \dfrac{1}{f} \Rightarrow f = \dfrac{1}{T}$
@@ -26,65 +26,65 @@ $T = \dfrac{1}{f} \Rightarrow f = \dfrac{1}{T}$
 
 ---
 
-## Periodendauer ablesen
+## Lecture de la durée d’une période
 
 <left>
-* Kästchen einer ganzen Periode im Nulldurchgang zählen
-* Mit der Zeiteinheit multiplizieren
-* Bei 8 Kästchen und $\qty{2}{\milli\second}$ pro Kästchen $\rightarrow 8 \cdot \qty{2}{\milli\second} = \qty{16}{\milli\second}$
+* Compter le nombre de cases correspondant à une période complète au passage par zéro
+* Multiplier par l’unité de temps
+* Pour 8 cases et $\qty{2}{\milli\second}$ par case $\rightarrow 8 \cdot \qty{2}{\milli\second} = \qty{16}{\milli\second}$
 </left>
 <right>
-[picture:36:e_sinuswelle_oszilloskop:Eine Sinuswelle auf dem Bildschirm eine Oszilloskops]
+[picture:36:e_sinuswelle_oszilloskop:Une onde sinusoïdale affichée à l’écran d’un oscilloscope]
 </right>
 
 ---
 [question:EI301]
 ---
 
-## Frequenz ermitteln
+## Détermination de la fréquence
 
 $f = \dfrac{1}{T}$
 
-Erst Periodendauer ermitteln, dann Frequenz ausrechnen
+D’abord déterminer la durée de la période, puis calculer la fréquence
 
 ---
 [question:EB410]
 <note>
-* Lösungsweg auf der nächsten Folie
+* Méthode de résolution à la diapositive suivante
 </note>
 ---
-### Lösungsweg
+### Méthode de résolution
 
-Eine Periode ist 4 Kästchen lang
+Une période dure 4 cases
 $T = 4 \cdot \qty{5}{\milli\second} = \qty{20}{\milli\second}$
 $f = \dfrac{1}{T} = \dfrac{1}{\qty{20e-3}{\second}} = $
 $0,05 \cdot \frac{1}{\qty{10^{-3}}{\second}} = 0,05 \cdot \qty{10^3}{\hertz} = \qty{0,05}{\kilo\hertz} = \qty{50}{\hertz}$
 ---
 [question:EI302]
---- 
+---
 [question:EB409]
 <note>
-* Lösungsweg auf der nächsten Folie
+* Méthode de résolution à la diapositive suivante
 </note>
 ---
-### Lösungsweg
+### Méthode de résolution
 
-Eine Periode ist 4 Kästchen lang
+Une période dure 4 cases
 $T = 4 \cdot \qty{3}{\micro\second} = \qty{12}{\micro\second}$
 $f = \dfrac{1}{T} = \dfrac{1}{\qty{12e-6}{\second}} = $
 $0,0833 \cdot \frac{1}{\qty{10^{-6}}{\second}} = 0,0833 \cdot \qty{10^6}{\hertz} = \qty{0,0833}{\mega\hertz} = \qty{83,3}{\kilo\hertz}$
 ---
 [question:EB411]
 ---
-## NF-Verzerrungen
+## Distorsions BF
 <left>
-* Manchmal werden Signale ungewollt verformt.
-* Das geschieht zum Beispiel, wenn in einen Verstärker eine zu hohe Eingangsspannung eingespeist wird.
-* Man sagt dann, der Verstärker ist übersteuert und sein Ausgangssignal verzerrt.
-* Das kann mit einem Oszilloskop sichtbar gemacht werden.
+* Parfois, les signaux sont déformés de manière involontaire.
+* Cela se produit par exemple lorsqu’une tension d’entrée trop élevée est appliquée à un amplificateur.
+* On dit alors que l’amplificateur est surmodulé et que son signal de sortie est distordu.
+* Cela peut être visualisé à l’aide d’un oscilloscope.
 </left>
 <right>
-[photo:215:e_oszilloskop_verzerrt:sinusförmiges Eingangssignal (oben) und verzerrtes Ausgangsignal eines übersteuerten Verstärkers]
+[photo:215:e_oszilloskop_verzerrt:Signal d’entrée sinusoïdal (en haut) et signal de sortie distordu d’un amplificateur surmodulé]
 </right>
 ---
 [question:EI304]

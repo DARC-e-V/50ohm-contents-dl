@@ -1,15 +1,12 @@
-%ARK: Grundhelvetisierung nicht möglich, da kein Äquivalent in HB. -> Streichen
-Für HB nicht relevant
-
 <left>
-* Eine Standortbescheinigung ersetzt die Anzeige und kann auf *Antrag kostenpflichtig* durch die BNetzA ausgestellt werden
-* Funkamateur muss alle notwendigen Unterlagen und Informationen für die Berechnung bereitstellen
+* Une attestation de site remplace l’affichage et peut être demandée *à titre onéreux* auprès de l’Agence fédérale des réseaux (BNetzA)
+* Le radioamateur doit fournir tous les documents et informations nécessaires au calcul
 </left>
 <right>
 <fragment>
-* Lageplan
-* Bauzeichnung mit Montageort der Antennen
-* Informationen zum Abstrahlverhalten von allen Antennen
+* Plan de situation
+* Plan de construction avec l’emplacement de montage des antennes
+* Informations sur le comportement de rayonnement de toutes les antennes
 </fragment>
 </right>
 
@@ -18,10 +15,10 @@ Für HB nicht relevant
 
 ---
 
-## Verpflichtende Standortbescheinigung
+## Attestation de site obligatoire
 
-* Am Standort der Amateurfunkstelle befinden sich bereits eine ortsfeste Funkanlage, die eine Standortbescheinigung benötigt
-* z. B. Kommerzielle Anlagen wie Mobilfunk
+* Sur le site de l’installation radioamateur se trouve déjà une installation radio fixe nécessitant une attestation de site
+* Par exemple, des installations commerciales comme la téléphonie mobile
 
 ---
 [question:VE519]

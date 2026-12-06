@@ -1,28 +1,28 @@
-* Starke Sender führen zu unterschiedlichen Störungen und Beeinflussungen von elektronischen Geräten und Anlagen
-* Ziel: Störungen vermeiden oder Ursachen durch Gegenmaßnahmen beseitigen
+* Les émetteurs puissants entraînent divers types de perturbations et d’afflux sur les appareils et installations électroniques
+* Objectif : éviter les perturbations ou éliminer leurs causes par des mesures correctives
 
 ---
-## Einströmung
+## Afflux
 
-* Hochfrequenz gelangt durch Leitungen oder Kabel in ein Gerät
-* Zum Beispiel über die Netzleitung, Antennenleitung, Lautsprecherkabel
+* La haute fréquence pénètre dans un appareil par des lignes ou câbles
+* Par exemple via la ligne secteur, la ligne d’antenne, les câbles de haut-parleur
 
 ---
 [question:EJ101]
 ---
-## Einstrahlung
+## Rayonnement parasite
 
-* Hochfrequenz gelangt wegen ungenügend geschirmten Gehäuse in die Elektronik
-* Führt dort zu Störungen
+* La haute fréquence pénètre dans l’électronique en raison d’un boîtier insuffisamment blindé
+* Provoque des perturbations à cet endroit
 
 ---
 [question:EJ102]
 ---
-## Störende Beeinflussung
+## Perturbations gênantes
 
-* Kann trotz gesetzeskonformen Betrieb eines Senders beim Empfänger in Nähe auftreten
-* Garagentorsteuerungen oder Funk-Autoschlüssel funktionieren nicht mehr wie gewohnt
-* Störung von LED-Leuchten
+* Peut survenir malgré un fonctionnement conforme à la loi d’un émetteur, au niveau d’un récepteur situé à proximité
+* Les commandes de portes de garage ou les clés de voiture radio ne fonctionnent plus comme prévu
+* Perturbation des éclairages LED
 
 ---
 [question:EJ103]
@@ -33,48 +33,48 @@
 ---
 ## Intermodulation
 
-* Beim Auftreten von mehreren starken Empfangssignalen
-* Z.B. TV-Sender und starke Amateurfunkstation in der Nachbarschaft
-* Führt zu unerwünschten Oberwellen und deren Mischprodukten
-* Durch Intermodulation werden Phantomsignale hervorgerufen
+* En présence de plusieurs signaux de réception puissants
+* Par exemple, émetteurs TV et station radioamateur puissante dans le voisinage
+* Provoque des harmoniques indésirables et leurs produits de mélange
+* L’intermodulation génère des signaux fantômes
 
 ---
 [question:EJ120]
 ---
-## Oxidation
+## Oxydation
 
-* Korrodierte Kontakte (Metall-Oxide) zwischen Metallen bilden Nichtlinearitäten durch Gleichricht-Effekte
-* Unerwünschte Mischprodukte auf der Sende- und Empfangsseite
-* Kann zu Störungen im Fernseh- und Radioempfang führen
+* Les contacts corrodés (oxydes métalliques) entre métaux forment des non-linéarités par effet de redressement
+* Produits de mélange indésirables côté émission et réception
+* Peut entraîner des perturbations dans la réception TV et radio
 
 ---
 [question:EJ121]
 ---
-## Erforderliche Sendeleistung
+## Puissance d’émission requise
 
-* Stets nur die für eine zufriedenstellende Kommunikation erforderliche Sendeleistung verwenden
-* Zur Vermeidung von Störungen von Geräten
+* Utiliser uniquement la puissance d’émission nécessaire pour une communication satisfaisante
+* Pour éviter les perturbations des appareils
 
 ---
 [question:EJ104]
 ---
 [question:EJ105]
 ---
-## Übersteuerung
+## Surmodulation
 
-* Hohe Feldstärken durch hohe Sendeleistungen oder im Strahlungsbereich einer Antenne
-* Empfänger und Empfangsstufen können übersteuert werden
-* Verringert die Empfängerempfindlichkeit bis hin zur Blockierung
+* Champs de haute intensité dus à des puissances d’émission élevées ou à la zone de rayonnement d’une antenne
+* Les récepteurs et étages de réception peuvent être surmodulés
+* Réduit la sensibilité du récepteur, voire le bloque
 
 ---
 [question:EJ106]
 ---
 [question:EJ107]
 ---
-## Weitere Maßnahmen
+## Autres mesures
 
-* Verringerung der Sendeleistung führt nicht immer zum Erfolg
-* Das gestörte Gerät oder die Zuleitung könnte nicht genügend abgeschirmt sein
+* La réduction de la puissance d’émission ne mène pas toujours au succès
+* L’appareil perturbé ou la ligne d’alimentation pourrait ne pas être suffisamment blindé
 
 ---
 [question:EJ108]
@@ -83,20 +83,20 @@
 ---
 [question:EJ111]
 ---
-## Nachbarschaftshilfe
+## Aide de voisinage
 
-* Hilfe dem Nachbarn anbieten
-* Nur als letztes Mittel die Behörde einschalten
+* Proposer de l’aide au voisin
+* Ne faire appel à l’autorité qu’en dernier recours
 
 ---
 [question:EJ124]
 ---
-## Filter
+## Filtres
 
-* Sowohl auf Seite des störenden Geräts als auch auf Seiten des gestörten Geräts einbauen
-* Oberwellenaussendungen unterdrücken
-* Hochpass oder Bandpass auf Empfängerseite 
-* Übersteuerrung wird minimiert
+* Installer des filtres aussi bien du côté de l’appareil perturbateur que de l’appareil perturbé
+* Supprimer les émissions d’harmoniques
+* Passe-haut ou passe-bande du côté récepteur
+* La surmodulation est minimisée
 
 ---
 [question:EJ116]
@@ -104,13 +104,13 @@
 [question:EJ117]
 ---
 
-## Mantelwellensperren
+## Selfs de blindage
 
-* Sendesignal der Amateurfunkstation wird über den Schirm von Koaxialkabeln oder Zuleitungen in Empfänger oder Geräte in örtlicher Nähe eingekoppelt
-* *Mantelwellensperren* in Zuleitungen von Geräten einbauen
-* Auch *Drossel* genannt
-* Ringkerne oder Klappferrite
-* Weitere Möglichkeit: Verwendung von geschirmten Steuerkabeln
+* Le signal d’émission de la station radioamateur est couplé via l’écran des câbles coaxiaux ou des lignes d’alimentation dans les récepteurs ou appareils situés à proximité
+* Installer des *selfs de blindage* dans les lignes d’alimentation des appareils
+* Également appelées *bobines d’arrêt*
+* Noyaux toroïdaux ou ferrites à pince
+* Autre possibilité : utiliser des câbles de commande blindés
 
 ---
 [question:EJ118]
@@ -121,19 +121,19 @@
 ---
 [question:EJ114]
 ---
-## Logbuch
+## Journal de bord
 
-* Wenn die Funkanlage als Störquelle vermutet wird
-* Freiwilligen Nachweis führen
-* Ausschluss der Amateurfunkanlage als Störquelle
+* Si l’installation de radioamateur est suspectée d’être à l’origine d’une perturbation
+* Tenir une preuve volontaire
+* Exclure l’installation de radioamateur comme source de perturbation
 
 ---
 [question:EJ122]
 ---
-## Schlechte Empfangsverhältnisse
+## Mauvaises conditions de réception
 
-* Z.B. TV-Zimmerantenne für Empfang
-* Verwendung einer Außenantenne mit entsprechenden Vorfiltern
+* Par exemple, antenne TV intérieure pour la réception
+* Utiliser une antenne extérieure avec des préfiltres appropriés
 
 ---
 [question:EJ123]

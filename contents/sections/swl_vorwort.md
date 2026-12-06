@@ -1,17 +1,17 @@
-Willkommen in der faszinierenden Welt des Amateurfunks! Für den Einstieg braucht es weder einen Sender noch eine große Station. Schon mit einem geeigneten Empfänger (z.B. ein SDR-Stick in [ref:swl_sdr_stick]) und einer einfachen Antenne lässt sich der Amateurfunkverkehr aus der näheren Umgebung und aus weit entfernten Ländern beobachten.
+Bienvenue dans le monde fascinant de la radio amateur ! Pour débuter, il n’est pas nécessaire d’avoir un émetteur ou une station importante. Avec un récepteur adapté (par exemple, une clé SDR comme celle présentée dans [ref:swl_sdr_stick]) et une antenne simple, il est possible d’écouter les communications radioamateurs de la région et de pays lointains.
 
 <margin>
-[photo:345:swl_sdr_stick:Ein SDR-Stick ist ein kostengünstiger Einstieg in den Amateurfunkempfang.]
-[photo:344:swl_whip_antenne:Eine einfache aktive Mini-Whip-Antenne ist für den Einstieg in den Amateurfunkempfang ausreichend.]
+[photo:345:swl_sdr_stick:Une clé SDR est une solution économique pour débuter dans la réception radioamateur.]
+[photo:344:swl_whip_antenne:Une simple antenne active de type Mini-Whip suffit pour débuter dans la réception radioamateur.]
 </margin>
 
-Ein Kurzwellenhörer wird international als *SWL* bezeichnet. Die Abkürzung steht für *Short Wave Listener*. SWLs lernen die Technik des Funkempfangs kennen, verfolgen den Betrieb auf den Amateurfunkbändern und dokumentieren gehörte Funkverbindungen. Mit sorgfältigen Empfangsberichten und QSL-Karten können sie aktiv an der internationalen Gemeinschaft der Funkamateure teilnehmen, ohne selbst zu senden.
+Un écouteur d’ondes courtes est internationalement désigné par l’abréviation *SWL* (*Short Wave Listener*). Les SWL découvrent la technique de réception radio, suivent les activités sur les bandes de fréquences radioamateurs et documentent les liaisons entendues. En envoyant des rapports d’écoute détaillés et des cartes QSL, ils peuvent participer activement à la communauté internationale des radioamateurs sans émettre eux-mêmes.
 
-Dieser Kurs vermittelt die technischen, betrieblichen und rechtlichen Grundlagen für die DE-Prüfung des DARC. Er soll aber mehr sein als eine Sammlung von Prüfungsantworten: Praktische Hinweise helfen beim Aufbau einer eigenen Empfangsstation, beim Führen eines Logbuchs und beim Ausfüllen einer SWL-QSL-Karte.
+Ce cours enseigne les bases techniques, opérationnelles et légales nécessaires pour passer l’examen DE du DARC. Il se veut bien plus qu’une simple collection de réponses d’examen : des conseils pratiques aident à construire sa propre station de réception, à tenir un journal de réception et à remplir une carte QSL SWL.
 
-Viele Inhalte überschneiden sich bewusst mit dem [Amateurfunkkurs der Klasse N](/N_course_index.html). Wer später selbst senden möchte, hat mit der SWL-Tätigkeit bereits wertvolle Erfahrungen gesammelt und kennt dann Rufzeichen, Betriebsabläufe, Abkürzungen und die Bedienung eines Empfängers.
+De nombreux contenus se recoupent délibérément avec le [cours de radio amateur de classe N](/N_course_index.html). Ceux qui souhaitent émettre plus tard auront déjà acquis une expérience précieuse grâce à l’activité SWL : ils connaîtront les indicatifs d’appel, les procédures opérationnelles, les abréviations et la manipulation d’un récepteur.
 
-Wir danken allen Mitwirkenden am Fragenkatalog, an den SWL-Unterlagen und an der Ausbildungsplattform *50ohm.de*. Ohne die Arbeit vieler ehrenamtlicher Helferinnen und Helfer und die Unterstützung der gesamten DARC-Community wäre dieses Angebot nicht möglich.
+Nous remercions toutes les personnes ayant contribué au catalogue de questions, aux documents SWL et à la plateforme de formation *50ohm.de*. Sans le travail de nombreux bénévoles et le soutien de toute la communauté du DARC, cette offre ne serait pas possible.
 
-vy 73 (Viele Grüße) und 55 (Viel Erfolg) wünschen
-Matthias Jung (DL9MJ) und Florian Schmid (DL1FLO)
+vy 73 (Bien le bonjour) et 55 (Bonne chance) vous souhaitent
+Matthias Jung (DL9MJ) et Florian Schmid (DL1FLO)

@@ -1,56 +1,56 @@
-## Sampling und Quantisierung
+## Échantillonnage et quantification
 
-Bei der Digitalisierung eines analogen Signals müssen zwei Eigenschaften betrachtet werden:
+Lors de la numérisation d'un signal analogique, deux propriétés doivent être prises en compte :
 
-* **Wann** wird das Signal gemessen?
-  * Sampling
-  * zeitkontinuierlich → zeitdiskret
-* **Wie genau** wird der gemessene Wert dargestellt?
-  * Quantisierung
-  * wertkontinuierlich → wertdiskret
+* **Quand** le signal est-il mesuré ?
+  * Échantillonnage
+  * à temps continu → à temps discret
+* **Avec quelle précision** la valeur mesurée est-elle représentée ?
+  * Quantification
+  * à valeurs continues → à valeurs discrètes
 
 <note>
-Sampling und Quantisierung sind zwei unterschiedliche Schritte.
+L'échantillonnage et la quantification sont deux étapes distinctes.
 
-Beim Sampling wird die Zeitachse diskretisiert: Wir betrachten das Signal nur noch zu bestimmten Abtastzeitpunkten.
+L'échantillonnage discrétise l'axe temporel : le signal n'est plus considéré qu'à des instants d'échantillonnage précis.
 
-Bei der Quantisierung wird dagegen die Wertachse diskretisiert: Ein gemessener Wert wird einer von endlich vielen möglichen Stufen zugeordnet.
+La quantification, en revanche, discrétise l'axe des valeurs : une valeur mesurée est attribuée à l'un des niveaux finis possibles.
 </note>
 
 ---
 
-## Analoges Signal
+## Signal analogique
 
-[picture:408:a_wertkont_zeitkont:Wert- und Zeitkontinuierliches Signal]
+[picture:408:a_wertkont_zeitkont:Signal à valeurs et temps continus]
 
-* Zu jedem beliebigen Zeitpunkt ist ein Signalwert vorhanden
-* Der Signalwert kann beliebige Zwischenwerte annehmen
-* Ein ideales analoges Signal ist daher *zeit-* und *wertkontinuierlich*
+* Une valeur de signal est présente à tout moment
+* La valeur du signal peut prendre n'importe quelle valeur intermédiaire
+* Un signal analogique idéal est donc *à temps et à valeurs continus*
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-## Sampling
+## Échantillonnage
 
 <left>
-[picture:408:a_wertkont_zeitkont:Wert- und Zeitkontinuierliches Signal]
+[picture:408:a_wertkont_zeitkont:Signal à valeurs et temps continus]
 </left>
 <right>
-[picture:409:a_wertkont_zeitdisk:Wertkontinuierliches und Zeitdiskretes Signal]
+[picture:409:a_wertkont_zeitdisk:Signal à valeurs continues et temps discret]
 </right>
 
 <fragment>
-* Das Signal wird nur zu bestimmten Zeitpunkten abgetastet
-* Die einzelnen Abtastwerte heißen *Samples*
-* Aus einem zeitkontinuierlichen Signal wird ein *zeitdiskretes* Signal
-* Die Werte selbst können zunächst weiterhin beliebige Werte annehmen
+* Le signal n'est échantillonné qu'à des instants précis
+* Les valeurs individuelles échantillonnées sont appelées *échantillons*
+* Un signal à temps continu devient un signal *à temps discret*
+* Les valeurs elles-mêmes peuvent encore prendre n'importe quelle valeur pour l'instant
 </fragment>
 
 <note>
-Beim idealisierten Sampling verändert sich zunächst nur die Zeitachse.
+Dans l'échantillonnage idéalisé, seule l'axe temporel change initialement.
 
-Vor dem Sampling ist das Signal zu jedem Zeitpunkt definiert. Danach liegen nur noch zu bestimmten Abtastzeitpunkten Werte vor.
+Avant l'échantillonnage, le signal est défini à tout moment. Après l'échantillonnage, seules des valeurs à des instants précis sont disponibles.
 
-Die einzelnen Samplewerte müssen an dieser Stelle noch nicht quantisiert sein. Deshalb ist das Signal rechts zeitdiskret, aber noch wertkontinuierlich.
+Les valeurs des échantillons individuels ne doivent pas encore être quantifiées à ce stade. C'est pourquoi le signal à droite est à temps discret, mais toujours à valeurs continues.
 </note>
 
 ---
@@ -63,16 +63,16 @@ Die einzelnen Samplewerte müssen an dieser Stelle noch nicht quantisiert sein. 
 
 ---
 
-## Sampling
+## Échantillonnage
 
-* Der Vorgang der zeitlichen Abtastung wird als *Sampling* bezeichnet
-* Die einzelnen Abtastwerte heißen *Samples*
-* Zwischen zwei Samples kann sich das analoge Signal weiter verändern
+* Le processus d'échantillonnage temporel est appelé *échantillonnage*
+* Les valeurs échantillonnées individuelles sont appelées *échantillons*
+* Entre deux échantillons, le signal analogique peut continuer à évoluer
 
 <fragment>
-Sampling bedeutet somit:
+L'échantillonnage signifie donc :
 
-**zeitkontinuierlich → zeitdiskret**
+**à temps continu → à temps discret**
 </fragment>
 
 ---
@@ -81,25 +81,25 @@ Sampling bedeutet somit:
 
 ---
 
-## Samplingrate
+## Fréquence d'échantillonnage
 
-* Die *Samplingrate* oder *Abtastrate* gibt an, wie viele Samples pro Zeiteinheit aufgenommen werden
-* Einheit: Samples pro Sekunde
+* La *fréquence d'échantillonnage* ou *Abtastrate* indique combien d'échantillons sont enregistrés par unité de temps
+* Unité : échantillons par seconde
 
 <fragment>
-Beispiel Audio-CD:
+Exemple CD audio :
 
-$\num{44100}$ Samples pro Sekunde
+$\num{44100}$ échantillons par seconde
 
-entsprechen
+correspondent à
 
 $\qty{44,1}{\kilo\sps}$
 </fragment>
 
 <note>
-Je höher die Samplingrate ist, desto kleiner ist der zeitliche Abstand zwischen zwei aufeinanderfolgenden Samples.
+Plus la fréquence d'échantillonnage est élevée, plus l'intervalle temporel entre deux échantillons consécutifs est petit.
 
-Welche Samplingrate mindestens erforderlich ist, behandeln wir anschließend beim Abtasttheorem.
+Quelle fréquence d'échantillonnage est nécessaire au minimum sera abordé ensuite avec le théorème d'échantillonnage.
 </note>
 
 ---
@@ -108,46 +108,46 @@ Welche Samplingrate mindestens erforderlich ist, behandeln wir anschließend bei
 
 ---
 
-## Quantisierung
+## Quantification
 
-* Analoge Signalwerte können beliebige Zwischenwerte annehmen: *wertkontinuierlich*
-* Digital stehen nur endlich viele mögliche Werte zur Verfügung: *wertdiskret*
-* Ein Messwert muss einer der verfügbaren Stufen zugeordnet werden
+* Les valeurs de signal analogiques peuvent prendre n'importe quelle valeur intermédiaire : *à valeurs continues*
+* En numérique, seuls un nombre fini de valeurs possibles sont disponibles : *à valeurs discrètes*
+* Une valeur mesurée doit être attribuée à l'un des niveaux disponibles
 
 <fragment>
-Diesen Vorgang bezeichnet man als *Quantisierung*.
+Ce processus est appelé *quantification*.
 </fragment>
 
 <note>
-Nach dem Sampling wissen wir, zu welchen Zeitpunkten wir das Signal betrachten.
+Après l'échantillonnage, nous savons à quels instants nous observons le signal.
 
-Nun müssen wir noch entscheiden, mit welchem digitalen Zahlenwert der jeweils gemessene analoge Wert dargestellt werden soll.
+Il nous faut maintenant décider avec quelle valeur numérique digitale la valeur analogique mesurée doit être représentée.
 
-Liegt der tatsächliche Wert zwischen zwei möglichen Stufen, wird er einer geeigneten Stufe zugeordnet.
+Si la valeur réelle se situe entre deux niveaux possibles, elle est attribuée à un niveau approprié.
 </note>
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-## Wertkontinuierlich und wertdiskret
+## À valeurs continues et à valeurs discrètes
 
 <left>
-[picture:410:a_wertdisk_zeitkont:Wertdiskretes und Zeitkontinuierliches Signal]
+[picture:410:a_wertdisk_zeitkont:Signal à valeurs discrètes et temps continu]
 </left>
 <right>
-[picture:411:a_wertdisk_zeitdisk:Wert- und Zeitdiskretes Signal]
+[picture:411:a_wertdisk_zeitdisk:Signal à valeurs et temps discrets]
 </right>
 
-* Links: Werte sind bereits diskret, die Zeit ist noch kontinuierlich
-* Rechts: Werte und Zeit sind diskret
+* À gauche : les valeurs sont déjà discrètes, mais le temps est encore continu
+* À droite : les valeurs et le temps sont discrets
 
 <fragment>
-Durch die Kombination von **Sampling und Quantisierung** entsteht die digitale Darstellung eines analogen Signals.
+C'est par la combinaison de **l'échantillonnage et de la quantification** que se forme la représentation digitale d'un signal analogique.
 </fragment>
 
 <note>
-Die linke Darstellung dient vor allem dazu zu zeigen, dass Zeitdiskretheit und Wertdiskretheit zwei unabhängige Eigenschaften sind.
+La représentation de gauche sert surtout à montrer que la discrétisation temporelle et la discrétisation des valeurs sont deux propriétés indépendantes.
 
-Für die Digitalisierung besonders wichtig ist die rechte Darstellung: Nach Sampling und Quantisierung liegen nur noch einzelne Samples vor, die zusätzlich nur endlich viele mögliche Werte annehmen können.
+Pour la numérisation, la représentation de droite est particulièrement importante : après échantillonnage et quantification, seuls des échantillons individuels sont disponibles, qui ne peuvent prendre qu'un nombre fini de valeurs possibles.
 </note>
 
 ---
@@ -164,28 +164,28 @@ Für die Digitalisierung besonders wichtig ist die rechte Darstellung: Nach Samp
 
 ---
 
-## Praktisches Beispiel: Dimmer vs. Stufenschalter
+## Exemple pratique : variateur vs. interrupteur à gradins
 
-* Ein analoger Dimmer erlaubt feine, stufenlose Helligkeitseinstellungen  
-* Ein Stufenschalter (z. B. $\num{5}$ Stufen) ermöglicht nur feste Helligkeitswerte – Zwischenstufen sind nicht möglich
-* Quantisierung: Auswahl der nächstpassenden Stufe, um den analogen Wert abzubilden
+* Un variateur analogique permet des réglages de luminosité fins et continus
+* Un interrupteur à gradins (par exemple $\num{5}$ niveaux) ne permet que des valeurs de luminosité fixes – les valeurs intermédiaires ne sont pas possibles
+* Quantification : sélection du niveau le plus proche pour représenter la valeur analogique
 
 ---
-## Zusammenfassung
+## Résumé
 
 <left>
 [include:quantisierung_und_sampling]
 </left>
 <right>
-* Sampling bestimmt, **wann** ein Wert betrachtet wird
-* Quantisierung bestimmt, **welcher digitale Wert** daraus wird
-* Erst beide Schritte zusammen ergeben ein zeit- und wertdiskretes Signal
+* L'échantillonnage détermine **quand** une valeur est considérée
+* La quantification détermine **quelle valeur digitale** en résulte
+* Ce n'est qu'ensemble que ces deux étapes donnent un signal à temps et à valeurs discrets
 </right>
 
 <note>
-Mit dem Applet können Sampling und Quantisierung gemeinsam betrachtet werden.
+Avec l'applet, l'échantillonnage et la quantification peuvent être observés ensemble.
 
-Die Samplingrate beeinflusst den zeitlichen Abstand der Samples. Die Quantisierung bestimmt dagegen, welche möglichen Werte die Samples annehmen können.
+La fréquence d'échantillonnage influence l'intervalle temporel entre les échantillons. La quantification détermine en revanche quelles valeurs possibles les échantillons peuvent prendre.
 
-Damit lassen sich die beiden zunächst unabhängigen Schritte noch einmal gemeinsam nachvollziehen.
+Cela permet de comprendre à nouveau les deux étapes, initialement indépendantes, de manière conjointe.
 </note>

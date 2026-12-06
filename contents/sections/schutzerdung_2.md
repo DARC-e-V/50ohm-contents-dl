@@ -1,20 +1,21 @@
-In jedem Haushalt, bei jeder Amateurfunkstation gibt es eine Vielzahl von elektrisch leitfähigen Gegenständen. Das können Erdleitungen, Wasserleitungen, Heizungsrohre, Koaxialkabel, Metallgehäuse etc. sein. Durch Defekte bei elektrischen Anlagen, Fehler bei Arbeiten an einer Elektroinstallation, elektrostatische Aufladungen, Blitzschlag usw. können die Leiter überraschend Potentiale führen. Zwischen den verschieden Leiter führt das zu Potentialdifferenzen. Bei Berührung ist man möglicherweise gefährlichen Spannungen ausgesetzt. 
-Abhilfe ist möglich, indem man alle leitfähigen Teile in einem Raum oder Bereich miteinander verbindet. So schafft man einen Potentialausgleich und **schützt Personen** vor einem elektrischen Schlag. Die Verbindungen müssen **niederohmig** sein um Potentialunterschiede sicher zu vermeiden.
+Dans chaque foyer, à chaque station de radioamateur, il existe une multitude d'objets conducteurs d'électricité. Il peut s'agir de conducteurs de mise à la terre, de conduites d'eau, de tuyaux de chauffage, de câbles coaxiaux, de boîtiers métalliques, etc. En cas de défauts dans les installations électriques, d'erreurs lors de travaux sur une installation électrique, de charges électrostatiques ou de foudre, ces conducteurs peuvent soudainement être sous tension. Entre les différents conducteurs, cela entraîne des différences de potentiel. En cas de contact, on peut être exposé à des tensions dangereuses.
+
+Pour remédier à cela, il est possible de relier tous les éléments conducteurs d'une pièce ou d'une zone entre eux. Cela crée une mise à la terre commune et **protège les personnes** contre une décharge électrique. Les liaisons doivent être **à faible résistance** pour éviter de manière fiable les différences de potentiel.
 
 [question:AK202]
 
-Wir erden die Geräte unserer Station um fremde Potentiale sicher abzuleiten. Trotzdem sind unangenehme Überraschungen möglich. Hochfrequenz sucht sich immer wieder eigene Wege, wenn die Möglichkeit besteht. 
+Nous mettons à la terre les appareils de notre station pour évacuer en toute sécurité les potentiels étrangers. Pourtant, des surprises désagréables peuvent survenir. La haute fréquence cherche toujours ses propres chemins si une possibilité existe.
 
-Wird das Sendergehäuse mit einer separaten Leitung mit der Potentialausgleichsschiene im Keller verbunden, kann die Leitungslänge bei einigen Amateurfunkbänder λ/4 der ausgesendeten Wellenlänge oder ein ungerades Vielfaches davon sein. Die Erdungsleitung ist damit in Resonanz mit der Sendefrequenz. 
+Si le boîtier de l'émetteur est relié par une ligne séparée à la barre de mise à la terre dans la cave, la longueur de cette ligne peut correspondre à λ/4 de la longueur d’onde émise ou à un multiple impair de celle-ci pour certaines bandes de radioamateur. Le conducteur de mise à la terre est alors en résonance avec la fréquence d’émission.
 
-Da das Ende der Leitung geerdet ist, kann sich dort kein Spannungsbauch bilden. Er baut sich deshalb am Anfang auf, also dort wo die Erdungsleitung an den Sender angeschlossen ist. Darum liegt an dem Gehäuse eine hohe Spannung an, abhängig von der Sendeleistung. Bei einer Berührung erleidet man einen elektrischen Schlag oder Verbrennungen. 
+Comme l'extrémité de la ligne est mise à la terre, un ventre de tension ne peut pas s'y former. Il se forme donc au début, c'est-à-dire là où le conducteur de mise à la terre est connecté à l'émetteur. C'est pourquoi une tension élevée apparaît sur le boîtier, en fonction de la puissance d'émission. En cas de contact, cela provoque une décharge électrique ou des brûlures.
 
-Die Funkamateure sagen, das Gehäuse ist „heiß“. Man schreckt zurück, so wie man zurück schreckt, wenn man eine heiße Herdplatte anfasst.
+Les radioamateurs disent que le boîtier est « chaud ». On recule, comme on recule lorsqu'on touche une plaque de cuisson chaude.
 
 ---
 
 [question:AK203]
 
 <tip>
-Was tut man, wenn eine separate Erdungsleitung in Resonanz mit der Sendefrequenz ist? Man kann die Leitungslänge so ändern, dass keine Resonanz mit einem der Amateurfunkbänder auftritt. Ggf. muss eine vorhandene Erdungsleitung verlängert werden.
+Que faire si un conducteur de mise à la terre séparé est en résonance avec la fréquence d’émission ? On peut modifier la longueur du conducteur de sorte qu'il ne soit plus en résonance avec l'une des bandes de radioamateur. Si nécessaire, il faut allonger un conducteur de mise à la terre existant.
 </tip>

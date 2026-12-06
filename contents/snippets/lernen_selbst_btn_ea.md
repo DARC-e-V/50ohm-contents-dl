@@ -1,1 +1,1 @@
-Aufstockungskurs N nach A
+Cours de mise à niveau N après A

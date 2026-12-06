@@ -3,9 +3,9 @@
 \begin{tikzpicture}
     \draw(0,0) node[trxshape](trx){};
     \draw(trx.east)
-        to [short, l={Kabel}] ++(2.5,0)
+        to [short, l={câble}] ++(2.5,0)
         to [short] ++(0,1.5) 
         node[bareantenna](ant){};
-    \draw(trx.north) node[above]{Transceiver};
-    \draw(ant.top) node[above]{Antenne};
+    \draw(trx.north) node[above]{émetteur-récepteur};
+    \draw(ant.top) node[above]{antenne};
 \end{tikzpicture}

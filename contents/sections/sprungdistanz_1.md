@@ -1,4 +1,4 @@
-Ein *Sprung* (oder englisch *Hop*) ist der Weg der Raumwelle eines Funksignals von der Sendeantenne bis zur Rückkehr zur Erdoberfläche, wobei dazwischen eine Brechung an der Ionosphäre stattgefunden hat. Die dabei überbrückte Distanz lässt sich rein geometrisch bestimmen und hängt davon ab, in welcher Höhe sich die brechende Region befindet und in welchem Winkel (zur Erdoberfläche) das Signal von der Sendeantenne abgestrahlt wird. Je flacher dieser Winkel und je höher die brechende Region, desto größer ist die Sprungdistanz. 
+Un *saut* (ou en anglais *hop*) est le trajet de l'onde spatiale d'un signal radio depuis l'antenne d'émission jusqu'à son retour à la surface de la terre, avec entre-temps une réfraction dans l'ionosphère. La distance ainsi franchie peut être déterminée de manière purement géométrique et dépend de la hauteur à laquelle se trouve la région de réfraction et de l'angle (par rapport à la surface de la terre) sous lequel le signal est émis par l'antenne d'émission. Plus cet angle est faible et plus la région de réfraction est haute, plus la distance de saut est grande.
 
 <indepth>
 [include:sprungdistanz_applet]

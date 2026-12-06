@@ -1,13 +1,16 @@
-Eine *Relaisfunkstelle* empfängt ein Signal auf ihrer Eingabefrequenz und sendet es auf einer anderen Ausgabefrequenz wieder aus. Dadurch können Mobil- und Portabelstationen ein größeres Gebiet erreichen.
+Une *station relais* reçoit un signal sur sa fréquence d’entrée et le retransmet sur une autre fréquence de sortie. Cela permet aux stations mobiles et portables d’atteindre une zone plus étendue.
 
-Als SWL hört man normalerweise die Ausgabefrequenz des Relais. Dort sind alle Stationen der Funkrunde zu hören, sofern sie das Relais erreichen. Die angezeigte Signalstärke beschreibt aber hauptsächlich das Signal des Relais am eigenen Standort und nicht die Feldstärke der gerade sprechenden Gegenstation.
+En tant que SWL, on écoute normalement la fréquence de sortie du relais. C’est là que l’on entend toutes les stations de la ronde radio, à condition qu’elles atteignent le relais. L’intensité du signal indiquée décrit principalement le signal du relais à l’emplacement de réception et non l’intensité de champ de la station correspondante qui parle à l’instant.
 
-Deshalb wird bei einer Verbindung über eine Relaisfunkstelle üblicherweise nur die Lesbarkeit *R* beurteilt.
+C’est pourquoi, lors d’une communication via une station relais, on évalue généralement uniquement la lisibilité *R*.
+
 
 [question:BE408]
 
-Relais senden häufig in FM auf dem $\qty{2}{\meter}$- oder $\qty{70}{\centi\meter}$-Band. Zwischen den Durchgängen bleiben kurze Pausen, damit andere Stationen sich melden können. Kennungen oder automatische Ansagen helfen bei der Identifikation.
+
+Les relais émettent souvent en FM sur la bande des $\qty{2}{\meter}$ ou des $\qty{70}{\centi\meter}$. Entre les transmissions, de courtes pauses permettent à d’autres stations de s’annoncer. Des indicatifs ou annonces automatiques facilitent l’identification.
+
 
 <tip>
-Eine nahe Relaisfunkstelle eignet sich gut für erste Hörübungen: Die Signale sind meist stark, Rufzeichen werden regelmäßig wiederholt und die Gesprächsstruktur ist gut zu verfolgen.
+Une station relais à proximité se prête bien aux premiers exercices d’écoute : les signaux sont généralement forts, les indicatifs d’appel sont répétés régulièrement et la structure des conversations est facile à suivre.
 </tip>

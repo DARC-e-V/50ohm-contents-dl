@@ -1,52 +1,49 @@
-% Frequenzabhängigkeit des Personenschutzabstands:
+% Dépendance en fréquence de la distance de protection des personnes :
 
-Das [Bundesamt für Strahlenschutz](https://50ohm.de/bfs) informiert auf seiner Seite über die biologische Wirkungen von hochfrequenten Felder auf menschliche Körper.
-  
-* Hochfrequente elektromagnetische Felder werden vom Körper aufgenommen.
-* Die Stärke der Energieabsorption hängt von der Stärke und der Frequenz der elektromagnetischen Felder ab.
-* Eindeutig nachgewiesen sind Kraftwirkungen und eine Wärmewirkung der hochfrequenten Felder.
-* Die Wärmewirkung ist ausschlaggebend für mögliche gesundheitliche Wirkungen beim Menschen.
+Le [Bundesamt für Strahlenschutz](https://50ohm.de/bfs) informe sur sa page des effets biologiques des champs électromagnétiques à haute fréquence sur le corps humain.
 
-Wichtig für die Beantwortung der Frage ist hier Punkt 2, die Energieabsorption des menschlichen Körpers ist frequenzabhängig.
+* Les champs électromagnétiques à haute fréquence sont absorbés par le corps.
+* L'intensité de l'absorption d'énergie dépend de l'intensité et de la fréquence des champs électromagnétiques.
+* Les effets de force et l'effet thermique des champs à haute fréquence sont clairement démontrés.
+* L'effet thermique est déterminant pour d'éventuels effets sur la santé chez l'homme.
+
+Pour répondre à la question, le point 2 est important : l'absorption d'énergie du corps humain dépend de la fréquence.
 
 [question:EK101]
 
-% Zeitabhängigkeit des Personenschutzabstand:
+% Dépendance temporelle de la distance de protection des personnes :
 
-In der [Verordnung über elektromagnetische Felder (26. BImSchV)](https://50ohm.de/BImSchV) werden im Anhang 1 (Tabellen 1a und 1b) sowie im Anhang 3 die Grenzwerte beschrieben. Dabei wird zwischen drei Fällen unterschieden:
+Dans le [règlement sur les champs électromagnétiques (26. BImSchV)](https://50ohm.de/BImSchV), les valeurs limites sont décrites dans l'annexe 1 (tableaux 1a et 1b) ainsi que dans l'annexe 3. Trois cas sont distingués :
 
-* Momentaner Spitzenwert (in $\unit{\kilo\volt\per\meter}$ über $\unit{\hertz}$, vgl. Abbildung [ref:e_grenzwerte_max])
-* 6-Minuten-Intervalle (in $\unit{\volt\per\meter}$ über $\unit{\mega\hertz}$, vgl. Abbildung [ref:e_grenzwerte_avg])
-* Gepulste Felder (Wird aus den ersten beiden und frequenzabhängigen Faktoren berechnet, vgl. Abbildung [ref:e_grenzwerte_pulse])
+* Valeur de crête instantanée (en $\unit{\kilo\volt\per\meter}$ sur $\unit{\hertz}$, cf. figure [ref:e_grenzwerte_max])
+* Intervalles de 6 minutes (en $\unit{\volt\per\meter}$ sur $\unit{\mega\hertz}$, cf. figure [ref:e_grenzwerte_avg])
+* Champs pulsés (calculé à partir des deux premiers et des facteurs dépendant de la fréquence, cf. figure [ref:e_grenzwerte_pulse])
 
 
 <margin>
-[picture:980:e_grenzwerte_max:Visualisierung der Grenzwerte der 26. BImSchV, Tabelle 1a, Momentaner Spitzenwert]
-[picture:979:e_grenzwerte_avg:Visualisierung der Grenzwerte der 26. BImSchV, Tabelle 1b, 6-Minuten-Intervalle]
-[picture:981:e_grenzwerte_pulse:Visualisierung der Grenzwerte der 26. BImSchV, Anhang 3, Gepulste Felder]
+[picture:980:e_grenzwerte_max:Visualisation des valeurs limites de la 26. BImSchV, tableau 1a, valeur de crête instantanée]
+[picture:979:e_grenzwerte_avg:Visualisation des valeurs limites de la 26. BImSchV, tableau 1b, intervalles de 6 minutes]
+[picture:981:e_grenzwerte_pulse:Visualisation des valeurs limites de la 26. BImSchV, annexe 3, champs pulsés]
 </margin>
 
 ---
 
-Da nicht ständig gesendet wird, verwenden wir in der Regel den quadratischen Mittelwert der Feldstärke ($\unit{\volt\per\meter}$), gemittelt über einen Zeitraum von 6 Minuten. Ein wichtiger Wert hierbei ist $\qty{28}{\volt\per\meter}$, der für den Bereich von $\qtyrange{10}{400}{\mega\hertz}$, also eine Vielzahl von Amateurfunkbändern gültig ist und in einigen folgenden Prüfungsfragen zum Personenschutz vorkommt.
+Comme l'émission n'est pas constante, on utilise généralement la valeur efficace de l'intensité de champ ($\unit{\volt\per\meter}$), moyennée sur une période de 6 minutes. Une valeur importante ici est $\qty{28}{\volt\per\meter}$, valable pour la plage de $\qtyrange{10}{400}{\mega\hertz}$, couvrant de nombreuses bandes de radioamateur, et qui apparaît dans certaines questions d'examen sur la protection des personnes.
 
 <tip>
-Die Grenzwerte müssen für die Prüfung nicht auswendig gelernt werden und werden in der Prüfung immer in der Frage genannt.
+Les valeurs limites ne doivent pas être apprises par cœur pour l'examen et sont toujours indiquées dans la question.
 </tip>
 
 [question:EK102]
 [question:EK109]
 
-Eine Ausnahme sind hierbei aktive Körperhilfen (z. B. Herzschrittmacher, Insulinpumpen, Cochlea-Implantate), da hier in bestimmten Fällen die maximalen Momentanwerte angenommen werden müssen.
+Une exception concerne les aides corporelles actives (par exemple, stimulateurs cardiaques, pompes à insuline, implants cochléaires), pour lesquelles les valeurs de crête maximales instantanées doivent parfois être prises en compte.
 
 [question:EK103]
 
-
-
 ---
-Ab hier NISV Fragen die man sinnvoll platzieren und beschreiben muss.
+À partir d'ici, questions ORNI à placer et décrire de manière pertinente.
 [question:VT001]
 [question:VT002]
 [question:VT004]
 [question:VT005]
-

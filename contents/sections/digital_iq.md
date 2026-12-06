@@ -1,21 +1,21 @@
-%TODO Abschnittsreferenzen verifizieren. Ev. braucht es zwei. 
-%TODO Schon vorhandenen Typo bei Mega. Sample beheben. 
+%TODO Vérifier les références de section. Peut-être en faut-il deux.
+%TODO Corriger la coquille existante pour Mega. Sample.
 %
-Im Abschnitt [sec:iq_verfahren] haben wir die I/Q-Darstellung und den I/Q-Modulator kennengelernt. In einem digitalen System werden die beiden Komponenten I und Q als zwei getrennte digitale Datenströme verarbeitet. Diese können durch digitale Signalverarbeitung erzeugt, verändert und ausgewertet werden.
+Dans la section [sec:iq_verfahren], nous avons appris la représentation I/Q et le modulateur I/Q. Dans un système numérique, les deux composantes I et Q sont traitées comme deux flux de données numériques séparés. Ceux-ci peuvent être générés, modifiés et évalués par traitement numérique du signal.
 
-Auf der Empfängerseite wird das Eingangssignal dazu mit zwei Signalen gleicher Frequenz gemischt, die um $\qty{90}{\degree}$ gegeneinander phasenverschoben sind. Dadurch entstehen ein I- und ein Q-Signal. Beide Signale werden anschließend jeweils mit einem A/D-Umsetzer digitalisiert und können danach digital weiterverarbeitet werden. Auf der Senderseite funktioniert der Vorgang umgekehrt: Digitale I- und Q-Datenströme werden mit zwei D/A-Umsetzern in analoge Signale umgewandelt und anschließend einem I/Q-Modulator zugeführt.
+Du côté récepteur, le signal d'entrée est mélangé avec deux signaux de même fréquence, déphasés de $\qty{90}{\degree}$ l'un par rapport à l'autre. Cela produit un signal I et un signal Q. Les deux signaux sont ensuite numérisés chacun par un convertisseur A/D et peuvent ensuite être traités numériquement. Du côté émetteur, le processus fonctionne à l'inverse : les flux de données numériques I et Q sont convertis en signaux analogiques par deux convertisseurs D/A et ensuite fournis à un modulateur I/Q.
 
-Ein digitaler I/Q-Datenstrom kann einen Frequenzbereich um eine bestimmte Mittenfrequenz herum darstellen. Dabei werden Frequenzen unterhalb der Mittenfrequenz durch negative und Frequenzen oberhalb der Mittenfrequenz durch positive Frequenzabweichungen beschrieben.
+Un flux de données numérique I/Q peut représenter une bande de fréquences autour d'une fréquence centrale spécifique. Les fréquences inférieures à la fréquence centrale sont décrites par des déviations de fréquence négatives et les fréquences supérieures par des déviations positives.
 
-Wird ein Eingangssignal beispielsweise mit zwei um $\qty{90}{\degree}$ gegeneinander phasenverschobenen Signalen von jeweils $\qty{435}{\mega\hertz}$ gemischt, repräsentiert der entstehende I/Q-Datenstrom einen Frequenzbereich um die Mittenfrequenz von $\qty{435}{\mega\hertz}$.
+Si un signal d'entrée est mélangé, par exemple, avec deux signaux de $\qty{435}{\mega\hertz}$ chacun, déphasés de $\qty{90}{\degree}$ l'un par rapport à l'autre, le flux de données I/Q qui en résulte représente une bande de fréquences autour de la fréquence centrale de $\qty{435}{\mega\hertz}$.
 
-Wie groß dieser Frequenzbereich ist, hängt von der Abtastrate ab. Werden sowohl I als auch Q mit einer Abtastrate von $f_\mathrm{S}$ abgetastet, kann idealerweise ein Frequenzbereich von
+La taille de cette bande de fréquences dépend de la fréquence d'échantillonnage. Si I et Q sont échantillonnés avec une fréquence d'échantillonnage de $f_\mathrm{S}$, idéalement une bande de fréquences de
 
-$-\frac{f_\mathrm{S}}{2}\text{ bis }+\frac{f_\mathrm{S}}{2}$
+$-\frac{f_\mathrm{S}}{2}\text{ à }+\frac{f_\mathrm{S}}{2}$
 
-um die Mittenfrequenz dargestellt werden. Die insgesamt darstellbare Bandbreite entspricht damit der Abtastrate $f_\mathrm{S}$.
+autour de la fréquence centrale peut être représentée. La bande passante totalement représentable correspond ainsi à la fréquence d'échantillonnage $f_\mathrm{S}$.
 
-Werden beispielsweise I und Q jeweils mit $10\ \mathrm{MS/s}$ abgetastet, kann der I/Q-Datenstrom einen Frequenzbereich von $\qty{-5}{\mega\hertz}$ bis $\qty{+5}{\mega\hertz}$ um die Mittenfrequenz darstellen. Bei einer Mittenfrequenz von $\qty{435}{\mega\hertz}$ entspricht dies einem Frequenzbereich von $\qty{430}{\mega\hertz}$ bis $\qty{440}{\mega\hertz}$.
+Si, par exemple, I et Q sont échantillonnés chacun à $\qty{10}{\mega\text{sample}\per\second}$, le flux de données I/Q peut représenter une bande de fréquences de $\qty{-5}{\mega\hertz}$ à $\qty{+5}{\mega\hertz}$ autour de la fréquence centrale. Pour une fréquence centrale de $\qty{435}{\mega\hertz}$, cela correspond à une bande de fréquences de $\qty{430}{\mega\hertz}$ à $\qty{440}{\mega\hertz}$.
 
 [question:AF634]
 [question:AF635]

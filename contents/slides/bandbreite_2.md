@@ -1,7 +1,5 @@
-%ARK: Grundhelvetisierung und Fragen abgeglichen
-
-* Bandbreite eines Signals beschreibt die Differenz zwischen maximaler und minimaler Sendefrequenz einer Aussendung
-* Die Bandbreite wird in Hertz ($\unit{\hertz}$) gemessen
+* La bande passante d'un signal décrit la différence entre la fréquence d’émission maximale et minimale d'une émission
+* La bande passante est mesurée en hertz ($\unit{\hertz}$)
 
 ---
 [question:EA105]

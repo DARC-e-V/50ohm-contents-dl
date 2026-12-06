@@ -1,22 +1,24 @@
-Wir Menschen sind es gewohnt, die zehn Ziffern von $\num{0}$ bis $\num{9}$ zu benutzen. Man spricht von einem Zehnersystem oder Dezimalsystem.
+Nous, les humains, avons l'habitude d'utiliser les dix chiffres de $\num{0}$ à $\num{9}$. On parle de système décimal ou système à base dix.
 
-Für Computer ist es hingegen einfacher, mit nur $\num{2}$ Ziffern zu arbeiten: der $\num{0}$ und der $\num{1}$. Dies entspricht zwei Zuständen: Beispielsweise ausgeschaltet und eingeschaltet, "Transistor gesperrt" und "Transistor leitend" oder auch $\qty{0}{\volt}$ und $\qty{5}{\volt}$. Es entsteht ein binäres Zahlensystem oder Dualsystem.
+Pour un ordinateur, il est en revanche plus simple de travailler avec seulement $\num{2}$ chiffres : le $\num{0}$ et le $\num{1}$. Cela correspond à deux états : par exemple, éteint et allumé, « transistor bloqué » et « transistor passant » ou encore $\qty{0}{\volt}$ et $\qty{5}{\volt}$. Il en résulte un système de numération binaire ou système à base deux.
+
 
 [question:EA201]
 
-Das Zählen geht in allen Zahlensystemen gleich (siehe Tabelle [ref:binaer_zahlensysteme]): Man fängt bei $\num{0}$ an und zählt die Ziffern hoch. Wenn der Ziffernvorrat zu Ende ist, fängt man von vorne an und schreibt dabei vor jede Zahl eine $\num{1}$. Deshalb kommt im Dezimalsystem nach der $\num{9}$ die $\num{10}$. Die Ziffer ganz rechts hat den Wert, den sie selbst darstellt. Man nennt das den Stellenwert $\num{1}$. 
+Le comptage fonctionne de la même manière dans tous les systèmes de numération (voir tableau [ref:binaer_zahlensysteme]) : on commence à $\num{0}$ et on incrémente les chiffres. Lorsque l'on épuise les chiffres disponibles, on recommence depuis le début en ajoutant un $\num{1}$ devant le nombre. C'est pourquoi, dans le système décimal, après le $\num{9}$ vient le $\num{10}$. Le chiffre le plus à droite a la valeur qu'il représente lui-même. On appelle cela la valeur de position $\num{1}$.
 
 ---
 
-Im Dezimalsystem ist die zweite Ziffer von rechts zehnmal so viel Wert wie sie selbst, hat also den Stellenwert $\num{10}$. Jede weiter links stehende Stelle ist jeweils zehnmal so viel Wert, wie die rechts daneben stehende. Beispielsweise bedeutet die Dezimalzahl $\num{5573}$ aus der Tabelle [ref:binaer_stellenwert_dezimal] also eigentlich $5 \cdot 1000 + 5 \cdot 100 + 7 \cdot 10 + 3 \cdot 1$.
+Dans le système décimal, le deuxième chiffre en partant de la droite vaut dix fois plus que sa propre valeur, soit une valeur de position de $\num{10}$. Chaque chiffre situé plus à gauche vaut dix fois plus que celui qui est à sa droite. Par exemple, le nombre décimal $\num{5573}$ du tableau [ref:binaer_stellenwert_dezimal] signifie en réalité $5 \cdot 1000 + 5 \cdot 100 + 7 \cdot 10 + 3 \cdot 1$.
 
 <margin>
 |c: |c: |c: |c: |
 |$\num{1000}$ | $\num{100}$ | $\num{10}$ | $\num{1}$ |
 | $\num{5}$ | $\num{5}$ | $\num{7}$ | $\num{3}$ |
-[table:binaer_stellenwert_dezimal:Stellenwerte der vierstelligen Dezimalzahl $\num{5573}$]
+[table:binaer_stellenwert_dezimal:Valeurs de position du nombre décimal à quatre chiffres $\num{5573}$]
 
-|r: Dezimal | r: Dual |
+
+|r: Décimal | r: Binaire |
 | $\num{0}$ | $\num{0}$ |
 | $\num{1}$ | $\num{1}$ |
 | $\num{2}$ | $\num{10}$ |
@@ -33,30 +35,34 @@ Im Dezimalsystem ist die zweite Ziffer von rechts zehnmal so viel Wert wie sie s
 | $\num{13}$ | $\num{1101}$ |
 | $\num{14}$ | $\num{1110}$ |
 | $\num{15}$ | $\num{1111}$ |
-[table:binaer_zahlensysteme:Zahlen im Dezimal- und im Binärsystem]
+[table:binaer_zahlensysteme:Nombres en système décimal et binaire]
 </margin>
 
-Im Binärsystem gibt es nur zwei Ziffern, nämlich $\num{0}$ und $\num{1}$. Wie in Tabelle [ref:binar_stellenwert_dual] zu sehen ist, hat die erste Stelle von rechts den Stellenwert $\num{1}$, die zweite $\num{2}$, die dritte $\num{4}$, die vierte $\num{8}$ und so weiter. Die Stellenwerte verdoppeln sich, statt sich zu verzehnfachen, weil es nur zwei Ziffern gibt und nicht zehn. Eine Stelle im Binärsystem nennt man auch Bit ($\unit{\bit}$).
+Dans le système binaire, il n'y a que deux chiffres : $\num{0}$ et $\num{1}$. Comme le montre le tableau [ref:binar_stellenwert_dual], le premier chiffre en partant de la droite a une valeur de position de $\num{1}$, le deuxième $\num{2}$, le troisième $\num{4}$, le quatrième $\num{8}$, et ainsi de suite. Les valeurs de position doublent au lieu de décupler, car il n'y a que deux chiffres et non dix. Une position dans le système binaire s'appelle aussi un bit ($\unit{\bit}$).
+
 
 |c: |c: |c: |c: |c: |c: |c: |c: |
 | $\num{128}$ | $\num{64}$ | $\num{32}$ | $\num{16}$ | $\num{8}$ | $\num{4}$ | $\num{2}$ | $\num{1}$ |
 | $\num{1}$ | $\num{0}$ | $\num{0}$ | $\num{0}$ | $\num{1}$ | $\num{1}$ | $\num{1}$ | $\num{0}$ |
-[table:binar_stellenwert_dual:Stellenwerte der achtstelligen Dualzahl $\num{10001110}$]
+[table:binar_stellenwert_dual:Valeurs de position du nombre binaire à huit chiffres $\num{10001110}$]
 
-Wenn man die Stellenwerte kennt, ist das Übertragen von Binärzahlen in das Dezimalsystem einfach. Nehmen wir ein Beispiel aus Tabelle [ref:binar_stellenwert_dual]. Die Bimärzahl $\num{10001110}$ soll in eine Dezimalzahl umgerechnet werden.
 
-1. Man schreibt über jede Ziffer der Binärzahl ihren Stellenwert.
-2. Man addiert alle Stellenwerte, unter denen eine $\num{1}$ steht: $128+8+4+2=142$
+Pour convertir un nombre binaire en nombre décimal, il suffit de connaître les valeurs de position. Prenons un exemple du tableau [ref:binar_stellenwert_dual]. Le nombre binaire $\num{10001110}$ doit être converti en nombre décimal.
+
+
+1. On écrit au-dessus de chaque chiffre du nombre binaire sa valeur de position.
+2. On additionne toutes les valeurs de position sous lesquelles se trouve un $\num{1}$ : $128+8+4+2=142$
+
 
 [question:EA206]
 [question:EA207]
 [question:EA208]
 
-Auf dem Papier kann man Binärzahlen mit so vielen Bits schreiben, wie man gerade braucht. In der Digitaltechnik ist das anders. Die Hard- oder Software gibt eine bestimmte Stellenzahl vor, die man auch Breite nennt. Beispielsweise haben Mikrocontroller oder Computer häufig Breiten von $\num{8}$, $\num{16}$, $\num{32}$ oder $\qty{64}{\text{Bits}}$. In der Darstellung werden Binärzahlen oft vorne mit Nullen aufgefüllt, bis diese Breite erreicht ist. Am Wert der Zahl ändert das nichts.
+Sur papier, on peut écrire des nombres binaires avec autant de bits que nécessaire. En technologie numérique, c'est différent. Le matériel ou le logiciel impose un nombre de positions déterminé, appelé aussi largeur. Par exemple, les microcontrôleurs ou les ordinateurs ont souvent des largeurs de $\num{8}$, $\num{16}$, $\num{32}$ ou $\qty{64}{\text{bits}}$. En représentation, les nombres binaires sont souvent complétés par des zéros en tête jusqu'à atteindre cette largeur. Cela ne change rien à la valeur du nombre.
 
 [question:EA205]
 
-Eine feste Breite begrenzt den Wertebereich. Mit einem Bit sind zwei Werte möglich ($\num{0}$ und $\num{1}$), mit zwei Bits schon vier ($\num{00}$, $\num{01}$, $\num{10}$ und $\num{11}$) und mit jedem weiteren Bit jeweils doppelt so viele. Mit $n$ Bits lassen sich $2^n$ verschiedene Zahlen darstellen.
+Une largeur fixe limite la plage de valeurs. Avec un bit, deux valeurs sont possibles ($\num{0}$ et $\num{1}$), avec deux bits déjà quatre ($\num{00}$, $\num{01}$, $\num{10}$ et $\num{11}$) et avec chaque bit supplémentaire, le nombre double. Avec $n$ bits, on peut représenter $2^n$ nombres différents.
 
 [question:EA204]
 [question:EA202]

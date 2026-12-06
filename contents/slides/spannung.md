@@ -1,10 +1,10 @@
-Wiederholung vom Anfang des Kurses:
-* Nach Trennung von positiven und negativen Ladungen versuchen diese wieder zusammenzukommen
-* Es liegt eine elektrische Spannung vor
-* Die Einheit ist Volt, abgekürzt $\unit{\volt}$
+Révision du début du cours :
+* Après séparation des charges positives et négatives, celles-ci tentent de se recombiner
+* Il en résulte une tension électrique
+* L’unité est le volt, abrégé $\unit{\volt}$
 
 <note>
-Benannt nach dem italienischen Physiker Alessandro Volta
+Nommé d’après le physicien italien Alessandro Volta
 </note>
 
 ---
@@ -12,46 +12,46 @@ Benannt nach dem italienischen Physiker Alessandro Volta
 [question:NA201]
 
 ---
-## Einheitenvorzeichen
+## Préfixes d’unités
 
-* In der Funktechnik kommen sehr große und sehr kleine Spannungen vor
-* Wie bei der Frequenz helfen dabei Einheitenvorzeichen
-* $\qty{1}{\kilo\hertz}$ steht für $\qty{1000}{\hertz}$, genauso bedeutet $\qty{1}{\kilo\volt}$ dann $\qty{1000}{\volt}$
-* Genauso gibt es Einheitenvorzeichen für sehr kleine Werte, z. B. beim Milliliter: $\qty{1}{\liter}$ sind $\qty{1000}{\milli\liter}$ und $\qty{1000}{\milli\volt}$ sind $\qty{1}{\volt}$
+* En radioélectricité, on rencontre des tensions très grandes ou très petites
+* Comme pour la fréquence, on utilise des préfixes d’unités
+* $\qty{1}{\kilo\hertz}$ signifie $\qty{1000}{\hertz}$, de même $\qty{1}{\kilo\volt}$ équivaut à $\qty{1000}{\volt}$
+* Il existe également des préfixes pour les très petites valeurs, par exemple pour le millilitre : $\qty{1}{\liter}$ correspond à $\qty{1000}{\milli\liter}$ et $\qty{1000}{\milli\volt}$ équivalent à $\qty{1}{\volt}$
 
 ---
-## Kleine Spannungen
+## Tensions faibles
 
-| l: Bezeichnung | r: Abkürzung | l: Wert |
-| 1 Mikrovolt | $\qty{1}{\micro\volt}$ | $\qty{0,000001}{\volt}$ |
-| 1 Millivolt | $\qty{1}{\milli\volt}$ | $\qty{0,001}{\volt}$ |
-| 1 Volt | $\qty{1}{\volt}$ | $\qty{1}{\volt}$ |
-[table:n_spannung_einheitenvorzeichen_2:Kurzschreibweise für kleine Spannungen]
+| l: Désignation | r: Abréviation | l: Valeur |
+| 1 microvolt | $\qty{1}{\micro\volt}$ | $\qty{0,000001}{\volt}$ |
+| 1 millivolt | $\qty{1}{\milli\volt}$ | $\qty{0,001}{\volt}$ |
+| 1 volt | $\qty{1}{\volt}$ | $\qty{1}{\volt}$ |
+[table:n_spannung_einheitenvorzeichen_2:Notation abrégée pour les petites tensions]
 
-* Empfängereingang: $\qty{10}{\micro\volt}$
-* Mikrofon: $\qty{200}{\milli\volt}$
-* Batterie: $\qty{1,5}{\volt}$ oder $\qty{9}{\volt}$
+* Entrée du récepteur : $\qty{10}{\micro\volt}$
+* Microphone : $\qty{200}{\milli\volt}$
+* Pile : $\qty{1,5}{\volt}$ ou $\qty{9}{\volt}$
 
 <note>
-* Kurz auf die Einheitenvorzeichen eingehen
-* Ähnlich zu "Milliliter" oder "Milligramm"
+* Insister brièvement sur les préfixes d’unités
+* Similaire à « millilitre » ou « milligramme »
 </note>
 
 ---
-## Große Spannungen
+## Tensions élevées
 
-| l: Bezeichnung | r: Abk. | r: Wert |
-| 1 Kilovolt | $\qty{1}{\kilo\volt}$ | $\qty{1000}{\volt}$ |
-| 1 Megavolt | $\qty{1}{\mega\volt}$ | $\qty{1000000}{\volt}$ |
-| 1 Gigavolt | $\qty{1}{\giga\volt}$ | $\qty{1000000000}{\volt}$ |
-[table:n_spannung_einheitenvorzeichen:Kurzschreibweise für große Spannungen]
+| l: Désignation | r: Abrév. | r: Valeur |
+| 1 kilovolt | $\qty{1}{\kilo\volt}$ | $\qty{1000}{\volt}$ |
+| 1 mégavolt | $\qty{1}{\mega\volt}$ | $\qty{1000000}{\volt}$ |
+| 1 gigavolt | $\qty{1}{\giga\volt}$ | $\qty{1000000000}{\volt}$ |
+[table:n_spannung_einheitenvorzeichen:Notation abrégée pour les grandes tensions]
 
-* Steckdose: $\qty{230}{\volt}$
-* Elektrostatisch aufgeladene Antenne: $\qty{1,5}{\kilo\volt}$
-* Höchstspannungsleitung: $\qty{380}{\kilo\volt}$
+* Prise de courant : $\qty{230}{\volt}$
+* Antenne chargée électrostatiquement : $\qty{1,5}{\kilo\volt}$
+* Ligne à très haute tension : $\qty{380}{\kilo\volt}$
 
 <note>
-* Elektrostatisch aufgeladene Antenne bei Gewitter oder Regen
+* Antenne chargée électrostatiquement en cas d’orage ou de pluie
 </note>
 
 ---

@@ -1,8 +1,8 @@
-## Kabel mit geringer Dämpfung
+## Câbles à faible atténuation
 
-* Dämpfung ist oft unerwünscht
-* Ziel: Finde ein Kabel, dessen Dämpfung unter dem vorgegebenen Wert liegt
-* Kabeldämpfungsdiagramm aus der Formelsammlung
+* L’atténuation est souvent indésirable
+* Objectif : trouver un câble dont l’atténuation reste inférieure à la valeur prédéfinie
+* Voir le diagramme d’atténuation du câble dans le recueil de formules
 
 ---
 [question:AG309]
@@ -11,20 +11,19 @@
 [question:AG310]
 ---
 
-### Kabeldämpfung und Frequenz
+### Atténuation du câble et fréquence
 
-* Kabeldämpfung nimmt bei steigender Frequenz zu
-* Höchste Frequenz (kleinste Wellenlänge) entspricht der stärksten Dämpfung
+* L’atténuation du câble augmente avec la fréquence
+* La fréquence la plus élevée (longueur d’onde la plus courte) correspond à l’atténuation la plus forte
 
 ---
 [question:AG308]
 ---
 
-### Einfluss von Dielektrika auf die Dämpfung
+### Influence des diélectriques sur l’atténuation
 
-* Dielektrika bzw. Kunststoffummantelungen erhöhen bei Hochfrequenzsignalen die Dämpfung
-* Zweidrahtleitungen mit möglichst wenig Dielektrikum zwischen den Leitern sind besonders dämpfungsarm
+* Les diélectriques ou les gaines en plastique augmentent l’atténuation des signaux à haute fréquence
+* Les lignes bifilaires avec le moins de diélectrique possible entre les conducteurs présentent une atténuation particulièrement faible
 
 ---
 [question:AG311]
-

@@ -1,12 +1,12 @@
-## Unerwünschte Aussendungen durch Mischprodukte
+## Émissions indésirables dues aux produits de mélange
 
 <left>
-[picture:243:a_unerwuenschte_aussendungen_bandpassfilter:Frequenzgang eines Bandpassfilters]
+[picture:243:a_unerwuenschte_aussendungen_bandpassfilter:Réponse en fréquence d'un filtre passe-bande]
 </left>
 <right>
-* Entstehen in der Frequenzaufbereitung von Sendern  
-* Mischprodukte entstehen in Mischern  
-* Bandpassfilter unterdrücken unerwünschte Signale  
+* Se forment dans la préparation de fréquence des émetteurs  
+* Les produits de mélange apparaissent dans les mélangeurs  
+* Les filtres passe-bande suppriment les signaux indésirables  
 </right>
 
 ---
@@ -21,30 +21,30 @@
 
 [question:AJ209]
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-### Harmonische und Oberwellen
+### Harmoniques et ondes supérieures
 
 <left>
-[picture:868:a_harmonische: Oberwellen (OW), Harmonische (Harm.) und Nebenaussendungen (NA)]
+[picture:868:a_harmonische: Harmoniques (Harm.) et ondes supérieures (OW) ainsi que émissions secondaires (ES)]
 </left>
 <right>
-* Vielfache der Grundfrequenz eines Signals  
-* Unterschied in Definition und Zählweise  
-* 1. Harmonische = Grundfrequenz  
-* 2. Harmonische = 1. Oberwelle  
-* 3. Harmonische = 2. Oberwelle  
+* Multiples de la fréquence fondamentale d'un signal  
+* Différence dans la définition et le mode de comptage  
+* 1ère harmonique = fréquence fondamentale  
+* 2ème harmonique = 1ère onde supérieure  
+* 3ème harmonique = 2ème onde supérieure  
 </right>
-  
+
 ---
 
 [question:AJ204]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{29,5}{\mega\hertz}$
-* gegeben: $n = 3$
-* gegeben: Radiobereich: $\qtyrange{88,5}{108,0}{\mega\hertz}$
+#### Méthode de résolution
+* donné : $f = \qty{29,5}{\mega\hertz}$
+* donné : $n = 3$
+* donné : plage radio : $\qtyrange{88,5}{108,0}{\mega\hertz}$
 
 <fragment>
 $f \cdot n = \qty{29,5}{\mega\hertz} \cdot 3 = \qty{88,5}{\mega\hertz}$
@@ -55,10 +55,10 @@ $f \cdot n = \qty{29,5}{\mega\hertz} \cdot 3 = \qty{88,5}{\mega\hertz}$
 [question:AJ203]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{7,20}{\mega\hertz}$
-* gegeben: $n = 4$
-* gesucht: 3. Oberwelle
+#### Méthode de résolution
+* donné : $f = \qty{7,20}{\mega\hertz}$
+* donné : $n = 4$
+* recherché : 3ème onde supérieure
 
 <fragment>
 $f \cdot n = \qty{7,20}{\mega\hertz} \cdot 4 = \qty{28,80}{\mega\hertz}$
@@ -66,19 +66,19 @@ $f \cdot n = \qty{7,20}{\mega\hertz} \cdot 4 = \qty{28,80}{\mega\hertz}$
 
 ---
 
-### Entstehung von Oberwellen
+### Formation des ondes supérieures
 
 <left>
-[picture:106:a_unerwuenschte_aussendungen_uebersteuerung:Übersteuertes Signal]
+[picture:106:a_unerwuenschte_aussendungen_uebersteuerung:Signal surmodulé]
 </left>
 <right>
-* Ursache: Übersteuerung von Verstärkerstufen  
-* Begrenzung der Amplituden-Spitzen führt zu Verzerrungen  
-* Oberwellen treten auf, wenn Sinusform nicht ideal ist  
+* Cause : surmodulation des étages amplificateurs  
+* La limitation des pics d'amplitude entraîne des distorsions  
+* Des ondes supérieures apparaissent lorsque la forme sinusoïdale n'est pas idéale  
 </right>
 
 <note>
-Oberwellen und Harmonische entstehen immer, wenn sich Abweichungen von der idealen Sinus-Kurve bilden.
+Les ondes supérieures et les harmoniques apparaissent toujours lorsqu'il y a des écarts par rapport à la courbe sinusoïdale idéale.
 </note>
 
 ---
@@ -87,11 +87,11 @@ Oberwellen und Harmonische entstehen immer, wenn sich Abweichungen von der ideal
 
 ---
 
-## Sperrkreise zur Unterdrückung
+## Circuits bouchons pour la suppression
 
-* Unterdrückung einzelner Oberwellen oder Harmonischer  
-* Sperrkreis: Dämpft genau eine Frequenz maximal  
-* Andere Frequenzen werden nahezu ungehindert durchgelassen  
+* Suppression d'une onde supérieure ou d'une harmonique spécifique  
+* Circuit bouchon : atténue au maximum une fréquence précise  
+* Les autres fréquences sont presque transmises sans atténuation
 
 ---
 
@@ -99,12 +99,12 @@ Oberwellen und Harmonische entstehen immer, wenn sich Abweichungen von der ideal
 
 ---
 
-## Nebenaussendungen
+## Émissions secondaires
 
-* Tritt in unmittelbarer Nähe zum Sendesignal auf  
-* Durch Filter schwer zu unterdrücken  
-* Entstehung durch übersteuerte Mikrofonverstärkung  
-* Verbreitert ungewollt das Sendesignal (Nebenaussendung, Nebenprodukte, "Splatter")  
+* Apparaît à proximité immédiate du signal d'émission  
+* Difficile à supprimer par filtrage  
+* Formation due à la surmodulation de l'amplificateur microphonique  
+* Élargit involontairement le signal d'émission (émission secondaire, produits secondaires, « splatter »)  
 
 ---
 
@@ -112,12 +112,12 @@ Oberwellen und Harmonische entstehen immer, wenn sich Abweichungen von der ideal
 
 ---
 
-## Störungen durch unstabile Versorgungsspannung
+## Perturbations dues à une tension d'alimentation instable
 
-* Schlechte Netzteile erzeugen Brummspannung  
-* Kann zu AM-Aussendungen führen  
-* NF-Einstreuungen beeinflussen Sender  
-* Besonders bei älteren Sendern problematisch  
+* Les mauvaises alimentations génèrent une tension de ronflement  
+* Peut entraîner des émissions en AM  
+* Les perturbations BF influencent l'émetteur  
+* Problème particulièrement marqué sur les anciens émetteurs  
 
 ---
 
@@ -129,21 +129,21 @@ Oberwellen und Harmonische entstehen immer, wenn sich Abweichungen von der ideal
 
 ---
 
-## Gesetzliche Grenzwerte für Oberwellen und Nebenaussendungen
+## Limites légales pour les ondes supérieures et les émissions secondaires
 
-* Funkamateure müssen Grenzwerte einhalten  
-* Zwei Frequenzbereiche mit unterschiedlichen Anforderungen  
+* Les radioamateurs doivent respecter des limites légales  
+* Deux plages de fréquences avec des exigences différentes  
 
 <note>
-Weitere Informationen in der [Verfügung 33](http://50ohm.de/vfg33) von 2007.
+Pour plus d'informations, consulter la [disposition 33](http://50ohm.de/vfg33) de 2007.
 </note>
 
 ---
 
-### HF-Bereich ($\qtyrange{1,7}{35}{\mega\hertz}$)
+### Plage HF ($\qtyrange{1,7}{35}{\mega\hertz}$)
 
-* Dämpfung mindestens $\qty{40}{\dB}$
-* Signalleistung über $\qty{0,25}{\micro\watt}$ relevant
+* Atténuation minimale de $\qty{40}{\dB}$
+* Puissance de signal supérieure à $\qty{0,25}{\micro\watt}$ pertinente
 
 ---
 
@@ -151,10 +151,10 @@ Weitere Informationen in der [Verfügung 33](http://50ohm.de/vfg33) von 2007.
 
 ---
 
-### VHF/UHF/SHF-Bereich ($\qtyrange{50}{1000}{\mega\hertz}$)
+### Plages VHF/UHF/SHF ($\qtyrange{50}{1000}{\mega\hertz}$)
 
-* Dämpfung mindestens $\qty{60}{\dB}$
-* Signalleistung über $\qty{0,25}{\micro\watt}$ relevant
+* Atténuation minimale de $\qty{60}{\dB}$
+* Puissance de signal supérieure à $\qty{0,25}{\micro\watt}$ pertinente
 
 ---
 

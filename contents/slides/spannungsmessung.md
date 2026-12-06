@@ -1,43 +1,43 @@
 <left>
-* Spannungen lassen sich mit einem Messgerät ermitteln
-* Schaltsymbol "V mit einem Kreis"
-* Messgerät richtig einstellen
-* An den richtigen Stellen messen
+* Les tensions peuvent être mesurées avec un voltmètre
+* Symbole électrique : « V dans un cercle »
+* Régler correctement l'appareil de mesure
+* Mesurer aux bons endroits
 </left>
 <right>
-[picture:625:n_messgeraete_symbol_spannungsmessgerät:Schaltsymbol Spannungsmessgerät]
+[picture:625:n_messgeraete_symbol_spannungsmessgerät:Symbole électrique du voltmètre]
 </right>
 
 ---
 
-## Richtig messen
+## Mesurer correctement
 
 <left>
-* Spannung wird zwischen zwei Punkten gemessen
-* Parallel zu dem zu messenden Bauteil
+* La tension se mesure entre deux points
+* En parallèle du composant à mesurer
 </left>
 <right>
-[picture:620:n_messgeraete_spannungsmessung:Spannungsmessung]
+[picture:620:n_messgeraete_spannungsmessung:Mesure de la tension]
 </right>
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-## Multimeter
+## Multimètre
 
 <left>
-[photo:11:n_messgeraete_multimeter:Multimeter]
+[photo:11:n_messgeraete_multimeter:Multimètre]
 </left>
 <right>
-* Kombiniertes Messgerät für Spannung, Strom und weitere Größen
-* Schwarze Messleitung an "COM" (common), rote an "V"
-* Für Spannungsmessung "V ~" (Wechselspannung) oder "V =" (Gleichspannung) wählen
-* Zuerst größtmöglichen Messbereich wählen, dann ggf. verkleinern
+* Appareil de mesure combiné pour la tension, le courant et d'autres grandeurs
+* Fil de mesure noir sur « COM » (commun), rouge sur « V »
+* Pour mesurer la tension, choisir « V ~ » (tension alternative) ou « V = » (tension continue)
+* Commencer par choisir la plage de mesure la plus grande, puis éventuellement la réduire
 </right>
 
 ---
 
-* Verwechslung von Strom-/Spannungsmessung oder falscher Messbereich kann das Messgerät beschädigen
-* Achtung: Wechselspannungen über $\qty{50}{\volt}$ und Gleichspannungen über $\qty{120}{\volt}$ können lebensgefährlich sein
+* Confondre la mesure de courant et de tension ou choisir une mauvaise plage de mesure peut endommager l'appareil
+* Attention : les tensions alternatives supérieures à $\qty{50}{\volt}$ et les tensions continues supérieures à $\qty{120}{\volt}$ peuvent être mortelles
 
 ---
 
@@ -52,7 +52,7 @@
 [question:NB205]
 
 <note>
-Serienschaltung von Batterien
+Montage en série de batteries
 </note>
 
 ---
@@ -60,5 +60,5 @@ Serienschaltung von Batterien
 [question:NB206]
 
 <note>
-Spannungen können sich bei umgekehrter Serienschaltung von Batterien auch Subtrahieren
+Les tensions peuvent aussi se soustraire en cas de montage en série inversé de batteries
 </note>

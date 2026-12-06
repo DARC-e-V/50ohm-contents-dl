@@ -1,20 +1,20 @@
-Ein *DE-Kennzeichen* [index:DE-Kennzeichen] identifiziert eine geprüfte deutsche Empfangsstation innerhalb von DARC und VFDB. Es besteht aus dem Präfix *DE*, einer Ziffer und drei Buchstaben, zum Beispiel *DE1SWL*.
+Un *indicatif DE* [index:DE-Kennzeichen] identifie une station de réception allemande agréée au sein du DARC et du VFDB. Il se compose du préfixe *DE*, d’un chiffre et de trois lettres, par exemple *DE1SWL*.
 
 <margin>
-| l: Bereich | X: Verwendung |
-| DE0AAA bis DE0PZZ | Deutscher Empfangsmeister |
-| DE0QAA bis DE0QZZ | Ausbildungsempfangsstationen in Ortsverbänden und Schulen |
-| DE0RAA bis DE0ZZZ | Deutscher Empfangsmeister |
-| DE1AAA bis DE9ZZZ | Kurzwellenhörer |
-[table:swl_de_kennzeichen_bereiche:Bereiche des DE-Kennzeichensystems]
+| l: Domaine | X: Utilisation |
+| DE0AAA à DE0PZZ | Maître-écouteur allemand |
+| DE0QAA à DE0QZZ | Stations de réception de formation dans les sections locales et les écoles |
+| DE0RAA à DE0ZZZ | Maître-écouteur allemand |
+| DE1AAA à DE9ZZZ | Écouteurs d’ondes courtes |
+[table:swl_de_kennzeichen_bereiche:Domaines du système d’indicatifs DE]
 </margin>
 
-Das Kennzeichen wird von der DARC-Geschäftsstelle auf Antrag vergeben, in einer Urkunde dokumentiert und ist nicht übertragbar. Erst nach Erhalt der Urkunde darf es verwendet werden.
+L’indicatif est attribué par le secrétariat du DARC sur demande, documenté dans un certificat et n’est pas transférable. Il ne peut être utilisé qu’après réception du certificat.
 
-Für ein persönliches Wunschkennzeichen können drei Buchstaben vorgeschlagen werden. Ein Anspruch darauf besteht nicht. Die Vergabe richtet sich nach Verfügbarkeit und Vergabeschlüssel.
+Pour un indicatif personnalisé, trois lettres peuvent être proposées. Il n’y a pas de droit à un indicatif spécifique. L’attribution dépend de la disponibilité et de la clé de distribution.
 
 <attention>
-Ein DE-Kennzeichen ist weltweit eindeutig, aber kein Amateurfunkrufzeichen und keine Erlaubnis zum Senden.
+Un indicatif DE est unique dans le monde, mais il ne s’agit ni d’un indicatif d’appel de radioamateur ni d’une autorisation d’émission.
 </attention>
 
-Voraussetzung für die Zuteilung ist grundsätzlich eine Mitgliedschaft im DARC oder VFDB und eine der vorgesehenen Qualifikationen: bestandene DE-Prüfung, Titel Deutscher Empfangsmeister oder vorhandene Amateurfunkgenehmigung. Beim Ausscheiden aus dem Verein erlischt die Zuteilung.
+Les conditions préalables à l’attribution sont généralement une adhésion au DARC ou au VFDB ainsi qu’une des qualifications requises : réussite à l’examen DE, titre de Maître-écouteur allemand ou licence de radioamateur existante. L’indicatif est révoqué en cas de départ de l’association.

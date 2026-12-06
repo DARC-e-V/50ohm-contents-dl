@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Schaltplan in rechteckiger Leitungsführung mit einer Spannungsquelle links („10 V“) und einem Widerstand rechts („100 Ω“).
+1) Résumé : Schéma électrique en tracé rectangulaire avec une source de tension à gauche (« 10 V ») et une résistance à droite (« 100 Ω »).
 
-2) Ausführliche Beschreibung: Der Schaltplan enthält einen geschlossenen Schaltkreis mit einer Spannungsquelle links („10 V“) (unten eine kurze, dickere Linie, oben eine längere, schmale Linie) und einem Widerstand rechts („100 Ω“).
+2) Description détaillée : Le schéma électrique montre un circuit fermé composé d’une source de tension à gauche (« 10 V ») (en bas une ligne courte et épaisse, en haut une ligne longue et fine) et d’une résistance à droite (« 100 Ω »).

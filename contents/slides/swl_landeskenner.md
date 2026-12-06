@@ -1,30 +1,30 @@
-## Internationale Landeskenner
+## Préfixes nationaux internationaux
 
 <left>
-* Der vordere Teil eines Rufzeichens enthält den Landeskenner
-* Er hilft, eine Station geografisch einzuordnen
-* Die Zuordnung wird international durch die ITU geregelt
+* La partie avant d’un indicatif d’appel contient le préfixe national
+* Il permet de localiser géographiquement une station
+* L’attribution est régie au niveau international par l’UIT
 </left>
 <right>
-[picture:656:swl_landeskenner_europa:Ausgewählte Amateurfunk-Landeskenner in Europa]
+[picture:656:swl_landeskenner_europa:Préfixes radioamateurs européens sélectionnés]
 </right>
 
---- style="font-size: 0.75em;"
+--- style=« font-size: 0.75em; »
 
-### Landeskenner für die DE-Prüfung
+### Préfixes nationaux pour l’examen HB
 
-| l: Landeskenner | l: Land | l: Merkhilfe |
-| EA | Spanien | EspaniA |
-| F | Frankreich | Anfangsbuchstabe |
-| LX | Luxemburg | LuXemburg |
-| OE | Österreich | OEsterreich |
-| OK | Tschechien | |
-| ON | Belgien | |
-| PA | Niederlande | französisch: PAys-Bas |
-| SP | Polen | Schönes Polen |
+| l: Préfixe | l: Pays | l: Astuce |
+| EA | Espagne | EspaniA |
+| F | France | Première lettre |
+| LX | Luxembourg | LuXembourg |
+| OE | Autriche | OEsterreich |
+| OK | République tchèque | |
+| ON | Belgique | |
+| PA | Pays-Bas | français : PAys-Bas |
+| SP | Pologne | Pologne, Super Pays |
 
 <note>
-Im praktischen Betrieb neue Präfixe nachschlagen und zusammen mit dem Land im Logbuch notieren. So wächst das Wissen mit jeder gehörten Station.
+En pratique, consulter les nouveaux préfixes et les noter dans le logbook avec le pays correspondant. Ainsi, les connaissances s’enrichissent à chaque station entendue.
 </note>
 
 ---

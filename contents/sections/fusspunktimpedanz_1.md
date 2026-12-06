@@ -1,26 +1,31 @@
-Bei einem resonanten, mittengespeisten Halbwellendipol im Freiraum liegt die Speiseimpedanz idealisiert bei etwa $\qty{73,1}{\ohm}$ und damit näherungsweise bei $\qty{75}{\ohm}$. Dieser Wert liegt zwar bereits in der Größenordnung von den gewünschten $\qty{50}{\ohm}$, stimmt aber nicht exakt damit überein. Wird ein solcher Dipol direkt mit einer $\qty{50}{\ohm}$-Speiseleitung betrieben, entsteht daher eine leichte Fehlanpassung. Für eine optimale Leistungsübertragung bzw. ein möglichst niedriges SWR kann deshalb auch bei einem Dipol eine Anpassung sinnvoll sein. Das gilt grundsätzlich auch bei Aufbauhöhen von etwa einer Wellenlänge oder mehr, wobei die tatsächliche Speiseimpedanz je nach Drahtstärke, Umgebung und Aufbauhöhe leicht abweichen kann, wie wir gleich sehen werden.
+Pour un dipôle demi-onde résonant, alimenté au centre, dans l’espace libre, l’impédance d’alimentation idéale est d’environ $\qty{73,1}{\ohm}$, soit approximativement $\qty{75}{\ohm}$. Cette valeur est déjà proche des $\qty{50}{\ohm}$ souhaités, mais ne correspond pas exactement. Si un tel dipôle est directement alimenté par une ligne d’alimentation de $\qty{50}{\ohm}$, il en résulte un léger déséquilibre d’adaptation. Pour une transmission optimale de puissance ou un ROS aussi bas que possible, une adaptation peut donc être judicieuse même pour un dipôle. Cela s’applique également en général pour des hauteurs de montage d’environ une longueur d’onde ou plus, l’impédance d’alimentation réelle pouvant légèrement varier en fonction du diamètre du fil, de l’environnement et de la hauteur de montage, comme nous allons le voir.
+
 
 <margin>
-[picture:788:e_fusspunktimpedanz_dipol:Fußpolimpedanz eines Dipols in Abhängigkeit von der Aufbauhöhe (Simuliert mit NECPP)]
+[picture:788:e_fusspunktimpedanz_dipol:Impédance au point d’alimentation d’un dipôle en fonction de la hauteur de montage (simulé avec NECPP)]
 </margin>
 
 [question:EG207]
 
-Bei Wechselwirkung mit dem Boden aufgrund geringerer Aufbauhöhe bewegt sich die Speiseimpedanz eines mittengespeisten Dipols im Bereich von $\qty{40}{\ohm}$ bis $\qty{90}{\ohm}$ wie in der Abbildung [ref:e_fusspunktimpedanz_dipol] dargestellt. 
+
+En cas d’interaction avec le sol en raison d’une faible hauteur de montage, l’impédance d’alimentation d’un dipôle alimenté au centre varie entre $\qty{40}{\ohm}$ et $\qty{90}{\ohm}$, comme illustré dans le graphique [ref:e_fusspunktimpedanz_dipol].
+
 
 [question:EG208]
 [question:EG209]
 
-Führt man einen Dipol als Faltdipol aus, dann verdoppelt sich aufgrund der in Reihe geschalteten jedoch teilweise parallel geführten Antennenabschnitte die anliegende Spannung und der benötigte Strom halbiert sich. Dies entspricht einer Vervierfachung der Speiseimpedanz. Deshalb hat ein Faltdipol eine Fußpunktimpedanz von $\qtyrange{240}{300}{\ohm}$.
+
+Si l’on réalise un dipôle en tant que dipôle replié, la tension appliquée est doublée en raison des sections d’antenne en série mais partiellement en parallèle, et le courant nécessaire est divisé par deux. Cela correspond à une multiplication par quatre de l’impédance d’alimentation. Un dipôle replié a donc une impédance au point d’alimentation de $\qtyrange{240}{300}{\ohm}$.
 
 [question:EG210]
 
 ---
 
-Bei einer Groundplane-Antenne hingegen entfällt der eine Dipolschenkel und wird durch eine Erde mit möglichst geringem Widerstand ersetzt. Hier kommt man also auf einen Speisewiderstand von $\frac{\qty{73,1}{\ohm}}{2} \approx \qty{37}{\ohm}$, was der Hälfte des Speisewiderstands eines Dipols im Freiraum entspricht. Bei Groundplaneantennen mit um $\qty{45}{\degree}$ nach unten abgewinkelten Radialen ergibt sich durch zusätzliche Abstrahlung durch die Radiale ein Speisewiderstand von genau $\qty{50}{\ohm}$, so dass keine weitere Anpassung an übliche Koaxialkabel notwendig wird. Deshalb liegt die Fußpunktimpedanz einer Groundplane zwischen $\qtyrange{30}{50}{\ohm}$.
+Pour une antenne Groundplane, un des brins du dipôle est supprimé et remplacé par une terre présentant une résistance aussi faible que possible. On obtient ainsi une impédance d’alimentation de $\frac{\qty{73,1}{\ohm}}{2} \approx \qty{37}{\ohm}$, soit la moitié de l’impédance d’alimentation d’un dipôle dans l’espace libre. Pour les antennes Groundplane avec des radiales inclinées de $\qty{45}{\degree}$ vers le bas, l’impédance d’alimentation est exactement de $\qty{50}{\ohm}$ grâce au rayonnement supplémentaire des radiales, ce qui rend toute adaptation supplémentaire à des câbles coaxiaux classiques inutile. L’impédance au point d’alimentation d’une antenne Groundplane se situe donc entre $\qtyrange{30}{50}{\ohm}$.
+
 
 <indepth>
-Bei schlechter Erdung oder Wechselwirkung mit dem Erdboden kann sich für eine Groundplane-Antenne auch bei horizontal verlegten Radialen (z. B. auf der Erdoberfläche) ein Speisewiderstand von über $\qty{37}{\ohm}$ ergeben. Der zusätzliche Widerstand ergibt sich dann durch Bodenverluste.
+En cas de mauvaise mise à la terre ou d’interaction avec le sol, l’impédance d’alimentation d’une antenne Groundplane peut également dépasser $\qty{37}{\ohm}$ même avec des radiales posées horizontalement (par exemple sur la surface de la terre). La résistance supplémentaire provient alors des pertes dans le sol.
 </indepth>
 
 [question:EG211]

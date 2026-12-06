@@ -1,14 +1,15 @@
-Wie wir bereits beim Sender gelernt haben, erzeugen sowohl Mischer als auch Verstärker unerwünschte Frequenzanteile. Gelangen solche unerwünschten Frequenzanteile an die Antenne, werden sie von dieser abgestrahlt. Dann spricht man von *unerwünschten Aussendungen*.
+Comme nous l'avons déjà appris pour l'émetteur, aussi bien les mélangeurs que les amplificateurs génèrent des composantes de fréquence indésirables. Si ces composantes de fréquence indésirables parviennent à l'antenne, elles sont rayonnées par celle-ci. On parle alors d'*émissions non désirées*.
 
-Die Frequenzen dieser unerwünschten Aussendungen liegen oft außerhalb der Amateurfunkbänder. Sie können stattdessen beispielsweise in Frequenzbereichen des Flugfunks oder des kommerziellen Rundfunks liegen.
+Les fréquences de ces émissions non désirées se situent souvent en dehors des bandes de fréquences du radioamateurisme. Elles peuvent par exemple se trouver dans des bandes de fréquences du service d'aéronautique ou de la radiodiffusion commerciale.
 
-Damit wir weder andere Funkdienste noch unsere Nachbarn beim Radioempfang stören, sollte ein Sender immer so betrieben werden, dass er keine unerwünschten Aussendungen hervorruft. Dies kann beispielsweise durch ein Bandpassfilter erreicht werden, das nur den gewünschten Frequenzbereich durchlässt, während es alle Frequenzen darüber und darunter sperrt.
+Pour ne pas perturber d'autres services de radiocommunication ni nos voisins lors de la réception radio, un émetteur doit toujours être utilisé de manière à ne pas produire d'émissions non désirées. Cela peut par exemple être réalisé au moyen d'un filtre passe-bande qui ne laisse passer que la bande de fréquences souhaitée, tout en bloquant toutes les fréquences au-dessus et en dessous.
 
-Da die tatsächlich verfügbaren Filter nicht perfekt sind, lassen sich unerwünschte Aussendungen damit nicht vollständig vermeiden. In der Praxis sind unerwünschten Aussendungen daher auf das *geringstmögliche Maß* zu beschränken.
+Comme les filtres réellement disponibles ne sont pas parfaits, les émissions non désirées ne peuvent pas être totalement évitées. En pratique, les émissions non désirées doivent donc être réduites au *minimum possible*.
+
 
 <indepth>
-% TODO: Editionsspezifisch machen
-Auch wenn die Amateurfunkvorschriften nur allgemein verlangen, dass unerwünschte Aussendungen auf das geringstmögliche Maß zu beschränken sind, gibt es Normen, die konkrete Grenzwerte nennen. Diese werden im Abschnitt [sec:unerwuenschte_aussendungen_3] behandelt.
+% TODO: À adapter selon l'édition
+Même si la loi sur le radioamateurisme exige seulement en termes généraux que les émissions non désirées soient réduites au minimum possible, d'autres réglementations légales définissent des valeurs limites concrètes. Celles-ci sont abordées dans le cours de classe A.
 </indepth>
 
 [question:NJ201]

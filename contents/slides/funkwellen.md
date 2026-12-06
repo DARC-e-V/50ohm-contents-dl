@@ -1,19 +1,19 @@
 ## Antenne
 
-* Eine elektrische Schwingung an einer Antenne wird als Funkwelle abgestrahlt
-* Funkwellen sind elektromagnetische Wellen
-* Sie breiten sich mit Lichtgeschwindigkeit aus
-* Lichtgeschwindigkeit im Freiraum: etwa 300.000 Kilometer pro Sekunde
+* Une oscillation électrique sur une antenne est rayonnée sous forme d’onde radio
+* Les ondes radio sont des ondes électromagnétiques
+* Elles se propagent à la vitesse de la lumière
+* Vitesse de la lumière dans l’espace libre : environ 300 000 kilomètres par seconde
 
 ---
 [question:NB301]
 ---
-## Funkwellen
+## Ondes radio
 
-* Bestehen aus Wellenbergen und Wellentälern
-* Stellen die Stärke des Funksignals dar
-* Das entspricht der *Feldstärke*
-* Auch hier heißt die Höhe der Wellenberge und -täler *Amplitude*
+* Elles sont composées de crêtes et de creux d’onde
+* Elles représentent l’intensité du signal radio
+* Cela correspond à l’*intensité de champ* (E)
+* Ici aussi, la hauteur des crêtes et des creux s’appelle *amplitude*
 
 ---
 [question:NB402]

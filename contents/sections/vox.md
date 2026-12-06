@@ -1,5 +1,4 @@
-Normalerweise verwendet man die PTT-Taste, um einen Transceiver auf Sendung zu schalten. Es gibt bei vielen Transceivern aber auch die Möglichkeit, den Sendebetrieb automatisch dadurch auszulösen, dass man spricht. Dies nennt sich *voice-operated exchange*, kurz *VOX*. Sobald man spricht, schaltet der Transceiver auf Sendung. Hört man auf zu sprechen, endet der Sendebetrieb nach einer kurzen Verzögerung.
+Normalement, on utilise la touche PTT pour activer un émetteur-récepteur en mode émission. Cependant, de nombreux émetteurs-récepteurs offrent aussi la possibilité de déclencher automatiquement le fonctionnement en émission en parlant. Cela s’appelle *voice-operated exchange*, en abrégé *VOX*. Dès que l’on parle, l’émetteur-récepteur passe en mode émission. Lorsqu’on cesse de parler, le fonctionnement en émission se termine après un court retard.
 
 [question:NF109]
 [question:NF110]
-

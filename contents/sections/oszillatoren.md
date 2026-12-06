@@ -1,4 +1,4 @@
-Oszillatoren sind eines der wichtigsten Schaltungselemente im Amateurfunk. Sie sind sozusagen das Herz eines jeden Funkgerätes. Oszillatoren dienen der Erzeugung von hochfrequenten Schwingungen in Sendern und Empfängern. Hierbei gibt es verschiedene Möglichkeiten, Oszillatoren technisch zu realisieren.
+Les oscillateurs sont l'un des éléments de circuit les plus importants dans le radioamateurisme. Ils constituent, pour ainsi dire, le cœur de tout appareil radio. Les oscillateurs servent à générer des oscillations haute fréquence dans les émetteurs et récepteurs. Il existe différentes manières de réaliser techniquement les oscillateurs.
 
 ---
 
@@ -6,37 +6,45 @@ Oszillatoren sind eines der wichtigsten Schaltungselemente im Amateurfunk. Sie s
 [include:applet_schwingkreis]
 </margin>
 
-Die einfachste Form eines Oszillators ist der sog. *LC-Oszillator*, der als frequenzbestimmende Elemente einen Schwingkreis (bestehend aus einer Spule und einem Kondensator), welchen wir im vorherigen Kapitel kennen gelernt haben, enthält.
+La forme la plus simple d'un oscillateur est l’*oscillateur LC*, qui utilise comme éléments déterminant la fréquence un circuit oscillant (composé d'une bobine et d'un condensateur), que nous avons appris à connaître dans le chapitre précédent.
+
 
 <indepth>
-Ein Oszillator besteht aus einem *frequenzbestimmenden Element*, beispielsweise einem LC-Schwingkreis oder einem Quarz, einem *Verstärker* sowie einer *positiven Rückkopplung*. Die Rückkopplung führt einen Teil des Ausgangssignals phasengleich zum Eingang zurück und gleicht die Verluste des Schwingkreises aus. Dadurch werden ungedämpfte Schwingungen mit der durch das frequenzbestimmende Element vorgegebenen Frequenz erzeugt.
+Un oscillateur se compose d’un *élément déterminant la fréquence*, par exemple un circuit oscillant LC ou un quartz, d’un *amplificateur* ainsi que d’une *rétroaction positive*. La rétroaction renvoie une partie du signal de sortie en phase avec l’entrée et compense les pertes du circuit oscillant. Cela permet de générer des oscillations non amorties à la fréquence prédéfinie par l’élément déterminant la fréquence.
 </indepth>
 
 [question:ED501]
 
-LC-Oszillatoren haben den Nachteil, dass sich Ihre frequenzbestimmenden Komponenten (L und C) in Abhängigkeit von der Temperatur stark ändern können, was zu großen Frequenzabweichungen führen kann.
+Les oscillateurs LC présentent l’inconvénient que leurs composants déterminant la fréquence (L et C) peuvent varier fortement en fonction de la température, ce qui peut entraîner d’importantes déviations de fréquence.
 
-Laut Formelsammlung ist die Formel für die Schwingungsfrequenz (Thomsonsche Schwingkreisformel):
+
+D’après le recueil de formules, la formule de la fréquence d’oscillation (formule du circuit oscillant de Thomson) est la suivante :
+
 
 $ f_0 = \frac{1}{2\pi \sqrt{L\cdot C}} $
 
-Die Frequenz eines LC-Oszillators ändert sich, wenn sich der Wert des Kondensators oder der Spule z.B. durch Temperatureinwirkung ändert. Wie sich das auf die Frequenz auswirkt, kann man in der Formel erkennen:
-Bei *steigender* Kapazität des Kondensators oder steigender Induktivität der Spule *verringert sich die Frequenz* des Schwingkreises. Umgekehrt *steigt die Frequenz* des Schwingkreises bei *sinkender* Kapazität oder Induktivität.
+
+La fréquence d’un oscillateur LC change lorsque la valeur du condensateur ou de la bobine varie, par exemple sous l’effet de la température. On peut le constater dans la formule :
+
+En cas d’*augmentation* de la capacité du condensateur ou d’augmentation de l’inductance de la bobine, la *fréquence du circuit oscillant diminue*. Inversement, la *fréquence du circuit oscillant augmente* en cas de *diminution* de la capacité ou de l’inductance.
+
 
 [question:ED503]
 [question:ED505]
 [question:ED502]
 [question:ED504]
 
-Die Geschwindigkeit der Temperaturänderung bestimmt auch die Geschwindigkeit der Frequenzänderung eines Oszillators. Hierbei ändert sich jedoch die Frequenz nicht sprunghaft, da thermische Effekte immer einer gewissen Trägheit unterliegen. Daher ändert sich die Frequenz eines Oszillators, der schwankenden Temperaturen unterworfen ist, meist langsam in die eine oder andere Richtung.
+La vitesse de variation de la température détermine également la vitesse de variation de la fréquence d’un oscillateur. Cependant, la fréquence ne change pas de manière abrupte, car les effets thermiques sont toujours soumis à une certaine inertie. Par conséquent, la fréquence d’un oscillateur soumis à des variations de température change généralement lentement dans un sens ou dans l’autre.
 
 [question:EF304]
 
-Ein wesentlich frequenzstabilerer Oszillator-Typ ist der *Quarz-Oszillator*. Hierbei wird als frequenzbestimmende Komponente ein Schwingquarz verwendet, dessen Resonanzfrequenz nur in sehr geringem Maße von dessen Temperatur abhängig ist (im Vergleich zu LC-Oszillatoren).
+Un type d’oscillateur bien plus stable en fréquence est l’*oscillateur à quartz*. Dans ce cas, on utilise comme composant déterminant la fréquence un résonateur à quartz dont la fréquence de résonance ne dépend que très faiblement de la température (par rapport aux oscillateurs LC).
+
 
 [question:ED506]
 [question:ED507]
 
-Um unerwünschte Abstrahlungen zu vermeiden, sollten Oszillatoren sowie Pufferstufen immer möglichst gut geschirmt werden. Dies kann z.B. durch den Einbau des Oszillators in ein geerdetes Metallgehäuse erfolgen.
+Pour éviter les rayonnements indésirables, les oscillateurs ainsi que les étages tampons doivent être aussi bien blindés que possible. Cela peut par exemple être réalisé en plaçant l’oscillateur dans un boîtier métallique mis à la terre.
+
 
 [question:EF207]

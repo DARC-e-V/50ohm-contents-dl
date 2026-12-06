@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Eine Grafik zeigt zwei sich kreuzende Wellenmuster in Grün und Orange, welche in Bewegungsrichtung entlang eines grauen Pfeils mit der Beschriftung "S" verlaufen. Die graue Fläche darunter ist mit "Erde" beschriftet. Die orthogonal auf den Wellen stehenden Pfeile sind mit "E" und "H" gekennzeichnet.
+Un graphique montre deux motifs d'ondes qui se croisent en vert et en orange, se propageant dans la direction indiquée par une flèche grise marquée « S ». La surface grise en dessous est étiquetée « terre ». Les flèches perpendiculaires aux ondes sont marquées « E » et « H ».

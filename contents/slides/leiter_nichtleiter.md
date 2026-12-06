@@ -1,45 +1,45 @@
-Materialien lassen sich in drei Gruppen einteilen:
+Les matériaux peuvent être classés en trois groupes :
 
-1. Leiter
-2. Nichtleiter
-3. Halbleiter
+1. Conducteurs
+2. Isolants
+3. Semi-conducteurs
 
 <note>
-* Leiter und Nichtleiter kommen auf den nächsten Folien
-* Halbleiter kommt etwas später im Abschnitt nach den Widerständen
+* Les conducteurs et les isolants seront abordés dans les prochaines diapositives
+* Les semi-conducteurs seront traités plus tard dans la section consacrée aux résistances
 </note>
 
 ---
 
-## Leiter
+## Conducteurs
 
-* Leiten elektrischen Strom
-* Sind meistens aus Metall
-* Manche können Strom besser leiten als andere
+* Conduisent le courant électrique
+* Sont généralement en métal
+* Certains conduisent mieux le courant que d'autres
 
 <note>
-* Auch salziges Wasser kann Strom leiten
-* Leitfähigkeit hängt von der atomaren Struktur und der Menge frei beweglicher Elektronen ab
-* Der *Widerstand* ist das Gegenteil der Leitfähigkeit: gut leitende Materialien haben einen geringen, schlecht leitende einen hohen Widerstand
+* Même l'eau salée peut conduire le courant
+* La conductivité dépend de la structure atomique et du nombre d'électrons libres
+* La *résistance* est l'inverse de la conductivité : les matériaux très conducteurs ont une faible résistance, les mauvais conducteurs une résistance élevée
 </note>
 
---- style="font-size: 0.7em;"
+--- style=« font-size: 0.7em; »
 
-### Leiter, sortiert von besonders gut zu weniger gut leitend
+### Conducteurs, classés du meilleur au moins bon conducteur
 
-| c:Ordnung | X:Material |
-| 1 | *Silber* |
-| 2 | *Kupfer* |
-| 3 | Gold |
+| c:Ordre | X:Matériau |
+| 1 | *Argent* |
+| 2 | *Cuivre* |
+| 3 | Or |
 | 4 | Aluminium |
-| 5 | Wolfram |
-| 6 | Zink |
-| 7 | *Zinn* |
-[table:leiter:Einige leitende Materialien]
+| 5 | Tungstène |
+| 6 | Zinc |
+| 7 | *Étain* |
+[table:leiter:Quelques matériaux conducteurs]
 
 <note>
-* Zinn wird zum Löten verwendet, da es einen niedrigen Schmelzpunkt hat
-* Reihenfolge Silber, Kupfer, Zinn merken für die Prüfungsfragen
+* L'étain est utilisé pour le soudage car il a un point de fusion bas
+* Pour les questions d'examen, retenez l'ordre : argent, cuivre, étain
 </note>
 
 ---
@@ -52,26 +52,26 @@ Materialien lassen sich in drei Gruppen einteilen:
 
 ---
 
-## Nichtleiter
+## Isolants
 
-* Leiten keinen elektrischen Strom
-* Auch *Isolatoren* genannt
+* Ne conduisent pas le courant électrique
+* Appelés aussi *isolateurs*
 
---- style="font-size: 0.7em;"
+--- style=« font-size: 0.7em; »
 
-### Isolatoren
+### Isolateurs
 
-| l: Bezeichnung | l: Abkürzung |
-| *Porzellan* | |
-| *Polyethylen* | *PE* |
-| *Polystyrol* | *PS* |
-| Kork | |
-| Polyvinylchlorid | PVC |
-| Polytetrafluorethylen | PTFE |
-[table:nichtleiter:Einige nicht-leitende Materialien]
+| l:Désignation | l:Abbréviation |
+| *Porcelaine* | |
+| *Polyéthylène* | *PE* |
+| *Polystyrène* | *PS* |
+| Liège | |
+| Polychlorure de vinyle | PVC |
+| Polytétrafluoroéthylène | PTFE |
+[table:nichtleiter:Quelques matériaux isolants]
 
 <note>
-* Porzellan wird als Isolator an Hochspannungsleitungen verwendet
+* La porcelaine est utilisée comme isolateur sur les lignes à haute tension
 </note>
 
 ---

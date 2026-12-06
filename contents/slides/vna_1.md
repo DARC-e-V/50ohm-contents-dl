@@ -1,28 +1,28 @@
 <left>
-* Ein einfaches Multimeter kann keine frequenzabhängigen Widerstände messen
-* Dazu wird ein *vektorieller Netzwerkanalysator (VNA)* verwendet
+* Un multimètre simple ne peut pas mesurer des résistances dépendantes de la fréquence
+* Pour cela, on utilise un *analyseur de réseau vectoriel (VNA)*
 </left>
 <right>
-* Aktives Messgerät
-* Misst das Verhältnis von Spannung und Strom bei einer Frequenz
-* Oft kann ein Frequenzbereich angegeben werden
+* Appareil de mesure actif
+* Mesure le rapport entre la tension et le courant à une fréquence donnée
+* Souvent, une bande de fréquences peut être spécifiée
 </right>
 
 ---
-## Anwendungen
+## Applications
 
 <left>
-* Große und kleine Widerstände eines Schwingkreis
-* Resonanzfrequenz eines Schwingkreis
-* Filterverhalten
-* Impedanzmessung
-* Stehwellenverhältnisse
+* Résistances grandes et petites d'un circuit oscillant
+* Fréquence de résonance d'un circuit oscillant
+* Comportement des filtres
+* Mesure d'impédance
+* Rapport d'onde stationnaire
 </left>
 <right>
-[photo:201:e_vna_tiefpassmessung:Messung eines Tiefpassfilters mit Grenzfrequenz bei $\qty{30}{\mega\hertz}$]
+[photo:201:e_vna_tiefpassmessung:Mesure d'un filtre passe-bas avec fréquence de coupure à $\qty{30}{\mega\hertz}$]
 </right>
 <note>
-* Im Bild wird von $\qtyrange{0}{100}{\mega\hertz}$ gemessen und der Durchgang bis ca. $\qty{30}{\mega\hertz}$ ist erkennbar
+* Sur l'image, la mesure est effectuée de $\qtyrange{0}{100}{\mega\hertz}$ et le passage jusqu'à environ $\qty{30}{\mega\hertz}$ est visible
 </note>
 ---
 [question:EI201]
@@ -33,12 +33,12 @@
 ---
 [question:EI204]
 ---
-## Kalibrierung
+## Étalonnage
 
-* Vor der Benutzung kalibrieren
-* Zustand *offen*: unendlicher Widerstand
-* Zustand *Kurzschluss*: Widerstand nahe Null
-* Zustand *angepasst*: z.B. mit $\qty{50}{\ohm}$ Widerstand sollte ein SWR von $\num{1}$ angezeigt werden
+* Étalonner avant utilisation
+* État *ouvert* : résistance infinie
+* État *court-circuit* : résistance proche de zéro
+* État *adapté* : par exemple, avec une résistance de $\qty{50}{\ohm}$, le ROS devrait indiquer $\num{1}$
 
 ---
 [question:EI205]

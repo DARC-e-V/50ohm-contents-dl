@@ -1,29 +1,28 @@
-% 1.6 + 4.4 zusammenlegen (eines Streichen) oder sauberer trennen. Saubere Trennung durch EXR und YPA besprochen.
+% Fusionner 1.6 + 4.4 (supprimer l'un des deux) ou les séparer plus clairement. Séparation claire discutée avec EXR et YPA.
 
 %<margin>
-%[photo:57:n_ausbildungsrufzeichen_ausbildungsfunkbetrieb:Ausbildungsfunkbetrieb verbindet oft die Generationen]
+%[photo:57:n_ausbildungsrufzeichen_ausbildungsfunkbetrieb:Le trafic radio de formation relie souvent les générations]
 %</margin>
-% Wir haben leider kein gesichertes Einverständnis der Personen... TODO neues bild.
-% Kommi zu Photo 57 ist von DARC. YPA könnte evtl ein passendes Foto liefern, wenn gewünscht. Mit 3 Generationen.
+% Nous n'avons malheureusement pas obtenu de consentement écrit des personnes... TODO nouvelle image.
+% La photo 57 provient du DARC. YPA pourrait éventuellement fournir une image appropriée, si souhaité, avec 3 générations.
 
-Wie wir schon zu Beginn des Kurses in [sec:ausbildungsfunk] gelernt haben, kann das Rufzeichen von Klubstationen zu Ausbildung benutzt werden, wenn eine *Sprecherlaubnis* vorliegt. Der Auszubildende darf damit Funkbetrieb unter ständiger Aufsicht eines Funkamateurs CEPT (HB9) durchführen.
-% Leider aktuell nicht korrekt: unter Aufsicht und im Berechtigungsumfang des Ausbilders durchführen. 
+Comme nous l'avons appris dès le début du cours dans la section [sec:ausbildungsfunk], l'indicatif d'une station de club peut être utilisé pour la formation, à condition qu'une *autorisation d’émettre* soit obtenue. L'apprenti peut ainsi effectuer des communications radio sous la supervision constante d'un radioamateur CEPT (HB9).
+% Actuellement, cette formulation n'est pas tout à fait exacte : l'apprenti doit agir sous la supervision et dans le cadre des autorisations de l'instructeur.
 
 ---
 <law>
-[BAKOM-Merkblatt 1.2 Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+[Fiche OFCOM 1.2 Autorisation d’émettre pour les personnes sans certificat de capacité](https://www.bakom.admin.ch/fr/amateurfunk#Merkblatt-Amateurfunk)
 
-  
-[Sprecherlaubnis bestellen beim BAKOM](https://www.bakom.admin.ch/de/amateurfunk#Gesuch-Sprecherlaubnis-f%C3%BCr-Funkamateurclubs)
+[Demander une autorisation d’émettre auprès de l'OFCOM](https://www.bakom.admin.ch/fr/amateurfunk#Gesuch-Sprecherlaubnis-f%C3%BCr-Funkamateurclubs)
 </law>
 
-Der Verein muss beim BAKOM mindestens zwei Wochen vorher schriftlich eine Bewilligung (Sprecherlaubnis oder auch Sprechfreigabe genannt) einholen. Die verantwortlichen Stationsleiter müssen im Gesuch klar bezeichnet werden.
+Le club doit obtenir une autorisation écrite (autorisation d’émettre ou autorisation de transmission) auprès de l'OFCOM au moins deux semaines à l'avance. Les responsables de station doivent être clairement désignés dans la demande.
 
-Der Auszubildende benutzt dann das Rufzeichen des Vereins und hängt den Zusatz "operator" und seinen Vornamen an. Ein Auszubildender vom Verein HB9FZ sagt beispielsweise als Rufzeichen "HB9FZ operator Hans". Damit ist für andere erkennbar, dass ein Auszubildender funkt.
+L'apprenti utilise ensuite l'indicatif du club et ajoute le suffixe « operator » suivi de son prénom. Par exemple, un apprenti du club HB9FZ s'annonce comme « HB9FZ operator Hans ». Cela permet aux autres de savoir qu'un apprenti est en train d'émettre.
 
-Nimmt der Verein unter seinem Rufzeichen an einem Wettbewerb teil, muss der Name des Operators nicht übermittelt werden.
-[question:BD210] 
-[question:BD209] 
+Si le club participe à un concours sous son indicatif, le nom de l'opérateur n'a pas besoin d'être transmis.
+[question:BD210]
+[question:BD209]
 [question:BD211]
 
-% Erklärtext zu BD211?
+% Explication pour BD211 ?

@@ -1,22 +1,22 @@
-## Amateurfunkbänder
+## Bandes de radioamateur
 
-* Bänder werden meist nach ihrer ungefähren Wellenlänge bezeichnet
-* Je höher die Frequenz, desto kürzer die Wellenlänge
-* Beispiel: Der Bereich um $\qty{3,6}{\mega\hertz}$ heißt $\qty{80}{\meter}$-Band
+* Les bandes sont généralement désignées par leur longueur d’onde approximative
+* Plus la fréquence est élevée, plus la longueur d’onde est courte
+* Exemple : la plage autour de $\qty{3,6}{\mega\hertz}$ s’appelle la bande des $\qty{80}{\meter}$
 
 <fragment>
 $\lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]} \qquad f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]}$
 </fragment>
 
 <note>
-Die Formeln sind eine Merkhilfe. Für den Empfang ist vor allem die sichere Zuordnung zwischen Frequenzbereich und Bandname wichtig.
+Les formules sont un moyen mnémotechnique. Pour la réception, l’essentiel est surtout l’association fiable entre la bande de fréquences et le nom de la bande.
 </note>
 
---- style="font-size: 0.75em;"
+--- style=« font-size: 0.75em; »
 
-### Wichtige Amateurfunkbänder
+### Bandes de radioamateur importantes
 
-| l: Frequenzbereich | l: Bandbezeichnung |
+| l: Bande de fréquences | l: Désignation de la bande |
 | $\qtyrange{1,810}{2,000}{\mega\hertz}$ | $\qty{160}{\meter}$ |
 | $\qtyrange{3,5}{3,8}{\mega\hertz}$ | $\qty{80}{\meter}$ |
 | $\qtyrange{7,0}{7,2}{\mega\hertz}$ | $\qty{40}{\meter}$ |
@@ -27,36 +27,43 @@ Die Formeln sind eine Merkhilfe. Für den Empfang ist vor allem die sichere Zuor
 | $\qtyrange{430}{440}{\mega\hertz}$ | $\qty{70}{\centi\meter}$ |
 
 <note>
-Bandgrenzen können vom Land und den jeweiligen Nutzungsbestimmungen abhängen. Für die Fragen gelten die angegebenen deutschen Bereiche.
+Les limites des bandes peuvent varier selon le pays et les réglementations en vigueur. Pour les questions, les plages allemandes indiquées s’appliquent.
 </note>
 
 ---
 
 [question:SWL004]
 
+
 ---
 
 [question:SWL005]
+
 
 ---
 
 [question:SWL006]
 
+
 ---
 
 [question:SWL007]
+
 
 ---
 
 [question:SWL008]
 
+
 ---
 
 [question:SWL009]
 
+
 ---
 
 [question:SWL010]
+
 
 ---
 

@@ -1,57 +1,71 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
+## Champs électromagnétiques
 
-## Elektromagnetische Felder
-
-* Funkwellen bestehen aus elektrischen und magnetischen Feldern, die sich ausbreiten
-* Zusammenfassend als *elektromagnetische Felder* bezeichnet
-* Ggf. hohe Feldstärken in Antennennähe!
-* Können eine schädigende Auswirkung auf Menschen haben, die sich darin aufhalten
+* Les ondes radio sont composées de champs électriques et magnétiques qui se propagent
+* Désignées globalement comme *champs électromagnétiques*
+* Risque de champs de forte intensité à proximité des antennes !
+* Peuvent avoir des effets nocifs sur les personnes présentes dans ces champs
 
 ---
 
-* Insbesondere bei höheren Sendeleistungen entstehende Felder können den menschlichen Körper schädigen
-* Können sich auch störend auf aktive Körperhilfen auswirken, z. B. Herzschrittmacher oder Insulinpumpe
-* Es darf zu keiner Gefährdung von Menschen durch Amateurfunkanlagen kommen
-* *Jeder Funkamateur* muss sich mit dem *Personenschutz in elektromagnetischen Feldern* auskennen
+* En particulier, les champs générés à des puissances d'émission plus élevées peuvent endommager le corps humain
+* Peuvent également perturber des dispositifs médicaux actifs, par exemple un stimulateur cardiaque ou une pompe à insuline
+* Aucune menace pour les personnes ne doit provenir des installations de radioamateur
+* *Tout radioamateur* doit connaître les règles de *protection des personnes dans les champs électromagnétiques*
 
 ---
 [question:NK201]
 
 ---
-## NISV: Verordnung über den Schutz vor nicht-ionisierender Strahlung
+## CEM environnementale
 
-Der Betreiber einer Amateurfunkanlage ist für die Sicherstellung des Schutzes vor nicht-ionisierender Strahlung verantwortlich.
+L'exploitant de l'installation radioamateur fixe est responsable de la garantie de la « compatibilité électromagnétique dans l'environnement » (CEM environnementale).
 
 <note>
-* Grenzwerte müssen eingehalten werden
-* Wo die Grenzwerte stehen, kommt gleich
+* Les valeurs limites doivent être respectées
+* Les valeurs limites seront présentées juste après
 </note>
 
 ---
-## NISV: Verordnung über den Schutz vor nicht-ionisierender Strahlung
-
-Grenzwerte finden sich in der
-
-* [Verordnung über den Schutz vor nicht-ionisierender Strahlung](https://www.fedlex.admin.ch/eli/cc/2000/38/de)
-
-und Handreichungen zur Umsetzung finden sich in den Unterlagen der USKA für ihre Mitglieder
-
-* [Emissions-Berechnung (NISV)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) im NIS-Standortdatenblatt und der Emissionsberechnung für Amateurfunkanlagen
-
---- style="font-size: smaller;"
-## Nachweisverfahren nach NISV
-
-* *Funkamateure stellen vor der Inbetriebnahme ihrer Funkanlage eigenständig sicher und dokumentieren, dass keine Gefährdung für Personen besteht*
-* Funkamateure genießen als einzige Gruppe das Privileg, dieses Verfahren selbstständig durchzuführen
+[question:VE501]
 
 ---
-[question:VT006]
+
+[question:VE502]
 
 ---
-[question:VT003]
+## BImSchV et BEMFV
+
+Les valeurs limites se trouvent dans
+
+* le « 26e règlement d'application de la loi fédérale sur la protection contre les immissions » (26. BImSchV)
+
+et dans
+
+* le « règlement sur la procédure de vérification pour la limitation des champs électromagnétiques » (BEMFV)
 
 ---
-* Es geht um den Schutz von Menschen!
-* Deshalb: Nachweisverfahren ist wichtiger Bestandteil der Amateurfunkprüfung
-* Nachweisverfahren wird in den nächsten Abschnitten ausführlicher behandelt
-* Wird aber erst bei Überschreiten eines bestimmten Werts der Strahlungsleistung (6 Watt ERP) der Antenne benötigt
+[question:VE505]
+
+--- style=« font-size: smaller; »
+## Procédure de vérification selon la BEMFV
+
+* La BEMFV décrit la procédure de vérification pour la limitation des champs électromagnétiques
+* *Le radioamateur doit, avant la mise en service, garantir et documenter de manière autonome qu'aucune menace pour les personnes n'existe*
+* Les radioamateurs bénéficient, en tant que seul groupe, du privilège d'effectuer cette procédure de manière autonome
+* Tous les autres exploitants d'installations radio doivent faire appel à la BNetzA, moyennant des frais.
+
+---
+[question:VE503]
+
+---
+[question:VE504]
+
+---
+[question:VE511]
+
+---
+
+* Il s'agit de la protection des personnes !
+* Par conséquent : la procédure de vérification est une partie importante de l'examen pour le certificat d'opérateur radioamateur
+* La procédure de vérification sera traitée plus en détail dans les sections suivantes
+* Elle n'est nécessaire qu'en cas de dépassement d'une certaine valeur de la puissance rayonnée de l'antenne

@@ -1,83 +1,81 @@
-Kondensatoren werden in vielen Anwendungen in Reihenschaltung, Parallelschaltung oder auch gemischter Schaltungstechnik eingesetzt. Die Parallelschaltung ist einfacher zu verstehen, deshalb betrachten wir sie zuerst.
+Les condensateurs sont utilisés dans de nombreuses applications en montage en série, en montage en parallèle ou encore en technique de circuit mixte. Le montage en parallèle est plus simple à comprendre, c'est pourquoi nous l'examinons en premier.
 
-Durch die Parallelschaltung stehen sich mehr Platten gegenüber und somit erhöht sich die Plattenoberfläche proportional. Entsprechend erhöht sich auch die Kapazität in der Gesamtschaltung.
+En montage en parallèle, les plaques se font face en plus grand nombre, et la surface des plaques augmente proportionnellement. La capacité du circuit total augmente donc également.
 
 <margin>
-[picture:822:e_3C-parallel: Parallelschaltung von 3 Kondensatoren]
+[picture:822:e_3C-parallel: Montage en parallèle de 3 condensateurs]
 </margin>
 
 ---
 
-Bei einer Parallelschaltung von gleich großen Kondensatoren verdoppelt sich die Kapazität, die Spannungsfestigkeit bleibt gleich. Selbstverständlich kann man die Gesamtkapazität berechnen. Die Formel finden wir in der Formelsammlung:
+Dans un montage en parallèle de condensateurs de même taille, la capacité double, tandis que la tenue en tension reste identique. Bien sûr, il est possible de calculer la capacité totale. La formule se trouve dans le recueil de formules :
 
 $C_{\mathrm{ges}} = C_{1} + C_{2} + C_{3} + \dots$
 
 <tip>
-Die Gesamtkapazität ist bei der Parallelschaltung immer größer als die kleinste Einzelkapazität.
+La capacité totale en montage en parallèle est toujours supérieure à la plus petite capacité individuelle.
 </tip>
 
-Bei der folgenden Aufgabe ist eine zusätzliche Schwierigkeit zu finden, da die Vorsilben der Kapazitätswerte unterschiedlich sind. Man muss zuerst alle Werte auf eine gemeinsame Vorsilbe umwandeln. Die Zahlen sollen  nicht zu groß und nicht zu klein werden, deshalb empfiehlt es sich, die Vorsilbe nano ($\unit{\nano}$) zu wählen. 
+Dans l'exercice suivant, une difficulté supplémentaire se présente, car les préfixes des valeurs de capacité diffèrent. Il faut d'abord convertir toutes les valeurs vers un préfixe commun. Pour éviter des nombres trop grands ou trop petits, il est recommandé de choisir le préfixe nano ($\unit{\nano}$).
 
 $\begin{split} \qty{0,1}{\micro\farad} &= \qty{100}{\nano\farad} \\ \qty{50000}{\pico\farad} &= \qty{50}{\nano\farad}\end{split}$
 
-Jetzt muss man nur noch alle Werte in $\unit{\nano\farad}$ addieren.
+Il ne reste plus qu'à additionner toutes les valeurs en $\unit{\nano\farad}$.
 
 [question:ED117]
 
 <margin>
-[photo:262:a_Netzteil BEKO PA $7 \times \qty{10000}{\micro\farad}$ parallel: Parallelschaltung von $7 \times \qty{10000}{\micro\farad}$ in einem Endstufennetzteil]
+[photo:262:a_Netzteil BEKO PA $7 \times \qty{10000}{\micro\farad}$ parallel: Montage en parallèle de $7 \times \qty{10000}{\micro\farad}$ dans une alimentation de puissance]
 </margin>
 
-Als Verständnistest kann die nächste Aufgabe verwendet werden.
+Un exercice de compréhension peut être utilisé pour le test suivant.
 
 [question:ED118]
 
-
 ---
 
-Bei einer Reihenschaltung von Kondensatoren, wie in Abbildung [ref:e_3C-parallel] gezeigt, erhöht sich die Spannungsfestigkeit, allerdings verringert sich die Kapazität. Selbstverständlich kann man wieder die Gesamtkapazität berechnen. Diese ist sehr ähnlich zur Parallelschaltung von Widerstanden:
+Dans un montage en série de condensateurs, comme illustré dans la figure [ref:e_3C-parallel], la tenue en tension augmente, mais la capacité diminue. Bien sûr, il est possible de calculer à nouveau la capacité totale. Celle-ci est très similaire au montage en parallèle de résistances :
 
 $\frac{1}{C_{\mathrm{ges}}} = \frac{1}{C_{1}} + \frac{1}{C_{2}} + \frac{1}{C_{3}}$
 
 <margin>
-[picture:823:e_3C-parallel:Reihenschaltung von 3 Kondensatoren] 
+[picture:823:e_3C-parallel: Montage en série de 3 condensateurs]
 </margin>
 
 <tip>
-Die Gesamtkapazität ist bei der Reihenschaltung immer kleiner als die kleinste Einzelkapazität.
+La capacité totale en montage en série est toujours inférieure à la plus petite capacité individuelle.
 </tip>
 
 <tip>
-Bei der Lösung der Aufgaben empfiehlt sich folgende Vorgehensweise:
+Pour résoudre les exercices, la démarche suivante est recommandée :
   
-1. Skizziere die Schaltung
-2. Schreibe die Kapazitätswerte zu den Bauteilen.
-3. Wandle in gleiche Vorsilben um.
-4. Vereinfache die Schaltung durch Zusammenführung von gleichartigen Schaltungsgruppen
-5. Berechne schrittweise die Gesamtkapazität
+1. Esquisser le circuit
+2. Noter les valeurs de capacité des composants.
+3. Convertir vers des préfixes identiques.
+4. Simplifier le circuit en regroupant les éléments de même type
+5. Calculer progressivement la capacité totale
 </tip>
 
-Wenn alle Kondensatoren gleiche Kapazitätswerte haben, dann kann man die Gesamtkapazität leicht berechnen, indem eine Einzelkapazität durch 3 dividiert wird. In der folgenden Aufgabe rechnet man $\qty{0,33}{\micro\farad} / 3 = \qty{0,11}{\micro\farad}$.
+Si tous les condensateurs ont la même valeur de capacité, il est facile de calculer la capacité totale en divisant une capacité individuelle par 3. Dans l'exercice suivant, on calcule $\qty{0,33}{\micro\farad} / 3 = \qty{0,11}{\micro\farad}$.
 
 [question:ED119]
 
-Bei der Reihenschaltung von Kondensatoren in der folgenden Aufgabe findet man $\unit{\micro\farad}$ und $\unit{\nano\farad}$ als Vorsilbe. Es ist sehr sinnvoll, $\qty{200000}{\nano\farad}$ zuerst in $\qty{200}{\micro\farad}$ umzuwandeln. Bei einer Reihenschaltung kann man nun die Formel aus der Formelsammlung anwenden.
-
+Dans l'exercice sur le montage en série de condensateurs suivant, on trouve les préfixes $\unit{\micro\farad}$ et $\unit{\nano\farad}$. Il est judicieux de convertir d'abord $\qty{200000}{\nano\farad}$ en $\qty{200}{\micro\farad}$. Dans un montage en série, on peut maintenant appliquer la formule du recueil de formules.
 
 $C_{\mathrm{ges}} =\frac{1}{\frac{1}{\qty{100}{\micro\farad}} + \frac{1}{\qty{200}{\micro\farad}} + \frac{1}{\qty{200}{\micro\farad}}}$
 
 [question:ED120]
 
 ---
-  
-Bei der nächsten Frage werden 3 Kondensatoren in Reihen- und Parallelschaltung kombiniert. 
+
+Dans la question suivante, 3 condensateurs sont combinés en montage en série et en parallèle.
 
 [question:ED121]
 
-Welcher Schaltungsteil kann zuerst vereinfacht werden? Richtig: die Reihenschaltung.
-Diese Teilgruppe hat als Gesamtkapazität die Hälfte von $\qty{10}{\nano\farad}$, also $\qty{5}{\nano\farad}$. Jetzt ist es einfacher weiterzurechnen, da bei einer Parallelschaltung die Kapazitätswerte addiert werden. Gratulation zum Ergebnis von $\qty{10}{\nano\farad}$.
+Quel élément du circuit peut être simplifié en premier ? Exact : le montage en série.
+Ce sous-groupe a une capacité totale égale à la moitié de $\qty{10}{\nano\farad}$, soit $\qty{5}{\nano\farad}$. Il est maintenant plus facile de poursuivre le calcul, car en montage en parallèle, les valeurs de capacité s'additionnent. Félicitations pour le résultat de $\qty{10}{\nano\farad}$.
 
-Die weiteren Aufgaben sind ähnlich und leicht lösbar.
+Les autres exercices sont similaires et faciles à résoudre.
 
 [question:ED122]
 [question:ED123]
@@ -85,15 +83,13 @@ Die weiteren Aufgaben sind ähnlich und leicht lösbar.
 
 %<margin>
 %
-%Lösungshilfen:
+%Aides à la solution :
 %
-%*ED 118:* Reihenschaltung von $\qty{22}{\nano\farad}$, $\qty{0,033}{\micro\farad} = \qty{33}{\nano\farad}$ und $\qty{15000}{\pico\farad} = \qty{15}{\nano\farad}$.
+%*ED 118 :* Montage en série de $\qty{22}{\nano\farad}$, $\qty{0,033}{\micro\farad} = \qty{33}{\nano\farad}$ et $\qty{15000}{\pico\farad} = \qty{15}{\nano\farad}$.
 %$\frac{1}{C_{\mathrm{ges}}} = \frac{1}{\qty{22}{\nano\farad}} + \frac{1}{\qty{33}{\nano\farad}} + \frac{1}{\qty{15}{\nano\farad}}$
-%Eigentlich muss man nicht rechnen, denn es gibt nur ein Ergebnis, das kleiner als $\qty{15}{\nano\farard}$ ist.
-%*ED 120:* $\qty{50}{\micro\farad}$ 
-%*ED 122:* $C_2 = \qty{1}{\micro\farad}$ und $C_3 = \qty{1}{\micro\farad}$ in Parallelschaltung ergibt zusammen $\qty{2}{\micro\farad}$. Dazu $C_1 = \qty{2}{\micro\farad}$ in Reihe %ergibt die Hälfte , also $\qty{1}{\micro\farad}$.
-% 
-%*ED 123:* $C_2 = \qty{4}{\nano\farad}$ und $C_3 = \qty{4}{\nano\farad}$ in Parallelschaltung ergibt zusammen $\qty{8}{\nano\farad}$. Dazu $C_1 = \qty{8}{\nano\farad}$ in Reihe %ergibt die Hälfte , also $\qty{4}{\nano\farad}$.
-%  
-%*ED 124:* $C_2 = \qty{100}{\nano\farad}$ und $C_3 = \qty{100000}{\pico\farad} = \qty{100}{\nano\farad}$ in Parallelschaltung ergibt zusammen $\qty{200}{\nano\farad}$. Dazu %$C_1 = \qty{200}{\nano\farad}$ in Reihe ergibt die Hälfte , also $\qty{100}{\nano\farad}$.
+%En réalité, il n'est pas nécessaire de calculer, car il n'existe qu'un seul résultat inférieur à $\qty{15}{\nano\farad}$.
+%*ED 120 :* $\qty{50}{\micro\farad}$
+%*ED 122 :* $C_2 = \qty{1}{\micro\farad}$ et $C_3 = \qty{1}{\micro\farad}$ en montage en parallèle donnent ensemble $\qty{2}{\micro\farad}$. Avec $C_1 = \qty{2}{\micro\farad}$ en série, on obtient la moitié, soit $\qty{1}{\micro\farad}$.
+%*ED 123 :* $C_2 = \qty{4}{\nano\farad}$ et $C_3 = \qty{4}{\nano\farad}$ en montage en parallèle donnent ensemble $\qty{8}{\nano\farad}$. Avec $C_1 = \qty{8}{\nano\farad}$ en série, on obtient la moitié, soit $\qty{4}{\nano\farad}$.
+%*ED 124 :* $C_2 = \qty{100}{\nano\farad}$ et $C_3 = \qty{100000}{\pico\farad} = \qty{100}{\nano\farad}$ en montage en parallèle donnent ensemble $\qty{200}{\nano\farad}$. Avec $C_1 = \qty{200}{\nano\farad}$ en série, on obtient la moitié, soit $\qty{100}{\nano\farad}$.
 %</margin>

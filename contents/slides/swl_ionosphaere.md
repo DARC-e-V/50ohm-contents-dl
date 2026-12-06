@@ -1,62 +1,62 @@
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-## Ionosphäre und Kurzwelle
+## Ionosphère et ondes courtes
 
 <left>
-[picture:732:swl_ionosphaere_brechung:Brechung von Kurzwellen an der Ionosphäre]
+[picture:732:swl_ionosphaere_brechung:Réfraction des ondes courtes dans l'ionosphère]
 </left>
 <right>
-* liegt im oberen Bereich der Erdatmosphäre
-* Sonnenstrahlung erzeugt dort elektrisch geladene Teilchen
-* Kurzwellen werden gebrochen und zur Erde zurückgelenkt
-* die zurückkehrende Funkwelle heißt *Raumwelle*
-* große Empfangsentfernungen werden möglich
+* se situe dans la partie supérieure de l'atmosphère terrestre
+* le rayonnement solaire y crée des particules électriquement chargées
+* les ondes courtes sont réfractées et renvoyées vers la terre
+* l'onde radio renvoyée s'appelle *onde spatiale*
+* de grandes distances de réception deviennent possibles
 </right>
 
 <note>
-Physikalisch handelt es sich um eine Brechung beziehungsweise Refraktion. Für den Einstieg genügt die Vorstellung, dass die Funkwelle durch die Ionosphäre wieder zur Erde gelangt.
+Physiquement, il s'agit d'une réfraction. Pour une première approche, il suffit de comprendre que l'onde radio revient vers la terre grâce à l'ionosphère.
 </note>
 
 ---
 
 [question:NH101]
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-### Ausbreitung und Sonnenzyklus
+### Propagation et cycle solaire
 
 <left>
-[picture:729:swl_ionosphaere_sonnenzyklus:Die Zahl der Sonnenflecken schwankt über den elfjährigen Sonnenzyklus]
+[picture:729:swl_ionosphaere_sonnenzyklus:Le nombre de taches solaires varie selon le cycle solaire de onze ans]
 </left>
 <right>
-* Bedingungen ändern sich mit Tageszeit, Jahreszeit und Frequenz
-* wesentlicher langfristiger Einfluss: der ungefähr elfjährige Sonnenzyklus
-* hohe Sonnenaktivität bedeutet mehr Sonnenflecken
-* höhere Kurzwellenfrequenzen werden häufiger über große Entfernungen nutzbar
+* les conditions changent en fonction de l'heure de la journée, de la saison et de la fréquence
+* l'influence majeure à long terme : le cycle solaire d'environ onze ans
+* une forte activité solaire signifie plus de taches solaires
+* les fréquences d'ondes courtes plus élevées sont plus souvent utilisables sur de longues distances
 </right>
 
 <note>
-Der Sonnenzyklus ist nur einer von mehreren Einflüssen. Gute oder schlechte Bedingungen lassen sich damit nicht für einen einzelnen Zeitpunkt garantieren.
+Le cycle solaire n'est qu'un des nombreux facteurs influents. Il ne permet pas de garantir de bonnes ou mauvaises conditions pour un moment précis.
 </note>
 
 ---
 
 [question:NH201]
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-### Wann und wo hören?
+### Quand et où écouter ?
 
 <left>
-[picture:741:swl_ionosphaere_tote_zone:Brechung an der Ionosphäre sowie die tote Zone zwischen Boden- und Raumwelle]
+[picture:741:swl_ionosphaere_tote_zone:Réfraction dans l'ionosphère ainsi que la zone morte entre l'onde de sol et l'onde spatiale]
 </left>
 <right>
-* niedrige Kurzwellenbänder sind oft abends und nachts interessant (z.B. $\qty{80}{\meter}$)
-* höhere Kurzwellenbänder öffnen eher am Tag (z.B. $\qty{20}{\meter}$)
-* zwischen Boden- und Raumwelle kann eine *tote Zone* liegen
-* dadurch ist manchmal nur eine Station eines QSO hörbar
+* les bandes d'ondes courtes basses sont souvent intéressantes le soir et la nuit (par exemple $\qty{80}{\meter}$)
+* les bandes d'ondes courtes plus élevées s'ouvrent plutôt le jour (par exemple $\qty{20}{\meter}$)
+* entre l'onde de sol et l'onde spatiale peut se trouver une *zone morte*
+* il arrive alors qu'une seule station d'un QSO soit audible
 </right>
 
 <note>
-Die Angaben zu Tageszeit und Band sind Faustregeln. Gerade die wechselnden Bedingungen machen die Beobachtung für SWLs interessant.
+Les indications concernant l'heure de la journée et la bande sont des règles empiriques. Ce sont justement les conditions changeantes qui rendent l'observation intéressante pour les SWL.
 </note>

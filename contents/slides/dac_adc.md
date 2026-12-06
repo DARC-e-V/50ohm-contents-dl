@@ -1,30 +1,30 @@
-## A/D- und D/A-Wandlung
+## Conversion A/D et D/A
 
-* *A/D-Wandler* wandeln analoge Signale in digitale Werte um
-* *D/A-Wandler* wandeln digitale Werte wieder in analoge Signale um
-* Beide besitzen nur eine endliche Anzahl möglicher Werte
-* Eine wichtige Eigenschaft ist daher ihre *Auflösung*
+* Les *convertisseurs analogique* (A/D) transforment les signaux analogiques en valeurs numériques
+* Les *convertisseurs numérique* (D/A) reconvertissent les valeurs numériques en signaux analogiques
+* Tous deux ne disposent que d’un nombre fini de valeurs possibles
+* Une propriété importante est donc leur *résolution*
 
 <note>
-A/D- und D/A-A-Wandler er bilden die Schnittstelle zwischen der analogen und der digitalen Welt.
+Les convertisseurs A/D et D/A forment l’interface entre le monde analogique et le monde numérique.
 
-Der A/D-Wandler erzeugt aus einem analogen Eingangssignal digitale Samples. Der D/A-Wandler führt den umgekehrten Vorgang aus und erzeugt aus digitalen Werten wieder analoge Spannungswerte.
+Le convertisseur A/D génère des échantillons numériques à partir d’un signal d’entrée analogique. Le convertisseur D/A effectue l’opération inverse et produit des valeurs de tension analogiques à partir de données numériques.
 </note>
 
 ---
-## Quantisierung im A/D-Wandler
+## Quantification dans le convertisseur A/D
 
-* Der A/D-Wandler kann nur eine begrenzte Anzahl digitaler Werte erzeugen
-* Analoge Eingangswerte werden daher festen Stufen zugeordnet
-* Zwischenwerte können nicht exakt dargestellt werden
-* Dadurch entsteht ein *Quantisierungsfehler*
+* Le convertisseur A/D ne peut générer qu’un nombre limité de valeurs numériques
+* Les valeurs d’entrée analogiques sont donc attribuées à des niveaux fixes
+* Les valeurs intermédiaires ne peuvent pas être représentées avec exactitude
+* Cela entraîne une *erreur de quantification*
 
 <note>
-Die Quantisierung haben wir bereits kennengelernt.
+Nous avons déjà abordé le principe de quantification.
 
-Ein tatsächlich gemessener analoger Wert liegt häufig zwischen zwei möglichen digitalen Stufen. Der A/D-Wandler muss ihn einer dieser Stufen zuordnen.
+Une valeur analogique mesurée se situe souvent entre deux niveaux numériques possibles. Le convertisseur A/D doit l’attribuer à l’un de ces niveaux.
 
-Die dabei entstehende Abweichung zwischen dem tatsächlichen und dem dargestellten Wert bezeichnet man als Quantisierungsfehler.
+L’écart ainsi créé entre la valeur réelle et la valeur représentée est appelé erreur de quantification.
 </note>
 
 ---
@@ -32,36 +32,36 @@ Die dabei entstehende Abweichung zwischen dem tatsächlichen und dem dargestellt
 [question:AF607]
 
 ---
-## Auflösung eines A/D-Wandlers
+## Résolution d’un convertisseur A/D
 
-* Die Auflösung gibt die Anzahl der unterscheidbaren digitalen Werte an
-* Sie wird üblicherweise in *Bit* angegeben
-* $\qty{8}{\bit}$ → $\num{256}$ mögliche Werte
-* $\qty{16}{\bit}$ → $\num{65536}$ mögliche Werte
-* Mehr Bit ermöglichen eine feinere Darstellung der Signalamplitude
+* La résolution indique le nombre de valeurs numériques distinctes possibles
+* Elle est généralement exprimée en *bit*
+* $\qty{8}{\bit}$ → $\num{256}$ valeurs possibles
+* $\qty{16}{\bit}$ → $\num{65536}$ valeurs possibles
+* Plus le nombre de bits est élevé, plus la représentation de l’amplitude du signal est fine
 
 ---
-## Einfluss der Auflösung
+## Influence de la résolution
 
 <left>
-[picture:300:a_adc_4bit:Sinussignal digitalisiert durch einen 4-Bit-A/D-Wandler und anschließende D/A-Wandlung]
+[picture:300:a_adc_4bit:Signal sinusoïdal numérisé par un convertisseur A/D 4 bits suivi d’une conversion D/A]
 </left>
 <right>
-[picture:299:a_adc_12bit:Sinussignal digitalisiert durch einen 12-Bit-A/D-Wandler und anschließende D/A-Wandlung]
+[picture:299:a_adc_12bit:Signal sinusoïdal numérisé par un convertisseur A/D 12 bits suivi d’une conversion D/A]
 </right>
 
-* $\qty{4}{\bit}$ → $\num{16}$ mögliche Werte
-* $\qty{12}{\bit}$ → $\num{4096}$ mögliche Werte
-* Höhere Auflösung → kleinere Quantisierungsstufen
+* $\qty{4}{\bit}$ → $\num{16}$ valeurs possibles
+* $\qty{12}{\bit}$ → $\num{4096}$ valeurs possibles
+* Une résolution plus élevée → des niveaux de quantification plus petits
 
 <note>
-Hier lässt sich der Einfluss der Auflösung direkt vergleichen.
+Ici, l’influence de la résolution peut être comparée directement.
 
-Bei 4 Bit stehen nur 16 mögliche Werte zur Verfügung. Die Abstufung ist im rekonstruierten Signal deutlich zu erkennen.
+Avec 4 bits, seuls 16 valeurs sont disponibles. Les paliers sont clairement visibles dans le signal reconstitué.
 
-Bei 12 Bit stehen bereits 4096 mögliche Werte zur Verfügung. Das rekonstruierte Signal kommt dem ursprünglichen Sinussignal daher wesentlich näher.
+Avec 12 bits, 4096 valeurs sont disponibles. Le signal reconstitué se rapproche donc beaucoup plus du signal sinusoïdal d’origine.
 
-Durch die zusätzlichen 8 Bit steigt die Anzahl der möglichen Stufen um den Faktor 256.
+L’ajout de 8 bits supplémentaires multiplie le nombre de niveaux possibles par 256.
 </note>
 
 ---
@@ -69,19 +69,19 @@ Durch die zusätzlichen 8 Bit steigt die Anzahl der möglichen Stufen um den Fak
 [question:AF608]
 
 ---
-## Jitter
+## Gigue (Jitter)
 
-* Die Samples sollten zu exakt festgelegten Zeitpunkten aufgenommen werden
-* In der Praxis können die tatsächlichen Abtastzeitpunkte geringfügig schwanken
-* Diese zeitlichen Abweichungen bezeichnet man als *Jitter*
-* Jitter kann zusätzliches Rauschen im digitalisierten Signal verursachen
+* Les échantillons doivent être prélevés à des instants précis
+* En pratique, les instants d’échantillonnage réels peuvent légèrement varier
+* Ces écarts temporels sont appelés *gigue*
+* La gigue peut introduire un bruit supplémentaire dans le signal numérisé
 
 <note>
-Nicht nur die Genauigkeit der gemessenen Amplitude ist wichtig, sondern auch die Genauigkeit des Abtastzeitpunktes.
+Non seulement la précision de l’amplitude mesurée est importante, mais aussi la précision de l’instant d’échantillonnage.
 
-Dazu benötigt der A/D-Wandler einen möglichst stabilen Takt. Kleine zeitliche Schwankungen dieses Taktes führen dazu, dass die Samples nicht exakt zu den vorgesehenen Zeitpunkten aufgenommen werden.
+Pour cela, le convertisseur A/D a besoin d’une horloge aussi stable que possible. De légères variations temporelles de cette horloge entraînent le prélèvement des échantillons à des instants non prévus.
 
-Diese Schwankungen werden als Jitter bezeichnet.
+Ces variations sont appelées gigue.
 </note>
 
 ---
@@ -89,17 +89,17 @@ Diese Schwankungen werden als Jitter bezeichnet.
 [question:AF621]
 
 ---
-## D/A-Wandler
+## Convertisseur D/A
 
-* Der D/A-Wandler ist der Gegenspieler des A/D-Wandlers
-* Er erzeugt aus digitalen Samples analoge Spannungswerte
-* Auch ein D/A-Wandler besitzt nur eine endliche Anzahl möglicher Ausgangswerte
-* Seine Auflösung wird ebenfalls in Bit angegeben
+* Le convertisseur D/A est l’opposé du convertisseur A/D
+* Il génère des valeurs de tension analogiques à partir d’échantillons numériques
+* Un convertisseur D/A ne dispose également que d’un nombre fini de valeurs de sortie possibles
+* Sa résolution est également exprimée en bits
 
 <note>
-Beim D/A-Wandler läuft der Vorgang in umgekehrter Richtung.
+Le convertisseur D/A fonctionne selon le principe inverse.
 
-Ein digitaler Zahlenwert wird einem bestimmten analogen Ausgangswert zugeordnet. Auch hier bestimmt die Auflösung, wie viele unterschiedliche Werte erzeugt werden können.
+Une valeur numérique est attribuée à une tension de sortie analogique spécifique. Ici aussi, la résolution détermine le nombre de valeurs différentes qui peuvent être générées.
 </note>
 
 ---
@@ -107,32 +107,32 @@ Ein digitaler Zahlenwert wird einem bestimmten analogen Ausgangswert zugeordnet.
 [question:AF609]
 
 ---
-## Spannungsbereich und Auflösung
+## Plage de tension et résolution
 
-* Ein D/A-Wandler besitzt einen festgelegten Spannungsbereich
-* Beispiel: $\qty{0}{\volt}$ bis $\qty{1}{\volt}$
-* Bei $\qty{4}{\bit}$ stehen $\num{2^4}=\num{16}$ mögliche Stufen zur Verfügung
-* Bei einem linearen D/A-Wandler sind diese gleichmäßig über den Spannungsbereich verteilt
+* Un convertisseur D/A possède une plage de tension définie
+* Exemple : $\qty{0}{\volt}$ à $\qty{1}{\volt}$
+* Avec $\qty{4}{\bit}$, $\num{2^4}=\num{16}$ niveaux sont disponibles
+* Dans un convertisseur D/A linéaire, ces niveaux sont uniformément répartis sur la plage de tension
 
 ---
-## Schrittweite
+## Pas de quantification
 
-Bei $\num{16}$ Stufen gibt es $\num{15}$ Abstände zwischen den Stufen.
+Avec $\num{16}$ niveaux, il y a $\num{15}$ intervalles entre les niveaux.
 
-Für einen Spannungsbereich von $\qty{0}{\volt}$ bis $\qty{1}{\volt}$ ergibt sich:
+Pour une plage de tension de $\qty{0}{\volt}$ à $\qty{1}{\volt}$, on obtient :
 
 $\frac{\qty{1}{\volt}}{16-1}\approx\qty{67}{\milli\volt}$
 
 <fragment>
-Die Schrittweite beträgt somit etwa $\qty{67}{\milli\volt}$.
+Le pas de quantification est donc d’environ $\qty{67}{\milli\volt}$.
 </fragment>
 
 <note>
-Hier muss man beachten, dass zwischen 16 möglichen Spannungswerten nur 15 Abstände liegen.
+Il faut ici noter qu’entre 16 valeurs de tension possibles, il n’y a que 15 intervalles.
 
-Das entspricht dem bekannten Zaunpfahlproblem: Zwischen 10 Zaunpfählen befinden sich nur 9 Zwischenräume.
+Cela correspond au problème bien connu de la clôture : entre 10 piquets de clôture, il n’y a que 9 intervalles.
 
-Deshalb wird bei diesem Beispiel der Spannungsbereich durch 15 und nicht durch 16 geteilt.
+C’est pourquoi, dans cet exemple, la plage de tension est divisée par 15 et non par 16.
 </note>
 
 ---
@@ -144,48 +144,48 @@ Deshalb wird bei diesem Beispiel der Spannungsbereich durch 15 und nicht durch 1
 [question:AF610]
 
 ---
-## A/D- und D/A-Wandler im SDR
+## Convertisseurs A/D et D/A dans le SDR
 
-* A/D-Wandler digitalisieren analoge Eingangssignale
-* Anschließend können die Samples digital verarbeitet werden
-* D/A-Wandler erzeugen daraus bei Bedarf wieder analoge Signale
-* Dieses Prinzip wird an vielen Stellen in SDR-Empfängern und Transceivern eingesetzt
+* Les convertisseurs A/D numérisent les signaux d’entrée analogiques
+* Les échantillons peuvent ensuite être traités numériquement
+* Les convertisseurs D/A génèrent, si nécessaire, des signaux analogiques à partir de ces données
+* Ce principe est utilisé à de nombreux endroits dans les récepteurs et émetteurs-récepteurs SDR
 
 <note>
-Ein SDR ist ein typisches Beispiel für das Zusammenspiel von A/D-Wandlung, digitaler Signalverarbeitung und D/A-Wandlung.
+Un SDR est un exemple typique de l’interaction entre conversion A/D, traitement numérique du signal et conversion D/A.
 
-Das analoge Signal wird zunächst digitalisiert. Danach können beispielsweise Filterung, Demodulation oder Modulation digital erfolgen. Soll anschließend wieder ein analoges Signal entstehen, kommt ein D/A-Wandler zum Einsatz.
+Le signal analogique est d’abord numérisé. Ensuite, des opérations comme le filtrage, la démodulation ou la modulation peuvent être effectuées numériquement. Si un signal analogique doit être produit à nouveau, un convertisseur D/A est utilisé.
 </note>
 
 ---
-## Nutzung des Wertebereichs
+## Utilisation de la plage de valeurs
 
-* Ein kleines Eingangssignal nutzt nur einen Teil der verfügbaren Stufen
-* Ein zu großes Eingangssignal überschreitet den darstellbaren Wertebereich
-* Werte oberhalb des Maximums können nicht mehr korrekt dargestellt werden
-* Das Signal wird an dieser Stelle abgeschnitten
+* Un petit signal d’entrée n’utilise qu’une partie des niveaux disponibles
+* Un signal trop grand dépasse la plage de valeurs représentable
+* Les valeurs supérieures au maximum ne peuvent plus être correctement représentées
+* Le signal est alors tronqué à cet endroit
 
 <fragment>
-Diesen Effekt bezeichnet man als *Clipping*.
+Cet effet est appelé *écrêtage*.
 </fragment>
 
 <note>
-Für eine möglichst gute Digitalisierung sollte der verfügbare Wertebereich sinnvoll ausgenutzt werden.
+Pour une numérisation optimale, la plage de valeurs disponible doit être utilisée de manière judicieuse.
 
-Ist das Signal sehr klein, werden nur wenige der verfügbaren Stufen genutzt.
+Si le signal est très faible, seuls quelques niveaux sont utilisés.
 
-Ist das Signal dagegen zu groß, erreicht der A/D-Wandler seinen maximal darstellbaren Wert. Noch größere Eingangswerte können nicht mehr unterschieden werden. Die Spitzen des Signals erscheinen dadurch abgeschnitten.
+Si le signal est trop grand, le convertisseur A/D atteint sa valeur maximale représentable. Les valeurs d’entrée encore plus grandes ne peuvent plus être distinguées. Les pics du signal apparaissent alors tronqués.
 
-Auch ein D/A-Wandler kann keine Ausgangsspannung außerhalb seines vorgesehenen Wertebereichs erzeugen.
+Un convertisseur D/A ne peut pas non plus produire une tension de sortie en dehors de sa plage de valeurs prévue.
 </note>
 
 ---
-## Einfluss der Auflösung
+## Influence de la résolution
 
-* Hohe Auflösung → viele mögliche Amplitudenwerte
-* Niedrige Auflösung → wenige mögliche Amplitudenwerte
-* Mehr Stufen ermöglichen eine genauere Digitalisierung und Rekonstruktion
-* Der verfügbare Wertebereich sollte möglichst gut genutzt werden
+* Résolution élevée → de nombreuses valeurs d’amplitude possibles
+* Résolution faible → peu de valeurs d’amplitude possibles
+* Plus de niveaux permettent une numérisation et une reconstruction plus précises
+* La plage de valeurs disponible doit être utilisée de manière optimale
 
 ---
 

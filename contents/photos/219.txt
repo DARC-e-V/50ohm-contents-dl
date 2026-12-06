@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Kurzfassung: Rechteckiges, hellgraues Raster mit einem kleinen blauen Punkt an der linken Kante auf etwa mittlerer Höhe.
+Résumé : Grille rectangulaire gris clair avec un petit point bleu sur le bord gauche à mi-hauteur.
 
-Detailbeschreibung: Die Grafik zeigt einen weißen Hintergrund mit feinen, hellgrauen horizontalen und vertikalen Linien, die ein gleichmäßiges Gitternetz innerhalb eines dünn umrandeten Rechtecks bilden. An der linken Außenkante des Rasters befindet sich ein einzelner, runder, blau gefüllter Marker mit feinem Rand, etwa auf der Höhe der mittleren horizontalen Rasterlinie. Es gibt keine Beschriftungen, Achsen, Zahlen oder weiteren grafischen Elemente.
+Description détaillée : L'image montre un fond blanc avec de fines lignes horizontales et verticales gris clair formant une grille régulière à l'intérieur d'un rectangle délimité par un trait fin. Sur le bord gauche de la grille se trouve un unique marqueur rond bleu rempli, avec un fin contour, situé approximativement à la hauteur de la ligne horizontale médiane. Il n'y a ni légendes, ni axes, ni chiffres ou autres éléments graphiques.

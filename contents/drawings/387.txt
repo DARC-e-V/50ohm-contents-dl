@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Diagramm mit einer horizontalen Linie, beschriftet mit "t", die von links nach rechts verläuft, und einer vertikalen Linie, beschriftet mit "U". Ein periodisches Wellenmuster mit einem festen Abstand ist auf der Horizontalen dargestellt. Punkte sind mit "T", "2T" und "3T" beschriftet, wobei die Welle in diesen Punkten einen Musterwechsel zeigt. Links und rechts gibt es gestrichelte Linienabschnitte.
+Diagramme avec une ligne horizontale, étiquetée « t », qui s’étend de gauche à droite, et une ligne verticale, étiquetée « U ». Un motif d’onde périodique avec un espacement fixe est représenté sur l’horizontale. Des points sont étiquetés « T », « 2T » et « 3T », où l’onde présente un changement de motif. Des segments de ligne en pointillés sont présents à gauche et à droite.

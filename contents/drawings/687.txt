@@ -1,14 +1,14 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Kurzfassung: Ein 4×4-Raster mit dicken schwarzen Linien zeigt Ziffern 0 und 1, einige Felder sind grau hinterlegt, mehrere Einträge haben kleine tiefgestellte Buchstaben; das Feld oben links ist leer.
+Résumé : Une grille 4×4 avec des lignes noires épaisses montre les chiffres 0 et 1 ; certains champs sont grisés, plusieurs entrées ont de petites lettres en indice ; le champ en haut à gauche est vide.
 
-Detaillierte Beschreibung:
-- Rahmen: Schwarzer Rand, Raster mit dicken schwarzen Linien.
-- Zeile 1 (von links nach rechts): 
-  1) weiß, leer; 2) grau, „1“; 3) grau, „0“; 4) weiß, „1_a“ (a klein, tiefgestellt rechts unten).
-- Zeile 2:
-  1) grau, „0“; 2) weiß, „1_b“; 3) weiß, „0_c“; 4) weiß, „0_d“.
-- Zeile 3:
-  1) grau, „1“; 2) weiß, „1_e“; 3) weiß, „0_f“; 4) weiß, „1_g“.
-- Zeile 4:
-  1) weiß, „1_h“; 2) weiß, „0_i“; 3) weiß, „1_j“; 4) weiß, „1_k“.
+Description détaillée :
+- Cadre : bordure noire, grille avec des lignes noires épaisses.
+- Ligne 1 (de gauche à droite) :
+  1) blanc, vide ; 2) gris, « 1 » ; 3) gris, « 0 » ; 4) blanc, « 1_a » (a en petit, en indice à droite en bas).
+- Ligne 2 :
+  1) gris, « 0 » ; 2) blanc, « 1_b » ; 3) blanc, « 0_c » ; 4) blanc, « 0_d ».
+- Ligne 3 :
+  1) gris, « 1 » ; 2) blanc, « 1_e » ; 3) blanc, « 0_f » ; 4) blanc, « 1_g ».
+- Ligne 4 :
+  1) blanc, « 1_h » ; 2) blanc, « 0_i » ; 3) blanc, « 1_j » ; 4) blanc, « 1_k ». 

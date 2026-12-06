@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Kurz-Zusammenfassung: Eine horizontale Reihe aus acht schwarz umrandeten Kästchen mit den Ziffern 1 und 0.
+Résumé court : Une rangée horizontale de huit cases à bordure noire contenant les chiffres 1 et 0.
 
-Detailbeschreibung: Die Kästchen sind gleich groß, weiß hinterlegt und jeweils mit einer schwarzen Serifenziffer beschriftet. Von links nach rechts stehen die Ziffern: „1, 1, 0, 0, 1, 0, 1, 1“. Zwischen den Kästchen verlaufen schmale schwarze Trennlinien; es gibt keine weiteren Beschriftungen, Achsen oder Symbole.
+Description détaillée : Les cases sont de taille égale, avec un fond blanc et chacune est marquée d’un chiffre noir avec empattement. De gauche à droite, les chiffres sont : « 1, 1, 0, 0, 1, 0, 1, 1 ». Entre les cases, de fines lignes noires de séparation sont présentes ; il n’y a ni autre texte, ni axes, ni symboles.

@@ -1,14 +1,14 @@
-* Funkamateure müssen wissen, welche Frequenzen genutzt werden dürfen
-* Lässt sich aus Anlage 1 AfuV ablesen
-* Die Anlage 1 liegt in der Prüfung als Hilfsmittel bereit
+* Les radioamateurs doivent savoir quelles fréquences sont autorisées
+* Peut être consulté dans l'annexe 1 de l'AfuV
+* L'annexe 1 est fournie comme aide à l'examen
 
---- style="font-size: 0.5em;"
+--- style=« font-size: 0.5em; »
 
-[picture:829:amateuerfunkbaender_2:Frequenzbereiche im Amateurfunk unter $\qty{300}{\mega\hertz}$]
+[picture:829:amateuerfunkbaender_2:Plages de fréquences en radioamateurisme sous $\qty{300}{\mega\hertz}$]
 
---- style="font-size: 0.5em;"
+--- style=« font-size: 0.5em; »
 
-[picture:830:amateuerfunkbaender_1:Frequenzbereiche im Amateurfunk über $\qty{300}{\mega\hertz}$]
+[picture:830:amateuerfunkbaender_1:Plages de fréquences en radioamateurisme au-dessus de $\qty{300}{\mega\hertz}$]
 
 ---
 [question:VD709]

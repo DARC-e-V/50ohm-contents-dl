@@ -1,44 +1,44 @@
-Wenn man einen Teil eines Dipols senkrecht nach oben und den anderen parallel zum Erdboden ausrichtet, erhält man eine "Up- and Outer"-Antenne (Abbildung [ref:n_up_and_outer]). Den senkrechten Teil dieser Antenne bezeichnet man als *Strahler*, den waagerechten Teil als *Radial* oder *Gegengewicht*.
+Si l’on oriente une partie d’un dipôle verticalement vers le haut et l’autre parallèlement au sol, on obtient une antenne « Up- and Outer » (figure [ref:n_up_and_outer]). La partie verticale de cette antenne est appelée *radiateur*, tandis que la partie horizontale est désignée par *radial* ou *contrepoids*.
 
 <margin>
-[picture:659:n_up_and_outer:Up- and Outer-Antenne]
+[picture:659:n_up_and_outer:Antenne Up- and Outer]
 </margin>
 
 <indepth>
-Auch wenn der senkrechte Teil von Vertikalantennen wie der Up- and Outer-Antenne als *Strahler* bezeichnet wird, bedeutet das nicht, dass er das einzige Teil der Antenne ist, das die Funkwelle abstrahlt. Vielmehr wird die Funkwelle von Gesamtgebilde bestehend aus Strahler und Gegengewicht abgegeben. Nur bei bestimmten Bauformen wird die abgestrahlte Welle fast ausschließlich vom Strahler bestimmt, beispielsweise bei einer Groundplane mit horizontal und exakt symmetrisch angeordneten Gegengewichten. Doch auch bei diesen Antennen bildet sich an den Gegengewichten unter Umständen ein sogenanntes "Nahfeld" aus, welches hohe Feldstärken aufweisen kann. Aus diesem Grunde sind Radials bei der Betrachtung des Sicherheitsabstands stets mit zu berücksichtigen.
+Bien que la partie verticale des antennes verticales comme l’Up- and Outer soit appelée *radiateur*, cela ne signifie pas qu’elle est la seule partie de l’antenne à émettre l’onde radio. En réalité, l’onde radio est émise par l’ensemble formé par le radiateur et le contrepoids. Ce n’est que dans certaines configurations que l’onde émise est déterminée presque exclusivement par le radiateur, par exemple dans le cas d’une antenne Groundplane avec des contrepoids horizontaux et parfaitement symétriques. Cependant, même dans ces antennes, un « champ proche » peut se former sur les contrepoids, présentant des champs de haute intensité. C’est pourquoi les radiaux doivent toujours être pris en compte lors de l’évaluation de la distance de sécurité.
 </indepth>
 
-Die Up- and Outer-Antenne gehört zu den sogenannten Vertikalantennen, da der Strahler senkrecht (vertikal) angeordnet ist. Wie beim Dipol beträgt die Länge beider Teile der Up- and Outer-Antenne zusammen $\lambda{} / 2$, also eine halbe Wellenlänge. Der Strahler und das Gegengewicht sind demzufolge also jeweils $\lambda{} / 4$ lang.
+L’antenne Up- and Outer fait partie des antennes verticales, car le radiateur est disposé verticalement. Comme pour le dipôle, la longueur totale des deux parties de l’Up- and Outer est de $\lambda{} / 2$, soit une demi-longueur d’onde. Le radiateur et le contrepoids mesurent donc chacun $\lambda{} / 4$.
 
-Wird das parallel zum Erdboden geführte Radial nun vervielfacht, dann entsteht eine *Groundplane-Antenne*, die im Amateurfunk häufig verwendet wird.
+Si l’on multiplie le radial parallèle au sol, on obtient une *antenne Groundplane*, couramment utilisée en radioamateurisme.
 
 [question:NG105]
 [question:NG106]
 
 ---
 
-Man kann das Radial einer Up- and Outer-Antenne auch durch den Erdboden ersetzen. Dann erhält man die in Abbildung [ref:n_marconi_antenne] gezeigte *Marconi-Antenne*. Das Gegengewicht, also der zweite Teil der Antenne, wird jetzt durch die *Erde* gebildet, die im Idealfall sehr gut leitet. Für die Darstellung der Erde wird in Schaltbildern das in Abbildung [ref:n_schaltzeichen_erde] gezeigte Symbol verwendet.
+On peut également remplacer le radial d’une antenne Up- and Outer par la terre. On obtient alors l’*antenne Marconi*, illustrée dans la figure [ref:n_marconi_antenne]. Le contrepoids, c’est-à-dire la deuxième partie de l’antenne, est alors formé par la *terre*, qui doit idéalement être très conductrice. Dans les schémas, le symbole utilisé pour représenter la terre est montré dans la figure [ref:n_schaltzeichen_erde].
 
 <margin>
-[picture:669:n_marconi_antenne:Marconi-Antenne]
+[picture:669:n_marconi_antenne:Antenne Marconi]
 </margin>
 
 <margin>
-[picture:544:n_schaltzeichen_erde:Schaltzeichen für Erde]
+[picture:544:n_schaltzeichen_erde:Symbole de circuit pour la terre]
 </margin>
 
 <tip>
-In der Praxis ist es manchmal gar nicht so einfach, eine gute Verbindung zwischen Antennenkabel und der *Erde* herzustellen. Im einfachsten Fall verwendet man einen Erdnagel: Ein Metallstab wird in den Erdboden gesteckt und anstelle des Radials mit dem Antennenkabel verbunden. Etwas aufwändiger - aber oft auch wirkungsvoller - ist es beispielsweise, viele Drähte im Erdboden zu vergraben und diese wie Radials einer Groundplane rund um die Antennen anzuordnen. So kann eine gute Verbindung zur Erde hergestellt werden, die auch für Hochfrequenz geeignet ist.
+En pratique, il n’est pas toujours simple d’établir une bonne connexion entre le câble d’antenne et la *terre*. La solution la plus simple consiste à utiliser un piquet de terre : une tige métallique est enfoncée dans le sol et reliée au câble d’antenne à la place du radial. Une méthode plus complexe, mais souvent plus efficace, consiste par exemple à enterrer plusieurs fils dans le sol et à les disposer autour de l’antenne comme des radiaux d’une antenne Groundplane. Cela permet d’obtenir une bonne connexion à la terre, adaptée également aux hautes fréquences.
 </tip>
 
-Wie bei der Up- and Outer-Antenne ist der vertikale Strahler der Marconi-Antenne $\lambda{} / 4$ lang. Da anstelle eines Gegengewichts die Erde verwendet wird, kann man die Marconi-Antenne auch als eine "gegen Erde erregte $\lambda{} / 4$-Vertikalantenne" beschreiben.
+Comme pour l’antenne Up- and Outer, le radiateur vertical de l’antenne Marconi mesure $\lambda{} / 4$. Comme la terre remplace le contrepoids, on peut décrire l’antenne Marconi comme une « antenne verticale de $\lambda{} / 4$ excitée par rapport à la terre ».
 
 [question:NG104]
 [question:NG102]
 
-Sowohl die Groundplane- als auch die Marconi-Antenne strahlen gleichmäßig in alle Himmelsrichtungen. Deshalb nennt man diese beiden Antennen auch "Rundstrahler". Im Gegensatz zu Richtantennen eignen sich Rundstrahler, um Funkamateure oder Relaisfunkstellen in unterschiedlichen Richtungen im Umkreis zu erreichen. Eine Richtantenne müsste immer wieder neu ausgerichtet werden.
+Les antennes Groundplane et Marconi émettent uniformément dans toutes les directions. C’est pourquoi on les appelle aussi des « antennes omnidirectionnelles ». Contrairement aux antennes directionnelles, elles permettent de contacter des radioamateurs ou des relais situés dans différentes directions autour de l’antenne. Une antenne directionnelle devrait en revanche être réorientée en permanence.
 
-Damit ein Rundstrahler gut funktioniert, sollte er möglichst hoch und rundherum frei positioniert werden. Die optimale Position ist daher auf einem hohem Mast, der umgebende Gebäude und Bäume überragt, oder dem Hausdach.
+Pour qu’une antenne omnidirectionnelle fonctionne correctement, elle doit être placée aussi haut que possible et dégagée de tout obstacle. La position optimale est donc au sommet d’un mât élevé, dépassant les bâtiments et les arbres environnants, ou sur le toit d’une maison.
 
 [question:NG110]
 
@@ -47,6 +47,5 @@ Damit ein Rundstrahler gut funktioniert, sollte er möglichst hoch und rundherum
 [question:NG111]
 
 <indepth>
-Die in der falschen Antwort erwähnten *Magnetfußantennen* werden übrigens gerne für mobilen Funkbetrieb auf einem Autodach betrieben. Das Autodach bildet dann - ähnlich der Erde bei der Marconi-Antenne - das Gegengewicht. Auf den Funkbetrieb aus Motorfahrzeugen werden wir in einem späteren Kapitel "Einbau von Funkanlagen in Motorfahrzeugen" noch näher eingehen.
+Les *antennes à pied magnétique*, mentionnées dans la mauvaise réponse, sont souvent utilisées pour les communications mobiles depuis le toit d’une voiture. Le toit de la voiture joue alors un rôle similaire à celui de la terre dans l’antenne Marconi, en servant de contrepoids. Nous aborderons plus en détail les communications radio depuis des véhicules dans un chapitre ultérieur intitulé « Installation d’équipements radio dans des véhicules motorisés ».
 </indepth>
-

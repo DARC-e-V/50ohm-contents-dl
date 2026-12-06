@@ -1,30 +1,30 @@
-Wie wir bereits im Abschnitt [sec:fm_2] gelernt haben, befindet sich bei der Frequenzmodulation die Information des modulierenden Signals nicht in der Amplitude, sondern nur in der Frequenzänderung des Trägersignals. Daher müssen nur die Nulldurchgänge des Trägersignals im Empfänger ausgewertet werden. 
+Comme nous l'avons déjà appris dans la section [sec:fm_2], dans la modulation de fréquence, l'information du signal modulant ne se trouve pas dans l'amplitude, mais uniquement dans le changement de fréquence du signal porteur. Par conséquent, seuls les passages par zéro du signal porteur doivent être évalués dans le récepteur.
 
-Amplitudenschwankungen werden durch einen Begrenzerverstärker hierbei ausgeblendet. Daher ist Frequenzmodulation systembedingt unempfindlich gegenüber impulsförmigen Störungen der Amplitude, die z.B. durch Zündfunken, Elektromotoren o.ä. hervorgerufen werden. FM eignet sich daher gut für den Betrieb in Kraftfahrzeugen.
+Les fluctuations d'amplitude sont éliminées ici par un amplificateur limiteur. C'est pourquoi la modulation de fréquence est intrinsèquement insensible aux perturbations impulsionnelles de l'amplitude, causées par exemple par des étincelles d'allumage, des moteurs électriques ou similaires. La FM convient donc bien pour une utilisation dans les véhicules à moteur.
 
 [question:AE302]
 
-Jetzt werden wir uns anschauen, wie Frequenzmodulation in einem Sender erzeugt werden kann und wie die Bandbreite eines FM-Signals berechnet werden kann.
+Nous allons maintenant examiner comment la modulation de fréquence peut être générée dans un émetteur et comment la bande passante d'un signal FM peut être calculée.
 
 ---
 
-Durch Änderung der Kapazität des frequenzbestimmenden Kondensators innerhalb eines Oszillators kann Frequenzmodulation erzeugt werden (vgl. [ref:fm_modulation_schaltung]). Beispielsweise kann mittels einer Kapazitätsdiode, die in Serie zu einem Schwingkreis oder Quarz liegt, Frequenzmodulation erzeugt werden. Die Amplitude der Niederfrequenz (NF), welche z.B. durch ein Mikrofon erzeugt wird, das an der Kapazitätsdiode anliegt, bestimmt hierbei direkt die Frequenzänderung des Oszillators.
+La modulation de fréquence peut être générée en modifiant la capacité du condensateur déterminant la fréquence dans un oscillateur (voir [ref:fm_modulation_schaltung]). Par exemple, une modulation de fréquence peut être produite à l'aide d'une diode à capacité variable, placée en série avec un circuit oscillant ou un quartz. L'amplitude de la basse fréquence (BF), générée par exemple par un microphone connecté à la diode à capacité variable, détermine directement le changement de fréquence de l'oscillateur.
 
 [question:AE303]
 
 <margin>
-[picture:155:fm_modulation_schaltung:Einfache Schlatung zur Frequenzmodulation eines Oszillators mit Kapazitätsdiode]
+[picture:155:fm_modulation_schaltung:Circuit simple pour la modulation de fréquence d'un oscillateur avec diode à capacité variable]
 </margin>
 
-Die Modulationsfrequenz beeinflusst hierbei, wie häufig sich die Frequenz des Oszillators ändert.
+La fréquence de modulation influence ici la fréquence à laquelle la fréquence de l'oscillateur change.
 
 [question:AE301]
 
-Im Abschnitt [sec:fm_2] haben wir bereits den *Frequenzhub* kennengelernt. Er gibt an, um welchen Betrag die momentane Frequenz des FM-Signals durch das modulierende Signal gegenüber der Trägerfrequenz ausgelenkt wird. Je größer die Amplitude des modulierenden Signals ist, desto größer ist auch diese Frequenzauslenkung.
+Dans la section [sec:fm_2], nous avons déjà rencontré l'*excursion de fréquence porteuse*. Elle indique de quelle valeur la fréquence instantanée du signal FM est déviée par rapport à la fréquence porteuse sous l'effet du signal modulant. Plus l'amplitude du signal modulant est grande, plus cette déviation de fréquence est importante.
 
-Bei der Demodulation im FM-Empfänger wird diese Frequenzauslenkung wieder in eine entsprechende Amplitude des demodulierten Signals umgesetzt. Ein größerer Frequenzhub führt daher bei ansonsten gleichen Bedingungen zu einer größeren Amplitude des demodulierten NF-Signals.
+Lors de la démodulation dans le récepteur FM, cette déviation de fréquence est reconvertie en une amplitude correspondante du signal démodulé. Une excursion de fréquence plus grande conduit donc, toutes choses égales par ailleurs, à une amplitude plus grande du signal BF démodulé.
 
-Ein größerer Frequenzhub vergrößert die benötigte Bandbreite des FM-Signals. Werden die vorgesehenen Werte überschritten, kann das ausgesendete Signal dadurch in benachbarte Kanäle hineinreichen und so Nachbarkanalstörungen verursachen.
+Une excursion de fréquence plus grande augmente la bande passante requise du signal FM. Si les valeurs prévues sont dépassées, le signal émis peut s'étendre dans les canaux adjacents et ainsi provoquer des interférences sur les canaux voisins.
 
 [question:AE305]
 [question:AE306]
@@ -33,15 +33,15 @@ Ein größerer Frequenzhub vergrößert die benötigte Bandbreite des FM-Signals
 
 ---
 
-Genau genommen wird die belegte Bandbreite einer FM-Aussendung nicht nur durch den Hub, sondern auch durch die maximale Modulationsfrequenz bestimmt (vgl. Abbildung [ref:fm_modulation]). In erster Näherung kann für kleinen Hub und niedrige Modulationsfrequenz die Carson-Formel angewendet werden. Sie gibt an, in welcher Bandbreite sich $\qty{99}{\percent}$ der Sendeleistung befinden.
+Précisément, la bande passante occupée d'une émission FM n'est pas seulement déterminée par l'excursion, mais aussi par la fréquence de modulation maximale (voir figure [ref:fm_modulation]). En première approximation, pour une petite excursion et une faible fréquence de modulation, la formule de Carson peut être appliquée. Elle indique dans quelle bande passante se trouve $\qty{99}{\percent}$ de la puissance d'émission.
 
 $B\approx2 \cdot \left(\Delta f_{\textrm{T}} + f_{\textrm{mod max}} \right)$
 
 <margin>
-[picture:910:fm_modulation:Bandbreite Frequenzmodulation]
+[picture:910:fm_modulation:Bande passante de la modulation de fréquence]
 </margin>
 
-Mittels der Carson-Formel lässt sich bei bekannten Werten für Hub und Modulationsfrequenz die belegte Bandbreite einer FM-Aussendung berechnen. Durch geeignetes Umstellen der Formel können auch jeweils die anderen Größen berechnet werden.
+À l'aide de la formule de Carson, la bande passante occupée d'une émission FM peut être calculée pour des valeurs connues d'excursion et de fréquence de modulation. En réarrangeant convenablement la formule, les autres grandeurs peuvent également être calculées.
 
 [question:AE309]
 [question:AE308]

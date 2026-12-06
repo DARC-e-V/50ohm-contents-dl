@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „f“ und einer vertikalen Achse „Z“; in der Mitte eine schmale, V-förmige Kurve, deren Minimum nahe der Nulllinie liegt.
+1) Description brève : Diagramme avec un axe horizontal « f » et un axe vertical « Z » ; au centre, une courbe étroite en forme de V dont le minimum est proche de la ligne zéro.
 
-2) Ausführliche Beschreibung: Ein Koordinatensystem hat eine horizontale Achse mit der Beschriftung „f“ und eine vertikale Achse mit der Beschriftung „Z“. In der Mitte gibt es eine schmale, V-förmige Kurve, deren Minimum nahe der Nulllinie liegt. Es sind keine weiteren Beschriftungen oder Maße vorhanden.
+2) Description détaillée : Un système de coordonnées possède un axe horizontal étiqueté « f » et un axe vertical étiqueté « Z ». Au centre se trouve une courbe étroite en forme de V dont le minimum est proche de la ligne zéro. Aucune autre étiquette ou mesure n’est présente.

@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurzzusammenfassung: Eine orangefarbene, sinusförmige Kurve U über der Zeit t mit im Verlauf abnehmender und dann wieder zunehmender Amplitude.
+1) Résumé succinct : Une courbe sinusoïdale orange U en fonction du temps t avec une amplitude décroissante puis croissante au fil du temps.
 
-2) Detaillierte Beschreibung: Die Grafik zeigt ein rechtwinkliges Koordinatensystem mit schwarzen Achsen und Pfeilspitzen; die vertikale Achse ist mit „U“ beschriftet, die horizontale mit „t“. Die Nulllinie liegt als waagerechte Achse in der Bildmitte, Zahlenmarkierungen fehlen. Eine orangefarbene, sinusförmige Schwingung verläuft entlang der Zeitachse und schwingt symmetrisch um die Nulllinie. Von links nach rechts nimmt die Amplitude zunächst deutlich ab, erreicht etwa in der Bildmitte ein Minimum und nimmt danach wieder zu. Die Abstände zwischen den Nulldurchgängen erscheinen ungefähr gleichmäßig.
+2) Description détaillée : Le graphique montre un système de coordonnées rectangulaires avec des axes et des pointes de flèches noirs ; l'axe vertical est étiqueté « U », l'axe horizontal « t ». La ligne zéro se trouve comme axe horizontal au centre de l'image, sans marquages numériques. Une oscillation sinusoïdale orange suit l'axe temporel et oscille symétriquement autour de la ligne zéro. De gauche à droite, l'amplitude diminue d'abord de manière notable, atteint un minimum vers le centre de l'image, puis augmente à nouveau. Les intervalles entre les passages par zéro semblent approximativement uniformes.

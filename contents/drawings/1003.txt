@@ -1,8 +1,8 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-1) Kurze Zusammenfassung: Schematischer Plan mit zwei horizontalen Leitungen, einer linken senkrechten Verbindung mit Voltmeter „V“ und einer mittleren senkrechten Verbindung mit Amperemeter „A“ über einem rechteckigen Block mit Dreiecksymbol, beschriftet „PA“; links steht „zum Netzteil“, rechts „zum TX“.
+1) Résumé court : Schéma avec deux lignes horizontales, une connexion verticale gauche avec un voltmètre « V » et une connexion verticale centrale avec un ampèremètre « A » au-dessus d’un bloc rectangulaire avec un symbole triangulaire, marqué « PA » ; à gauche est indiqué « vers l’alimentation », à droite « vers l’émetteur ».
 
-2) Detaillierte Beschreibung: Oben und unten verlaufen je eine horizontale Leitung von links nach rechts, an deren äußersten Enden jeweils ein offener Anschlusskreis eingezeichnet ist. Links am Rand steht senkrecht die Beschriftung „zum Netzteil“, rechts am Rand senkrecht „zum TX“. Zwei senkrechte Verbindungen verbinden die obere mit der unteren Leitung: 
-- Links verläuft eine senkrechte Leitung mit einem runden Messgerätesymbol, innen mit „V“ beschriftet (Voltmeter). 
-- In der Mitte verläuft eine weitere senkrechte Leitung mit einem runden Messgerätesymbol, innen mit „A“ beschriftet (Amperemeter), darunter ein rechteckiger Block mit einem nach rechts zeigenden Dreieckssymbol; rechts daneben steht „PA“. 
-An allen Kreuzungspunkten der senkrechten Leitungen mit den horizontalen Leitungen sind kleine ausgefüllte Verbindungspunkte (Knoten) eingezeichnet.
+2) Description détaillée : En haut et en bas, deux lignes horizontales s’étendent de gauche à droite, chacune se terminant par un cercle ouvert. À gauche, en bordure, est indiqué verticalement « vers l’alimentation », à droite « vers l’émetteur ». Deux connexions verticales relient la ligne supérieure à la ligne inférieure :
+- À gauche, une ligne verticale avec un symbole d’appareil de mesure rond, intérieurement marqué « V » (voltmètre).
+- Au centre, une autre ligne verticale avec un symbole d’appareil de mesure rond, intérieurement marqué « A » (ampèremètre), en dessous duquel se trouve un bloc rectangulaire avec un symbole triangulaire pointant vers la droite ; à côté est indiqué « PA ».
+Tous les points de croisement des lignes verticales avec les lignes horizontales sont marqués par de petits points pleins (nœuds).

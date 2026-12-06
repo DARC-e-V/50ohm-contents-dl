@@ -1,73 +1,70 @@
-%ARK: Grundhelvetisierung durchgeführt, photo auf deutsche Frequenzen auskommentiert, zahlreiche Fragen auskommentiert
-%ARK: Fragenauswahl noch zu bearbeiten durch Katalog-Team
-
-Die maximal zulässige Senderausgangsleistung (PEP) ist begrenzt:
-
-* Sendekonzession HB3: 100 Watt
-
-* Sendekonzession HB9: 1000 Watt
-  
-* Auf gewissen Frequenzbändern gibt es bei beiden Konzessionsklassen *weitere Einschränkungen*, die einzuhalten sind.
-* Viele Funkgeräte zeigen die aktuelle Senderausgangsleistung im Power-Meter an.
-
+<left>
+* La classe N est limitée en puissance rayonnée (ERP ou EIRP) à l’antenne
+</left>
+<right>
+* Les classes E et A sont généralement limitées par leur *puissance de sortie* (puissance crête de l’enveloppe, PEP)
+</right>
+<fragment>
+* De nombreux émetteurs affichent la puissance de sortie actuelle sur leur indicateur de puissance.
+</fragment>
 <note>
-Begriff für PEP: Hüllkurvenspitzenleistung - der höchste gemessene Wert der durchschnittlichen Leistung jeder Periode der Hochfrequenzschwingung
+Terme allemand pour PEP : puissance de crête de l’enveloppe – la valeur maximale mesurée de la puissance moyenne de chaque période de l’onde haute fréquence
 </note>
 
 ---
 [question:NF102]
 
 ---
-## Zulässige Senderausgangsleistung
+## Puissance de sortie autorisée de l’émetteur
 
-* In [Frequenzbereiche und Leistungsgrenzen](https://www.bakom.admin.ch/dam/de/sd-web/oW59XCrgOEpK/20251028_Hilfstabellen%20en.pdf) findet man die zulässigen Senderausgangsleistungen nach Konzession und Frequenzbereich
-* Man beachte auch Unterschiede bezüglich ERP und EIRP, sowie die Fussnoten
+* Dans [l’annexe 1 de l’ARCE](https://50ohm.de/a1)
+* Varie selon la classe et la bande de fréquences
+* Aucune entrée dans une colonne → cette classe ne peut pas utiliser cette bande de fréquences
 
 <note>
-* Wir empfehlen, die folgenden Fragen anhand der Tabellen "Frequenzbereiche und Leistungsgrenzen" zu beantworten, um Übung beim Ablesen der richtigen Werte zu bekommen.
+* Nous vous recommandons de répondre aux 10 questions suivantes en vous aidant de l’annexe 1 pour vous entraîner à lire les bonnes valeurs.
 </note>
 
 ---
-
-%[photo:145:ausgangsleistung:Ausschnitt aus der Anlage 1 der Amateurfunkverordnung]
-
----
-%[question:VD727]
+[photo:145:ausgangsleistung:Extrait de l’annexe 1 de l’ordonnance sur la radio amateur]
 
 ---
-%[question:VD729]
+[question:VD727]
 
 ---
-%[question:VD728]
+[question:VD729]
 
 ---
-%[question:VD730]
+[question:VD728]
 
 ---
-%[question:VD731]
+[question:VD730]
 
 ---
-%[question:VD732]
+[question:VD731]
 
 ---
-%[question:VD733]
+[question:VD732]
 
 ---
-%[question:VD734]
+[question:VD733]
 
 ---
-%[question:VD736]
+[question:VD734]
 
 ---
-%[question:VD737]
+[question:VD736]
+
+---
+[question:VD737]
 
 ---
 
-* Für den Frequenzbereich von $\qtyrange{1240}{1300}{\mega\hertz}$ gelten zusätzliche Regelungen
-%* stehen nicht direkt in der Tabelle
-%* In der rechten Spalte "Zusätzliche Nutzungsbestimmungen gemäß B" kennzeichnen Zahlen ergänzende Angaben
-%* Stehen unter der Tabelle
-%* Für die folgende Frage ist der Punkt 11 zu beachten
+* Pour la bande de fréquences $\qtyrange{1240}{1300}{\mega\hertz}$, des règles supplémentaires s’appliquent
+* Elles ne figurent pas directement dans le tableau
+* Dans la colonne de droite « Conditions d’utilisation supplémentaires selon B », des chiffres indiquent des précisions complémentaires
+* Elles sont listées sous le tableau
+* Pour la question suivante, il faut tenir compte du point 11
 
 ---
-%[question:VD735]
+[question:VD735]

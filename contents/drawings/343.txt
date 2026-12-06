@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Ein Schaltplan zeigt vier Widerstände, die mit R1, R2, R3 und R4 beschriftet sind. Diese sind in einem rechteckigen Muster angeordnet. Eine Quelle, gekennzeichnet mit einem "G", befindet sich links. In der Mitte ist ein Messgerät mit einem Zeiger dargestellt. Es gibt zwei Punkte, die als A und B markiert sind, und sie befinden sich auf einer horizontalen Linie, die das Messgerät verbindet.
+Un schéma électrique montre quatre résistances étiquetées R1, R2, R3 et R4. Elles sont disposées selon un motif rectangulaire. Une source, marquée d’un « G », se trouve à gauche. Au centre se trouve un appareil de mesure avec une aiguille. Deux points, marqués A et B, se trouvent sur une ligne horizontale reliant l’appareil de mesure.

@@ -1,14 +1,14 @@
-Zur Vermeidung von Gefährdungen durch elektrischen Schlag sollten die Metallgehäuse aller Geräte einer Amateurfunkstelle, z. B. Transceiver, Netzteil und Anpassgerät, jeweils über kurze Leitungen zusammengeführt und mit der Haupterdungsschiene des Gebäudes verbunden sein.  Bei vielen Geräten findet man dafür auf der Rückseite einen spezieller Schraubanschluss. Diese Maßnahme dient dem *Potentialausgleich* und der *Erdung* und sollte ebenfalls nach den anerkannten Regeln der Technik durchgeführt werden.
+Pour éviter tout risque de choc électrique, les boîtiers métalliques de tous les appareils d’une station de radioamateurisme, par exemple un émetteur-récepteur, une alimentation ou un adaptateur d’antenne, doivent être reliés entre eux par des conducteurs courts et connectés à la barre de terre principale du bâtiment. De nombreux appareils disposent à cet effet d’un raccordement par vis spécial sur leur face arrière. Cette mesure sert à l’*équilibrage des potentiels* et à la *mise à la terre* et doit être réalisée conformément aux règles de l’art reconnues.
 
-Unter *Potentialausgleich* versteht man, dass keine gefährliche Berührungsspannung zwischen den einzelnen Geräten entstehen kann. Unter *Erdung* versteht man, dass z. B. aufgrund eines Defekts auftretende unerwünschte elektrische Ströme vom Gehäuse in die Erde abgeleitet werden können.
+L’*équilibrage des potentiels* garantit qu’aucune tension de contact dangereuse ne peut s’établir entre les différents appareils. La *mise à la terre* permet d’évacuer vers la terre les courants électriques indésirables qui pourraient apparaître en cas de défaut, par exemple depuis les boîtiers.
 
 <margin>
-[photo:81:n_Schraubanschluss_GND:Schraubanschluss Ground (GND) am TRX]
+[photo:81:n_Schraubanschluss_GND:Raccordement par vis à la masse (GND) sur l’émetteur-récepteur]
 </margin>
 
 
 <danger>
-Arbeiten an einem Blitzschutzsystem und der Anschluss von Potentialausgleich und Erdung sollte nur vorgenommen werden, wenn man genau weiß, was man tut. Deswegen dürfen sie ausschließlich von Elektrofachpersonen die über eine entsprechende Ausbildung verfügen vorgenommen werden!
+Les travaux sur un système de protection contre la foudre, ainsi que le raccordement de l’équilibrage des potentiels et de la mise à la terre, ne doivent être effectués que si l’on sait exactement ce que l’on fait. C’est pourquoi ils doivent être exclusivement réalisés par des personnes qualifiées en électricité, disposant d’une formation appropriée !
 </danger>
 
 [question:VE604]
@@ -19,5 +19,5 @@ Arbeiten an einem Blitzschutzsystem und der Anschluss von Potentialausgleich und
 
 
 
-% In HB so nicht anwendbar. Trotzdem den Text behalten für evtl. Wiederverwendung (angepasst) - (ehem. Zeile 9) Wie der Potentialausgleich und die Erdung von Funkanlagen fachgerecht durchgeführt werden kann, beschreibt die Norm VDE 0855-300, die auch für Amateurfunk-Sendeanlagen anwendbar ist. Möchte man eine Antenne auf einem Gebäude anbringen, das über ein Blitzschutzsystem verfügt, dann kann man in der Norm VDE 0185-305 nachlesen, wie dies dem Stand der Technik entsprechend durchgeführt werden kann.
-% Tipp bezieht sich auf Zeile 9. Macht daher hier keinen Sinn. Grundsätzlich aber sinnvoll auf Quellen hinzuweisen. Quellen werden noch gesucht. (Die *Beschaffung von VDE-Normen* ist recht teuer. Es kann sich daher anbieten, auf andere Quellen zurückzugreifen, in denen die Regelungen der Normen erläutert werden.)
+% En Suisse, cette réglementation n’est pas applicable. Cependant, le texte est conservé pour une éventuelle réutilisation (adaptée) - (ancienne ligne 9) La norme VDE 0855-300 décrit comment réaliser correctement l’équilibrage des potentiels et la mise à la terre des installations radio conformément à l’état de la technique. Si l’on souhaite installer une antenne sur un bâtiment équipé d’un système de protection contre la foudre, la norme VDE 0185-305 indique comment procéder selon les règles de l’art.
+% Le conseil se rapportait à la ligne 9 et n’a donc pas de sens ici. Il est cependant utile de mentionner les sources. (L’*acquisition des normes VDE* est coûteuse. Il peut donc être judicieux de se référer à d’autres sources où les dispositions des normes sont expliquées.)

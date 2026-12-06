@@ -1,23 +1,23 @@
-## Oberwellen
+## Harmoniques
 
-* Ganzzahlige Vielfache der Grundfrequenz
-* Entstehen durch Signalformen, die nicht sinusförmig sind, insbesondere bei Übersteuerung
-* Beeinträchtigung anderer Funkdienste
-* Können reduziert werden
+* Multiples entiers de la fréquence fondamentale
+* Se produisent lorsque les formes d’onde ne sont pas sinusoïdales, notamment en cas de surmodulation
+* Perturbent d’autres services de radiocommunication
+* Peuvent être réduites
 
 ---
 [question:EJ201]
 ---
 [question:EJ202]
 ---
-## Tiefpassfilter
+## Filtre passe-bas
 
 <left>
-* Nur Frequenzen unterhalb einer bestimmten Grenzfrequenz werden durchgelassen
-* Oberwellen können nicht passieren oder werden stark abgeschwächt
+* Ne laisse passer que les fréquences inférieures à une fréquence de coupure donnée
+* Les harmoniques ne peuvent pas passer ou sont fortement atténuées
 </left>
 <right>
-  [picture:591:tiefpass:Frequenzgang eines Tiefpassfilters]
+  [picture:591:tiefpass:Réponse en fréquence d’un filtre passe-bas]
 </right>
 
 ---
@@ -33,36 +33,36 @@
 ---
 [question:EJ203]
 ---
-## Hochpassfilter
+## Filtre passe-haut
 
 <left>
-* Nur Frequenzen oberhalb einer bestimmten Grenzfrequenz werden durchgelassen
-* Werden im Empfängereingang verwendet, damit tiefe Frequenzen nicht stören
+* Ne laisse passer que les fréquences supérieures à une fréquence de coupure donnée
+* Utilisés à l’entrée du récepteur pour éviter que les basses fréquences ne perturbent
 </left>
 <right>
-   [picture:592:hochpass:Frequenzgang eines Hochpassfilters]
+   [picture:592:hochpass:Réponse en fréquence d’un filtre passe-haut]
 </right>
 <note>
-* Im Fernseher, damit starke UKW-Radiosender knapp unterhalb des Fernsehsignals nicht stören
+* Dans un téléviseur, pour éviter que les puissants émetteurs FM juste en dessous du signal TV ne perturbent
 </note>
 
 ---
-## Bandpassfilter
+## Filtre passe-bande
 
 <left>
-* Bei Einbandsendern
-* Sender im VHF/UHF/SHF-Bereich
-* Signale aus der Signalaufbereitung unterhalb der Sendefrequenz unterdrücken
+* Pour les émetteurs à bande unique
+* Émetteurs dans les bandes VHF/UHF/SHF
+* Suppression des signaux issus du traitement du signal en dessous de la fréquence d’émission
 </left>
 <right>
-   [picture:593:bandpass:Frequenzgang eines Bandpassfilters]
+   [picture:593:bandpass:Réponse en fréquence d’un filtre passe-bande]
 </right>
 
 ---
-## Arbeitspunkt
-* Sender-Stufen und Leistungs-Endstufen sollen verzerrungsfrei arbeiten
-* Nach Veränderung des Arbeitspunkts auf Linearität (saubere Sinus-Verstärkung) prüfen
-* Aussendung auf Oberwellen prüfen
+## Point de fonctionnement
+* Les étages émetteurs et les étages de puissance finaux doivent fonctionner sans distorsion
+* Après modification du point de fonctionnement, vérifier la linéarité (amplification sinusoïdale propre)
+* Contrôler l’émission d’harmoniques
 
 ---
 [question:EF404]
@@ -70,32 +70,32 @@
 %Die Fragen habe ich von Störenden Beeinflussungen hier her kopiert (DL9MJ)
 
 ---
-## Übersteuerung
+## Surmodulation
 
-* Bei Übersteuerung von Sendern und Endstufen entstehen Nebenaussendungen
-* Diese stören benachbarte Stationen
-* Übersteuerung vermeiden
+* En cas de surmodulation des émetteurs et des étages de puissance, des émissions parasites apparaissent
+* Celles-ci perturbent les stations voisines
+* Éviter la surmodulation
 
 ---
 [question:EJ213]
 ---
 [question:EJ214]
 ---
-## Frequenzstabilität
+## Stabilité en fréquence
 
-* Nicht stabile Oszillatoren können zu Aussendungen außerhalb der Bandgrenzen führen
-* Das kann benachbarte Stationen stören
-* Ursache z.B. Selbstbaugerät mit nicht quarzstabilisierten Oszillator
+* Des oscillateurs instables peuvent entraîner des émissions en dehors des limites de bande
+* Cela peut perturber les stations voisines
+* Cause possible : appareil de construction amateur avec oscillateur non stabilisé par quartz
 
 ---
 [question:EJ216]
 ---
-## Bandbreite
+## Bande passante
 
-* Überschreitung der zulässigen Bandbreite kann insbesondere bei AFSK-modulierten FM-Sendern geschehen
-* Abhilfe durch Hub begrenzen
-* Oder Aussteuerung der NF reduzieren
-* Beachten bei Packet-Radio oder Digimodes
+* Le dépassement de la bande passante autorisée peut se produire notamment avec les émetteurs FM modulés AFSK
+* Solution : limiter l’excursion
+* Ou réduire l’amplitude du signal BF
+* À prendre en compte pour le Packet-Radio ou les modes numériques
 
 ---
 [question:EJ212]

@@ -1,18 +1,16 @@
-%ARK: Grundhelvetisierung durchgeführt
-
 <left>
-[picture:615:n_antennenformen_schaltbild_endfed:Schaltbild einer endgespeisten Antenne]
+[picture:615:n_antennenformen_schaltbild_endfed:Schéma d’une antenne alimentée en bout]
 </left>
 <right>
-* Statt in der Mitte das Antennenkabel an einem Ende des Dipols anschließen
-* Häufige Bauform: Endgespeister Halbwellendipol ($\lambda / 2$ lang)
-* Benötigt ein spezielles Anpassglied, da sie nicht den richtigen Speisewiderstand hat
+* Au lieu de connecter le câble d’antenne au centre du dipôle, on le branche à une extrémité
+* Forme courante : dipôle demi-onde alimenté en bout ($\lambda / 2$ de long)
+* Nécessite un circuit d’adaptation spécial, car son impédance d’alimentation n’est pas adaptée
 </right>
 <note>
-* Vorteil: Anschluss der Speiseleitung nicht am Mittelpunkt, sondern an einem Ende
-* Ein Teil der Speiseleitung wird oft als Gegengewicht genutzt $\rightarrow$ kann Störungen verursachen
-* Vermeidbar z.B. durch ein $\lambda / 4$-Radial als Gegengewicht, gute Erdverbindung oder eine Mantelwellensperre
-* Anpassglieder gehören schon zum Stoff von HB3 und werden im HB9-Kurs noch vertieft behandelt
+* Avantage : connexion de la ligne d’alimentation non pas au centre, mais à une extrémité
+* Une partie de la ligne d’alimentation est souvent utilisée comme contrepoids $\rightarrow$ peut causer des perturbations
+* Évitable, par exemple, par un radial $\lambda / 4$ comme contrepoids, une bonne mise à la terre ou un self de mode commun
+* Le circuit d’adaptation fait partie de la classe E
 </note>
 
 ---
@@ -20,11 +18,11 @@
 
 ---
 
-* Im Kurzwellenbereich oft besonders lang, im VHF/UHF-Bereich unüblich
-* Endgespeiste Antenne mit Draht länger als $\lambda$: *Langdraht-Antenne*
+* En ondes courtes, souvent très long ; dans les bandes VHF/UHF, peu courant
+* Antenne alimentée en bout avec un fil plus long que $\lambda$ : *antenne filaire*
 
 <note>
-Der Begriff wird manchmal auch fälschlicherweise für den endgespeisten Halbwellendipol benutzt, obwohl dieser kürzer als $\lambda$ ist
+Le terme est parfois utilisé à tort pour désigner le dipôle demi-onde alimenté en bout, bien que celui-ci soit plus court que $\lambda$
 </note>
 
 ---

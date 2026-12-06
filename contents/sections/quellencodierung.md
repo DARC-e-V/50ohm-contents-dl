@@ -1,13 +1,13 @@
-Die Hauptaufgabe der digitalen Übertragung ist es, Informationen von einer Quelle (Sender) zu einer oder mehreren Senken (Empfänger) zu übermitteln. Dabei soll das Frequenzspektrum möglichst effizient genutzt werden. Dies erreicht man durch die Kompression der Nutzdaten, die sogenannte Quellencodierung. Dabei werden Redundanzen (z. B. Wiederholungen) oder Irrelevanzen (weniger wichtige Informationsteile) aus dem Datenstrom entfernt. Das reduziert die zu übertragende Datenmenge der Nachricht.
+La tâche principale de la transmission numérique est de transmettre des informations d'une source (émetteur) vers une ou plusieurs destinations (récepteurs). Dans ce processus, le spectre de fréquences doit être utilisé de manière aussi efficace que possible. Cela est rendu possible par la compression des données utiles, appelée codage de source. Cette méthode permet d'éliminer les redondances (par exemple, les répétitions) ou les éléments non pertinents (parties d'information moins importantes) du flux de données. Cela réduit la quantité de données à transmettre.
 
 <indepth>
-Zum Beispiel sind MP3 für Musik, JPEG für Bilder sowie MPEG-4 für Videos bekannte Verfahren zur Kompression der Datenmenge, welche auch als *Codecs* bezeichnet werden. Im Amateurfunk wird z. B. bei FreeDV oder M17 der patentfreie Codec2 verwendet, welcher auf verständliche Übertragung menschlicher Sprache bei niedrigen Bitraten spezialisiert ist.
+Par exemple, les formats MP3 pour la musique, JPEG pour les images et MPEG-4 pour les vidéos sont des procédés connus de compression des données, également appelés *codecs*. En radioamateurisme, le codec2, libre de droits, est utilisé par exemple dans FreeDV ou M17. Ce codec est spécialisé dans la transmission compréhensible de la voix humaine à des débits binaires faibles.
 </indepth>
 
 <margin>
 [picture:675:quellencodierer:Quellencodierer]
 </margin>
 
-Abbildung [ref:quellencodierer] zeigt ein Symbol für einen Quellencodierer. Der Block stellt dar, dass die Menge an Information reduziert wird.
+L'illustration [ref:quellencodierer] montre un symbole de codeur de source. Le bloc représente la réduction de la quantité d'information.
 
 [question:AE408]

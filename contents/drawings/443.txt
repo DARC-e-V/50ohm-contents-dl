@@ -1,11 +1,11 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung:
-Schaltbild mit zwei parallelen Horizontalleitungen, zwei senkrechten Verbindungen, vier nummerierten Kreisen (1–4) und einem quadratischen Symbol mit Dreieck, beschriftet „PA“, sowie den Randtexten „zum Netzteil“ links und „zum TX“ rechts.
+1) Résumé court :
+Schéma électrique avec deux lignes horizontales parallèles, deux liaisons verticales, quatre cercles numérotés (1 à 4) et un symbole carré avec un triangle, étiqueté « PA », ainsi que les textes en bordure « vers l’alimentation » à gauche et « vers l’émetteur » à droite.
 
-2) Detaillierte Beschreibung:
-- Links steht vertikal der Text „zum Netzteil“, rechts vertikal „zum TX“.
-- Oben verläuft eine horizontale Leitung von einem offenen Anschlusskreis links zu einem offenen Anschlusskreis rechts. Auf dieser Leitung sind zwei ausgefüllte Verbindungspunkte (Knoten) eingezeichnet: einer nahe links, einer etwa in der Mitte. Zwischen dem linken Knoten und dem mittleren Knoten liegt ein Kreis mit der Ziffer „2“. Zwischen dem mittleren Knoten und dem rechten offenen Anschluss liegt ein Kreis mit der Ziffer „4“.
-- Unten verläuft parallel eine zweite horizontale Leitung, ebenfalls mit offenen Anschlusskreisen links und rechts. Auf ihr befinden sich ein ausgefüllter Verbindungspunkt nahe links und ein weiterer in der Mitte.
-- Eine linke senkrechte Verbindung verbindet die oberen und unteren Knoten nahe der linken Seite; auf dieser Senkrechten sitzt ein Kreis mit der Ziffer „1“.
-- Eine mittige senkrechte Verbindung verbindet die mittleren Knoten der oberen und unteren Leitung; von oben nach unten befinden sich darauf: ein Kreis mit der Ziffer „3“, darunter ein Quadrat mit einem nach rechts zeigenden Dreieck darin, daneben die Beschriftung „PA“, darunter die Verbindung zum unteren Knoten.
+2) Description détaillée :
+- À gauche, le texte « vers l’alimentation » est écrit verticalement, à droite, « vers l’émetteur » est écrit verticalement.
+- En haut, une ligne horizontale relie un cercle de connexion ouvert à gauche à un cercle de connexion ouvert à droite. Sur cette ligne se trouvent deux points de connexion remplis (nœuds) : un près de la gauche, un environ au milieu. Entre le nœud de gauche et le nœud central se trouve un cercle avec le chiffre « 2 ». Entre le nœud central et le cercle de connexion ouvert à droite se trouve un cercle avec le chiffre « 4 ».
+- En bas, une deuxième ligne horizontale parallèle relie également des cercles de connexion ouverts à gauche et à droite. Sur cette ligne se trouvent un point de connexion rempli près de la gauche et un autre au milieu.
+- Une liaison verticale à gauche relie les nœuds supérieurs et inférieurs près du côté gauche ; sur cette liaison verticale se trouve un cercle avec le chiffre « 1 ».
+- Une liaison verticale centrale relie les nœuds centraux des lignes supérieure et inférieure ; de haut en bas, on y trouve : un cercle avec le chiffre « 3 », puis un carré avec un triangle pointant vers la droite à l’intérieur, à côté de l’étiquette « PA », puis la liaison vers le nœud inférieur.

@@ -1,35 +1,26 @@
-Im Gegensatz zur Sprachübertragung benötigen viele digitale Übertragungsverfahren (Digimodes) nur eine sehr geringe Bandbreite. Während Sprachsignale in SSB typischerweise eine Bandbreite von etwa $\qty{2,4}{\kilo\hertz}$ beanspruchen, kommen Digimodes mit deutlich schmaleren Frequenzbereichen aus. So benötigt beispielsweise BPSK31 nur etwa $\qty{31,25}{\hertz}$ Bandbreite, während FT8 mit rund $\qty{50}{\hertz}$ auskommt. Die bei Digimodes erzeugten Signale werden auf Kurzwelle üblicherweise ebenfalls in SSB moduliert. Die HF-Bandbreite des ausgestrahlten Signals entspricht dann genau der NF-Bandbreite des Digimodes.
+Contrairement à la transmission vocale, de nombreux modes de transmission numériques (digimodes) n’utilisent qu’une bande passante très faible. Alors que les signaux vocaux en SSB occupent généralement une largeur de bande d’environ $\qty{2,4}{\kilo\hertz}$, les digimodes se contentent de plages de fréquences bien plus étroites. Par exemple, le BPSK31 n’a besoin que d’environ $\qty{31,25}{\hertz}$ de bande passante, tandis que le FT8 utilise environ $\qty{50}{\hertz}$. Les signaux générés par les digimodes sont également modulés en SSB sur ondes courtes. La largeur de bande HF du signal émis correspond alors exactement à la largeur de bande BF du digimode.
 
 [question:EE402]
 [question:EE403]
 
-Innerhalb der üblichen SSB-Empfangsbandbreite von etwa $\qty{2,4}{\kilo\hertz}$ können mehrere solcher schmalbandigen Digimode-Signale gleichzeitig empfangen werden.
+Dans la largeur de bande de réception SSB habituelle d’environ $\qty{2,4}{\kilo\hertz}$, plusieurs de ces signaux de digimodes à bande étroite peuvent être reçus simultanément.
 
 <margin>
-[picture:718:e_digimode_ssb_empfang_mehrerer_digimodes:Wasserfalldiagramm vom Empfang von mehreren Digimode-Signalen innerhalb der SSB-Bandbreite von 2,4 kHz. Jede Spalte ist die Übertragung eines anderen Signals]
+[picture:718:e_digimode_ssb_empfang_mehrerer_digimodes:Diagramme en cascade de la réception de plusieurs signaux de digimodes dans la largeur de bande SSB de 2,4 kHz. Chaque colonne représente la transmission d’un signal différent]
 </margin>
 
 [question:EE404]
 
-Rein rechnerisch lassen sich in einer $\qty{2,4}{\kilo\hertz}$-SSB-Bandbreite bis zu 48 FT8-Signale ($\frac{\qty{2400}{\hertz}}{\qty{50}{\hertz}}$) oder sogar bis zu 76 BPSK31-Signale ($\frac{\qty{2400}{\hertz}}{\qty{31,25}{\hertz}}$) unterbringen. Am Computer kann anschließend entweder gezielt ein einzelnes Digimode-Signal ausgewählt oder – je nach Software – auch eine Vielzahl dieser Signale gleichzeitig dekodiert werden. Genau diese hohe spektrale Effizienz macht schmalbandige Digimodes besonders attraktiv für den Amateurfunkbetrieb.
+D’un point de vue purement théorique, il est possible d’intégrer jusqu’à 48 signaux FT8 ($\frac{\qty{2400}{\hertz}}{\qty{50}{\hertz}}$) ou même jusqu’à 76 signaux BPSK31 ($\frac{\qty{2400}{\hertz}}{\qty{31,25}{\hertz}}$) dans une largeur de bande SSB de $\qty{2,4}{\kilo\hertz}$. Sur un ordinateur, il est ensuite possible de sélectionner un signal de digimode spécifique ou, selon le logiciel, de décoder simultanément un grand nombre de ces signaux. C’est précisément cette efficacité spectrale élevée qui rend les digimodes à bande étroite particulièrement attrayants pour le radioamateurisme.
 
 ---
 
-Slow-Scan Television (SSTV) bezeichnet die Übertragung von Standbildern mithilfe digitalisierte Bilddaten. Dabei werden Bilder zeilenweise übertragen, was eine vergleichsweise geringe Übertragungsgeschwindigkeit erlaubt. Es existieren verschiedene SSTV-Verfahren, die sich unter anderem in Auflösung, Farbtiefe und Übertragungsdauer unterscheiden. Ein wesentlicher Vorteil von SSTV ist die geringe benötigte Bandbreite: Sie liegt typischerweise unter $\qty{3}{\kilo\hertz}$ und entspricht damit in etwa der Bandbreite eines SSB-Sprachsignals. Dadurch kann SSTV auch in den Kurzwellenbändern eingesetzt werden und ist besonders für weltweite Bildübertragungen im Amateurfunk geeignet. Abbildung [ref:e_digimode_ssb_sstv] zeigt ein Typisches SSTV-Bild.
+La télévision à balayage lent (SSTV) désigne la transmission d’images fixes à l’aide de données d’image numérisées. Les images sont transmises ligne par ligne, ce qui permet une vitesse de transmission relativement faible. Il existe différents procédés SSTV qui se distinguent notamment par leur résolution, leur profondeur de couleur et leur durée de transmission. Un avantage majeur de la SSTV est sa faible largeur de bande requise : elle est généralement inférieure à $\qty{3}{\kilo\hertz}$ et correspond ainsi à peu près à la largeur de bande d’un signal vocal en SSB. Cela permet d’utiliser la SSTV sur les bandes HF et de réaliser des transmissions d’images à l’échelle mondiale dans le cadre du radioamateurisme. La figure [ref:e_digimode_ssb_sstv] montre une image SSTV typique.
 
-Im Gegensatz dazu steht Amateur Television (ATV), bei dem Bewegtbilder – also echtes Fernsehen – übertragen werden. Aufgrund der deutlich höheren Informationsmenge erfordert ATV eine wesentlich größere Bandbreite, typischerweise mehrere Megahertz, oft $\qty{6}{\mega\hertz}$ oder mehr. Aus diesem Grund ist ATV auf den Kurzwellenbändern nicht realisierbar und wird erst in höheren Frequenzbereichen eingesetzt, meist ab dem $\qty{70}{\centi\meter}$-Band aufwärts oder z.B. im $\unit{\giga\hertz}$-Bereich über QO-100. Dort stehen ausreichend breite Frequenzbereiche zur Verfügung, um die für Bewegtbildübertragungen notwendige Bandbreite bereitzustellen.
-
-<law>
-Fernsehen (ATV/SSTV) ist gemäss [VNV Art. 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45) nur für HB9-er zulässig ist.
-</law>
+À l’inverse, la télévision amateur (ATV) transmet des images animées, c’est-à-dire de la télévision proprement dite. En raison de la quantité d’informations bien plus importante, l’ATV nécessite une largeur de bande bien plus grande, typiquement de plusieurs mégahertz, souvent $\qty{6}{\mega\hertz}$ ou plus. C’est pourquoi l’ATV n’est pas réalisable sur les bandes HF et n’est utilisé qu’à des fréquences plus élevées, généralement à partir de la bande de $\qty{70}{\centi\meter}$ ou, par exemple, dans la gamme des $\unit{\giga\hertz}$ via QO-100. C’est là que des plages de fréquences suffisamment larges sont disponibles pour fournir la largeur de bande nécessaire aux transmissions d’images animées.
 
 [question:EE415]
 
 <margin>
-[photo:84:e_digimode_ssb_sstv:Bestätigung eines SSTV Verbindung an F1BIB von ON1GA mit dem RST 575 und zusätzlich dem ursprünglich empfangenen Bild]
+[photo:84:e_digimode_ssb_sstv:Confirmation d’une liaison SSTV avec F1BIB depuis ON1GA avec un RST 575 et en plus l’image reçue à l’origine]
 </margin>
-
-<indepth>
-Bei ATV wird heute DVB-T eingesetzt. 
-Eine Amateurfunkvereinugung, die sich intensiv mit ATV befasst ist neben einer kleinen Gruppe HB9-er um HB9ATV und HB9TV der British Amateur Television Club  [BATC](https://batc.org.uk/)
-</indepth>

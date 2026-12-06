@@ -1,11 +1,11 @@
-Änderung beim Namen oder bei der Anschrift sind nachträglich, also nachdem die Änderung vollzogen wurde, der BNetzA mitzuteilen - aber dann unverzüglich. Damit die BNetzA einen jederzeit per Post erreichen kann, muss die Behörde stets die aktuelle Anschrift kennen.
+Les changements de nom ou d’adresse doivent être signalés à l’Agence fédérale des réseaux (BNetzA) après leur réalisation, mais sans délai. Pour que l’Agence puisse toujours être jointe par courrier, elle doit disposer en permanence de l’adresse actuelle.
 
 [question:VD113]
 
-Wenn man sich nicht sicher ist, ob man den Namen eines deutschen Funkpartners richtig verstanden hat, kann man auf der Internetseite der BNetzA nach dem Rufzeichen suchen. Dort bekommt man neben dem Rufzeichen den Namen angezeigt. Ebenfalls wird die Anschrift angezeigt, sofern der Funkamateur keinen Widerspruch gegen die Veröffentlichung eingelegt hat. Dieselben Informationen finden sich auch in der Rufzeichenliste, die als PDF-Dokument heruntergeladen werden kann.
+Si l’on n’est pas certain d’avoir bien compris le nom d’un partenaire radio allemand, on peut rechercher son indicatif d’appel sur le site internet de l’Agence fédérale des réseaux. On y obtient, en plus de l’indicatif, le nom affiché. L’adresse est également indiquée, à condition que le radioamateur n’ait pas fait opposition à sa publication. Les mêmes informations se trouvent également dans la liste des indicatifs d’appel, disponible en téléchargement au format PDF.
 
-Als kleine Aufgabe kann man nach einem bekannten Rufzeichen in beiden Quellen suchen:
-* [Online-Suche nach Rufzeichen](https://50ohm.de/rza)
-* [Rufzeichenliste als PDF-Dokument](https://50ohm.de/rzl)
+Pour s’entraîner, on peut rechercher un indicatif connu dans les deux sources :
+* [Recherche en ligne d’indicatifs d’appel](https://50ohm.de/rza)
+* [Liste des indicatifs d’appel au format PDF](https://50ohm.de/rzl)
 
 [question:VD114]

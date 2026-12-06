@@ -1,66 +1,66 @@
-* Das Hamnet, das Netzwerk nur für Funkamateure, basiert auf dem Internet-Protokoll (IP).
-* Deswegen kann man das Hamnet mit der gleichen Software, die auch für das Internet verwendet wird, nutzen.
-* Im einfachsten Fall ist das ein Webbrowser.
+* Le Hamnet, le réseau réservé aux radioamateurs, repose sur le protocole Internet (IP).
+* C'est pourquoi on peut utiliser le Hamnet avec les mêmes logiciels que ceux employés pour Internet.
+* Dans le cas le plus simple, il s'agit d'un navigateur web.
 
 ---
 
-* Das Internet-Protokoll (IP) weist den beteiligten Computern IP-Adressen zu, damit sie sich gegenseitig erreichen können.
-* IP-Adressen werden als vier Dezimalzahlen mit einem Punkt dazwischen geschrieben. Beispiel: 141.17.5.18
-* Jede Dezimalzahl hat eine Länge von 8 Bit, deswegen ist die größtmögliche Zahl 255 (binär: 11111111).
+* Le protocole Internet (IP) attribue aux ordinateurs concernés des adresses IP afin qu'ils puissent se joindre mutuellement.
+* Les adresses IP s'écrivent sous la forme de quatre nombres décimaux séparés par des points. Exemple : 141.17.5.18
+* Chaque nombre décimal a une longueur de 8 bits, c'est pourquoi le nombre maximal possible est 255 (binaire : 11111111).
 
 <note>
-Es existieren die Versionen IPv4 und IPv6. Wir befassen uns hier mit der Version 4.
+Il existe les versions IPv4 et IPv6. Ici, nous nous concentrons sur la version 4.
 </note>
 
 ---
 
-* IP-Adressen sind in einen Netz- und einen Hostanteil aufgeteilt.
-* Bei allen Computern, die sich im selben Netzwerk befinden, ist der Anfang der IP-Adressen gleich, diesen Anfang nennt man Netzanteil.
-* Der Netzanteil ist unterschiedlich groß, je nachdem wie viele Computer (Hosts) im Netzwerk verwaltet werden sollen.
+* Les adresses IP sont divisées en une partie réseau et une partie hôte.
+* Pour tous les ordinateurs situés dans le même réseau, le début des adresses IP est identique ; cette partie initiale est appelée partie réseau.
+* La taille de la partie réseau varie selon le nombre d'ordinateurs (hôtes) à gérer dans le réseau.
 
 ---
 
-Beispiele:
+Exemples :
 
-     *10*.100.234.22 (kleiner Netzanteil, großer Hostanteil)
+     *10*.100.234.22 (petite partie réseau, grande partie hôte)
      
-     *192.168.1*.252 (großer Netzanteil, kleiner Hostanteil)
+     *192.168.1*.252 (grande partie réseau, petite partie hôte)
      
-Dieses Prinzip kennt man vom Telefonnetz. Die großen Städte haben kürzere Vorwahlen als kleine Städte.
+Ce principe est similaire à celui du réseau téléphonique. Les grandes villes ont des préfixes plus courts que les petites villes.
 
 ---
 
-[picture:699:netzmaske:IPv4-Adresse und Netzmaske in Dezimal- und Dualschreibweise]
+[picture:699:netzmaske:Adresse IPv4 et masque de sous-réseau en notation décimale et binaire]
 
-* Eine Subnetzmaske gibt die Aufteilung einer IP-Adresse in Netz- und Hostanteil an, indem sie alle Bits des Netzanteils als 1 darstellt.
+* Un masque de sous-réseau indique la division d'une adresse IP en partie réseau et partie hôte en représentant tous les bits de la partie réseau par des 1.
 
 ---
 
-* Es zwei Möglichkeiten dieses niederzuschreiben, Beispiel für einen Netzanteil von 24:
-* 255.255.255.0, was binär 11111111.11111111.11111111.00000000 ist.
-* Die Schreibweise mit dem Schrägstrich, zum Beispiel 192.168.111.90/24
+* Il existe deux façons de l'écrire, exemple pour une partie réseau de 24 :
+* 255.255.255.0, ce qui correspond en binaire à 11111111.11111111.11111111.00000000.
+* La notation avec une barre oblique, par exemple 192.168.111.90/24
 
 <note>
-Die Zahl hinter dem Schrägstrich gibt die Anzahl der Einsen in der Subnetzmaske an.
+Le nombre après la barre oblique indique le nombre de 1 dans le masque de sous-réseau.
 </note>
 
 ---
 
-[picture:706:netzwerk:Ausschnitt aus einer Netzwerk-Infrastruktur]
+[picture:706:netzwerk:Extrait d'une infrastructure réseau]
 
-* Netzwerkgeräte können nur innerhalb ihres eigenen lokalen Netzwerks direkt miteinander kommunizieren.
+* Les appareils réseau ne peuvent communiquer directement entre eux que s'ils appartiennent au même réseau local.
 
---- data-transition="none"
+--- data-transition=« none »
 
-[picture:706:netzwerk:Ausschnitt aus einer Netzwerk-Infrastruktur]
+[picture:706:netzwerk:Extrait d'une infrastructure réseau]
 
-* Man erkennt sie daran, dass sich aus ihrer eigenen IP-Adresse und Subnetzmaske derselbe Netzanteil ergibt wie beim Partner.
+* On les reconnaît au fait que la partie réseau de leur propre adresse IP et de leur masque de sous-réseau est identique à celle du partenaire.
 
---- data-transition="none"
+--- data-transition=« none »
 
-[picture:706:netzwerk:Ausschnitt aus einer Netzwerk-Infrastruktur]
+[picture:706:netzwerk:Extrait d'une infrastructure réseau]
 
-* In allen anderen Fällen schicken sie die Daten an einen Router. Das ist eine Zwischenstation, die zwei oder mehr Netzwerke miteinander verbindet, um die Datenpakete weiterzuleiten.
+* Dans tous les autres cas, ils envoient les paquets de données à un routeur. Il s'agit d'une station intermédiaire qui relie deux réseaux ou plus pour acheminer les paquets de données.
 
 ---
 [question:EE412]

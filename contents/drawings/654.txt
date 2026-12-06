@@ -1,6 +1,6 @@
-1) Kurzbeschreibung: Grafik mit farblich gruppierten Großbuchstaben und Ziffern, beschriftet mit „Präfix“, „Numeral“ und „Suffix“.
+1) Description courte : Graphique avec des lettres majuscules et des chiffres regroupés par couleur, étiquetés « Préfixe », « Numéral » et « Suffixe ».
 
-2) Ausführliche Beschreibung: Auf weißem Hintergrund sind drei Gruppen von Schriftzeichen angeordnet. Links stehen grüne Buchstaben, darunter steht in Grün „Präfix“. In der Mitte stehen orangefarbene Ziffern, darunter steht in Orange „Numeral“. Rechts stehen blaue Buchstaben, darunter steht in Blau „Suffix“. Von oben nach unten:
-Zeile 1 – links „K“ (grün), in der Mitte „4“ (orange), rechts „E A X“ (blau)
-Zeile 2 – links „W Z“ (grün), in der Mitte „6“ (orange), rechts „Y“ (blau)
-Zeile 3 – links „D L“ (grün), in der Mitte „1“ (orange), rechts „F L O“ (blau)
+2) Description détaillée : Sur fond blanc, trois groupes de caractères sont disposés. À gauche, des lettres vertes sont affichées, avec en dessous, en vert, « Préfixe ». Au centre, des chiffres orange sont affichés, avec en dessous, en orange, « Numéral ». À droite, des lettres bleues sont affichées, avec en dessous, en bleu, « Suffixe ». De haut en bas :
+Ligne 1 – à gauche « K » (vert), au centre « 4 » (orange), à droite « E A X » (bleu)
+Ligne 2 – à gauche « W Z » (vert), au centre « 6 » (orange), à droite « Y » (bleu)
+Ligne 3 – à gauche « D L » (vert), au centre « 1 » (orange), à droite « F L O » (bleu)

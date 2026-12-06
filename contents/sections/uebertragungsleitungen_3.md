@@ -1,42 +1,42 @@
-Im Abschnitt [sec:uebertragungsleitungen_2] haben wir bereits die Paralleldraht-Speiseleitung, auch Hühnerleiter genannt, kennengelernt (vgl. Abbildung [ref:a_huenerleiter]). Diese besteht aus zwei parallel verlaufenden Leitern. Zweidrahtleitungen verhalten sich, sofern sie symmetrisch gespeist und belastet werden, auch hinsichtlich ihrer Strom- und Spannungsverteilung symmetrisch. Das bedeutet, dass Strom und Spannung an einer bestimmten Stelle auf beiden Leitern jeweils den gleichen Betrag, aber entgegengesetzte Vorzeichen besitzen, wie in Abbildung [ref:a_zweidrahtleitung] dargestellt.
+Dans la classe E, nous avons déjà fait connaissance avec la ligne d’alimentation bifilaire, également appelée ligne bifilaire (voir figure [ref:a_huenerleiter]). Elle est composée de deux conducteurs parallèles. Les lignes bifilaires, lorsqu’elles sont alimentées et chargées de manière symétrique, se comportent également de façon symétrique en ce qui concerne la répartition du courant et de la tension. Cela signifie que le courant et la tension en un point donné sur les deux conducteurs ont la même valeur absolue, mais des signes opposés, comme illustré à la figure [ref:a_zweidrahtleitung].
 
 <margin>
-[photo:324:a_huenerleiter:Hühnerleiter, auch als Zweidrahtleitung bezeichnet]
+[photo:324:a_huenerleiter:Ligne bifilaire, également appelée ligne bifilaire]
 </margin>
 
-Die Ströme auf den beiden Leitern fließen damit zu jedem Zeitpunkt in entgegengesetzte Richtungen. Man spricht von *Gegentaktströmen*. Die von den beiden Leitern erzeugten elektromagnetischen Felder wirken dadurch in größerer Entfernung weitgehend gegeneinander und heben sich zum großen Teil auf. Eine symmetrisch betriebene Zweidrahtleitung strahlt daher nur wenig ab.
+Les courants circulant sur les deux conducteurs sont donc toujours de sens opposés à tout moment. On parle alors de *courants en mode différentiel*. Les champs électromagnétiques générés par les deux conducteurs s’annulent donc en grande partie à distance, car ils agissent en opposition. Une ligne bifilaire exploitée de manière symétrique rayonne donc très peu.
 
 <margin>
-[picture:1107:a_zweidrahtleitung:Strom- und Spannungsverteilung an einer Zweidrahtleitung]
+[picture:1107:a_zweidrahtleitung:Répartition du courant et de la tension sur une ligne bifilaire]
 </margin>
 
-Ist die Speiseleitung dagegen nicht vollständig symmetrisch, können zusätzlich *Gleichtaktströme* auftreten. Dabei fließt ein Teil des Stroms auf beiden Leitern in die gleiche Richtung. Die von diesen Strömen erzeugten Felder heben sich nicht gegenseitig auf. Die Speiseleitung kann dann selbst wie eine Antenne wirken und Hochfrequenzenergie abstrahlen. Solche Gleichtaktanteile können beispielsweise entstehen, wenn ein Dipol nicht exakt symmetrisch aufgebaut ist, eine unsymmetrische Antenne oder Last angeschlossen wird oder der Übergang zwischen einer symmetrischen Antenne und einer unsymmetrischen Speiseleitung nicht durch einen geeigneten Balun beziehungsweise eine Mantelwellensperre entkoppelt wird.
+Si la ligne d’alimentation n’est pas parfaitement symétrique, des *courants en mode commun* peuvent apparaître en plus. Dans ce cas, une partie du courant circule dans le même sens sur les deux conducteurs. Les champs générés par ces courants ne s’annulent pas mutuellement. La ligne d’alimentation peut alors agir comme une antenne et rayonner de l’énergie haute fréquence. De telles composantes en mode commun peuvent par exemple survenir si un dipôle n’est pas construit de manière parfaitement symétrique, si une antenne ou une charge asymétrique est connectée, ou si la transition entre une antenne symétrique et une ligne d’alimentation asymétrique n’est pas découplée par un balun ou une self de mode commun approprié.
 
 [question:AG312]
 
-Besonders im Nahfeld anderer Leitungen oder elektrischer Geräte kann zudem eine stärkere elektromagnetische Kopplung auftreten. Deshalb werden Speiseleitungen innerhalb von Gebäuden üblicherweise geschirmt ausgeführt, beispielsweise als Koaxialkabel. Bei einem Koaxialkabel befinden sich die elektromagnetischen Felder des Gegentakts weitgehend zwischen Innenleiter und Schirm. Dadurch werden sowohl die Abstrahlung der Speiseleitung als auch die Einkopplung äußerer Störungen reduziert.
+Dans le champ proche d’autres lignes ou appareils électriques, une forte couplage électromagnétique peut également se produire. C’est pourquoi les lignes d’alimentation à l’intérieur des bâtiments sont généralement blindées, par exemple sous forme de câble coaxial. Dans un câble coaxial, les champs électromagnétiques du mode différentiel se trouvent principalement entre le conducteur intérieur et le blindage. Cela réduit à la fois le rayonnement de la ligne d’alimentation et l’injection de perturbations extérieures.
 
 [question:AG301]
 
-Als geschirmtes Kabel bietet sich das Koaxialkabel an, welches wir in den Abschnitten [sec:uebertragungsleitungen] und [sec:uebertragungsleitungen_2] bereits kennengelernt haben. Koaxialkabel gibt es in verschiedensten Ausführungen. In der folgenden Frage werden die *Hochfrequenzeigenschaften* von Koaxialkabeln, also deren elektrischen Eigenschaften hinsichtlich hoher Frequenzen betrachtet. Dies sind im Wesentlichen:
+Le câble coaxial, qui est également une ligne blindée, est une solution pratique. Il existe en différentes versions. Dans la question suivante, nous examinerons les *propriétés haute fréquence* des câbles coaxiaux, c’est-à-dire leurs caractéristiques électriques à haute fréquence. Il s’agit principalement de :
 
-* der Wellenwiderstand,
-* die Kabeldämpfung und der
-* Verkürzungsfaktor,
+* l’impédance caractéristique,
+* l’affaiblissement du câble et le
+* facteur de vélocité,
 
-den wir gleich näher betrachten. Der Biegeradius hingegen ist eine mechanische Eigenschaft, die angibt, wie eng das Kabel in einer Kurve verlegt werden darf. Die Rückflussdämpfung gibt an, wieviele Reflexionen vorhanden sind, was von der an einer Leitung angeschlossenen Last abhängt und somit keine Kabeleigenschaft ist.
+que nous allons examiner de plus près. Le rayon de courbure, en revanche, est une propriété mécanique indiquant à quel point le câble peut être plié serré. La perte de retour indique le nombre de réflexions présentes, ce qui dépend de la charge connectée à la ligne et n’est donc pas une propriété du câble.
 
 [question:AG303]
 
-Der Verkürzungsfaktor ergibt sich durch das zwischen Innen- und Außenleiter befindliche Dielektrikum. In diesem befindet sich der Großteil der elektromagnetischen Welle, die durch das Kabel geleitet wird. Die Wahl des Dielektrikums bestimmt, wie schnell sich eine Welle durch das Kabel fortpflanzen kann. Die Ausbreitungsgeschwindigkeit im Koaxialkabel liegt unter der Lichtgeschwindigkeit im Freiraum. Übliche Materialien für das Dielektrikum sind Polyethylen (PE) und Teflon (PTFE). Durch Aufschäumung entsteht gewissermaßen eine Mischung mit Luft, bei der die Kabeldämpfung geringer ausfällt.
+Le facteur de vélocité est déterminé par le diélectrique situé entre le conducteur intérieur et le conducteur extérieur. C’est dans ce matériau que se propage principalement l’onde électromagnétique transmise par le câble. Le choix du diélectrique détermine la vitesse à laquelle une onde se propage dans le câble. La vitesse de propagation dans le câble coaxial est inférieure à la vitesse de la lumière dans l’espace libre. Les matériaux diélectriques courants sont le polyéthylène (PE) et le téflon (PTFE). Une mousse permet de créer un mélange avec de l’air, réduisant ainsi l’affaiblissement du câble.
 
 [question:AG314]
 [question:AG302]
 
-Die durch das Dielektrikum reduzierte Ausbreitungsgeschwindigkeit schlägt sich im Verkürzungsfaktor nieder, der angibt, auf welche Länge ein Kabel mechanisch gekürzt werden muss, damit es elektrisch eine bestimmte Länge aufweist (also z. B. eine viertel Wellenlänge lang ist). Für den Verkürzungsfaktor finden wir in der Formelsammlung folgenden Zusammenhang:
+La vitesse de propagation réduite par le diélectrique se reflète dans le facteur de vélocité, qui indique de combien un câble doit être raccourci mécaniquement pour avoir une longueur électrique donnée (par exemple, un quart de longueur d’onde). Dans le recueil de formules, nous trouvons la relation suivante pour le facteur de vélocité :
 
 $k_\mathrm{v} = \frac{L_\mathrm{G}}{L_\mathrm{E}} = \frac{1}{\sqrt{\epsilon_\mathrm{r}}}$
 
-Hierbei ist $k_\mathrm{v}$ der Verkürzungsfaktor, $L_\mathrm{G}$ die geometrische ("mechanische") Länge, und $L_\mathrm{E}$ die elektrische Länge. Die relative Dielektrizitätszahl $\epsilon_\mathrm{r}$ ist abhängig vom eingesetzten Dielektrikum. Für nicht-geschäumtes Polyethylen (PE) können wir der Formelsammlung eine Dielektrizitätszahl von $\num{2,29}$ entnehmen.
+Ici, $k_\mathrm{v}$ est le facteur de vélocité, $L_\mathrm{G}$ la longueur géométrique (« mécanique »), et $L_\mathrm{E}$ la longueur électrique. La permittivité relative $\epsilon_\mathrm{r}$ dépend du diélectrique utilisé. Pour le polyéthylène non expansé (PE), on peut trouver dans le recueil de formules une permittivité relative de $\num{2,29}$.
 
 [question:AG317]

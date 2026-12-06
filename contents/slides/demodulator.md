@@ -1,19 +1,19 @@
-## Demodulation von Signalen
+## Démodulation des signaux
 
-* Demodulation wandelt ein moduliertes HF-Signal in ein hörbares NF-Signal um  
-* Abhängig von der verwendeten Modulation wird ein passendes Demodulationsverfahren gewählt  
-* Ziel: Wiederherstellung der ursprünglichen NF
+* La démodulation convertit un signal HF modulé en un signal BF audible
+* Selon le type de modulation utilisé, une méthode de démodulation adaptée est choisie
+* Objectif : restaurer le signal BF d'origine
 
 ---
-### AM-Demodulation
+### Démodulation AM
 
 <left>
-[picture:141:demodulator_huellkurvendemodulator_am:Hüllkurvendemodulator zur Demodulation von AM-Signalen]
+[picture:141:demodulator_huellkurvendemodulator_am:Démodulateur à enveloppe pour la démodulation des signaux AM]
 </left>
 <right>
-* AM-Signale werden mit einem Hüllkurvendemodulator verarbeitet  
-* HF-Signal wird über einen Schwingkreis selektiert und gleichgerichtet  
-* Kondensator lädt auf $\rightarrow$ Widerstand entlädt mit definierter Zeitkonstante
+* Les signaux AM sont traités par un démodulateur à enveloppe
+* Le signal HF est sélectionné via un circuit oscillant et redressé
+* Le condensateur se charge $\rightarrow$ la résistance se décharge avec une constante de temps définie
 </right>
 
 ---
@@ -23,35 +23,35 @@
 ---
 
 <left>
-[picture:607:demodulator_huellkurvendemodulator_am_2:Hüllkurvendemodulator mit ZF-Eingangssignal]
+[picture:607:demodulator_huellkurvendemodulator_am_2:Démodulateur à enveloppe avec signal d'entrée FI]
 
-[picture:146:demodulator_huellkurvendemodulator_am_abbx:Demoduliertes Signal am Punkt X]
+[picture:146:demodulator_huellkurvendemodulator_am_abbx:Signal démodulé au point X]
 </left>
 <right>
-* Anschluss X: Anzeige der gleichgerichteten Spitzenspannung  
-* Leichter Abfall der Spannung durch parallele Entladung  
-* Hüllkurve entspricht der aufmodulierten NF, überlagert mit einem Sägezahnsignal  
-* Nachfilterung entfernt den Trägeranteil
+* Point X : affichage de la tension de crête redressée
+* Légère baisse de la tension due à la décharge parallèle
+* L'enveloppe correspond à la BF modulée, superposée à un signal en dents de scie
+* Un filtrage ultérieur élimine la composante porteuse
 </right>
 
 ---
 
 [question:AD502]
 
---- style="font-size: smaller;"
-### FM-Demodulation
+--- style=« font-size: smaller; »
+### Démodulation FM
 
 <left>
-[picture:841:demodulator_flankendiskriminator:Schwingkreis als Flankendiskriminator]
+[picture:841:demodulator_flankendiskriminator:Circuit oscillant utilisé comme discriminateur de flanc]
 
-[picture:149:demodulator_flankendiskriminator_schaltung:FM-Flankendiskriminator]
+[picture:149:demodulator_flankendiskriminator_schaltung:Discriminateur de flanc FM]
 </left>
 <right>
-* FM-Demodulation mittels Flankendiskriminator  
-* Signal aus der Zwischenfrequenz läuft in einen Schwingkreis  
-* Schwingkreis: Resonanzfrequenz $f_\text{res}$ leicht versetzt zu $f_\text{ZF}$
-* Frequenzänderungen werden in Amplitudenänderungen umgewandelt  
-* Nachgeschalteter AM-Demodulator liefert die NF
+* Démodulation FM à l'aide d'un discriminateur de flanc
+* Le signal issu de la fréquence intermédiaire (FI) est appliqué à un circuit oscillant
+* Circuit oscillant : fréquence de résonance $f_\text{res}$ légèrement décalée par rapport à $f_\text{FI}$
+* Les variations de fréquence sont converties en variations d'amplitude
+* Un démodulateur AM en aval fournit le signal BF
 </right>
 
 ---
@@ -60,15 +60,15 @@
 
 ---
 
-####  FM-Demodulation mittels PLL  
+#### Démodulation FM à l'aide d'une PLL
 
 <left>
-[picture:77:a_fm_demodulation_pll:Blockschaltbild einer FM-Demodulation mittels PLL]
+[picture:77:a_fm_demodulation_pll:Schéma bloc d'une démodulation FM par PLL]
 </left>
 <right>
-* PLL nutzt einen spannungsgesteuerten Oszillator (VCO), der dem Eingangssignal folgt  
-* Regelspannung entspricht der FM-Modulation (aufmodulierte NF)
-* Signalabgriff zur weiteren NF-Verarbeitung
+* Une PLL utilise un oscillateur commandé en tension (VCO) qui suit le signal d'entrée
+* La tension de régulation correspond à la modulation FM (BF modulée)
+* Prélèvement du signal pour un traitement BF ultérieur
 </right>
 
 ---
@@ -76,14 +76,13 @@
 [question:AD505]
 
 ---
-### SSB-Demodulation
+### Démodulation BLU
 
-* SSB-Demodulation mittels Produktdetektor  
-* Ringmischer mischt die Zwischenfrequenz (ZF) mit einem Beat Frequency Oscillator (BFO)  
-* Entstehendes Mischprodukt ist das gewünschte SSB-NF-Signal  
-* BFO muss exakt auf den unterdrückten Träger abgestimmt sein
+* Démodulation BLU à l'aide d'un détecteur de produit
+* Un mélangeur en anneau mélange la fréquence intermédiaire (FI) avec un oscillateur à fréquence de battement (BFO)
+* Le produit de mélange obtenu est le signal BF BLU souhaité
+* Le BFO doit être précisément accordé sur la porteuse supprimée
 
 ---
 
 [question:AD506]
-

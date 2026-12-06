@@ -1,25 +1,23 @@
-%ARK: Grundhelvetisierung kontrolliert. Der Begriff Klasse E passt hier.
+## Modulation polaire : idée de base
 
-## Polarmodulation: Grundidee
+- Les signaux $I(t)$ et $Q(t)$ sont convertis en amplitude $A(t)$ et phase $\varphi(t)$.
+- La phase module une porteuse HF à enveloppe constante.
+- L’amplitude est appliquée séparément via l’alimentation de l’étage final.
 
-- $I(t)$ und $Q(t)$ werden in Amplitude $A(t)$ und Phase $\varphi(t)$ umgerechnet.
-- Die Phase moduliert einen HF-Träger mit konstanter Hüllkurve.
-- Die Amplitude wird getrennt über die Versorgung der Endstufe aufgeprägt.
-
-[picture:1117:polar_modulator:Blockschaltbild eines Polarmodulators]
+[picture:1117:polar_modulator:Schéma bloc d’un modulateur polaire]
 
 ---
 
-## Warum ist das nützlich?
+## Pourquoi est-ce utile ?
 
-- Das HF-Signal im Phasenpfad hat konstante Amplitude.
-- Dadurch ist keine lineare Endstufe nötig.
-- Es können effiziente Schaltendstufen verwendet werden, z. B. Klasse E mit $\eta \approx \qtyrange{80}{90}{\percent}$.
+- Le signal HF dans la voie de phase présente une amplitude constante.
+- Il n’est donc pas nécessaire d’utiliser un étage final linéaire.
+- On peut employer des étages finals efficaces, par exemple de classe E avec un rendement $\eta \approx \qtyrange{80}{90}{\percent}$.
 
 ---
 
-## Vorteil im Funkgerät
+## Avantages dans un appareil radio
 
-- Weniger Verlustleistung bedeutet weniger Wärme und weniger Stromverbrauch.
-- Kühlung und Kühlkörper können kleiner ausfallen das spart Gewicht.
-- Besonders attraktiv für QRP-Geräte, aber zunehmend auch für kommerzielle Transceiver.
+- Une puissance dissipée réduite signifie moins de chaleur et une consommation d’énergie moindre.
+- Le refroidissement et les dissipateurs thermiques peuvent être plus compacts, ce qui permet d’alléger l’appareil.
+- Particulièrement attrayant pour les appareils QRP, mais de plus en plus utilisé dans les émetteurs-récepteurs commerciaux.

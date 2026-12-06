@@ -1,15 +1,15 @@
-Eine besondere Technik, die von begehrten Stationen oft angewendet wird, ist der Split-Verkehr. Bei diesem empfängt die begehrte Station auf einer anderen Frequenz als sie sendet. Die CQ-rufende Station kündigt den Split-Verkehr mit Hinweis auf die Frequenz oder den Frequenzbereich an, in dem sie empfängt. Die Angaben erfolgen immer in $\unit{\kilo\hertz}$.
+Une technique particulière souvent utilisée par les stations très demandées est le trafic en split. Dans ce cas, la station très demandée reçoit sur une fréquence différente de celle sur laquelle elle émet. La station appelant CQ annonce le trafic en split en indiquant la fréquence ou la bande de fréquences sur laquelle elle reçoit. Les indications sont toujours données en $\unit{\kilo\hertz}$.
 
 <indepth>
-Ein *Vorteil am Split-Verkehr* ist, dass die besondere Station klar zu empfangen bleibt und nicht selber im Pile-Up "untergeht".
+Un *avantage du trafic en split* est que la station particulière reste clairement audible et ne se « noie » pas dans le pile-up.
 </indepth>
 
 ---
 
-Die Angabe der Empfangsfrequenz kann als Abstand zur Sendefrequenz erfolgen. Beispielsweise bedeutet "split 5 up", dass die rufende Station 5 kHz über ihrer Sendefrequenz hört. Wenn die Station beispielsweise, wie in Abbildung [ref:n_split_verkehr_anruffrequenz] gezeigt, auf $\qty{28410}{\kilo\hertz}$ sendet, dann müsste man auf $\qty{28415}{\kilo\hertz}$ antworten.
+L’indication de la fréquence de réception peut se faire par rapport à la fréquence d’émission. Par exemple, la mention « split 5 up » signifie que la station appelante écoute 5 kHz au-dessus de sa fréquence d’émission. Si la station émet, comme illustré dans la figure [ref:n_split_verkehr_anruffrequenz], sur $\qty{28410}{\kilo\hertz}$, il faudrait répondre sur $\qty{28415}{\kilo\hertz}$.
 
 <margin>
-[picture:672:n_split_verkehr_anruffrequenz:Split-Verkehr, Sendefrequenz der begehrten Station und Antwort-Frequenz, auf der sie empfängt]
+[picture:672:n_split_verkehr_anruffrequenz:Trafic en split, fréquence d’émission de la station très demandée et fréquence de réponse sur laquelle elle reçoit]
 </margin>
 
 [question:BE308]
@@ -17,14 +17,14 @@ Die Angabe der Empfangsfrequenz kann als Abstand zur Sendefrequenz erfolgen. Bei
 
 ---
 
-Häufiger wird eine begehrte Station aber nicht nur eine einzelne Frequenz angeben, sondern einen ganzen Frequenzbereich. Eine auf $\qty{28410}{\kilo\hertz}$ rufende Station meint mit "split up 28420 to 28430" oder kurz "tuning 420 to 430 up", dass sie auf immer wieder wechselnden Frequenzen im Bereich von $\qty{28420}{\kilo\hertz}$ bis $\qty{28430}{\kilo\hertz}$ empfängt (Abbildung [ref:n_split_verkehr_anrufbereich]).
+Plus fréquemment, une station très demandée n’indique pas une fréquence unique, mais une bande de fréquences entière. Une station appelant sur $\qty{28410}{\kilo\hertz}$ avec la mention « split up 28420 to 28430 » ou plus brièvement « tuning 420 to 430 up » signifie qu’elle reçoit sur des fréquences changeantes dans la plage de $\qty{28420}{\kilo\hertz}$ à $\qty{28430}{\kilo\hertz}$ (figure [ref:n_split_verkehr_anrufbereich]).
 
 <margin>
-[picture:673:n_split_verkehr_anrufbereich:Split-Verkehr, Sendefrequenz der begehrten Station und Frequenzbereich für Antworten, in dem sie empfängt]
+[picture:673:n_split_verkehr_anrufbereich:Trafic en split, fréquence d’émission de la station très demandée et bande de fréquences pour les réponses, sur laquelle elle reçoit]
 </margin>
 
 <indepth>
-Der *Trick mit dem Frequenzbereich* beim Split-Verkehr ist, dass niemand weiß, auf welcher Frequenz die begehrte Station gerade hört. Man muss also auf gut Glück eine Frequenz aus diesem Bereich wählen und dort antworten. Für die CQ-rufende Station entsteht der Vorteil, dass sie eher einzelne Rufzeichen heraushören kann, da nur ein kleiner Teil der interessierten Funkamateure die richtige Frequenz trifft.
+Le *truc avec la bande de fréquences* dans le trafic en split est que personne ne sait sur quelle fréquence la station très demandée écoute à un moment donné. Il faut donc choisir une fréquence au hasard dans cette plage et y répondre. Pour la station appelant CQ, l’avantage est qu’elle peut mieux distinguer les indicatifs d’appel individuels, car seule une petite partie des radioamateurs intéressés trouve la bonne fréquence.
 </indepth>
 
 [question:BE309]

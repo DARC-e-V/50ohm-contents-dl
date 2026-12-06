@@ -1,42 +1,43 @@
-# Dein DE-Kennzeichen
+# Ton indicatif DE
 
-Ein DE-Kennzeichen besteht aus:
+Un indicatif DE est composé de :
 
-*DE* + *Ziffer* + *drei Buchstaben*
+*DE* + *chiffre* + *trois lettres*
 
-Beispiel: **DE1SWL**
 
-Damit kennzeichnest du dich als geprüfte Empfangsstation innerhalb von DARC und VFDB.
+Exemple : **DE1SWL**
 
----
-
-# Kennzeichenbereiche
-
-| Bereich | Verwendung |
-| DE0AAA bis DE0PZZ | Deutsche Empfangsmeister |
-| DE0QAA bis DE0QZZ | Ausbildungsempfangsstationen |
-| DE0RAA bis DE0ZZZ | Deutsche Empfangsmeister |
-| DE1AAA bis DE9ZZZ | geprüfte SWLs |
+Cela te permet de t’identifier en tant que station de réception agréée au sein du DARC et du VFDB.
 
 ---
 
-# Vergabe des Kennzeichens
+# Domaines d’indicatifs
 
-- Die DARC-Geschäftsstelle vergibt das Kennzeichen und stellt die Urkunde aus.
-- Ein Wunschsuffix kann angegeben werden.
-- Ein Anspruch auf ein bestimmtes Kennzeichen besteht nicht.
-- Das Kennzeichen ist nicht übertragbar.
-- Es darf erst nach Ausstellung der Urkunde verwendet werden.
+| Domaine | Utilisation |
+| DE0AAA à DE0PZZ | Maîtres récepteurs allemands |
+| DE0QAA à DE0QZZ | Stations de réception pédagogiques |
+| DE0RAA à DE0ZZZ | Maîtres récepteurs allemands |
+| DE1AAA à DE9ZZZ | SWL agréés |
 
 ---
 
-# Voraussetzungen und Gültigkeit
+# Attribution de l’indicatif
 
-Voraussetzung ist die Mitgliedschaft im DARC oder VFDB sowie beispielsweise:
+- Le siège du DARC attribue l’indicatif et délivre le certificat.
+- Un suffixe souhaité peut être indiqué.
+- Aucun droit à un indicatif spécifique n’est garanti.
+- L’indicatif n’est pas transférable.
+- Il ne peut être utilisé qu’après la délivrance du certificat.
 
-- eine bestandene DE-Prüfung
-- der Deutsche Empfangsmeister
-- eine Amateurfunkzulassung
+---
 
-Mit dem Ende der Mitgliedschaft erlischt auch das DE-Kennzeichen.
+# Conditions et validité
 
+La condition préalable est l’adhésion au DARC ou au VFDB ainsi que, par exemple :
+
+
+- une réussite à l’examen DE
+- le titre de Maître Récepteur Allemand
+- une licence de radioamateur
+
+L’indicatif DE expire à la fin de l’adhésion.

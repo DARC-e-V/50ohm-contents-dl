@@ -1,24 +1,21 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
-* Mischer und Verstärker erzeugen unerwünschte Frequenzanteile
-* Gelangen diese an die Antenne und werden abgestrahlt $\rightarrow$ *unerwünschte Aussendungen*
-* Liegen oft außerhalb der Amateurfunkbänder, z.B. im Flugfunk oder kommerziellen Rundfunk
-* *Sender sollte immer so betrieben werden, dass er keine unerwünschten Aussendungen hervorruft*
-* Lassen sich durch ein Bandpassfilter reduzieren
-  * Lässt nur den gewünschten Frequenzbereich durch
-  * Sperrt alle Frequenzen darüber und darunter
+* Les mélangeurs et les amplificateurs génèrent des composantes de fréquence indésirables
+* Si celles-ci parviennent à l'antenne et sont rayonnées → *émissions non désirées*
+* Elles se situent souvent en dehors des bandes de fréquences radioamateur, par exemple dans les bandes aéronautiques ou la radiodiffusion commerciale
+* *L'émetteur doit toujours être utilisé de manière à ne pas provoquer d'émissions non désirées*
+* Elles peuvent être réduites par un filtre passe-bande
+  * Ne laisse passer que la bande de fréquences souhaitée
+  * Bloque toutes les fréquences au-dessus et en dessous
 
 <note>
-* Keine Störungen in anderen Funkbändern erzeugen
-* Nachbarn bei Radio und Fernsehen nicht stören
-* Filter sind nicht perfekt, deshalb auf das geringstmögliche Maß beschränken
+* Ne pas générer de perturbations dans d'autres bandes radio
+* Ne pas déranger les voisins en radio ou télévision
+* Les filtres ne sont pas parfaits, il faut donc les limiter au strict minimum
 </note>
 
 ---
 
-* Das Schweizerische Bundesamt für Kommunikation (BAKOM) regelt die technischen Anforderungen an Funkanlagen, um Störungen im Frequenzspektrum zu verhindern. Im Amateurfunk gelten strenge Vorgaben bezüglich unerwünschter Aussendungen (wie Oberwellen oder parasitäre Schwingungen)
-* *Unerwünschte Aussendungen* sind auf das geringstmögliche Maß zu beschränken
-* Es gibt weitere Normen und Vorschriften für konkrete Grenzwerte. die im HB9-Kurs behandelt werden. (RIR, CEPT, ETSI)
+* Ordonnance sur la radio amateur (ORA) : limiter les *émissions non désirées* au strict minimum
+* Il existe d'autres réglementations légales fixant des valeurs limites concrètes → classe A
 
 ---
 [question:NJ201]
@@ -27,4 +24,4 @@
 [question:NF404]
 
 ---
-[question:VU003]
+[question:VD110]

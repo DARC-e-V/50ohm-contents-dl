@@ -1,17 +1,17 @@
 %TODO: Nach LaTeX umformatieren
-Im Kapitel zum [sec:widerstandsfarbcode] haben wir den Begriff der Toleranz bereits kurz kennengelernt. Die Toleranz eines Widerstands beschreibt, wie stark sein tatsächlicher Wert vom nominalen, also aufgedruckten, Wert abweichen darf. Sie wird üblicherweise in Prozent angegeben und legt den Bereich fest, innerhalb dessen der reale Widerstandswert liegen kann.
+Dans le chapitre sur [sec:widerstandsfarbcode], nous avons déjà brièvement abordé le concept de tolérance. La tolérance d'une résistance décrit dans quelle mesure sa valeur réelle peut s'écarter de la valeur nominale, c'est-à-dire celle indiquée sur la résistance. Elle est généralement exprimée en pourcentage et définit la plage dans laquelle la valeur réelle de la résistance peut se situer.
 
-Beispielsweise bedeutet eine Toleranz von $\qty{\pm 5}{\percent}$, dass der tatsächliche Widerstandswert zwischen $\qty{95}{\percent}$ und $\qty{105}{\percent}$ des angegebenen Wertes liegen kann.
+Par exemple, une tolérance de $\qty{\pm 5}{\percent}$ signifie que la valeur réelle de la résistance peut se situer entre $\qty{95}{\percent}$ et $\qty{105}{\percent}$ de la valeur indiquée.
 
-Angenommen, Du hast einen Widerstand mit einem nominalen Wert von $\qty{1000}{\ohm}$ ($\qty{1}{\kilo\ohm}$) und einer Toleranz von $\qty{\pm 5}{\percent}$. Da $\qty{5}{\percent}$ von $\qty{1000}{\ohm}$ Ohm genau $\qty{50}{\ohm}$ sind, kann der tatsächliche Widerstandswert also um $\qty{\pm 50}{\ohm}$ abweichen. Der tatsächliche Widerstandswert dieses $\qty{1}{\kilo\ohm}$-Widerstands mit $\qty{5}{\percent}$-Toleranz könnte also zwischen $\qty{950}{\ohm}$ und $\qty{1050}{\ohm}$ liegen.
+Imaginons que tu disposes d'une résistance d'une valeur nominale de $\qty{1000}{\ohm}$ ($\qty{1}{\kilo\ohm}$) et d'une tolérance de $\qty{\pm 5}{\percent}$. Comme $\qty{5}{\percent}$ de $\qty{1000}{\ohm}$ correspondent exactement à $\qty{50}{\ohm}$, la valeur réelle de la résistance peut varier de $\qty{\pm 50}{\ohm}$. Ainsi, la valeur réelle de cette résistance de $\qty{1}{\kilo\ohm}$ avec une tolérance de $\qty{5}{\percent}$ peut se situer entre $\qty{950}{\ohm}$ et $\qty{1050}{\ohm}$.
 
-Die gebräuchlichsten Toleranzen bei Widerständen sind $\qty{\pm 1}{\percent}$, $\qty{\pm 2}{\percent}$, $\qty{\pm 5}{\percent}$ und $\qty{\pm 10}{\percent}$. Widerstände mit geringerer Toleranz (z.B. $\qty{\pm 1}{\percent}$) sind genauer, werden aber oft auch teurer. Toleranzen sind besonders wichtig, wenn Schaltungen hohe Präzision erfordern, wie bei Messgeräten oder empfindlichen Sensoren. In solchen Fällen werden häufig Widerstände mit kleiner Toleranz ($\qty{\pm 1}{\percent}$ oder weniger) verwendet.
+Les tolérances les plus courantes pour les résistances sont $\qty{\pm 1}{\percent}$, $\qty{\pm 2}{\percent}$, $\qty{\pm 5}{\percent}$ et $\qty{\pm 10}{\percent}$. Les résistances avec une tolérance plus faible (par exemple $\qty{\pm 1}{\percent}$) sont plus précises, mais souvent aussi plus chères. Les tolérances sont particulièrement importantes lorsque les circuits nécessitent une grande précision, comme dans les appareils de mesure ou les capteurs sensibles. Dans ces cas, on utilise souvent des résistances avec une faible tolérance ($\qty{\pm 1}{\percent}$ ou moins).
 
 %EC112
-%alles bereits bei widerstandsfarbcode beantwortet
+%Tout a déjà été expliqué dans le chapitre sur le code des couleurs des résistances
 [question:EC112]
 
-Für die folgende Frage erinnern wir uns – oder schlagen es in der Formelsammlung nach, dass die Farbe Silber einer Toleranz von $\qty{\pm 10}{\percent}$ entspricht.
+Pour la question suivante, rappelons-nous – ou consultons le [recueil de formules] – que la couleur argent correspond à une tolérance de $\qty{\pm 10}{\percent}$.
 
 %EC113
 [question:EC113]

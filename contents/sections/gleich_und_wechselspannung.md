@@ -1,25 +1,25 @@
-Um Frequenz und Funkwellen zu erklären, müssen wir ein klein wenig ausholen und uns kurz mit der elektrischen Spannung beschäftigen. Alle Stoffe, die wir kennen, bestehen aus winzigen Teilchen - Holz, Wasser, Metalle und alles andere, sogar die Luft. Einige dieser Teilchen haben die Eigenschaft, sich gegenseitig anzuziehen oder abzustoßen. Man nennt sie "elektrisch geladen" und teilt sie in die Gruppen "positiv" (Plus) und "negativ" (Minus) ein  (Bild [ref:n_frequenz_elektrische_ladungen]) [index:Ladung].
+Pour expliquer la fréquence et les ondes radio, il faut faire un petit détour et s'intéresser brièvement à la tension électrique. Tous les matériaux que nous connaissons sont constitués de minuscules particules : le bois, l'eau, les métaux et tout le reste, même l'air. Certaines de ces particules ont la propriété de s'attirer ou de se repousser mutuellement. On les appelle « chargées électriquement » et on les divise en deux groupes : « positives » (plus) et « négatives » (moins) (image [ref:n_frequenz_elektrische_ladungen]) [index:Ladung].
 
 <margin>
-[picture:713:n_frequenz_elektrische_ladungen:Positiv und negativ geladene Teilchen gleichverteilt in einem Gegenstand.]
+[picture:713:n_frequenz_elektrische_ladungen:Particules chargées positivement et négativement uniformément réparties dans un objet.]
 </margin>
 
 ---
 
-Gleich geladene Teilchen stoßen sich ab: Plus stößt Plus ab und Minus stößt Minus ab. Unterschiedliche Ladungen ziehen sich hingegen an: Plus und Minus ziehen sich gegenseitig an (Abbildung [ref:n_ladungen]).  Weil sich Plus und Minus anziehen, sind die meisten Gegenstände elektrisch ausgeglichen, d. h. sie enthalten gleich viele positive und negative Ladungen. Die Summe ist Null.
+Les particules de même charge se repoussent : le plus repousse le plus et le moins repousse le moins. En revanche, les charges différentes s'attirent : le plus et le moins s'attirent mutuellement (figure [ref:n_ladungen]). Comme le plus et le moins s'attirent, la plupart des objets sont électriquement équilibrés, c'est-à-dire qu'ils contiennent autant de charges positives que de charges négatives. La somme est nulle.
 
 <margin>
-[picture:710:n_ladungen:Anziehung und Abstoßung von Ladungen]
+[picture:710:n_ladungen:Attraction et répulsion des charges]
 </margin>
 
 ---
 
-Man kann Ladungen aber gezielt trennen, z. B. in einer Batterie, einer Solarzelle oder einem Windkraftwerk. Die Ladungen versuchen dann, wieder zusammenzukommen. Es liegt eine elektrische *Spannung* [index:Spannung] vor. Vorrichtungen, die Ladungen trennen und somit elektrische Spannung bereitstellen, heißen *Spannungsquellen* [index:Spannung:Spannungsquelle]. Den positiv geladenen Anschluss nennt man Pluspol und den anderen Minuspol. Spannungsquellen können eine unterschiedlich große Spannung aufweisen. Die elektrische Spannung wird in der Einheit Volt [index:Einheit:Volt] mit der Abkürzung $\unit{V}$ gemessen.
+On peut cependant séparer les charges de manière ciblée, par exemple dans une batterie, une cellule solaire ou une éolienne. Les charges tentent alors de se rejoindre. Il en résulte une *tension électrique* [index:Spannung]. Les dispositifs qui séparent les charges et fournissent ainsi une tension électrique sont appelés *sources de tension* [index:Spannung:Spannungsquelle]. La borne chargée positivement s'appelle pôle positif et l'autre pôle négatif. Les sources de tension peuvent avoir des tensions de valeurs différentes. La tension électrique est mesurée dans l'unité volt [index:Einheit:Volt] avec l'abréviation $\unit{V}$.
 
-Sobald man einen elektrischen Verbraucher [index:Verbraucher] wie eine Lampe oder einen Computer an die beiden Pole anschließt und einschaltet, können sich die Ladungen bewegen. Es fließt ein elektrischer Strom [index:Strom] (Bild [ref:n_frequenz_strom_fliesst]).
+Dès que l'on branche un consommateur électrique [index:Verbraucher] comme une lampe ou un ordinateur aux deux pôles et que l'on met l'appareil en marche, les charges peuvent se déplacer. Un courant électrique [index:Strom] circule alors (image [ref:n_frequenz_strom_fliesst]).
 
 <margin>
-[picture:714:n_frequenz_strom_fliesst:Die Pole einer Batterie, am Minus-Pol befindet sich ein Überschuss an negativen Ladungen und am Plus-Pol ein Überschuss an positiven Ladungen, die Pole der Batterie sind verbunden, daher kann der Strom durch den Verbraucher fließen.]
+[picture:714:n_frequenz_strom_fliesst:Les pôles d'une batterie, le pôle négatif présente un excès de charges négatives et le pôle positif un excès de charges positives, les pôles de la batterie sont reliés, le courant peut donc circuler à travers le consommateur.]
 </margin>
 
-Es gibt auch Spannungsquellen, bei denen die Pole ständig zwischen positiver und negativer Spannung schwingen, zum Beispiel die Kraftwerke im öffentlichen Stromnetz. Aus der Haushaltssteckdose kommt daher Wechselspannung [index:Spannung:Wechselspannung] - im Gegensatz zur Gleichspannung [index:Spannung:Gleichspannung] mit Plus- und Minuspol.
+Il existe également des sources de tension dont les pôles oscillent en permanence entre une tension positive et négative, par exemple les centrales électriques du réseau public. La prise de courant domestique fournit donc une tension alternative [index:Spannung:Wechselspannung] - contrairement à la tension continue [index:Spannung:Gleichspannung] qui possède un pôle positif et un pôle négatif.

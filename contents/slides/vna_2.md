@@ -1,10 +1,10 @@
-## Funktionsweise eines vektoriellen Netzwerkanalysators  
+## Fonctionnement d'un analyseur de réseau vectoriel  
 
-* Erzeugt ein *frequenzveränderliches* Signal  
-* Signal wird ausgegeben (z. B. an Antenne oder Schwingkreis)  
-* Misst, wie das Signal verändert wird (z. B. durch Reflexion)  
-* Erfasst sowohl Amplitude als auch Phase  
-* Ermöglicht Bestimmung von Wirk- und Blindanteil sowie Stehwellenverhältnis  
+* Génère un *signal variable en fréquence*  
+* Le signal est émis (par exemple vers une antenne ou un circuit oscillant)  
+* Mesure comment le signal est modifié (par exemple par réflexion)  
+* Enregistre à la fois l'amplitude et la phase  
+* Permet de déterminer la composante active et réactive ainsi que le rapport d’ondes stationnaires  
 
 ---  
 [question:AI201]
@@ -16,20 +16,20 @@
 [question:AI203]
 
 ---  
-### Anzeigeform des VNAs – Impedanzaufteilung  
+### Affichage de l'analyseur de réseau vectoriel – Décomposition de l'impédance  
 
-* Aufteilung in Wirk- ($R$) und Blindanteil ($X$)  
-* Wirkwiderstand oft in $\Omega$, Blindwiderstand gelegentlich als $j\Omega$  
-* Geräte zeigen Impedanzwerte uneinheitlich an  
-* Das $j$ symbolisiert in der Elektrotechnik die imaginäre Einheit ($i$)  
-* Positive Blindwerte deuten auf induktives, negative auf kapazitives Verhalten hin  
+* Décomposition en composante active ($R$) et réactive ($X$)  
+* La résistance active est souvent exprimée en $\Omega$, la réactance parfois en $j\Omega$  
+* Les appareils affichent les valeurs d'impédance de manière non uniforme  
+* Le $j$ symbolise en électrotechnique l'unité imaginaire ($i$)  
+* Des valeurs réactives positives indiquent un comportement inductif, des valeurs négatives un comportement capacitif  
 
 <note>
-*Imaginäre Zahlen* sind ein bewährtes Hilfsmittel in Elektrotechnik und Mathematik.<br/>  
-- Zur Lösung von $x^2 = -1$ wird die imaginäre Zahl $i$ definiert, wobei $i^2 = -1$ gilt.  <br/>
-- Reelle Zahlen können dies nicht leisten, da das Produkt zweier negativer Zahlen positiv ist.  <br/>
-- Komplexe Zahlen, wie $54 - 12i$, verbinden reelle und imaginäre Anteile.  <br/>
-- In der Elektrotechnik wird zur Vermeidung von Verwechslungen mit dem Strom $j$ anstelle von $i$ verwendet.
+*Les nombres imaginaires* sont un outil éprouvé en électrotechnique et en mathématiques.<br/>  
+- Pour résoudre $x^2 = -1$, on définit le nombre imaginaire $j$ avec $j^2 = -1$.  <br/>
+- Les nombres réels ne permettent pas cela, car le produit de deux nombres négatifs est positif.  <br/>
+- Les nombres complexes, comme $54 - 12j$, combinent des parties réelles et imaginaires.  <br/>
+- En électrotechnique, on utilise $j$ au lieu de $i$ pour éviter toute confusion avec le courant.
 </note>
 
 ---  
@@ -42,15 +42,15 @@
 [question:AI206]
 
 ---  
-### Grafische Darstellung des SWR-Verlaufs
+### Représentation graphique de l'évolution du ROS
 
 <left>
-[picture:526:a_vna_swr_verlauf:SWR-Verlauf im Display eines VNAs]  
+[picture:526:a_vna_swr_verlauf:Évolution du ROS sur l'écran d'un analyseur de réseau vectoriel]  
 </left>
 <right>
-* VNAs stellen den SWR-Verlauf über die Frequenz grafisch dar  
-* Eine zu tiefe Resonanzfrequenz weist auf eine zu lange Antenne hin (Kürzen erforderlich)  
-* Eine zu hohe Resonanzfrequenz deutet darauf hin, dass die Antenne verlängert werden muss  
+* Les analyseurs de réseau vectoriel affichent graphiquement l'évolution du ROS en fonction de la fréquence  
+* Une fréquence de résonance trop basse indique une antenne trop longue (nécessité de la raccourcir)  
+* Une fréquence de résonance trop élevée signifie qu'il faut allonger l'antenne  
 </right>
 
 ---  

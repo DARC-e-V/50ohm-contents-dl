@@ -1,26 +1,26 @@
-Die Frequenz eines VFOs ist von seiner Betriebsspannung (Gleichspannung) direkt abhängig. Dies wird vor allem durch die Abhängigkeit des Arbeitspunktes des Transistors in dessen Oszillator hervorgerufen.
-Zur Erreichung einer möglichst hohen Frequenzstabilität eines VFOs gegenüber Schwankungen in der Betriebsspannung ist diese möglichst gut durch geeignete schaltungstechnische Maßnahmen in deren *Spannung zu stabilisieren*. Die Betriebsspannung eines VFOs sollte daher unabhängig von Betriebsspannungen anderer Stufen sein (stabilisiert) und möglichst gut *gefiltert und entkoppelt* sein. Dies kann z.B. durch einen Festspannungsregler erreicht werden (vgl. Abbildung [ref:a_osc_stab]).
+La fréquence d’un oscillateur à fréquence variable (VFO) dépend directement de sa tension de service (tension continue). Cela est principalement dû à la dépendance du point de fonctionnement du transistor dans son oscillateur.
+Pour obtenir une stabilité en fréquence aussi élevée que possible face aux variations de la tension de service, celle-ci *doit être stabilisée* par des mesures techniques appropriées. La tension de service d’un VFO doit donc être indépendante des tensions de service des autres étages (stabilisée) et être aussi bien *filtrée et découplée* que possible. Cela peut par exemple être réalisé au moyen d’un régulateur de tension fixe (voir figure [ref:a_osc_stab]).
 
 [question:AD612]
 [question:AD608]
 [question:AD607]
 
 <margin>
-[picture:200:a_osc_stab:Festspannungsregler]
+[picture:200:a_osc_stab:Régulateur de tension fixe]
 </margin>
 
 ---
 
-Bei schlechter Spannungsstabilisierung der Betriebsspannung kann es bei sehr einfachen CW-Sendern zu einer Tonhöhenstörung kommen, die als *Chirp* bezeichnet wird: Zu Beginn jedes einzelnen Dits oder Dahs ist die Tonhöhe zunächst etwas höher oder etwas tiefer und nähert sich dann der eigentlichen Tonhöhe an. Das englische Wort „Chirp" bedeutet wörtlich übersetzt „Zwitschern". Wenn sich die Tonhöhe von oben annähert, hat der akustische Effekt tatsächlich etwas von Zwitschern.
+En cas de mauvaise stabilisation de la tension de service, il peut se produire, sur des émetteurs CW très simples, une distorsion de la hauteur tonale appelée *chirp* : au début de chaque point ou trait, la hauteur tonale est d’abord légèrement plus haute ou plus basse, puis se rapproche de la hauteur tonale réelle. Le mot anglais « chirp » signifie littéralement « gazouillis ». Si la hauteur tonale se rapproche par le haut, l’effet acoustique ressemble effectivement à un gazouillis.
 
 [question:AD609]
 
 <margin>
-Hier ein Beispiel für ein solches Chirp-Signal:
+Voici un exemple de signal avec chirp :
 
 [include:applet_chirp_1]
 
-Ein weiteres Beispiel, ein QSO zwischen RA1OW und OM3YCY, bei dem der Chirp-Effekt im zweiten Druchgang deutlich zu hören ist:
+Un autre exemple, un QSO entre RA1OW et OM3YCY, où l’effet de chirp est clairement audible lors du deuxième passage :
 
 [include:applet_chirp_2]
 

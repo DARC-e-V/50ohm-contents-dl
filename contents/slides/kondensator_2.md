@@ -1,49 +1,49 @@
 <left>
-[photo:268:a_I eilt vor:Phasenverschiebung am Kondensator zwischen Spannung und Strom]
+[photo:268:a_I eilt vor:Déphasage entre tension et courant dans un condensateur]
 </left>
 <right>
-* Phasenverschiebung von $\qty{90}{\degree}$
-* Strom eilt der Spannung voraus
+* Déphasage de $\qty{90}{\degree}$
+* Le courant précède la tension
 </right>
 <note>
-Merke: Kondensatoooor, Strom eilt vooor!
+À retenir : Condensateeeeur, le courant précède !
 </note>
 ---
 [question:AC101]
 ---
-### Wirkleistung
+### Puissance active
 <left>
-[picture:943:a_Blindleistung Kondensator:Das Produkt von $U \cdot I$ ergibt die grüne Leistungskurve]
+[picture:943:a_Blindleistung Kondensator:Le produit de $U \cdot I$ donne la courbe de puissance en vert]
 </left>
 <right>
-* Die grüne Leistungskurve ist das Produkt von Strom und Spannung
-* Die Leistung schwankt symmetrisch um die Nulllinie und gleicht sich aus
-* *Blindleistung* an einem *Blindwiderstand*
+* La courbe de puissance en vert est le produit du courant et de la tension
+* La puissance oscille symétriquement autour de la ligne zéro et s'annule
+* *Puissance réactive* aux bornes d'une *réactance*
 </right>
 ---
 [question:AC111]
 <note>
-Im eingeschwungenen Zustand fließt nahezu kein Strom mehr, weshalb die Leistung ebenso nahezu 0W ist.
+En régime établi, le courant est presque nul, ce qui explique que la puissance est également quasi nulle (0W).
 </note>
 ---
-* Wirkleistung wird nur in einem ohmschen Widerstand umgesetzt (Strom und Spannung in Phase)
-* Blindwiderstand nimmt keine Wirkenergie auf
-* Wird deshalb nicht warm
-* Ein warmer Kondensator bei Hochfrequenz hat einen ohmschen Anteil und sollte ersetzt werden
+* La puissance active n'est dissipée que dans une résistance ohmique (courant et tension en phase)
+* Une réactance ne consomme pas d'énergie active
+* Elle ne chauffe donc pas
+* Un condensateur chaud en haute fréquence présente une composante résistive et doit être remplacé
 
 ---
 [question:AC103]
 
---- style="font-size: smaller;"
-### Kapazitiver Blindwiderstand $X_{\textrm{C}}$
+--- style=« font-size: smaller; »
+### Réactance capacitive $X_{\textrm{C}}$
 
-Kondensator wird an Wechselspannung angeschlossen ständig geladen und entladen $\rightarrow$ Wechselstromwiderstand / kapazitiver Blindwiderstand
+Un condensateur connecté à une tension alternative est constamment chargé et déchargé $\rightarrow$ impédance / réactance capacitive
 
 <fragment>
-1. Wenn die Frequenz der Wechselspannung an einem Kondensator erhöht wird, dann fließt mehr Strom; dies bedeutet, der kapazitive Blindwiderstand ist kleiner geworden.
+1. Si la fréquence de la tension alternative aux bornes d'un condensateur augmente, le courant augmente ; cela signifie que la réactance capacitive diminue.
 </fragment>
 <fragment>
-2. Wenn die Kapazität des Kondensators erhöht wird, dann steigt auch der Strom, d.h. der Blindwiderstand wird auch kleiner.
+2. Si la capacité du condensateur augmente, le courant augmente également, c'est-à-dire que la réactance diminue aussi.
 </fragment>
 
 <fragment>
@@ -51,17 +51,17 @@ $X_{\textrm{C}} = \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot f \cdot C}$
 </fragment>
 
 <note>
-Ein VNA misst die Veränderung des Blindwiderstandes $X_C$ in Abhängigkeit der Frequenz
+Un analyseur de réseau mesure la variation de la réactance $X_C$ en fonction de la fréquence
 </note>
 ---
 [question:AC102]
 ---
 [question:AC104]
 ---
-#### Lösungsweg
-* gegeben: $C = \qty{10}{\pico\farad}$
-* gegeben: $f = \qty{100}{\mega\hertz}$
-* gesucht: $X_{\textrm{C}}$
+#### Méthode de résolution
+* donné : $C = \qty{10}{\pico\farad}$
+* donné : $f = \qty{100}{\mega\hertz}$
+* recherché : $X_{\textrm{C}}$
 
 <fragment>
 $\begin{split} X_{\textrm{C}} &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot f \cdot C}\\ &= \frac{1}{2\pi \cdot \qty{100}{\mega\hertz} \cdot \qty{10}{\pico\farad}}\\ &\approx \qty{159}{\ohm} \end{split}$
@@ -70,10 +70,10 @@ $\begin{split} X_{\textrm{C}} &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot 
 ---
 [question:AC105]
 ---
-#### Lösungsweg
-* gegeben: $C = \qty{50}{\pico\farad}$
-* gegeben: $f = \qty{145}{\mega\hertz}$
-* gesucht: $X_{\textrm{C}}$
+#### Méthode de résolution
+* donné : $C = \qty{50}{\pico\farad}$
+* donné : $f = \qty{145}{\mega\hertz}$
+* recherché : $X_{\textrm{C}}$
 
 <fragment>
 $\begin{split} X_{\textrm{C}} &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot f \cdot C}\\ &= \frac{1}{2\pi \cdot \qty{145}{\mega\hertz} \cdot \qty{50}{\pico\farad}}\\ &\approx \qty{22}{\ohm} \end{split}$
@@ -81,10 +81,10 @@ $\begin{split} X_{\textrm{C}} &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot 
 ---
 [question:AC106]
 ---
-#### Lösungsweg
-* gegeben: $C = \qty{100}{\pico\farad}$
-* gegeben: $f = \qty{100}{\mega\hertz}$
-* gesucht: $X_{\textrm{C}}$
+#### Méthode de résolution
+* donné : $C = \qty{100}{\pico\farad}$
+* donné : $f = \qty{100}{\mega\hertz}$
+* recherché : $X_{\textrm{C}}$
 
 <fragment>
 $\begin{split} X_{\textrm{C}} &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot f \cdot C}\\ &= \frac{1}{2\pi \cdot \qty{100}{\mega\hertz} \cdot \qty{100}{\pico\farad}}\\ &\approx \qty{15,9}{\ohm} \end{split}$
@@ -93,10 +93,10 @@ $\begin{split} X_{\textrm{C}} &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot 
 ---
 [question:AC107]
 ---
-#### Lösungsweg
-* gegeben: $C = \qty{100}{\pico\farad}$
-* gegeben: $f = \qty{435}{\mega\hertz}$
-* gesucht: $X_{\textrm{C}}$
+#### Méthode de résolution
+* donné : $C = \qty{100}{\pico\farad}$
+* donné : $f = \qty{435}{\mega\hertz}$
+* recherché : $X_{\textrm{C}}$
 
 <fragment>
 $\begin{split} X_{\textrm{C}} &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot f \cdot C}\\ &= \frac{1}{2\pi \cdot \qty{435}{\mega\hertz} \cdot \qty{100}{\pico\farad}}\\ &\approx \qty{3,7}{\ohm} \end{split}$
@@ -105,14 +105,14 @@ $\begin{split} X_{\textrm{C}} &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot 
 ---
 [question:AC108]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 <left>
-* gegeben: $U = \qty{16}{\volt}$
-* gegeben: $I = \qty{32}{\milli\ampere}$
+* donné : $U = \qty{16}{\volt}$
+* donné : $I = \qty{32}{\milli\ampere}$
 </left>
 <right>
-* gegeben: $f = \qty{50}{\hertz}$
-* gesucht: $C$
+* donné : $f = \qty{50}{\hertz}$
+* recherché : $C$
 </right>
 
 <fragment>
@@ -124,14 +124,14 @@ $\begin{split} X_{\textrm{C}} &= \frac{1}{\omega \cdot C} \\ \Rightarrow C &= \f
 </fragment>
 
 ---
-### Kondensatorverluste
+### Pertes dans un condensateur
 
 <left>
-[photo:260:a_Kondensator Ersatzschaltbild:Ersatzschaltbild eines realen Kondensators mit einem seriellen Verlustwiderstand (ESR).]
+[photo:260:a_Kondensator Ersatzschaltbild:Schéma équivalent d'un condensateur réel avec une résistance de perte série (ESR).]
 </left>
 <right>
-* Verlustfaktor<br/>$\tan(\delta) = \frac{R}{X_C}$
-* Verluste in Dielektrikum und Zuleitung
+* Facteur de perte<br/>$\tan(\delta) = \frac{R}{X_C}$
+* Pertes dans le diélectrique et les connexions
 </right>
 
 ---

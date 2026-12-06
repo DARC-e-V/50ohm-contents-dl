@@ -1,43 +1,41 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, gelöschte Fragen entfernt
+## Raisons des perturbations
 
-## Gründe für Störungen
-
-* Unerwünschte Frequenzanteile, die nicht ausreichend unterdrückt werden
-* Unzureichend abgeschirmte oder unzureichend geerdete Geräte
-* Die gewünschten Aussendungen selber
+* Composantes de fréquence indésirables insuffisamment supprimées
+* Appareils mal blindés ou mal mis à la terre
+* Les émissions souhaitées elles-mêmes
 
 ---
 
-### Störung
+### Perturbation
 
 <left>
-[picture:745:stoerungen_vermeiden_oberschwingung:Störung des DVB-T2-Empfang eines Fernsehers durch die Oberschwingung einer Amateurfunkaussendung]
+[picture:745:stoerungen_vermeiden_oberschwingung:Perturbation de la réception DVB-T2 d'un téléviseur par une harmonique d'une émission de radioamateur]
 </left>
 <right>
-* Grenzwerte durch Amateurfunkanlage überschritten
-* Z.B. Oberschwingung
+* Limites dépassées par l'installation de radioamateur
+* Par exemple, une harmonique
 </right>
 
 ---
 
-### Störende Beeinflussung
+### Influence perturbatrice
 
 <left>
-[picture:744:stoerungen_vermeiden_einstrahlung:Einstrahlung über die Empfangsantenne]
-[picture:746:stoerungen_vermeiden_direkteinstrahlung:Direkteinstrahlung in ein Gerät]
+[picture:744:stoerungen_vermeiden_einstrahlung:Rayonnement via l'antenne de réception]
+[picture:746:stoerungen_vermeiden_direkteinstrahlung:Rayonnement direct dans un appareil]
 </left>
 <right>
-[picture:747:stoerungen_vermeiden_einstroemung:Einströmung über Anschlussleitungen]
-* Grenzwerte werden eingehalten
-* Wege können einzeln oder zusammen auftreten
+[picture:747:stoerungen_vermeiden_einstroemung:Afflux via les câbles de connexion]
+* Les limites sont respectées
+* Les voies peuvent survenir individuellement ou conjointement
 </right>
 
 ---
 
-## Umgang mit Störungen
+## Gestion des perturbations
 
-* Nachbarschaftskonflikte vermeiden
-* Höflich Hilfe zur Entstörung anbieten
+* Éviter les conflits de voisinage
+* Proposer poliment une aide pour la suppression des perturbations
 
 ---
 
@@ -45,70 +43,89 @@
 
 ---
 
-## Ursachenforschung
+## Recherche des causes
 
-* Prüfen auf Behebung mit eigenen Mitteln
-%* Falls Ursache nicht ermittelt oder Störung nicht beseitigt werden kann $\rightarrow$ Nachbarn auf das *BAKOM* hinweisen
+* Vérifier si la perturbation peut être résolue avec ses propres moyens
+* Si la cause ne peut être déterminée ou si la perturbation ne peut être éliminée → orienter les voisins vers la *réception des perturbations radioélectriques de l'Agence fédérale des réseaux (BNetzA)*
 
 <note>
-* Bei eigener Suche als USKA-Mitglied Hilfe bei den USKA-Spezialsten für elektromagnetische Verträglichkeit anfragen
-* Hier Werbung für USKA-Mitgliedschaft machen
+* En cas de recherche personnelle en tant que membre DARC, demander de l'aide au service pour la compatibilité électromagnétique
+* Ici, faire de la publicité pour l'adhésion au DARC
 </note>
 ---
-[question:VN006]
+[question:VE302]
 
 ---
 
-## Ermittlung
+## Détermination
 
-* Kann einige Zeit in Anspruch nehmen
-* Zur Wahrung des Nachbarschaftsfriedens Sendeleistung reduzieren
-
----
-## Überprüfung
-
-Falls Amateurfunkaussendungen die Ursache der Probleme sind, wird in drei Fälle unterschieden
+* Peut prendre un certain temps
+* Pour préserver la paix entre voisins, réduire la puissance d'émission
 
 ---
 
-### 1. Fall
+[question:VE301]
 
-* Amateurfunkanlage wird *nicht vorschriftsmäßig* betrieben
-* Beispielsweise durch zu starke unerwünschte Aussendungen
-* Ggf. Anordnung einer Betriebseinschränkung durch das BAKOM
-* Möglich ist eine Begrenzung der Sendeleistung
+---
+
+## Vérification
+
+Si les émissions de radioamateur sont à l'origine des problèmes, trois cas sont distingués
+
+---
+
+### 1er cas
+
+* L'installation de radioamateur n'est pas exploitée *conformément aux prescriptions*
+* Par exemple, en raison d'émissions indésirables trop fortes
+* Possibilité d'une restriction d'exploitation payante ordonnée par la BNetzA
+* Une limitation de la puissance d'émission est envisageable
 
 <note>
-* Z.B. durch zu starke unerwünschte Aussendungen
+* Par exemple, en raison d'émissions indésirables trop fortes
 </note>
 
 ---
 
-### 2. Fall
+### 2e cas
 
-* Amateurfunkanlage wird *vorschriftsmäßig* betrieben
-* Feldstärke am betroffenen Gerät ist kleiner als Verträglichkeit durch die Störfestigkeit
-* Betroffenes Gerät *hält Störfestigkeit nicht ein*
-* Verantwortung zur Behebung liegt beim Betreiber des betroffenen Geräts
-* Funkamateur darf Sendebetrieb unverändert fortsetzen
-* Eine einvernehmliche Lösung suchen
+* L'installation de radioamateur est exploitée *conformément aux prescriptions*
+* L'intensité de champ E au niveau de l'appareil concerné est inférieure à la compatibilité définie par l'immunité aux perturbations
+* L'appareil concerné *ne respecte pas l'immunité aux perturbations*
+* La responsabilité de la résolution incombe à l'exploitant de l'appareil concerné
+* Le radioamateur peut poursuivre son fonctionnement en émission sans modification
+
+---
+[question:VE305]
+
+---
+[question:VE306]
 
 ---
 
-### 3. Fall
+### 3e cas
 
-* Amateurfunkanlage wird *vorschriftsmäßig* betrieben
-* Betroffenes Gerät *hält Störfestigkeit ein*
-* Konfliktfall: Das BAKOM ist befugt, eine Lösung *in Zusammenarbeit mit allen Beteiligten* herzustellen
+* L'installation de radioamateur est exploitée *conformément aux prescriptions*
+* L'appareil concerné *respecte l'immunité aux perturbations*
+* Conflit : la BNetzA est habilitée à trouver une solution *en collaboration avec toutes les parties concernées*
+
+
 ---
 
-## Anordnungen des BAKOM ohne Zusammenarbeit
+[question:VE303]
 
-* Zum Schutz von Empfangs- und Sendegeräten, die Sicherheitszwecken dienen
-* Zum Schutz öffentlicher Telekommunikationsnetze, also beispielsweise dem Telefonnetz
-* Zum Schutz von Leib und Leben einer Person oder Sachen von bedeutendem Wert
+---
+[question:VE304]
+
+---
+
+## Décisions de la BNetzA sans collaboration
+
+* Pour protéger les appareils de réception et d'émission servant à des fins de sécurité
+* Pour protéger les réseaux de télécommunications publics, par exemple le réseau téléphonique
+* Pour protéger la vie ou l'intégrité physique des personnes ou les biens de valeur significative
 
 <note>
-* Beispiel: Amateurfunkstation neben einem Krankenhaus
-* Leistungseinschränkungen in eine bestimmte Richtung
+* Exemple : station de radioamateur à proximité d'un hôpital
+* Restrictions de puissance dans une direction donnée
 </note>

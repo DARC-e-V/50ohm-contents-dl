@@ -1,56 +1,56 @@
-## Bipolarer Transistor
+## Transistor bipolaire
 
 
-[picture:864:a_bauelemente_bipolartransistor:Schaltbild eines npn- und pnp-Bipolartransistors mit Kollektor (C), Basis (B) und Emitter (E)]
+[picture:864:a_bauelemente_bipolartransistor:Schéma d'un transistor bipolaire NPN et PNP avec collecteur (C), base (B) et émetteur (E)]
 
-* Drei Halbleiterzonen
-* Abwechselnd n- und p-dotiert
-* npn-Transistor und pnp-Transistor
+* Trois zones semi-conductrices
+* Dopage alterné n et p
+* Transistor NPN et PNP
 
 ---
 [question:AC503]
 ---
 [question:AC504]
 ---
-### Stromsteuerung und Faktor
+### Commande par courant et facteur
 
-* Basis-Emitter-Spannung $U_{\textrm{BE}}$ steuert Kollektorstrom $I_{\textrm{C}}$ exponentiell
-* Beim Bipolartransistor fließt immer ein exponentiell von $U_{\textrm{BE}}$ abhängiger Basisstrom $I_{\textrm{B}}$
-* Faktor $B$ ist der *Stromverstärkungsfaktor* des Transistors
-* Liegt bei ca. 20 bis 500
+* La tension base-émetteur $U_{\textrm{BE}}$ commande le courant de collecteur $I_{\textrm{C}}$ de manière exponentielle
+* Dans un transistor bipolaire, un courant de base $I_{\textrm{B}}$ dépendant exponentiellement de $U_{\textrm{BE}}$ circule toujours
+* Le facteur $B$ est le *facteur d'amplification de courant* du transistor
+* Il est d'environ 20 à 500
 
 <fragment>
 $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}}$
 </fragment>
 
 <note>
-Höherer Faktor benötigt kleineren Basistrom zur Steuerung eines größeren Kollektorstroms
+Un facteur plus élevé nécessite un courant de base plus faible pour commander un courant de collecteur plus élevé
 </note>
 ---
 [question:AC501]
 ---
-### Leitender Bipolartransistor
+### Transistor bipolaire conducteur
 
-* Signifikanter Kollektorstrom fließt
-* Basis-Emitter-Diode in Durchlassrichtung
-* Kollektor-Basis-Diode sperrt, damit keine Ladungsträger aus dem Kollektor in die Basis gelangen
+* Un courant de collecteur significatif circule
+* La diode base-émetteur est en polarisation directe
+* La diode collecteur-base est bloquée, empêchant ainsi les porteurs de charge de passer du collecteur à la base
 
 ---
 [question:AC505]
 ---
 [question:AC515]
 ---
-#### Lösungsweg
-* Die Größe von $R_1$ stellt den Basisstrom $I_B$ ein
-* $I_B$ ist um 298 kleiner als $I_C$
-* Für die Spannung an $R_1$ muss der Transistorverlust abgezogen werden
+#### Méthode de résolution
+* La valeur de $R_1$ détermine le courant de base $I_B$
+* $I_B$ est 298 fois plus petit que $I_C$
+* Pour la tension aux bornes de $R_1$, il faut soustraire la chute de tension du transistor
 
 ---
-* gegeben: $U = \qty{12}{\volt}$
-* gegeben: $I_{\textrm{C}} = \qty{5}{\milli\ampere}$
-* gegeben: $B = 298$
-* gegeben: $U_{\textrm{BE}} = \qty{0,6}{\volt}$
-* gesucht: $R_1$
+* donné : $U = \qty{12}{\volt}$
+* donné : $I_{\textrm{C}} = \qty{5}{\milli\ampere}$
+* donné : $B = 298$
+* donné : $U_{\textrm{BE}} = \qty{0,6}{\volt}$
+* recherché : $R_1$
 
 <fragment>
 $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}} \Rightarrow I_{\textrm{B}} = \frac{I_{\textrm{C}}}{B} = \frac{\qty{5}{\milli\ampere}}{298} = \qty{16,779}{\micro\ampere}$
@@ -60,38 +60,38 @@ $R_1 = \frac{U-U_{\textrm{BE}}}{I_{\textrm{B}}} = \frac{\qty{12}{\volt} - \qty{0
 </fragment>
 
 <note>
-Nachteil der Schaltung ist eine schlecht kontrollierte Stromverstärkung
+L'inconvénient de ce circuit est une amplification de courant mal contrôlée
 </note>
 ---
 [question:AC518]
 ---
-### Arbeitspunktstabilisation
+### Stabilisation du point de fonctionnement
 
 <left>
-[picture:361:a_bauteile_arbeitspunkteinstellung:Transistorschaltung mit Basisspannungsteiler]
+[picture:361:a_bauteile_arbeitspunkteinstellung:Circuit à transistor avec diviseur de tension de base]
 </left>
 <right>
-* Arbeitspunkt wird über den Spannungsteiler eingestellt
-* Querstrom durch $R_2$ soll so hoch sein, damit der Basisstrom keinen großen Einfluss auf den Arbeitspunkt hat
+* Le point de fonctionnement est réglé via le diviseur de tension
+* Le courant de fuite à travers $R_2$ doit être suffisamment élevé pour que le courant de base n'ait pas d'influence majeure sur le point de fonctionnement
 </right>
 <note>
-Kollektorstrom hängt exponentiell von der Basis-Emitter-Spannung ab; Toleranz der Widerstände kann große Auswirkungen auf den Kollektorstrom haben. Starke Temperaturabhängigkeit im Transistor kann Kollektorstrom beeinflussen.
+Le courant de collecteur dépend de manière exponentielle de la tension base-émetteur ; la tolérance des résistances peut avoir un impact important sur le courant de collecteur. La dépendance thermique du transistor peut également influencer le courant de collecteur.
 </note>
 
 ---
 [question:AC516]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=« font-size: smaller; »
+#### Méthode de résolution
 <left>
-* gegeben: $U = \qty{10}{\volt}$
-* gegeben: $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
-* gegeben: $B = 200$
+* donné : $U = \qty{10}{\volt}$
+* donné : $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
+* donné : $B = 200$
 </left>
 <right>
-* gegeben: $U_{\textrm{R2}} = \qty{0,6}{\volt}$
-* gegeben: $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
-* gesucht: $R_1$
+* donné : $U_{\textrm{R2}} = \qty{0,6}{\volt}$
+* donné : $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
+* recherché : $R_1$
 </right>
 
 <fragment>
@@ -110,24 +110,24 @@ $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{9,4}{\volt}}{\qty{11
 ---
 [question:AC517]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* $U_{\textrm{R2}}$ ist gleich groß wie $U_{\textrm{BE}} + U_{\textrm{RE}}$
-* Kollektorstrom wird vor allem durch $R_{\textrm{E}}$ festgelegt
-* Sehr stabile Schaltung
+* $U_{\textrm{R2}}$ est égale à $U_{\textrm{BE}} + U_{\textrm{RE}}$
+* Le courant de collecteur est principalement déterminé par $R_{\textrm{E}}$
+* Circuit très stable
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 <left>
-* gegeben: $U = \qty{10}{\volt}$
-* gegeben: $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
-* gegeben: $B = 200$
+* donné : $U = \qty{10}{\volt}$
+* donné : $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
+* donné : $B = 200$
 </left>
 <right>
-* gegeben: $U_{\textrm{BE}} = \qty{0,6}{\volt}$
-* gegeben: $U_{\textrm{RE}} = \qty{1}{\volt}$
-* gegeben: $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
+* donné : $U_{\textrm{BE}} = \qty{0,6}{\volt}$
+* donné : $U_{\textrm{RE}} = \qty{1}{\volt}$
+* donné : $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
 </right>
-* gesucht: $R_1$
+* recherché : $R_1$
 
 <fragment>
 $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}} \Rightarrow I_{\textrm{B}} = \frac{I_{\textrm{C}}}{B} = \frac{\qty{2}{\milli\ampere}}{200} = \qty{10}{\micro\ampere}$
@@ -148,45 +148,45 @@ $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{8,4}{\volt}}{\qty{11
 ---
 [question:AC519]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* Kein Strom durch $R_1 \rightarrow$ keine Spannung über $R_2$
-* Basis liegt auf Massepotential $\rightarrow$ Transistor ist stromlos
-* Kein Spannungsabfall an $R_{\textrm{C}} \rightarrow$ Kollektorpotential steigt auf Betriebsspannung
+* Aucun courant à travers $R_1$ → aucune tension aux bornes de $R_2$
+* La base est au potentiel de masse → le transistor est hors circuit
+* Aucune chute de tension aux bornes de $R_{\textrm{C}}$ → le potentiel du collecteur monte à la tension de service
 
 ---
 [question:AC520]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* $R_2$ ist stromlos $\rightarrow$ Basis ist über $R_1$ ist mit der Betriebsspannung verbunden
-* Aufgrund der Dimensionierung ist der Basisstrom nun 11-fach höher als geplant
-* Kollektorstrom wird stark ansteigen $\rightarrow$ Spannungsabfall an $R_{\textrm{C}}$ steigt stark
-* $U_{\textrm{CE}}$ sinkt auf den Sättigungswert von ca. $\qty{0,1}{\volt}$
+* $R_2$ est hors circuit → la base est connectée à la tension de service via $R_1$
+* En raison du dimensionnement, le courant de base est maintenant 11 fois plus élevé que prévu
+* Le courant de collecteur augmentera fortement → la chute de tension aux bornes de $R_{\textrm{C}}$ augmentera fortement
+* $U_{\textrm{CE}}$ chute à la valeur de saturation d'environ $\qty{0,1}{\volt}$
 
 ---
-## Feldeffekttransistor (FET)
+## Transistor à effet de champ (FET)
 
-[picture:271:a_bauelemente_fet:Schaltbilder für Feldeffekttransistoren]
+[picture:271:a_bauelemente_fet:Schéma de transistors à effet de champ]
 
-* Anderer Aufbau
-* Es besteht ein Halbleiterkanal
-* Der Stromfluss wird über ein elektrisches Feld gesteuert
-* Dadurch spannungsgesteuert
+* Structure différente
+* Il existe un canal semi-conducteur
+* Le flux de courant est commandé par un champ électrique
+* Commande donc par tension
 
 <note>
-Senkrechte Linie symbolisiert den Kanal, die Drain (oben) und Source (unten) kontaktiert; links ist das Gate und der Pfeil erinnert an eine Diode
+La ligne verticale symbolise le canal, qui est en contact avec le drain (en haut) et la source (en bas) ; à gauche se trouve la grille et la flèche rappelle une diode
 </note>
 ---
 [question:AC502]
 ---
 [question:AC506]
 ---
-### Anschlüsse des FET
+### Bornes du FET
 
-* *Source* Quelle für die Ladungsträger im Kanal
-* *Drain* Abfluss der Ladungsträger im Kanal
-* *Gate* steuert den Fluss der Ladungsträger im Kanal
+* *Source* : source des porteurs de charge dans le canal
+* *Drain* : évacuation des porteurs de charge dans le canal
+* *Grille* : commande le flux des porteurs de charge dans le canal
 
 ---
 [question:AC513]
@@ -196,32 +196,32 @@ Senkrechte Linie symbolisiert den Kanal, die Drain (oben) und Source (unten) kon
 [question:AC514]
 
 <note>
-Besser wäre: steuert den Kanalstrom statt Widerstand, da dieses Widerstand-Verhalten nur bei kleinen Drain-Source-Spannungen auftritt
+Il serait préférable de dire : commande le courant du canal au lieu de résistance, car ce comportement résistif ne se produit qu'à de faibles tensions drain-source
 </note>
 ---
-### Bauarten FET
+### Types de FET
 
-* *selbstleitend*: Ohne Gate-Source-Spannung ist der FET leitend
-* *selbstsperrend*: Ohne Gate-Source-Spannung ist der FET sperrend
-* *n-Kanal-FET*: Strom im Kanal wird von Elektronen getragen
-* *p-Kanal-FET*: Strom im Kanal wird von Löchern getragen
-* *Sperrschicht-FET*: Gate ist eine Diode
-* *Isolierschicht-FET*: Gate ist eine Kondensator-Struktur (z.B. MOSFET)
+* *autobloquant* : sans tension grille-source, le FET est bloqué
+* *autolettant* : sans tension grille-source, le FET est conducteur
+* *FET à canal n* : le courant dans le canal est porté par des électrons
+* *FET à canal p* : le courant dans le canal est porté par des trous
+* *JFET* : la grille est une diode
+* *transistor FET à grille isolée* : la grille est une structure de condensateur (par exemple MOSFET)
 
 <note>
-MOSFET: metal oxide semiconductor FET
+MOSFET : transistor à effet de champ à grille métal-oxyde-semi-conducteur
 </note>
 ---
-### Schaltzeichen FET
+### Symboles de circuit du FET
 
 <left>
-[picture:273:a_bauelemente_selbstleitender_p_kanal_mosfet:Selbstleitender p-Kanal MOSFET]
-[picture:276:a_bauelemente_selbstsperrender_n_kanal_mosfet:Selbstsperrender n-Kanal MOSFET]
+[picture:273:a_bauelemente_selbstleitender_p_kanal_mosfet:MOSFET à canal p autobloquant]
+[picture:276:a_bauelemente_selbstsperrender_n_kanal_mosfet:MOSFET à canal n autolettant]
 </left>
 <right>
-* *selbstleitend*/*selbstsperrend*: Gate durchgehend/gestrichelt
-* *p-*/*n-Kanal*: Pfeil zeigt weg vom/hin zum Kanal
-* *Isolierschicht* (MOSFET): Gate und Kanal als Kondensator
+* *autobloquant*/*autolettant* : grille continue/pointillée
+* *canal p* /*canal n* : la flèche pointe vers l'extérieur/vers le canal
+* *grille isolée* (MOSFET) : grille et canal comme un condensateur
 </right>
 
 ---
@@ -237,15 +237,15 @@ MOSFET: metal oxide semiconductor FET
 ---
 [question:AC521]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
 <left>
-* gegeben: $U_{\textrm{B}} = \qty{44}{\volt}$
-* gegeben: $R_1 = \qty{10}{\kilo\ohm}$
-* gegeben: $R_2 = \qty{1}{\kilo\ohm}$
-* gegeben: $R_3 = \qty{2,2}{\kilo\ohm}$
-* gesucht: $U_{\textrm{GS}}$
-* Ansatz: Unbelasteter Spannungsteiler über $R_1$ und $R_2$, mit $U_{\textrm{GS}} = U_{\textrm{R2}}$
+* donné : $U_{\textrm{B}} = \qty{44}{\volt}$
+* donné : $R_1 = \qty{10}{\kilo\ohm}$
+* donné : $R_2 = \qty{1}{\kilo\ohm}$
+* donné : $R_3 = \qty{2,2}{\kilo\ohm}$
+* recherché : $U_{\textrm{GS}}$
+* Approche : diviseur de tension non chargé sur $R_1$ et $R_2$, avec $U_{\textrm{GS}} = U_{\textrm{R2}}$
 </left>
 <right>
 <fragment>
@@ -256,15 +256,15 @@ $\begin{split} \frac{U_{\textrm{R2}}}{U_{\textrm{B}}} &= \frac{R_2}{R_1+R_2}\\ \
 ---
 [question:AC522]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
 <left>
-* gegeben: $U_{\textrm{B}} = \qty{44}{\volt}$
-* gegeben: $R_1 = \qty{10}{\kilo\ohm}$
-* gegeben: $R_3 = \qty{2,2}{\kilo\ohm}$
-* gegeben: $U_{\textrm{GS}} = U_{\textrm{R2}} = \qty{2,8}{\volt}$
-* gegeben: $U_{\textrm{B}} = U_{\textrm{R1}} + U_{\textrm{R2}}$
-* gesucht: $R_2$
+* donné : $U_{\textrm{B}} = \qty{44}{\volt}$
+* donné : $R_1 = \qty{10}{\kilo\ohm}$
+* donné : $R_3 = \qty{2,2}{\kilo\ohm}$
+* donné : $U_{\textrm{GS}} = U_{\textrm{R2}} = \qty{2,8}{\volt}$
+* donné : $U_{\textrm{B}} = U_{\textrm{R1}} + U_{\textrm{R2}}$
+* recherché : $R_2$
 </left>
 <right>
 <fragment>
@@ -274,29 +274,29 @@ $\begin{split} \frac{U_{\textrm{R1}}}{U_{\textrm{R2}}} &= \frac{R_1}{R_2}\\ \Rig
 ---
 [question:AC523]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* gegeben: $R_{\textrm{DSon}} = \qty{4}{\milli\ohm}$
-* gegeben: $I = \qty{25}{\ampere}$
-* gesucht: $P$
+* donné : $R_{\textrm{DSon}} = \qty{4}{\milli\ohm}$
+* donné : $I = \qty{25}{\ampere}$
+* recherché : $P$
 
 <fragment>
 $P = I^2 \cdot R = (\qty{25}{\ampere})^2 \cdot \qty{4}{\milli\ohm} = \qty{2,5}{\watt}$
 </fragment>
 
 <note>
-MOSFET verhält sich wie ein ohmscher Widerstand
+Le MOSFET se comporte comme une résistance ohmique
 </note>
 
 ---
-### Freilaufdiode
+### Diode de roue libre
 
-* Relais wird über einen in Serie geschalteten Bipolartransistor betrieben
-* Transistor schaltet ein $\rightarrow$ Strom fließt durch die Relaisspule
-* Transistor schaltet ab $\rightarrow$ Strom in der Spule induziert negative Spannung am Transistor
-* Kann zur Zerstörung des Transistors führen
-* Verhindern: *Freilaufdiode* parallel zum Relais in Sperrichtung verbauen
-* Induktionsspannung wird auf Diodenspannung begrenzt
+* Un relais est commandé par un transistor bipolaire en série
+* Le transistor s'allume → le courant circule dans la bobine du relais
+* Le transistor s'éteint → le courant dans la bobine induit une tension négative aux bornes du transistor
+* Cela peut détruire le transistor
+* Solution : placer une *diode de roue libre* en parallèle avec le relais, en polarisation inverse
+* La tension d'induction est limitée à la tension de la diode
 
 ---
 [question:AC524]

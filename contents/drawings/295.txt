@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Das Bild zeigt ein Diagramm mit einer sinusförmigen Welle. Die horizontale Achse ist mit "t" beschriftet, die vertikale Achse mit "U_A". Die vertikale Achse hat Markierungen bei 2 V, 1 V, 0 V, -1 V und -2 V. Die Welle beginnt bei 0 V, steigt bis 1 V, sinkt durch 0 V auf -1 V, und kehrt dann nach 0 V zurück.
+L'image montre un diagramme avec une onde sinusoïdale. L'axe horizontal est étiqueté « t », l'axe vertical est étiqueté « U_A ». L'axe vertical a des repères à 2 V, 1 V, 0 V, -1 V et -2 V. L'onde commence à 0 V, monte jusqu'à 1 V, descend à travers 0 V jusqu'à -1 V, puis revient à 0 V.

@@ -1,11 +1,11 @@
 <left>
-[picture:907:a_phasenmodulation:Phasenmodulation mit Umkehrung der Phase]
+[picture:907:a_phasenmodulation:Modulation de phase avec inversion de phase]
 </left>
 <right>
-* Modulationssignal ändert die Phase einer Trägerwelle
-* Die Phasenänderung sieht im Signal wie ein "Versatz" der Welle aus
-* Amplitude des Signals bleibt gleich
-* Große Amplitude in der NF $\rightarrow$ große Phasenänderung
+* Le signal BF modifie la phase d'une onde porteuse
+* La variation de phase apparaît dans le signal comme un « décalage » de l'onde
+* L'amplitude du signal reste inchangée
+* Une grande amplitude en BF $\rightarrow$ une grande variation de phase
 </right>
 <note>
 </note>

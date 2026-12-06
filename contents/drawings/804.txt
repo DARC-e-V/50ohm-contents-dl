@@ -1,9 +1,8 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung:
-Ein I‑U‑Diagramm mit zwei Kennlinien: eine blaue, lineare Gerade (mit Widerstandssymbol) und eine orange, zunächst flache und dann steil ansteigende Kurve (mit Diodensymbol).
+1) Résumé court : Un diagramme I‑U avec deux courbes caractéristiques : une ligne droite bleue (avec symbole de résistance) et une courbe orange, initialement plate puis fortement ascendante (avec symbole de diode).
 
-2) Detaillierte Beschreibung:
-- Achsen: Waagerechte Achse mit Pfeil nach rechts und Beschriftung „U“, senkrechte Achse mit Pfeil nach oben und Beschriftung „I“. Auf der U‑Achse sind die Teilstriche mit „0,1 V“, „0,2 V“, „0,3 V“, „0,4 V“, „0,5 V“, „0,6 V“, „0,7 V“, „0,8 V“, „0,9 V“ und „1,0 V“ markiert. Die I‑Achse hat keine Zahlenmarken.
-- Blaue Kennlinie: Eine gerade, ansteigende Linie beginnt im Ursprung und verläuft schräg nach oben bis nahe „1,0 V“. In der linken Bildhälfte, oberhalb der U‑Achse, befindet sich ein blaues Widerstandssymbol (Rechteck mit waagerechten Anschlusslinien).
-- Orange Kennlinie: Eine Kurve liegt von „0,1 V“ bis etwa „0,6 V“ fast auf der U‑Achse und steigt ab ungefähr „0,7 V“ sehr steil nach oben; ihr oberes Ende wird am oberen Bildrand abgeschnitten. In der rechten Bildhälfte steht daneben ein orangefarbenes Diodensymbol (Dreieck, das nach rechts auf einen senkrechten Strich zeigt) mit waagerechten Anschlusslinien.
+2) Description détaillée :
+- Axes : Axe horizontal avec flèche vers la droite et étiquette « U », axe vertical avec flèche vers le haut et étiquette « I ». Sur l'axe U, les graduations sont marquées « 0,1 V », « 0,2 V », « 0,3 V », « 0,4 V », « 0,5 V », « 0,6 V », « 0,7 V », « 0,8 V », « 0,9 V » et « 1,0 V ». L'axe I n'a pas de graduations numériques.
+- Courbe bleue : Une ligne droite ascendante commence à l'origine et monte en diagonale jusqu'à près de « 1,0 V ». Dans la moitié gauche de l'image, au-dessus de l'axe U, se trouve un symbole de résistance bleu (rectangle avec des lignes de connexion horizontales).
+- Courbe orange : Une courbe reste presque sur l'axe U de « 0,1 V » à environ « 0,6 V » puis monte très fortement à partir d'environ « 0,7 V » ; son extrémité supérieure est coupée par le bord supérieur de l'image. À côté, dans la moitié droite de l'image, se trouve un symbole de diode orange (triangle pointant vers la droite sur une ligne verticale) avec des lignes de connexion horizontales.

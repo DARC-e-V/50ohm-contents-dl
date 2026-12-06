@@ -1,62 +1,62 @@
 <left>
-[photo:104:n_modulation_love:Nachrichtenübermittlung mit Rauchzeichen]
+[photo:104:n_modulation_love:Communication par signaux de fumée]
 </left>
 <right>
-* Seit Urzeiten versuchen Menschen, Nachrichten über große Entfernungen zu übertragen
-* Beispielsweise mit Rauchzeichen
-* Absprache notwendig, welche Bedeutung wie viele Rauchzeichen in einem Zeitabstand haben
+* Depuis des temps immémoriaux, les humains tentent de transmettre des messages sur de longues distances
+* Par exemple, au moyen de signaux de fumée
+* Nécessité d’un accord sur la signification du nombre de signaux de fumée espacés dans le temps
 </right>
 
 <note>
-Beispiel: 3 Rauchwolken mit jeweils 30 Sekunden Abstand bedeuten "CQ"
+Exemple : 3 nuages de fumée espacés de 30 secondes signifient « CQ »
 </note>
 
---- style="font-size: smaller;"
+--- style=« font-size: smaller; »
 
-## Morsezeichen
+## Signaux Morse
 <left>
-* Sind ähnlich zu Rauchzeichen
-* Funkgerät erzeugt mit Oszillator eine Schwingung
-* Drücken der Morsetaste bringt diese Schwingung auf die Antenne
-* Empfänger macht diese Aussendung hörbar
-* Unterscheidung zwischen kurzem oder langem Drücken und Pausen möglich
+* Semblables aux signaux de fumée
+* L’appareil radio produit une oscillation à l’aide d’un oscillateur
+* L’appui sur la touche Morse envoie cette oscillation vers l’antenne
+* Le récepteur rend l’émission audible
+* Possibilité de distinguer les appuis courts, longs et les pauses
 </left>
 <right>
-[photo:109:n_cwtast:Morsetasten]
+[photo:109:n_cwtast:Claviers Morse]
 </right>
 <note>
-* Morsezeichen werden "gegeben"
-* Das ganze wird als Continuous Wave (CW) bezeichnet
+* Les signaux Morse sont « donnés »
+* L’ensemble est appelé Continuous Wave (CW)
 </note>
 
 ---
-[photo:216:n_cqcq_horiz:"CQ CQ" in Morsetelegrafie]
+[photo:216:n_cqcq_horiz:« CQ CQ » en télégraphie Morse]
 
-* Einigung darauf, was bestimmte Abfolgen unterschiedlicher Zeitabstände bedeuten
-* Mitte des 19. Jahrhunderts Verständigung über den bis heute üblichen Morsecode
+* Accord sur la signification de certaines séquences de durées variables
+* Au milieu du XIXe siècle, adoption du code Morse encore utilisé aujourd’hui
 
 <note>
-Beispiel:
-* *lang, kurz, lang, kurz*: C
-* *lang, lang, kurz, lang*: Q
+Exemple :
+* *long, court, long, court* : C
+* *long, long, court, long* : Q
 </note>
 
 ---
 
-## Telegrafie
-* Übertragungsverfahren mit Hilfsmittel
-* Rauch oder elektrische Schwingung wird so beeinflusst, um eine Nachricht zu übertragen
-* Das Hilfsmittel ist der *Träger*
-* Im Funk aufgrund hoher Frequenzen auch *Hochfrequenz-Träger* oder *HF-Träger*
-* Verfahren zum Ändern des Trägers ist die *Modulation*
+## Télégraphie
+* Procédé de transmission utilisant un moyen auxiliaire
+* La fumée ou l’oscillation électrique est modifiée pour transmettre un message
+* Le moyen auxiliaire est le *porteur*
+* En radio, en raison des hautes fréquences, on parle aussi de *porteuse haute fréquence* ou *porteuse HF*
+* Le procédé permettant de modifier le porteur s’appelle la *modulation*
 
 <note>
-Telegrafie von altgriechisch:
-* τῆλε (tele) &rarr; fern
-* γράφειν (graphein) &rarr; schreiben oder zeichnen
+Télégraphie du grec ancien :
+* τῆλε (têle) → loin
+* γράφειν (graphein) → écrire ou dessiner
 
-Modulation von lateinisch:
-* Modulatio &rarr; Taktmaß oder Rhythmus
+Modulation du latin :
+* Modulatio → mesure ou rythme
 </note>
 
 ---
@@ -65,9 +65,8 @@ Modulation von lateinisch:
 [question:NE101]
 ---
 
-## Andere Modulationsarten
+## Autres types de modulation
 
-Die elektrische Schwingung kann auf andere Arten moduliert werden
-* Stärke (Amplitude)
-* Periode (Frequenz)
-
+L’oscillation électrique peut être modulée de différentes manières :
+* Par l’intensité (amplitude)
+* Par la durée (fréquence)

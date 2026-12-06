@@ -1,18 +1,18 @@
 <left>
-* *Notch-Filter* oder Kerbfilter
-* Schmalbandiges Filter
-* Unterdrückt eine bestimmte NF-Frequenz
-* Realisierbar im NF-Bereich oder ZF-Bereich
+* *Filtre coupe-bande* ou filtre à encoche
+* Filtre à bande étroite
+* Supprime une fréquence BF spécifique
+* Réalisable en BF ou en FI
 </left>
 <right>
-[picture:242:frequenzverlauf_notchfilter:Filtercharakteristik eines Notch-Filters]
+[picture:242:frequenzverlauf_notchfilter:Caractéristique de fréquence d'un filtre coupe-bande]
 </right>
 <note>
-* Störendes Signal, z.B. Träger ausblenden
-* Im ZF-Bereich können stärkere Störsignale wirksamer unterdrückt werden
-* Hat dann weniger Einfluss auf die AGC
-* Notch-Filter sind im Funkgerät oft anpassbar (Frequenz, Bandbreite, Filtercharakteristik)
-* Auch als Auto-Notch-Filter möglich
+* Permet d'éliminer un signal parasite, par exemple une porteuse
+* En FI, les signaux parasites plus forts peuvent être supprimés plus efficacement
+* A alors moins d'influence sur l'ALC
+* Les filtres coupe-bande dans l'appareil radio sont souvent réglables (fréquence, bande passante, caractéristique du filtre)
+* Possibilité de filtre coupe-bande automatique
 </note>
 
 ---

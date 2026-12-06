@@ -1,38 +1,38 @@
-## Grundwelle und Harmonische
+## Fondamentale et harmoniques
 
-* Ein ideales sinusförmiges Signal besteht nur aus seiner Grundwelle (1. Harmonische)
-* Abweichungen von der Sinusform erzeugen ganzzahlige Vielfache der Grundfrequenz
-* Diese Vielfachen nennt man Harmonische
+* Un signal sinusoïdal idéal ne contient que sa fondamentale (1re harmonique)
+* Les écarts par rapport à la forme sinusoïdale génèrent des multiples entiers de la fréquence fondamentale
+* Ces multiples sont appelés harmoniques
 
---- style="font-size: smaller;"
-### Darstellung in Frequenzspektrum
+--- style=« font-size: smaller; »
+### Représentation dans le spectre de fréquences
 
 <left>
-[picture:869:zusammenhang_oberwellen_harmonische:Zusammenhang zwischen Oberwellen und Harmonischen]
+[picture:869:zusammenhang_oberwellen_harmonische:Relation entre harmoniques supérieures et harmoniques]
 </left>
 <right>
-* 1. Harmonische = Grundfrequenz
-* 2. Harmonische = doppelte Frequenz der Grundfrequenz
-* 3. Harmonische = dreifache Frequenz der Grundfrequenz
-* Alle Harmonischen werden mit einer Ordnungszahl (n) durchnummeriert
+* 1re harmonique = fréquence fondamentale
+* 2e harmonique = fréquence double de la fondamentale
+* 3e harmonique = fréquence triple de la fondamentale
+* Toutes les harmoniques sont numérotées avec un ordre (n)
 </right>
 <note>
-Je nach Signalverzerrung entstehen mehr geradzahlige oder ungeradzahlige Harmonische.
-Rechtecksignale (z. B. durch Verstärkerübersteuerung) enthalten vorrangig ungeradzahlige Harmonische.
-Sägezahnsignale enthalten überwiegend geradzahlige Harmonische.
+Selon la distorsion du signal, il se forme davantage d'harmoniques paires ou impaires.
+Les signaux rectangulaires (par exemple, dus à la saturation d'un amplificateur) contiennent principalement des harmoniques impaires.
+Les signaux en dents de scie contiennent principalement des harmoniques paires.
 </note>
 
---- style="font-size: smaller;"
-### Oberwellen – Vielfache der Grundfrequenz
+--- style=« font-size: smaller; »
+### Harmoniques supérieures – multiples de la fréquence fondamentale
 
 <left>
-[picture:595:a_oberwellen:Signal aus Grundschwingung und Oberschwingungen]
+[picture:595:a_oberwellen:Signal composé de la fondamentale et d'harmoniques supérieures]
 </left>
 <right>
-* Ein nicht ideal sinusförmiges Signal enthält zusätzlich Oberwellen
-* Oberwellen sind ganzzahlige Vielfache der Grundfrequenz
-* 1. Oberwelle = 2. Harmonische = doppelte Frequenz der Grundfrequenz
-* 2. Oberwelle = 3. Harmonische = dreifache Frequenz der Grundfrequenz
+* Un signal non parfaitement sinusoïdal contient en plus des harmoniques supérieures
+* Les harmoniques supérieures sont des multiples entiers de la fréquence fondamentale
+* 1re harmonique supérieure = 2e harmonique = fréquence double de la fondamentale
+* 2e harmonique supérieure = 3e harmonique = fréquence triple de la fondamentale
 </right>
 
 ---
@@ -45,12 +45,12 @@ Sägezahnsignale enthalten überwiegend geradzahlige Harmonische.
 [question:AB402]
 
 ---
-## Oberwellenanalyse mit dem Spektrumanalysator
+## Analyse des harmoniques supérieures avec un analyseur de spectre
 
-* Auch ein scheinbar sinusförmiges Signal kann nennenswerte Oberwellen enthalten
-* Oberwellenanteile werden mit einem Spektrumanalysator gemessen
-* Darstellung im Frequenzbereich (Frequency-Domain)
-* Amplituden der Oberwellen werden logarithmisch angezeigt
+* Même un signal apparemment sinusoïdal peut contenir des harmoniques supérieures notables
+* Les composantes des harmoniques supérieures sont mesurées avec un analyseur de spectre
+* Représentation dans le domaine fréquentiel (domaine des fréquences)
+* Les amplitudes des harmoniques supérieures sont affichées de manière logarithmique
 
 ---
 [question:AI615]
@@ -59,18 +59,18 @@ Sägezahnsignale enthalten überwiegend geradzahlige Harmonische.
 [question:AI614]
 
 ---
-## Berechnung von Harmonischen und Oberwellen
+## Calcul des harmoniques et des harmoniques supérieures
 
-* Harmonische Frequenzen = Grundfrequenz × Ordnungszahl (n)
-* Oberwellenfrequenzen = Grundfrequenz × (n + 1)
+* Fréquences des harmoniques = fréquence fondamentale × ordre (n)
+* Fréquences des harmoniques supérieures = fréquence fondamentale × (n + 1)
 
 ---
 [question:AJ201]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{3,730}{\mega\hertz}$
-* gesucht: $f$ der 2. Harmonischen
+#### Méthode de résolution
+* donné : $f = \qty{3,730}{\mega\hertz}$
+* recherché : $f$ de la 2e harmonique
 
 <fragment>
 $2 \cdot f = 2 \cdot \qty{3,730}{\mega\hertz} = \qty{7,460}{\mega\hertz}$
@@ -80,22 +80,22 @@ $2 \cdot f = 2 \cdot \qty{3,730}{\mega\hertz} = \qty{7,460}{\mega\hertz}$
 [question:AJ205]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{144,690}{\mega\hertz}$
-* gesucht: $f$ als 2. ungeradzahlige Harmonische
+#### Méthode de résolution
+* donné : $f = \qty{144,690}{\mega\hertz}$
+* recherché : $f$ en tant que 2e harmonique impaire
 
 <fragment>
-2. ungeradzahlige Harmonische = 3. Harmonische
-  
+2e harmonique impaire = 3e harmonique
+
 $3 \cdot f = 3 \cdot \qty{144,690}{\mega\hertz} = \qty{434,070}{\mega\hertz}$
 </fragment>
 ---
 [question:AJ202]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{7,050}{\mega\hertz}$
-* gesucht: $f$ als 3. Harmonische
+#### Méthode de résolution
+* donné : $f = \qty{7,050}{\mega\hertz}$
+* recherché : $f$ en tant que 3e harmonique
 
 <fragment>
 $3 \cdot f = 3 \cdot \qty{7,050}{\mega\hertz} = \qty{21,150}{\mega\hertz}$
@@ -105,9 +105,9 @@ $3 \cdot f = 3 \cdot \qty{7,050}{\mega\hertz} = \qty{21,150}{\mega\hertz}$
 [question:AJ206]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{144,300}{\mega\hertz}$
-* gesucht: mehrere Harmonische
+#### Méthode de résolution
+* donné : $f = \qty{144,300}{\mega\hertz}$
+* recherché : plusieurs harmoniques
 
 <fragment>
 $\begin{split}2 \cdot \qty{144,300}{\mega\hertz} &= \qty{288,600}{\mega\hertz}\\ 3 \cdot \qty{144,300}{\mega\hertz} &= \bold{\qty{432,900}{\mega\hertz}}\\ &\vdots\\ 9 \cdot \qty{144,300}{\mega\hertz} &= \bold{\qty{1298,700}{\mega\hertz}}\end{split}$

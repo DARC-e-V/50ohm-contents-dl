@@ -1,26 +1,26 @@
-* Frequenz des Oszillators ist veränderbar
-* Beispielsweise durch Kapazitätsdiode im Schwingkreis $\rightarrow$ Kapazität wird durch Gleichspannung beeinflusst
-* Oszillator wird durch eine Steuerspannung abstimmbar
+* La fréquence de l'oscillateur est variable
+* Par exemple, au moyen d'une diode à capacité variable dans le circuit oscillant $\rightarrow$ la capacité est influencée par une tension continue
+* L'oscillateur devient accordable grâce à une tension de commande
 
 ---
 [question:AD601]
 ---
-### Rückkopplung
+### Réaction parasite
 <left>
-* Unerwünschte Rückkopplungen, z.B. vom HF-Signal, führen zur Frequenzinstabilität
-* Das gilt für alle Oszillatoren
+* Les réactions parasites indésirables, par exemple du signal HF, entraînent une instabilité de fréquence
+* Cela s'applique à tous les oscillateurs
 </left>
 <right>
 <fragment>
-Ursachen:
-* Phasenverschiebung
-* Verstärkungsänderungen
-* Mischprodukte
-* Temperaturänderungen
+Causes possibles :
+* Décalage de phase
+* Variations de gain
+* Produits de mélange
+* Variations de température
 </fragment>
 </right>
 <note>
-Ursachen sind nicht prüfungsrelevant
+Les causes ne sont pas pertinentes pour l'examen
 </note>
 
 ---

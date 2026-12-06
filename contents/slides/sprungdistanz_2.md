@@ -1,43 +1,41 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen und Reihenfolge abgeglichen
-
 <left>
-* HB3: Sprungdistanz durch Abstrahlwinkel verändern
+* Classe E : modifier la distance de saut en ajustant l'angle de rayonnement
 </left>
 <right>
-[picture:994:a_sprungdistanz_1:Simulation der Sprungdistanz in Abhängigkeit vom Abstrahlwinkel im $\qty{40}{\meter}$-Band, im Januar 2025]
+[picture:994:a_sprungdistanz_1:Simulation de la distance de saut en fonction de l'angle de rayonnement dans la bande des $\qty{40}{\meter}$, en janvier 2025]
 </right>
 
 ---
 <left>
-* Auch zu beachten:
-* *Höhe der ionisierten Region*
-* *die Tageszeit* wegen der unterschiedlichen Schichten
-* *genutzte Frequenz* wegen unterschiedlicher Refraktionseigenschaften an den Schichten
+* À également prendre en compte :
+* *Hauteur de la région ionisée*
+* *L'heure de la journée* en raison des différentes couches
+* *Fréquence utilisée* en raison des propriétés de réfraction différentes aux niveaux des couches
 </left>
 <right>
-[picture:865:e_wellenausbreitung_refraktion:Refraktion an Schichten der Ionosphäre]
+[picture:865:e_wellenausbreitung_refraktion:Réfraction aux couches de l'ionosphère]
 </right>
 
 <note>
-An den Schichten erklären, wie dadurch die Sprungdistanz verändert wird
+Expliquer aux couches comment cela modifie la distance de saut
 </note>
 
 ---
 
-## Abhängigkeit Jahres- und Tageszeit
+## Dépendance à la saison et à l'heure de la journée
 
-[picture:996:a_sprungdistanz_2:Simulation der Sprungdistanz in Abhängigkeit von Jahreszeit sowie Tag und Nacht im $\qty{80}{\meter}$-Band bei $\qty{45}{\degree}$ Abstrahlwinkel; zusätzlich wirkt die Dämpfung der D-Schicht am Tag]
-
----
-
-## Frequenzabhängigkeit
-
-[picture:995:a_sprungdistanz_3:Simulation der Sprungdistanz in Abhängigkeit der Frequenz bei $\qty{45}{\degree}$ Abstrahlwinkel, im Januar 2025]
+[picture:996:a_sprungdistanz_2:Simulation de la distance de saut en fonction de la saison ainsi que du jour et de la nuit dans la bande des $\qty{80}{\meter}$ à un angle de rayonnement de $\qty{45}{\degree}$ ; l'atténuation de la couche D agit également en journée]
 
 ---
 
-[question:AH213]
+## Dépendance à la fréquence
+
+[picture:995:a_sprungdistanz_3:Simulation de la distance de saut en fonction de la fréquence à un angle de rayonnement de $\qty{45}{\degree}$, en janvier 2025]
 
 ---
 
 [question:AH212]
+
+---
+
+[question:AH213]

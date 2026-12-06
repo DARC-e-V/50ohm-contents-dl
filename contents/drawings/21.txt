@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Modulationshüllkurve eines CW-Signals aus einem einzigen Impuls, links mit abgeflachtem Ende und rechts mit einer rechteckigen Kante.
+1) Description courte : <i>Enveloppe de modulation</i> d'un signal CW composé d'une seule impulsion, avec une extrémité gauche aplatie et une arête droite rectangulaire.
 
-2) Ausführliche Beschreibung: Die Abbildung zeigt die horizontale Modulationshüllkurve eines CW-Signals bestehend aus einem einzigen Impuls mit grauer Innenfläche und schwarzer Umrandung. Nach links ist die Hüllkurve abgeflacht, rechts weist sie eine rechteckige Kante auf.
+2) Description détaillée : L'illustration montre l'<i>enveloppe de modulation</i> horizontale d'un signal CW composé d'une seule impulsion, avec une surface intérieure grise et un contour noir. À gauche, l'enveloppe est aplatie, et à droite elle présente une arête droite rectangulaire.

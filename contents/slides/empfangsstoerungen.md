@@ -1,54 +1,46 @@
-%ARK: Grundhelvetisierung durchgeführt, alte Fragen auskommentiert, neue Fragen eingefügt
+## Recherche dans son propre foyer
 
-## Suche im eigenen Haushalt
-
-Häufige Ursachen
-* Wechselrichter von Solaranlagen
-* Schaltnetzteile
-* LED-Leuchten
-* Powerline Communication
-* 
+Causes fréquentes
+* Onduleurs d'installations solaires
+* Alimentations à découpage
+* Éclairages LED
+* Communication par courant porteur (Powerline)
 
 <note>
-* Verursacher eingrenzen
-* Geräte abschalten
-* Sicherungen ausschalten
-* Powerline hat oft Filter für Afu-Bänder, aber unklar, ob die auch die Updates erhalten
+* Identifier la source du problème
+* Éteindre les appareils
+* Couper les fusibles
+* La communication par courant porteur dispose souvent de filtres pour les bandes radioamateur, mais il n'est pas certain qu'ils reçoivent les mises à jour
 </note>
 
 ---
-%[question:VE307]
-[question:VU018]
+[question:VE307]
 
 ---
 
-## Hinnehmbare Störungen
+## Perturbations acceptables
 
-* Versuchen, die Grenzwerte von Geräten in der Nachbarschaft festzustellen
-* Werden die Grenzwerte (NISV, ETSI EN-301783) eingehalten, muss die Störung hingenommen werden
-* Evtl. hat der Nachbar Kooperationsbereitschaft zur Behebung
+* Essayer de déterminer les valeurs limites des appareils dans le voisinage
+* Si les valeurs limites (EMVG et FuAG) sont respectées, la perturbation doit être tolérée
+* Le voisin pourrait éventuellement être coopératif pour résoudre le problème
 
 <note>
-* NISV, ETSI EN-301783: Verordnungen und Normen über die elektromagnetische Verträglichkeit
-* USKA EMV Gtuppe für elektromagnetische Verträglichkeit
-* Hier USKA-Werbung machen
+* EMVG : Loi sur la compatibilité électromagnétique des équipements (EMVG)
+* FuAG : Loi sur les installations radio
+* Le service DARC pour la compatibilité électromagnétique dispose d'appareils de mesure
+* Faire ici de la publicité pour le DARC
 </note>
 
 ---
-%[question:VE308]
-[question:VU019]
+[question:VE308]
 
 ---
 
-### USKA und BAKOM einbeziehen
+### Impliquer l'Agence fédérale des réseaux (BNetzA)
 
-* Eigene Wohnung oder eigenes Haus stromlos schalten, um sich selber als Störquelle auszuschließen 
-* Protokoll über Störungen erstellen
-* Zeitpunkt, Art der Störung und vermutete Quelle dokumentieren
-* Kontakt aufnehmen mit der USKA EMV-Gruppe
-* Meldung ans BAKOM 
+* Via l'acceptation des perturbations radio par l'Agence fédérale des réseaux
+* Établir un procès-verbal des perturbations
+* Date, type et source présumée
 
 ---
-%[question:VE309]
-[question:VU020]
-
+[question:VE309]

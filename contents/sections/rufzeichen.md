@@ -1,25 +1,24 @@
-Funkstationen verwenden Rufzeichen [index:Rufzeichen], um sich zu identifizieren. Rufzeichen bestehen aus einer Folge von Buchstaben und Ziffern. So hat beispielsweise jedes Flugzeug oder Schiff ein eigenes Rufzeichen, wenn es mit Funk ausgerüstet ist. Bei Flugzeugen ist das Rufzeichen sogar von aussen zu erkennen. Das Flugzeug in Abbildung [ref:rufzeichen_flugzeug] hat beispielsweise das Rufzeichen HB-PBW. Der Zweck der Rufzeichen ist, andere Funkstationen leicht zu erkennen.
+Les stations radio utilisent des indicatifs d’appel [index:indicatif d’appel] pour s’identifier. Les indicatifs d’appel sont composés d’une suite de lettres et de chiffres. Par exemple, chaque avion ou navire équipé de radio possède son propre indicatif d’appel. Dans le cas des avions, l’indicatif est même visible de l’extérieur. L’avion illustré à la figure [ref:rufzeichen_flugzeug] porte par exemple l’indicatif d’appel DEBPF. L’objectif de ces indicatifs est de permettre une identification facile des autres stations radio.
 
 
+% HB-TODO Remplacer la photo. Adapter ensuite le texte.
 <margin>
-[photo:1006:rufzeichen_flugzeug:Flugzeug mit dem Rufzeichen HB-PBW]
+[photo:167:rufzeichen_flugzeug:Avion avec l’indicatif d’appel DEBPF]
 </margin>
 
-Auch jeder Funkamateur bekommt ein persönliches Rufzeichen [index:Rufzeichen:Persönliches] zugeteilt, das weltweit eindeutig ist. In der Schweiz müssen Funkamateure ihr Rufzeichen am Anfang jeder Funkverbindung nennen und während der Verbindungen alle 10 Minuten wiederholen. 
+Chaque radioamateur  se voit attribuer un indicatif d’appel personnel [index:indicatif d’appel:Personnel], unique au monde. Les radioamateurs doivent mentionner leur indicatif d’appel au début de chaque liaison radio  et le répéter toutes les 10 minutes pendant la communication.
+
+<tip>
+Les 10 minutes ne doivent pas être mesurées avec un chronomètre. Dans la pratique radio, il est fréquent que les indicatifs d’appel des deux interlocuteurs soient mentionnés lors de la transmission du micro. Cependant, cela n’est pas obligatoire à chaque changement de micro.
+</tip>
+
 [question:VO003]
 [question:VO002]
 
-<tip>
-Die 10 Minuten müssen nicht mit der Stoppuhr gemessen werden. Im Funkalltag ist es oft so, dass bei der Mikrofonübergabe die Rufzeichen der beiden Gesprächspartner genannt werden. Dies muss aber nicht bei jeder Mikrofonübergabe passieren.
-</tip>
-
-<law>
-[VVNF Art. 2, Abs. 1](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
- 
-In anderen Ländern können andere Vorschriften gelten. 
-In Liechtenstein, Deutschland und Österreich beispielsweise muss es zusätzlich am Ende der Verbindung genannt werden.
-</law>
-  
 
 
+---
+
+[question:VD207]
+[question:VD205]
 

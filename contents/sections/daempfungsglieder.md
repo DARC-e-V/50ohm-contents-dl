@@ -1,17 +1,17 @@
-Anwendungen von Dämpfungsgliedern sind wir im Abschnitt [sec:vorverstaerker_daempfungsglied] bereits begegnet. Jetzt betrachten wir verschiedene Realisierungsformen von Dämpfungsgliedern.
+Nous avons déjà rencontré des applications d'atténuateurs dans la section [sec:vorverstaerker_daempfungsglied]. Maintenant, nous examinons différentes formes de réalisation d'atténuateurs.
 
-Dämpfungsglieder werden in der HF-Technik oft benötigt, um Signalpegel definiert abzuschwächen. Hierbei kann z.B. durch ein Leistungsdämpfungsglied die Ausgangsleistung eines Senders soweit reduziert werden, dass dessen Ausgangssignal die angeschlossenen Messgeräte nicht beschädigt oder übersteuert. Man verwendet Dämpfungsglieder auch um Eingangspegel für Verstärker und Empfänger auf ein definiertes Maß zu reduzieren.
+Les atténuateurs sont souvent nécessaires en technique HF pour atténuer les niveaux de signal de manière définie. Par exemple, un atténuateur de puissance peut réduire la puissance de sortie d'un émetteur de sorte que son signal de sortie n'endommage pas ou ne surcharge pas les instruments de mesure connectés. On utilise également des atténuateurs pour réduire les niveaux d'entrée des amplificateurs et des récepteurs à une valeur définie.
 
-Ein Dämpfungsglied muss hierbei immer für eine definierte Systemimpedanz bzgl. Ein- und Ausgang ausgelegt werden. Bei symmetrisch aufgebauten Dämpfungsgliedern sind die Ein- und Ausgangsimpedanzen identisch. Oft sind dies die in der HF-Technik üblichen $\qty{50}{\ohm}$. Damit ein Dämpfungsglied die geforderten Impedanzen an dessen Ein- und Ausgang zeigt ist ein impedanzrichtiger Abschluss auf beiden Seiten erforderlich. Dies wird durch ein geeignetes Widerstandsnetzwerk erreicht. 
+Un atténuateur doit toujours être conçu pour une impédance système définie concernant l'entrée et la sortie. Pour les atténuateurs construits de manière symétrique, les impédances d'entrée et de sortie sont identiques. Il s'agit souvent des $\qty{50}{\ohm}$ habituels en technique HF. Pour qu'un atténuateur présente les impédances requises à son entrée et sa sortie, une terminaison adaptée en impédance est nécessaire des deux côtés. Ceci est réalisé par un réseau de résistances approprié.
 
-Es gibt hierbei verschiedene Schaltungsvarianten, die sich in der Anordnung der Widerstände unterscheiden. Die beiden gängigsten Varianten sind das T- (vgl. Abbildung [ref:a_daempfungsglied_t]) und das $\pi$-Dämpfungsglied (vgl. Abbildung [ref:a_daempfungsglied_pi]). Bei beiden Varianten wird die Dämpfung durch ein Widerstandsnetzwerk erreicht, welches die eingespeiste Leistung in Wärme umwandelt.
+Il existe différentes variantes de circuits, qui diffèrent par l'agencement des résistances. Les deux variantes les plus courantes sont l'atténuateur en T (voir figure [ref:a_daempfungsglied_t]) et l'atténuateur en $\pi$ (voir figure [ref:a_daempfungsglied_pi]). Dans les deux variantes, l'atténuation est obtenue par un réseau de résistances qui convertit la puissance injectée en chaleur.
 
 <margin>
-[picture:342:a_daempfungsglied_pi:Dämpfungsglied in PI-Konfiguration mit Quelle und Lastwiderstand]
+[picture:342:a_daempfungsglied_pi:Atténuateur en configuration PI avec source et résistance de charge]
 </margin>
 
 <margin>
-[picture:341:a_daempfungsglied_t:Dämpfungsglied in T-Konfiguration mit Quelle und Lastwiderstand]
+[picture:341:a_daempfungsglied_t:Atténuateur en configuration T avec source et résistance de charge]
 </margin>
 
 [question:AD801]
@@ -19,27 +19,27 @@ Es gibt hierbei verschiedene Schaltungsvarianten, die sich in der Anordnung der 
 
 ---
 
-Die Dämpfung eines Dämpfungsglieds wird üblicherweise in dB (Dezibel) angegeben und bezieht sich auf die Leistung. So bedeutet z. B. $\qty{20}{\dB}$ eine Dämpfung der Eingangsleistung um den Faktor $\num{100}$. Die Ausgangsleistung nach diesem Dämpfungsglied beträgt somit nur noch $\frac{1}{100}$ der Eingangsleistung was im Falle von $\qty{100}{\watt}$ Eingangsleistung einer Ausgangsleistung von $\qty{1}{\watt}$ entspricht.
+L'atténuation d'un atténuateur est généralement indiquée en dB (décibels) et se réfère à la puissance. Par exemple, $\qty{20}{\dB}$ signifie une atténuation de la puissance d'entrée par un facteur $\num{100}$. La puissance de sortie après cet atténuateur n'est donc plus que $\frac{1}{100}$ de la puissance d'entrée, ce qui, dans le cas d'une puissance d'entrée de $\qty{100}{\watt}$, correspond à une puissance de sortie de $\qty{1}{\watt}$.
 
-Bei ohmschen Dämpfungsgliedern erfolgt die Dämpfung durch Umwandlung der eingespeisten Leistung in Wärme. Wird z.B. ein $\qty{100}{\watt}$-Signal wie vorher beschrieben um $\qty{20}{\dB}$ gedämpft so werden $\qty{99}{\watt}$ im Dämpfungsglied in Wärme umgesetzt. Die verbleibende Leistung von $\qty{1}{\watt}$ steht dann noch am Ausgang des Dämpfungsglieds zur Verfügung.
+Pour les atténuateurs ohmiques, l'atténuation se fait par conversion de la puissance injectée en chaleur. Si, par exemple, un signal de $\qty{100}{\watt}$ est atténué de $\qty{20}{\dB}$ comme décrit précédemment, alors $\qty{99}{\watt}$ sont convertis en chaleur dans l'atténuateur. La puissance restante de $\qty{1}{\watt}$ est alors disponible à la sortie de l'atténuateur.
 
 [question:AD806]
 [question:AD803]
 [question:AD804]
 [question:AD805]
 
-Ein symmetrisches Dämpfungsglied kann z.B. als T oder $\pi$-Netzwerk aus Widerständen aufgebaut werden. Die Namensgebung resultiert hierbei aus dem Erscheinungsbild der Widerstandsanordnung in der Schaltung.
+Un atténuateur symétrique peut être construit, par exemple, comme un réseau en T ou en $\pi$ de résistances. La dénomination résulte ici de l'apparence de l'agencement des résistances dans le circuit.
 
 <indepth>
-Die Widerstandswerte für ein $\pi$-Dämpfungsglied für eine Impedanz von $\qty{50}{\ohm}$ können mit den folgenden Formeln berechnet werden:
+Les valeurs des résistances pour un atténuateur en $\pi$ pour une impédance de $\qty{50}{\ohm}$ peuvent être calculées avec les formules suivantes :
 
 $R_1 = R_3 = \qty{50}{\ohm} \cdot \left( \frac{10^{\frac{a}{20}}+1}{10^{\frac{a}{20}}-1}\right)$
 
-Dabei ist $a$ die gewünschte Dämpfung in $\unit{\dB}$.
+Où $a$ est l'atténuation souhaitée en $\unit{\dB}$.
 
 $R_2 = \frac{\qty{50}{\ohm}}{2} \cdot \left( 10^{\frac{a}{20}} - \frac{1}{10^{\frac{a}{20}}}\right)$
 
-Die Widerstandswerte für ein T-Dämpfungsglied für eine Impedanz von $\qty{50}{\ohm}$ können mit den folgenden Formeln berechnet werden:
+Les valeurs des résistances pour un atténuateur en T pour une impédance de $\qty{50}{\ohm}$ peuvent être calculées avec les formules suivantes :
 
 $R_1 = R_2 = \qty{50}{\ohm} \cdot \left( \frac{10^{\frac{a}{20}}-1}{10^{\frac{a}{20}}+1} \right)$
 
@@ -50,5 +50,4 @@ $R_3 = 2\cdot \qty{50}{\ohm} \cdot \left( \frac{10^{\frac{a}{20}}}{10^{\frac{a}{
 </webonly>
 
 </indepth>
-
 

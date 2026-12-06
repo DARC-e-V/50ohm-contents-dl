@@ -1,29 +1,29 @@
-* Verhältnis von Ausgangsleistung zur zugeführten Gleichstromleistung
-* Maximal $1$ bzw. $\qty{100}{\percent}$
+* Rapport entre la puissance de sortie et la puissance en courant continu fournie
+* Maximum $1$ soit $\qty{100}{\percent}$
 
 ---
 [question:AD430]
 ---
-#### Lösungsweg
-* gegeben: $U = \qty{12,5}{\volt}$
-* gegeben: $I = \qty{16}{\ampere}$
-* gegeben: $P_\text{ab} = \qty{90}{\watt}$
-* gesucht: $\eta$
+#### Démarche de résolution
+* donné : $U = \qty{12,5}{\volt}$
+* donné : $I = \qty{16}{\ampere}$
+* donné : $P_\text{sortie} = \qty{90}{\watt}$
+* recherché : $\eta$
 
 <fragment>
-$P_\text{zu} = U \cdot I = \qty{12,5}{\volt} \cdot \qty{16}{\ampere} = \qty{200}{\watt}$
+$P_\text{fournie} = U \cdot I = \qty{12,5}{\volt} \cdot \qty{16}{\ampere} = \qty{200}{\watt}$
 </fragment>
 <fragment>
-$\eta = \frac{P_\text{ab}}{P_\text{zu}} = \frac{\qty{90}{\watt}}{\qty{200}{\watt}} = \qty{45}{\percent}$
+$\eta = \frac{P_\text{sortie}}{P_\text{fournie}} = \frac{\qty{90}{\watt}}{\qty{200}{\watt}} = \qty{45}{\percent}$
 </fragment>
 ---
 [question:AD429]
 ---
-#### Lösungsweg
-* gegeben: $P_\text{ab} = \qty{10}{\watt}$
-* gegeben: $P_\text{zu} = \qty{25}{\watt}$
-* gesucht: $\eta$
+#### Démarche de résolution
+* donné : $P_\text{sortie} = \qty{10}{\watt}$
+* donné : $P_\text{fournie} = \qty{25}{\watt}$
+* recherché : $\eta$
 
 <fragment>
-$\eta = \frac{P_\text{ab}}{P_\text{zu}} = \frac{\qty{10}{\watt}}{\qty{25}{\watt}} = \qty{40}{\percent}$
+$\eta = \frac{P_\text{sortie}}{P_\text{fournie}} = \frac{\qty{10}{\watt}}{\qty{25}{\watt}} = \qty{40}{\percent}$
 </fragment>

@@ -1,79 +1,78 @@
-In jedem Funkgerät sind eine oder mehrere Spannungsstabilisierungen vorhanden, da die Eingangsspannung, vor allem bei mit Akku betriebenen Geräten, schwanken kann und dann empfindliche Baugruppen, wie z. B. Oszillatoren, ihre Frequenz ändern würden.
+Dans chaque appareil radio, il existe une ou plusieurs stabilisations de tension, car la tension d'entrée, surtout dans les appareils alimentés par batterie, peut varier et entraîner des changements de fréquence dans des modules sensibles, comme par exemple les oscillateurs.
 
-Spannungsstabilisierungen gibt es in 3 Varianten:
-1. *Schaltung mit Z-Diode* 
-2. *Lineare Spannungsregler* 
-3. *Festspannungsregler* in einer integrierten Schaltung
+Il existe trois types de stabilisation de tension :
+1. *Circuit avec diode Z*
+2. *Régulateurs de tension linéaires*
+3. *Régulateurs de tension fixes* dans un circuit intégré
 
-Die *Schaltung mit Z-Diode* (vgl. Abbildung [ref:a_stab_z_diode]) stellt eine sehr einfache Schaltung zur Stabilisierung der Ausgangsspannung dar, da die Z-Diode die Ausgangsspannung in Grenzen stabil halten kann.
+Le *circuit avec diode Z* (cf. illustration [ref:a_stab_z_diode]) représente un circuit très simple pour stabiliser la tension de sortie, car la diode Z peut maintenir la tension de sortie dans certaines limites.
 
-Die Z-Diode wird immer mit einem Vorwiderstand und in Sperrrichtung ($-U_Z$) betrieben. Z-Dioden mit Durchbruchspannungen $U_Z$ ab $\qty{5}{\volt}$, zeigen einen sehr steilen Verlauf der Kennlinie (vgl. Abbildung [ref:a_z_diode_kennlinie]) und eignen sich deshalb sehr gut zur Spannungsstabilisierung. Der Wirkungsgrad der Schaltung ist sehr niedrig, da die Verluste im Vorwiderstand $R_V$ und in der Z-Diode berücksichtigt werden müssen. 
+La diode Z fonctionne toujours avec une résistance en série et en polarisation inverse ($-U_Z$). Les diodes Z avec une tension de claquage $U_Z$ à partir de $\qty{5}{\volt}$ présentent une courbe caractéristique très raide (cf. illustration [ref:a_z_diode_kennlinie]) et sont donc très adaptées à la stabilisation de tension. Le rendement de ce circuit est très faible, car il faut prendre en compte les pertes dans la résistance en série $R_V$ et dans la diode Z.
 
 <margin>
-[picture:323:a_stab_z_diode:Spannungsstabilisierung mit Z-Diode]
-[picture:862:a_z_diode_kennlinie:Kennline einer Z-Diode]
+[picture:323:a_stab_z_diode:Stabilisation de tension avec diode Z]
+[picture:862:a_z_diode_kennlinie:Caractéristique d'une diode Z]
 </margin>
 
-Die Lösung der folgenden Aufgabe ist etwas aufwändiger. Zuerst wird aus Lastwiderstand und Laststrom die Ausgangsleistung bestimmt. Anschließend berechnet man aus Versorgungsspannung sowie der Summe aus Laststrom und Z-Diodenstrom die aufgenommene Eingangsleistung. Der Wirkungsgrad ergibt sich dann aus dem Verhältnis von abgegebener zu aufgenommener Leistung.
+La solution de l'exercice suivant est un peu plus complexe. On détermine d'abord la puissance de sortie à partir de la résistance de charge et du courant de charge. Ensuite, on calcule la puissance d'entrée absorbée à partir de la tension d'alimentation et de la somme du courant de charge et du courant de la diode Z. Le rendement s'obtient alors à partir du rapport entre la puissance fournie et la puissance absorbée.
 
 [question:AD321]
 
 ---
 
-*Lineare Spannungsregler* stabilisieren die Ausgangsspannung dadurch, indem ein Leistungstransistor als veränderlicher Widerstand betrieben wird und zusammen mit dem Lastwiderstand einen Spannungsteiler bildet.
+Les *régulateurs de tension linéaires* stabilisent la tension de sortie en faisant fonctionner un transistor de puissance comme une résistance variable, qui forme, avec la résistance de charge, un diviseur de tension.
 
 <margin>
-[picture:1079:a_diskrete_pannungsstabilisierung:diskret aufgebaute Spannungsstabilisierung]
+[picture:1079:a_diskrete_pannungsstabilisierung:Stabilisation de tension réalisée de manière discrète]
 </margin>
 
-In der folgenden Frage ist eine diskrete Spannungsstabilisierung mit Längstransistor dargestellt. Über eine Z-Diode wird eine Referenzspannung von $\qty{5,6}{\volt}$ an der Basis des Transistors erzeugt. Das Emitterpotential ist im Betriebszustand eines Siliziumtransistor um etwa $\qty{0,6}{\volt}$ niedriger als das Basispotential. Die geregelte Ausgangsspannung liegt dann bei etwa $\qty{5}{\volt}$.
+Dans l'exercice suivant, un stabilisateur de tension discret avec un transistor série est représenté. Une tension de référence de $\qty{5,6}{\volt}$ est générée à la base du transistor via une diode Z. Le potentiel d'émetteur est, dans l'état de fonctionnement d'un transistor au silicium, d'environ $\qty{0,6}{\volt}$ inférieur au potentiel de base. La tension de sortie régulée est donc d'environ $\qty{5}{\volt}$.
 
-Der Laststrom fließt auch durch den Transistor und dadurch wird er bei hohem Laststrom sehr warm. Die sogenannten Längstransistoren befinden sich deshalb bei linear geregelten Spannungsstabilisierungen immer auf einem Kühlkörper. 
+Le courant de charge traverse également le transistor, qui devient donc très chaud en cas de courant de charge élevé. Les transistors série se trouvent donc toujours sur un radiateur dans les stabilisateurs de tension régulés linéairement.
 
 <margin>
-[photo:246:a_Längstransistor 2N3055 auf Kühlkörper:Der Längstransistor in einem linear geregelten Netzteil muss große Verlustleistungen aushalten und wird deshalb auf einen Kühlkörper montiert.]
+[photo:246:a_Längstransistor 2N3055 auf Kühlkörper:Le transistor série dans une alimentation régulée linéairement doit supporter de grandes puissances dissipées et est donc monté sur un radiateur.]
 </margin>
 
 [question:AD315]
 
-Die Verlustleistung $P_V$ ergibt sich aus der Differenz von  $P_{\mathrm{in}} - P_{\mathrm{out}}$. Zusammen mit der Leistungsformel $P = U \cdot I$ kann die Verlustleistung berechnet werden.
+La puissance dissipée $P_V$ s'obtient à partir de la différence entre $P_{\mathrm{in}}$ et $P_{\mathrm{out}}$. En utilisant la formule de puissance $P = U \cdot I$, on peut calculer la puissance dissipée.
 
 [question:AD319]
 
-Bei linearen Spannungsreglern ist der Wirkungsgrad systembedingt oft sehr niedrig. Hierzu gibt es eine Frage zum Wirkungsgrad, welche mit der bekannten Formel von oben $\eta = \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}}$ gelöst werden kann. 
+Dans les régulateurs de tension linéaires, le rendement est souvent très faible pour des raisons systémiques. Il existe une question sur le rendement qui peut être résolue avec la formule connue $\eta = \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}}$.
 
 [question:AD320]
 
 ---
 
-Neben Z-Diode und Linearspannungsregler gibt es auch *Festspannungsregler* in einer integrierten Schaltung. Festspannungsregler arbeiten wie lineare Spannungsregler mit Längstransistor und  beinhalten eine sehr genaue Spannungsreferenzquelle zusammen mit einer optimalen elektronischen Regelung. Auch wenn die Eingangsspannung stark  schwankt (z.B. $\qty{\pm 2}{\volt}$) ist auf der Lastseite die Spannungsänderung nur im Millivoltbereich messbar. Die Kondensatoren auf beiden Seiten des Festspannungsreglers müssen nach Vorgaben des Herstellers gewählt werden, sonst kann es zu unerwünschten Schwingungen im Regelverhalten der Schaltung kommen.
+En plus de la diode Z et du régulateur de tension linéaire, il existe également des *régulateurs de tension fixes* dans un circuit intégré. Les régulateurs de tension fixes fonctionnent comme les régulateurs linéaires avec transistor série et intègrent une source de référence de tension très précise ainsi qu'une régulation électronique optimale. Même si la tension d'entrée varie fortement (par exemple $\qty{\pm 2}{\volt}$), la variation de tension du côté de la charge n'est mesurable qu'à l'échelle des millivolts. Les condensateurs des deux côtés du régulateur de tension fixe doivent être choisis selon les spécifications du fabricant, sinon des oscillations indésirables peuvent apparaître dans le comportement de régulation du circuit.
 
 <margin>
-[picture:200:a_Festspannungsregler:Festspannungsregler]
+[picture:200:a_Festspannungsregler:Régulateur de tension fixe]
 </margin>
 
 ---
 
-Ein Festspannungsregler hält seine Ausgangsspannung weitgehend konstant, solange die Eingangsspannung ausreichend über der Ausgangsspannung liegt. Die Ausgangsspannung bleibt daher nahezu unverändert, auch wenn die Eingangsspannung schwankt.
+Un régulateur de tension fixe maintient sa tension de sortie largement constante tant que la tension d'entrée est suffisamment supérieure à la tension de sortie. La tension de sortie reste donc presque inchangée, même si la tension d'entrée varie.
 
 [question:AD316]
 [question:AD317]
 
 <tip>
-Damit die interne Regelschaltung optimal funktioniert, muss die Eingangsspannung bei Standard-Festspannungsregler (z.B. Typ 7812 für eine Festpannung von $\qty{12}{\volt}$) um ca. $\qty{3}{\volt}$ größer als die Ausgangsspannung sein, also mindestens $\qty{15}{\volt}$. Es gibt Festspannungsregler, bei denen die Eingangsspannung nur um $\qty{1}{\volt}$ größer als die Ausgangsspannung sein muss. Diese Regler heißen Low-Drop-Spannungsregler.
+Pour que le circuit de régulation interne fonctionne de manière optimale, la tension d'entrée des régulateurs de tension fixes standard (par exemple le type 7812 pour une tension fixe de $\qty{12}{\volt}$) doit être supérieure d'environ $\qty{3}{\volt}$ à la tension de sortie, soit au moins $\qty{15}{\volt}$. Il existe des régulateurs de tension fixes pour lesquels la tension d'entrée ne doit être supérieure que de $\qty{1}{\volt}$ à la tension de sortie. Ces régulateurs sont appelés régulateurs à faible chute de tension (Low-Drop).
 </tip>
 
 ---
 
-Zur Lösung der folgenden Aufgabe nutzen wir erneut die bekannte Beziehung: Die Verlustleistung $P_V$ des Festspannungsreglers ergibt sich aus der Differenz von $P_{\mathrm{in}}$ und $P_{\mathrm{out}}$.
+Pour résoudre l'exercice suivant, nous utilisons à nouveau la relation connue : la puissance dissipée $P_V$ du régulateur de tension fixe s'obtient à partir de la différence entre $P_{\mathrm{in}}$ et $P_{\mathrm{out}}$.
 
 [question:AD318]
 
 <tip>
-Der Lösungsweg beginnt mit der Berechnung des Laststromes: $I_L$. Hinweis: Der Strom in der Masseleitung des Festspannungsreglers ist vernachlässigbar klein und wird deshalb nicht berücksichtigt.
+La démarche commence par le calcul du courant de charge : $I_L$. Remarque : le courant dans le conducteur de masse du régulateur de tension fixe est négligeable et n'est donc pas pris en compte.
 </tip>
 
 <margin>
-[photo:245:a_Festspannungsregler:Festspannungsregler für $\qty{5}{\volt}$, $\qty{12}{\volt}$ und $\qty{9}{\volt}$ auf Kühlkörper]
+[photo:245:a_Festspannungsregler:Régulateurs de tension fixes pour $\qty{5}{\volt}$, $\qty{12}{\volt}$ et $\qty{9}{\volt}$ sur radiateur]
 </margin>
-  

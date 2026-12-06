@@ -1,14 +1,14 @@
 <left>
-[picture:612:a_bandbreite:Bandbreite einer Aussendung]
+[picture:612:a_bandbreite:Bande passante d'une émission]
 </left>
 <right>
-* Bandbreite: Mittlere Sendeleistung im ausgesendeten Bandbereich
-* $\qty{99}{\percent}$ der Sendeleistung müssen sich innerhalb der geforderten Bandbreite befinden
-* Maximal $\qty{0,5}{\percent}$ dürfen unter- und oberhalb auf angrenzende Bereiche entfallen
+* Bande passante selon l'AfuV : puissance d'émission moyenne dans la bande émise
+* $\qty{99}{\percent}$ de la puissance d'émission doivent se situer dans la bande passante requise
+* Au maximum $\qty{0,5}{\percent}$ peuvent être répartis en dessous et au-dessus sur les zones adjacentes
 </right>
 <note>
-Besonders für FM-Aussendungen wichtig (Hub!).<br/>
-Messen mit einem Spektrumanalysator
+Particulièrement important pour les émissions FM (excursion).<br/>
+Mesure avec un analyseur de spectre
 </note>
 
 ---

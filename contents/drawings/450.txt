@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Antennendiagramm mit einer horizontalen Linie in der Mitte und zwei großen, horizontal nebeneinanderliegenden Kreisen, die sich an einem Punkt berühren.
+1) Description courte : Diagramme d'antenne avec une ligne horizontale au centre et deux grands cercles disposés côte à côte horizontalement, se touchant en un point.
 
-2) Ausführliche Beschreibung: Das Antennendiagramm zeigt in der Mitte eine horizontale Linie. Auf der Linie befinden sich zwei große Kreise, die auf gleicher Höhe nebeneinanderliegen und sich an einem Punkt berühren. Es gibt keine Beschriftungen.
+2) Description détaillée : Le diagramme d'antenne montre au centre une ligne horizontale. Sur cette ligne se trouvent deux grands cercles, situés à la même hauteur, côte à côte horizontalement et se touchant en un point. Aucune légende n'est présente.

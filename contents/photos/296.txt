@@ -1,13 +1,13 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Kurzfassung: Auf weißem Hintergrund liegen mehrere verschiedenfarbige elektronische Bauteile mit Anschlussdrähten und aufgedruckten Symbolen (+, −, ~), teils mit blauen Nummernkästchen (1, 2, 4, 5, 6, 7) markiert.
+Résumé : Sur un fond blanc sont disposés plusieurs composants électroniques de couleurs différentes, avec des fils de connexion et des symboles imprimés (+, −, ~), certains marqués par des encadrés bleus numérotés (1, 2, 4, 5, 6, 7).
 
-Details:
-- Oben links (1): Schwarzer, annähernd quadratischer Block mit zentraler runder Metallbuchse; Aufdruck „AC“, sowie „+“ und „−“ auf der Vorderseite.
-- Oben rechts (2): Schwarzes, rechteckiges Gehäuse mit vier nach unten zeigenden Pins; Aufdruck „FAGOR B80 C5000/3300“ und Symbole „~“, „+“, „−“.
-- Mitte links (ohne Nummer): Schwarzes, rechteckiges Bauteil mit vier Pins; Aufdruck „BY225 100 E7033“ sowie Symbole „~“, „+“, „−“.
-- Bildmitte (4): Kleines rundes, schwarzes Bauteil (Scheibenform) mit vier langen, kreuzförmig abstehenden Drähten; Aufdruck u. a. „GIE C1000C“.
-- Rechts daneben (5): Orangefarbenes, rechteckiges Gehäuse mit vier kurzen Pins; Aufdruck mit Logo und „B 40 C 1500“ sowie Polaritäts- und Wechselspannungssymbole.
-- Unten links (6): Schwarzes, trapezförmiges Gehäuse mit vier Pins; Aufdruck „FAGOR FBU 4M“ und Symbole für „+“ und „−“.
-- Unten rechts (7): Grünes, rechteckiges Bauteil mit vier Pins; kleine runde Vertiefungen oben und Aufdruck mit „+“, „−“ und „~“-Symbolen.
-- Zusätzlich: Ein einzelner, langer, dünner Draht verläuft im Zentrum vertikal nach oben.
+Détails :
+- En haut à gauche (1) : Bloc noir, presque carré, avec une douille métallique ronde centrale ; impression « AC », ainsi que « + » et « − » sur la face avant.
+- En haut à droite (2) : Boîtier noir rectangulaire avec quatre broches orientées vers le bas ; impression « FAGOR B80 C5000/3300 » et symboles « ~ », « + », « − ».
+- Au centre gauche (sans numéro) : Composant noir rectangulaire avec quatre broches ; impression « BY225 100 E7033 » ainsi que les symboles « ~ », « + », « − ».
+- Au centre de l'image (4) : Petit composant noir rond (forme de disque) avec quatre longs fils s'écartant en croix ; impression notamment « GIE C1000C ».
+- À droite de celui-ci (5) : Boîtier orange rectangulaire avec quatre courtes broches ; impression avec logo et « B 40 C 1500 » ainsi que des symboles de polarité et de tension alternative.
+- En bas à gauche (6) : Boîtier noir trapézoïdal avec quatre broches ; impression « FAGOR FBU 4M » et symboles « + » et « − ».
+- En bas à droite (7) : Composant vert rectangulaire avec quatre broches ; petites cavités rondes en haut et impression avec symboles « + », « − » et « ~ ».
+- En complément : Un fil unique, long et fin, traverse verticalement le centre de l'image vers le haut.

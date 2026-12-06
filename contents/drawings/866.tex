@@ -6,8 +6,8 @@
     %
     \draw(110:3) node[antenna, scale=0.625*\getDarcImageFactor, rotate=+20](){};
     \def\fuddel{0.085}
-    \draw[DARCblue,   thick, -Triangle] (110:3+1*\fuddel*\getDarcImageFactor) arc (110:70.00:3+1*\fuddel*\getDarcImageFactor) node[anchor=west](){Langwelle (ca.~\qty{1000}{\kilo\metre})};
-    \draw[DARCgreen,  thick, -Triangle] (110:3+2*\fuddel*\getDarcImageFactor) arc (110:100.0:3+3*\fuddel*\getDarcImageFactor) node[anchor=west](){Mittelwelle, \qty{160}{\metre} (ca. \qty{200}{\kilo\metre})};
-    \draw[DARCorange, thick, -Triangle] (110:3+3*\fuddel*\getDarcImageFactor) arc (110:102.0:3+4*\fuddel*\getDarcImageFactor) node[anchor=west](){\qty{80}{\metre} (ca. \qty{100}{\kilo\metre})};
-    \draw[DARCred,    thick, -Triangle] (110:3+4*\fuddel*\getDarcImageFactor) arc (110:107.0:3+5*\fuddel*\getDarcImageFactor) node[anchor=south west](){\qty{10}{\metre} (ca. \qty{20}{\kilo\metre})};
+    \draw[DARCblue,   thick, -Triangle] (110:3+1*\fuddel*\getDarcImageFactor) arc (110:70.00:3+1*\fuddel*\getDarcImageFactor) node[anchor=west](){\shortstack[l]{Onde longue\\\phantom{Onde }(environ~\qty{1000}{\kilo\metre})}};
+    \draw[DARCgreen,  thick, -Triangle] (110:3+2*\fuddel*\getDarcImageFactor) arc (110:100.0:3+3*\fuddel*\getDarcImageFactor) node[anchor=west](){Onde moyenne, \qty{160}{\metre} (environ \qty{200}{\kilo\metre})};
+    \draw[DARCorange, thick, -Triangle] (110:3+3*\fuddel*\getDarcImageFactor) arc (110:102.0:3+4*\fuddel*\getDarcImageFactor) node[anchor=west](){\qty{80}{\metre} (environ~\qty{100}{\kilo\metre})};
+    \draw[DARCred,    thick, -Triangle] (110:3+4*\fuddel*\getDarcImageFactor) arc (110:107.0:3+5*\fuddel*\getDarcImageFactor) node[anchor=south west](){\qty{10}{\metre} (environ~\qty{20}{\kilo\metre})};
 \end{tikzpicture}

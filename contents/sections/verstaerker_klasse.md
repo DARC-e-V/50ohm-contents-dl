@@ -1,99 +1,99 @@
-Wie wir in den vorherigen Abschnitten gesehen haben, haben Transistoren eine Kennlinie, die den Zusammenhang zwischen Eingangssignal (Basis-Emitter- oder Gate-Source-Spannung) und Ausgangssignal (Kollektor-/Drainstrom) darstellt. Hierbei gibt es im Bereich der Kennlinie verschiedene Abschnitte, in denen der Transistor eine lineare oder auch nichtlineare Charakteristik hat. Bereiche der Kennlinie, in denen eine Änderung der Steuergröße eine proportionale Änderung der Ausgangsgröße bewirkt, werden als linear bezeichnet. In linearer Darstellung sind diese Bereiche an einem geraden Verlauf, ohne Krümmung, zu erkennen. Andere Bereiche der Kennlinie, in denen eine Änderung der Steuergröße **keine** proportionale Änderung der Ausgangsgröße bewirkt, werden als nichtlinear bezeichnet.
+Comme nous l'avons vu dans les sections précédentes, les transistors possèdent une courbe caractéristique qui représente la relation entre le signal d'entrée (tension base-émetteur ou grille-source) et le signal de sortie (courant de collecteur/drain). Sur cette courbe caractéristique, il existe différentes zones où le transistor présente un comportement linéaire ou non linéaire. Les zones où une variation de la grandeur de commande entraîne une variation proportionnelle de la grandeur de sortie sont dites linéaires. En représentation linéaire, ces zones se reconnaissent à une courbe droite, sans courbure. Les autres zones, où une variation de la grandeur de commande **ne** produit **pas** de variation proportionnelle de la grandeur de sortie, sont dites non linéaires.
 
 <margin>
-[picture:1085:a_kennlinien_transistor_arbeitspunkt:Vereinfachte Eingangskennlinie eines Transistors mit verschiedenen Arbeitspunkten]  
+[picture:1085:a_kennlinien_transistor_arbeitspunkt:Caractéristique d'entrée simplifiée d'un transistor avec différents points de fonctionnement]  
 </margin>
 
-Die Vorspannung an der Basis beziehungsweise am Gate legt zunächst den Ruhearbeitspunkt des Transistors fest. Zusammen mit der Größe des Eingangssignals bestimmt dieser, über welchen Bereich der Kennlinie der Transistor ausgesteuert wird und während welchen Anteils einer Signalperiode Strom fließt. Daraus ergeben sich die Verstärkerklassen A, A/B, B und C mit unterschiedlichen Eigenschaften hinsichtlich Wirkungsgrad, Linearität, Stromflusswinkel und Oberwellenanteil. Abbildung [ref:a_kennlinien_transistor_arbeitspunkt] zeigt die typischen Ruhearbeitspunkte der verschiedenen Verstärkerklassen für den A-, B-, A/B- und C-Betrieb. Durch den Aufbau der gesamten Verstärkerschaltung können deren jeweilige Vor- und Nachteile gezielt genutzt oder teilweise ausgeglichen werden. Im Folgenden werden wir uns die verschiedenen Verstärkerklassen anschauen. 
+La polarisation appliquée à la base ou à la grille détermine d'abord le point de fonctionnement de repos du transistor. Associée à l'amplitude du signal d'entrée, elle définit sur quelle partie de la courbe caractéristique le transistor est exploité et pendant quelle fraction d'une période du signal un courant circule. Cela donne lieu aux classes d'amplification A, A/B, B et C, qui présentent des propriétés différentes en termes de rendement, de linéarité, d'angle de conduction et de taux d'harmoniques. La figure [ref:a_kennlinien_transistor_arbeitspunkt] montre les points de fonctionnement de repos typiques des différentes classes d'amplification pour les modes A, B, A/B et C. Grâce à la conception du circuit amplificateur complet, leurs avantages et inconvénients respectifs peuvent être exploités ou partiellement compensés. Nous allons maintenant examiner les différentes classes d'amplification.
 
 [question:AD416]
 
 ---
 
-% A-Betrieb des Verstärkers:
+% Mode A de l'amplificateur :
 
-Beim *A-Betrieb* wird der Arbeitspunkt so gewählt, dass der Transistor während der gesamten Signalperiode leitend bleibt (Stromflusswinkel $\qty{360}{\degree}$). Für eine möglichst große und symmetrische Aussteuerung liegt der Ruhearbeitspunkt häufig ungefähr in der Mitte der Arbeitsgeraden, also zwischen Sperrung und Sättigung, sodass der Transistor vollständig im linearen Bereich arbeitet. Die Verstärkung des Eingangssignals (vgl. [ref:a_eingangsspannung]) erfolgt dann um den gewünschten Arbeitspunkt herum, der das Zentrum des Arbeitsbereiches definiert. Durch die Wahl des Arbeitspunktes ergibt sich ein entsprechender Ruhestrom ($I_\mathrm{A}$) des Transistors (vgl. [ref:a_ausgangsstrom_a]). Dieser fließt auch ohne vorhandenes Eingangssignal. Der Ruhestrom beeinflusst die Effizienz eines Verstärkers maßgeblich, da er dessen thermische Verlustleistung erhöht und damit dessen Wirkungsgrad reduziert. Im A-Betrieb erreicht man so üblicherweise einen Wirkungsgrad von ca. $\eta = \qty{40}{\percent}$, was für einen linearen Verstärker ein guter Wert ist. Der Oberwellenanteil ist im A-Betrieb sehr gering, da der Transistor vollständig im linearen Bereich arbeitet.
+En *mode A*, le point de fonctionnement est choisi de sorte que le transistor reste conducteur pendant toute la période du signal (angle de conduction $\qty{360}{\degree}$). Pour une exploitation maximale et symétrique, le point de fonctionnement de repos est souvent placé approximativement au milieu de la droite de charge, c'est-à-dire entre le blocage et la saturation, de sorte que le transistor fonctionne entièrement dans la zone linéaire. L'amplification du signal d'entrée (cf. [ref:a_eingangsspannung]) se fait alors autour du point de fonctionnement souhaité, qui définit le centre de la plage de travail. Le choix du point de fonctionnement détermine un courant de repos ($I_\mathrm{A}$) correspondant du transistor (cf. [ref:a_ausgangsstrom_a]). Ce courant circule même en l'absence de signal d'entrée. Le courant de repos influence considérablement l'efficacité d'un amplificateur, car il augmente sa puissance dissipée thermique et réduit ainsi son rendement. En mode A, on atteint généralement un rendement d'environ $\eta = \qty{40}{\percent}$, ce qui est une bonne valeur pour un amplificateur linéaire. Le taux d'harmoniques est très faible en mode A, car le transistor fonctionne entièrement dans la zone linéaire.
 
-Alle Signale, deren Modulations-Information sich in deren Amplitude befindet, müssen in der Regel linear verstärkt werden, um die übertragene Information verzerrungsfrei zu übermitteln (SSB, AM etc.). Es gibt allerdings auch schaltungstechnische Tricks, durch die ein linearer A-Betrieb nicht unbedingt erforderlich ist. Signale, deren Modulations-Information sich nicht in der Amplitude sondern nur in der Frequenz befindet, können auch im nichtlinearen Bereich eines Verstärkers verstärkt werden (FM etc.) und anschließend gefiltert werden.
+Tous les signaux dont l'information de modulation se trouve dans leur amplitude doivent généralement être amplifiés de manière linéaire pour transmettre l'information transmise sans distorsion (BLU, AM, etc.). Il existe toutefois des astuces de conception de circuit permettant de ne pas nécessairement recourir à un mode A linéaire. Les signaux dont l'information de modulation ne se trouve pas dans l'amplitude mais uniquement dans la fréquence peuvent également être amplifiés dans la zone non linéaire d'un amplificateur (FM, etc.) puis filtrés.
 
-Zusammenfassung A-Betrieb:
+Résumé du mode A :
 
-- Wirkungsgrad ca. $\qty{40}{\percent}$
-- sehr geringer Oberwellenanteil
-- Eignet sich gut für AM und SSB
-- Ein Ausgangsstrom fließt über die gesamte Periode (Stromflusswinkel $\Theta =\qty{360}{\degree}$) des Eingangssignals
+- Rendement d'environ $\qty{40}{\percent}$
+- Taux d'harmoniques très faible
+- Convient bien pour l'AM et la BLU
+- Un courant de sortie circule sur toute la période (angle de conduction $\Theta =\qty{360}{\degree}$) du signal d'entrée
 
 <margin>
-[picture:1086:a_eingangsspannung:Beispiel für eine HF-Eingangsspannung $U_\mathrm{BE}$ eines Transistors]
-[picture:1087:a_ausgangsstrom_a:Beispiel für einen HF-Ausgangsstrom $I_\mathrm{C}$ eines Transistors im A-Betrieb]
+[picture:1086:a_eingangsspannung:Exemple de tension d'entrée HF $U_\mathrm{BE}$ d'un transistor]
+[picture:1087:a_ausgangsstrom_a:Exemple de courant de sortie HF $I_\mathrm{C}$ d'un transistor en mode A]
 </margin>
 
 [question:AD419]
 
-% B-Betrieb des Verstärkers:
+% Mode B de l'amplificateur :
 
-Wird der Arbeitspunkt für den *B-Betrieb* gewählt, liegt der Transistor idealerweise gerade am Sperrpunkt. Ohne Eingangssignal fließt daher praktisch kein Ruhestrom. Bei einer sinusförmigen Ansteuerung, wie in Abbildung [ref:a_eingangsspannung] dargestellt, beginnt der Transistor erst ab einer bestimmten Eingangsspannung zu leiten. Ein einzelner Transistor ist deshalb nur während einer Halbwelle beziehungsweise über einen Stromflusswinkel von $\qty{180}{\degree}$ aktiv.
-Da im Ruhezustand nahezu keine Leistung aufgenommen wird, kann der theoretische Wirkungsgrad eines idealen B-Verstärkers bis zu rund $\qty{80}{\percent}$ betragen. Der Stromverlauf eines einzelnen Transistors ist jedoch nicht mehr sinusförmig und enthält daher einen hohen Oberwellenanteil. 
+Si le point de fonctionnement est choisi pour le *mode B*, le transistor se trouve idéalement juste au point de blocage. Sans signal d'entrée, le courant de repos est pratiquement nul. Avec une commande sinusoïdale, comme illustré à la figure [ref:a_eingangsspannung], le transistor ne commence à conduire qu'à partir d'une certaine tension d'entrée. Un seul transistor n'est donc actif que pendant une demi-onde, soit un angle de conduction de $\qty{180}{\degree}$.
+Comme, au repos, il ne consomme pratiquement aucune puissance, le rendement théorique d'un amplificateur idéal en mode B peut atteindre environ $\qty{80}{\percent}$. Cependant, la forme du courant d'un seul transistor n'est plus sinusoïdale et contient donc un taux élevé d'harmoniques.
 
-Um Oberwellen zu verringern beziehungsweise zu unterdrücken, gibt es in der Praxis verschiedene Lösungsmöglichkeiten:
+Pour réduire ou supprimer les harmoniques, il existe en pratique différentes solutions :
 
-- Eine Möglichkeit ist eine Gegentaktschaltung, im Englischen *push-pull amplifier*, mit zwei Transistoren, wie in Abbildung [ref:a_gegentakt] dargestellt. Dabei verstärkt jeder Transistor jeweils eine Halbwelle, sodass beide Halbwellen wieder zu einem vollständigen Sinussignal zusammengesetzt werden und der Oberwellenanteil deutlich reduziert wird.
-- Neben einer Gegentaktstufe kann bei schmalbandigen HF-Verstärkern ein abgestimmter Schwingkreis verwendet werden. Der Transistor liefert dabei nur während einer Halbwelle Stromimpulse. Der Schwingkreis speichert Energie und schwingt zwischen den Stromimpulsen weiter, sodass am Ausgang wieder ein nahezu sinusförmiges Signal über die vollständige Periode entsteht. Oder anders ausgedrückt: Der Schwingkreis wirkt wie ein Filter, das die Oberwellenanteile unterdrückt. Diese Lösung ist jedoch nur für schmalbandige HF-Verstärker geeignet, da ein Schwingkreis nur in einem engen Frequenzbereich resonant ist.
+- Une possibilité consiste à utiliser un montage push-pull (*amplificateur en contre-phase*), avec deux transistors, comme illustré à la figure [ref:a_gegentakt]. Chaque transistor amplifie alors une demi-onde, de sorte que les deux demi-ondes sont recombinées en un signal sinusoïdal complet et que le taux d'harmoniques est considérablement réduit.
+- En plus du montage push-pull, un circuit oscillant accordé peut être utilisé pour les amplificateurs HF à bande étroite. Le transistor ne fournit alors des impulsions de courant que pendant une demi-onde. Le circuit oscillant stocke de l'énergie et continue d'osciller entre les impulsions de courant, de sorte qu'un signal presque sinusoïdal est obtenu en sortie sur toute la période. Autrement dit : le circuit oscillant agit comme un filtre qui supprime les composantes harmoniques. Cette solution n'est toutefois adaptée qu'aux amplificateurs HF à bande étroite, car un circuit oscillant n'est résonant que dans une plage de fréquences étroite.
 
 <margin>
-[picture:1089:a_ausgangsstrom_b:Beispiel für einen HF-Ausgangsstrom $I_\mathrm{C}$ eines Transistors im B-Betrieb]
-[picture:1091:a_gegentakt:Gegentaktstufe mit zwei Transistoren, die jeweils eine Halbwelle verstärken]
+[picture:1089:a_ausgangsstrom_b:Exemple de courant de sortie HF $I_\mathrm{C}$ d'un transistor en mode B]
+[picture:1091:a_gegentakt:Montage push-pull avec deux transistors, chacun amplifiant une demi-onde]
 </margin>
 
-Zusammenfassung B-Betrieb:
-- Geringe Vorspannung bis zum Einsetzen des Kollektorstroms
-- Ruhestrom fast null
-- Wirkungsgrad ca. bis zu $\qty{80}{\percent}$
-- Geringer Oberwellenanteil mit Gegentaktstufe oder Schwingkreis
-- Stromflusswinkel von $\Theta = \qty{180}{\degree}$, d.h. nur eine Halbwelle wird verstärkt
+Résumé du mode B :
+- Faible polarisation jusqu'au déclenchement du courant de collecteur
+- Courant de repos quasi nul
+- Rendement jusqu'à environ $\qty{80}{\percent}$
+- Faible taux d'harmoniques avec montage push-pull ou circuit oscillant
+- Angle de conduction de $\Theta = \qty{180}{\degree}$, c'est-à-dire qu'une seule demi-onde est amplifiée
 
 [question:AD420]
 [question:AD417]
 
 ---
 
-% A/B-Betrieb des Verstärkers:
+% Mode A/B de l'amplificateur :
 
-Eine weitere Möglichkeit, einen Verstärker zu realisieren, ist der A/B-Betrieb, bei dem der Arbeitspunkt zwischen A- und B-Betrieb liegt. Der Ruhestrom ($I_\mathrm{A/B}$) ist dabei größer als im B-Betrieb, jedoch deutlich geringer als im A-Betrieb, wie in Abbildung [ref:a_ausgangsstrom_ab] dargestellt. Der Wirkungsgrad liegt zwischen $\qty{50}{\percent}$ und $\qty{80}{\percent}$ und der Oberwellenanteil ist mit entsprechender Schaltungstechnik ebenfalls gering.
+Une autre possibilité de réaliser un amplificateur est le mode A/B, dans lequel le point de fonctionnement se situe entre les modes A et B. Le courant de repos ($I_\mathrm{A/B}$) est alors supérieur à celui du mode B, mais bien inférieur à celui du mode A, comme illustré à la figure [ref:a_ausgangsstrom_ab]. Le rendement se situe entre $\qty{50}{\percent}$ et $\qty{80}{\percent}$, et le taux d'harmoniques est faible avec une conception de circuit appropriée.
 
-Zusammenfassung A/B-Betrieb des Verstärkers
-- Höhere Vorspannung als im B-Betrieb, jedoch geringer als im A-Betrieb
-- Ruhestrom größer als im B-Betrieb, aber deutlich geringer als im A-Betrieb
-- Wirkungsgrad zwischen $\qty{50}{\percent}$ und $\qty{80}{\percent}$
-- Geringer Oberwellenanteil
-- Stromflusswinkel: $\qty{180}{\degree} < \Theta < \qty{360}{\degree}$
+Résumé du mode A/B de l'amplificateur :
+- Polarisation plus élevée qu'en mode B, mais plus faible qu'en mode A
+- Courant de repos supérieur à celui du mode B, mais bien inférieur à celui du mode A
+- Rendement entre $\qty{50}{\percent}$ et $\qty{80}{\percent}$
+- Faible taux d'harmoniques
+- Angle de conduction : $\qty{180}{\degree} < \Theta < \qty{360}{\degree}$
 
-Insbesondere beim A/B- oder B-Betrieb eines Verstärkers ist Übersteuerung zu vermeiden, da diese schnell zu Verzerrungen des Signals führen kann. Diese äußern sich bei SSB in Form von Splatter auf benachbarten Frequenzen.
+En particulier dans les modes A/B ou B d'un amplificateur, il faut éviter la surmodulation, car celle-ci peut rapidement entraîner des distorsions du signal. Celles-ci se manifestent en BLU par des splatters sur les fréquences adjacentes.
 [question:AD423]
 
 <margin>
-[picture:1088:a_ausgangsstrom_ab:Beispiel für einen HF-Ausgangsstrom $I_\mathrm{C}$ eines Transistors im A/B-Betrieb]
+[picture:1088:a_ausgangsstrom_ab:Exemple de courant de sortie HF $I_\mathrm{C}$ d'un transistor en mode A/B]
 </margin>
 
 ---
 
-% C-Betrieb des Verstärkers:
+% Mode C de l'amplificateur :
 
-Der sogenannte *C-Betrieb* ist stark nichtlinear, weil der Transistor nur während eines kleinen Teils der Eingangsschwingung leitet (vgl. Abbildung [ref:a_ausgangsstrom_c]). Der Stromflusswinkel beträgt weniger als $\qty{180}{\degree}$ und ohne Eingangssignal fließt idealerweise kein Ruhestrom. Dadurch können hohe Wirkungsgrade von typischerweise etwa $\qtyrange{80}{87}{\percent}$ erreicht werden.
+Le *mode C* est fortement non linéaire, car le transistor ne conduit que pendant une petite partie de l'oscillation d'entrée (cf. figure [ref:a_ausgangsstrom_c]). L'angle de conduction est inférieur à $\qty{180}{\degree}$ et, sans signal d'entrée, le courant de repos est idéalement nul. Cela permet d'atteindre des rendements élevés, typiquement de l'ordre de $\qtyrange{80}{87}{\percent}$.
 
-Da der Transistor nur kurze Stromimpulse erzeugt, enthält sein Ausgangssignal starke Oberwellenanteile. Ein abgestimmter Schwingkreis oder ein nachgeschaltetes Filter wählt die gewünschte Ausgangsfrequenz aus und unterdrückt die unerwünschten Oberwellen. Da diese Oberwellen innerhalb des Leistungsverstärkers und des Filters noch erhebliche Leistungen besitzen können, müssen die Schaltung und ihre Leitungen sorgfältig aufgebaut und abgeschirmt werden, damit keine unerwünschten Signale abgestrahlt werden.
+Comme le transistor ne génère que de brèves impulsions de courant, son signal de sortie contient de forts taux d'harmoniques. Un circuit oscillant accordé ou un filtre en aval sélectionne la fréquence de sortie souhaitée et supprime les harmoniques indésirables. Comme ces harmoniques peuvent encore présenter des puissances considérables à l'intérieur de l'amplificateur de puissance et du filtre, le circuit et ses câbles doivent être soigneusement conçus et blindés pour éviter toute émission de signaux indésirables.
 
-Der C-Betrieb eignet sich besonders für Signale mit konstanter Hüllkurve, beispielsweise für FM und CW. Für AM und SSB ist er ohne zusätzliche Maßnahmen ungeeignet, da die Amplitudeninformation durch die nichtlineare Verstärkung verzerrt würde. Deshalb werden für AM- und SSB-Verstärker in der Regel A-, B- oder A/B-Betrieb verwendet. Mit besonderen Verfahren wie der Polarmodulation können jedoch auch amplitudenmodulierte Signale mithilfe hocheffizienter, nichtlinearer Verstärker erzeugt werden. Darauf gehen wir in einem späteren Abschnitt noch genauer ein.
+Le mode C convient particulièrement aux signaux à enveloppe constante, par exemple pour la FM et la CW. Pour l'AM et la BLU, il est sans mesures supplémentaires inadapté, car l'information d'amplitude serait déformée par l'amplification non linéaire. C'est pourquoi les amplificateurs AM et BLU utilisent généralement les modes A, B ou A/B. Des procédés spéciaux, comme la modulation polaire, permettent toutefois de générer des signaux à modulation d'amplitude à l'aide d'amplificateurs non linéaires très efficaces. Nous aborderons ce sujet plus en détail dans une section ultérieure.
 
-Zusammenfassung: C-Betrieb des Verstärkers
-- Ohne Vorspannung
-- Ruhestrom null
-- Wirkungsgrad ca. $\qtyrange{80}{87}{\percent}$
-- Erzeugt von allen Verstärkerklassen den höchsten Oberwellenanteil
-- Stromflusswinkel von $\Theta < \qty{180}{\degree}$, d.h. nur ein kleiner Teil der Sinuswelle wird verstärkt
+Résumé : mode C de l'amplificateur
+- Sans polarisation
+- Courant de repos nul
+- Rendement d'environ $\qtyrange{80}{87}{\percent}$
+- Génère le taux d'harmoniques le plus élevé de toutes les classes d'amplification
+- Angle de conduction de $\Theta < \qty{180}{\degree}$, c'est-à-dire qu'une petite partie seulement de l'onde sinusoïdale est amplifiée
 
 <margin>
-[picture:1090:a_ausgangsstrom_c:Beispiel für einen HF-Ausgangsstrom $I_\mathrm{C}$ eines Transistors im C-Betrieb]
+[picture:1090:a_ausgangsstrom_c:Exemple de courant de sortie HF $I_\mathrm{C}$ d'un transistor en mode C]
 </margin>
 
 [question:AD418]
@@ -104,16 +104,16 @@ Zusammenfassung: C-Betrieb des Verstärkers
 [question:AF402]
 [question:AF403]
 
-Fassen wir die gelernten Verstärkerklassen noch einmal in einer Übersicht zusammen:
+Résumons les classes d'amplification apprises dans un tableau récapitulatif :
 
-| l: Eigenschaft | X: A-Betrieb | X: B-Betrieb | X: A/B-Betrieb | X: C-Betrieb |
-| Ruhestrom | $I_\mathrm{A}$ | 0 | $I_\mathrm{A/B}$ | 0 |
-| Wirkungsgrad | $\qty{40}{\percent}$ | bis zu $\qty{80}{\percent}$ | $\qtyrange{50}{80}{\percent}$ | $\qtyrange{80}{87}{\percent}$ |
-| Stromflusswinkel | $\Theta = \qty{360}{\degree}$ | $\Theta = \qty{180}{\degree}$ | $\qty{180}{\degree} < \Theta < \qty{360}{\degree}$ | $\Theta < \qty{180}{\degree}$ |
-| Maßnahmen gegen Oberwellen | Filter | Gegentaktstufe oder Filter | Gegentaktstufe oder Filter | Filter |
+| l: Propriété | X: Mode A | X: Mode B | X: Mode A/B | X: Mode C |
+| Courant de repos | $I_\mathrm{A}$ | 0 | $I_\mathrm{A/B}$ | 0 |
+| Rendement | $\qty{40}{\percent}$ | jusqu'à $\qty{80}{\percent}$ | $\qtyrange{50}{80}{\percent}$ | $\qtyrange{80}{87}{\percent}$ |
+| Angle de conduction | $\Theta = \qty{360}{\degree}$ | $\Theta = \qty{180}{\degree}$ | $\qty{180}{\degree} < \Theta < \qty{360}{\degree}$ | $\Theta < \qty{180}{\degree}$ |
+| Mesures contre les harmoniques | Filtre | Montage push-pull ou filtre | Montage push-pull ou filtre | Filtre |
 
-Die Ausgangsleistung eines Verstärkers kann durch Kenntnis des Arbeitspunktes und damit dessen ungefähren Wirkungsgrads grob berechnet werden. Hierbei berechnet man zunächst die Gleichspannungsleistung aus dem Produkt von Spannung und Strom, die dem Verstärker zugeführt wird. Anschließend multipliziert man diese Leistung mit dem numerischen Faktor des Wirkungsgrads, wobei $\qty{100}{\percent}$ einem Wirkungsgrad von $1$ entsprechen. Beispielsweise entspricht ein Wirkungsgrad von $\qty{40}{\percent}$ dann einem Faktor von $0,4$. Versuche nun die folgenden Aufgaben zu lösen:
+La puissance de sortie d'un amplificateur peut être calculée approximativement à partir du point de fonctionnement et donc de son rendement approximatif. Pour cela, on calcule d'abord la puissance continue à partir du produit de la tension et du courant fournis à l'amplificateur. On multiplie ensuite cette puissance par le facteur numérique du rendement, où $\qty{100}{\percent}$ correspond à un rendement de 1. Par exemple, un rendement de $\qty{40}{\percent}$ correspond alors à un facteur de 0,4. Essayez maintenant de résoudre les exercices suivants :
 
 [question:AD424]
 
-Neben den klassischen Verstärkerklassen A, B, AB und C gibt es weitere hocheffiziente Verstärkerklassen wie die Klassen D, E und F. Bei Klasse-D- und Klasse-E-Verstärkern wird der Transistor gezielt als Schalter betrieben, sodass möglichst wenig Leistung im Transistor selbst verloren geht. Klasse-F-Verstärker nutzen zusätzlich abgestimmte Netzwerke für die Grundfrequenz und ausgewählte Oberwellen, um Strom- und Spannungsverläufe am Transistor günstig zu formen. Auf diese Weise können sehr hohe Wirkungsgrade erreicht werden. Solche Verstärker erfordern jedoch eine sorgfältige Schaltungsauslegung und sind im HF-Bereich häufig nur für einen begrenzten Frequenzbereich geeignet. Weitere Betriebsarten wie Klasse J oder Klasse S verfolgen ähnliche Ziele, sind für die Amateurfunkprüfung jedoch nicht relevant.
+En plus des classes d'amplification classiques A, B, AB et C, il existe d'autres classes d'amplification très efficaces, comme les classes D, E et F. Dans les amplificateurs de classe D et E, le transistor est utilisé comme un interrupteur, de sorte que la puissance dissipée dans le transistor lui-même soit aussi faible que possible. Les amplificateurs de classe F utilisent en outre des réseaux accordés pour la fréquence fondamentale et certaines harmoniques afin de façonner favorablement les courbes de courant et de tension au niveau du transistor. De cette manière, des rendements très élevés peuvent être atteints. Cependant, ces amplificateurs nécessitent une conception de circuit minutieuse et ne sont souvent adaptés qu'à une plage de fréquences limitée dans le domaine HF. D'autres modes de fonctionnement, tels que la classe J ou la classe S, poursuivent des objectifs similaires, mais ne sont pas pertinents pour l'examen de radioamateur.

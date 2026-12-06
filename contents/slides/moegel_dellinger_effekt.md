@@ -1,12 +1,12 @@
-* Sonneneruptionen mit Plasma-Flares ionisieren die D-Region
-* Hohe Dämpfung der Raumwelle auf Kurzwelle
-* Totaler Ausfall der Raumwelle für wenige Minuten bis Stunden möglich
-* Kann nur tagsüber auftreten
-* Besonders stark bei Sonnenfleckenmaximum
+* Les éruptions solaires avec des éjections de plasma ionisent la couche D  
+* Forte atténuation de l'onde spatiale jusqu'à $\qty{300}{\mega\hertz}$  
+* Panne totale de l'onde spatiale possible pendant quelques minutes à plusieurs heures  
+* Ne peut survenir que de jour  
+* Particulièrement intense lors du maximum des taches solaires  
 
 <note>
-* Hans Mögel hat den Effekt 1930 in Deutschland beschrieben
-* John Howard Dellinger hat den Effekt 1935 in den USA beschrieben
+* Hans Mögel a décrit cet effet en 1930 en Allemagne  
+* John Howard Dellinger l'a décrit en 1935 aux États-Unis  
 </note>
 
 ---

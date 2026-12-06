@@ -1,11 +1,9 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Résumé : Diagramme d'une tension sinusoïdale orange U en fonction du temps t avec des annotations T, Û, U_eff et U_ss.
 
-Kurzfassung: Diagramm einer orangefarbenen Sinusspannung U über der Zeit t mit Markierungen T, Û, U_eff und U_ss.
-
-Detailbeschreibung: 
-- Links eine vertikale Achse mit Pfeil nach oben und Beschriftung U; durch das Bild verläuft eine horizontale Achse mit Pfeil nach rechts und Beschriftung t. Auf der t-Achse sind mehrere kleine, gleichmäßig verteilte Teilstriche. 
-- Oben über der Grafik ein waagerechter Doppelpfeil über die gesamte Breite, beschriftet T. 
-- Eine orangefarbene Sinuskurve beginnt links bei U=0, steigt zu einem positiven Scheitel links der Mitte, fällt durch U=0 rechts der Mitte, erreicht ein negatives Minimum weiter rechts und kehrt am rechten Rand zu U=0 zurück (eine volle Periode). 
-- Am positiven Scheitel steht ein senkrechter Doppelpfeil vom Nulllinie‑Niveau bis zur Scheitelhöhe, beschriftet Û; auf Scheitelhöhe verläuft eine feine graue waagerechte Hilfslinie. 
-- Weiter rechts auf der fallenden Flanke zeigt ein kürzerer senkrechter Doppelpfeil vom Nulllinie‑Niveau zur Kurve, beschriftet U_eff; seine Höhe ist mit einer kurzen grauen waagerechten Hilfslinie angedeutet. 
-- Rechts der Mitte ist eine senkrechte Linie durch die t-Achse eingezeichnet; daran ein langer senkrechter Doppelpfeil mit Spitzen nach oben und unten, beschriftet U_ss, dessen obere und untere Spitze in etwa die positive Scheitelhöhe bzw. die negative Talhöhe markieren.
+Description détaillée :
+- À gauche, un axe vertical avec une flèche vers le haut et l'étiquette U ; une ligne horizontale traverse l'image avec une flèche vers la droite et l'étiquette t. Sur l'axe t, plusieurs petites marques de division régulièrement espacées sont visibles.
+- En haut du graphique, une double flèche horizontale sur toute la largeur, étiquetée T.
+- Une courbe sinusoïdale orange commence à gauche à U=0, monte jusqu'à un sommet positif à gauche du centre, descend à travers U=0 à droite du centre, atteint un minimum négatif plus à droite et revient à U=0 au bord droit (une période complète).
+- Au sommet positif, une double flèche verticale part du niveau de la ligne de zéro jusqu'à la hauteur du sommet, étiquetée Û ; une fine ligne horizontale grise est tracée au niveau du sommet.
+- Plus à droite sur la pente descendante, une double flèche verticale plus courte part du niveau de la ligne de zéro jusqu'à la courbe, étiquetée U_eff ; sa hauteur est indiquée par une courte ligne horizontale grise.
+- Au centre droit, une ligne verticale traverse l'axe t ; une longue double flèche verticale avec des pointes vers le haut et le bas est tracée, étiquetée U_ss, dont les pointes supérieure et inférieure marquent approximativement la hauteur du sommet positif et la profondeur du creux négatif.

@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Diagramm mit horizontaler Achse bezeichnet als "f" und vertikaler Achse als "Amplitude". Auf der horizontalen Achse sind diskrete Frequenzpunkte markiert bei 1/T, 2/T, 3/T, 4/T, 5/T, 6/T und 7/T. Es gibt vertikale Balken an den Punkten 1/T, 3/T, 5/T und 7/T.
+Diagramme avec un axe horizontal désigné par « f » et un axe vertical par « amplitude ». Sur l'axe horizontal, des points de fréquence discrets sont marqués à 1/T, 2/T, 3/T, 4/T, 5/T, 6/T et 7/T. Des barres verticales sont présentes aux points 1/T, 3/T, 5/T et 7/T.

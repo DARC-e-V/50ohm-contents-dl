@@ -1,24 +1,23 @@
-Wir haben auch schon gelernt: Sobald man einen elektrischen Verbraucher wie eine Lampe an die beiden Pole einer Spannungsquelle anschließt, fangen die getrennten elektrischen Ladungen an sich zu bewegen. Wir nennen dies einen *geschlossenen Stromkreis*, in dem ein elektrischer Strom fließt. Abhängig davon, wie groß eine Spannung ist und was für ein Verbraucher angeschlossen wird, fließt mehr oder weniger Strom. Wir sprechen von der *elektrischen Stromstärke*, die in der Einheit Ampere mit der Abkürzung $\unit{\ampere}$ angegeben wird.
+Nous avons déjà appris que : dès qu’un consommateur électrique comme une lampe est branché aux deux pôles d’une source de tension, les charges électriques séparées se mettent en mouvement. On parle alors d’un *circuit électrique fermé* dans lequel circule un courant électrique. Selon la valeur de la tension et le type de consommateur, le courant est plus ou moins intense. On parle alors d’*intensité du courant*, exprimée en ampères avec l’abréviation $\unit{\ampere}$.
 
 <person>
-Die Einheit Ampere ist nach dem französischem Physiker und Mathematiker *André-Marie Ampère* benannt, der in den 1820er Jahren die elektrische Spannung und den elektrischen Strom wissenschaftlich erklärte.
+L’unité ampère porte le nom du physicien et mathématicien français *André-Marie Ampère*, qui a expliqué scientifiquement la tension et le courant électrique dans les années 1820.
 </person>
 
 [question:NA202]
 
 ---
 
-Schauen wir uns wieder einige Beispiele an: Durch eine Leuchtdiode (LED) fließen beispielsweise $\qty{5}{\milli\ampere}$ Strom. Bei einem Transceiver im Empfangsbetrieb sind es z. B. schon $\qty{900}{\milli\ampere}$, also fast ein Ampere. Durch einen Transceiver im Sendebetrieb kann schon wesentlich mehr Strom fließen, beispielsweise $\qty{21}{\ampere}$.
+Examinons quelques exemples : une diode électroluminescente (LED) est traversée par un courant de $\qty{5}{\milli\ampere}$, par exemple. Un émetteur-récepteur en mode réception consomme déjà $\qty{900}{\milli\ampere}$, soit près d’un ampère. En mode émission, un émetteur-récepteur peut consommer bien plus, par exemple $\qty{21}{\ampere}$.
 
 <webmargin>
-| l: Verbraucher | r: | c: | l: |
-| Leuchtdiode (LED) | $\qty{5}{\milli\ampere}$ | = | $\qty{0,005}{\ampere}$ |
-| Transceiver im Empfangsbetrieb | $\qty{900}{\milli\ampere}$ | = | $\qty{0,9}{\ampere}$ |
-| Transceiver im Sendebetrieb | $\qty{21}{\ampere}$ | = | $\qty{21}{\ampere}$ |
-[table:strom_beispiele:Beispiele für Ströme]
+| l: Consommateur | r: | c: | l: |
+| diode électroluminescente (LED) | $\qty{5}{\milli\ampere}$ | = | $\qty{0,005}{\ampere}$ |
+| Émetteur-récepteur en mode réception | $\qty{900}{\milli\ampere}$ | = | $\qty{0,9}{\ampere}$ |
+| Émetteur-récepteur en mode fonctionnement en émission | $\qty{21}{\ampere}$ | = | $\qty{21}{\ampere}$ |
+[table:strom_beispiele:Exemples de courants]
 </webmargin>
 
-Um die folgende Aufgabe zu lösen, müssen wir uns klar machen, dass $\qty{1}{\milli\ampere}$ das gleiche ist wie $\qty{0,001}{\ampere}$. Beim Lösen muss man aber aufpassen, mit den Nullen nach dem Komma nicht durcheinander zu kommen: Wenn $\qty{1}{\milli\ampere}$ dasselbe wie $\qty{0,001}{\ampere}$ ist, dann ist $\qty{10}{\milli\ampere}$ dasselbe wie $\qty{0,010}{\ampere}$. Demzufolge ist $\qty{40}{\milli\ampere}$ also $\qty{0,040}{\ampere}$. Schlussendlich entspricht $\qty{42}{\milli\ampere}$ also $\qty{0,042}{\ampere}$.
+Pour résoudre l’exercice suivant, il faut comprendre que $\qty{1}{\milli\ampere}$ équivaut à $\qty{0,001}{\ampere}$. Lors de la résolution, il faut faire attention à ne pas se tromper avec les zéros après la virgule : si $\qty{1}{\milli\ampere}$ équivaut à $\qty{0,001}{\ampere}$, alors $\qty{10}{\milli\ampere}$ équivaut à $\qty{0,010}{\ampere}$. Par conséquent, $\qty{40}{\milli\ampere}$ équivaut à $\qty{0,040}{\ampere}$. Enfin, $\qty{42}{\milli\ampere}$ correspond à $\qty{0,042}{\ampere}$.
 
 [question:NA209]
-

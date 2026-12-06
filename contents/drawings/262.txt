@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Antennendiagramm bestehend aus einer vertikalen Linie und zwei verschieden große Schlaufen beiderseits dieser Linie.
+1) Description courte : Diagramme d'antenne composé d'une ligne verticale et de deux boucles de tailles différentes de part et d'autre de cette ligne.
 
-2) Ausführliche Beschreibung: Die Abbildung zeigt ein Antennendiagramm mit einer kurzen vertikalen Linie. Beiderseits sind zusammenhängende, geschlossene Konturen in Form von Schlaufen eingezeichnet. Auf der linken Seite der vertikalen Linie gibt es eine kleine Schlaufe, rechts davon eine große Schlaufe. Beide Schlaufen verjüngen sich zu einem gemeinsamen Punkt auf der vertikalen Linie. Es gibt keine Beschriftungen oder Maße.
+2) Description détaillée : L'illustration montre un diagramme d'antenne avec une courte ligne verticale. De part et d'autre sont dessinées des contours fermés et continus en forme de boucles. Du côté gauche de la ligne verticale se trouve une petite boucle, et à droite une grande boucle. Les deux boucles se rétrécissent jusqu'à un point commun sur la ligne verticale. Il n'y a ni légendes ni mesures.

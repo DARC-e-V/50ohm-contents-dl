@@ -1,31 +1,31 @@
-Den maximalen Abstand von der Nulllinie bis zum höchsten oder tiefsten Punkt der Wechselspannung nennt man wie in Abbildung [ref:amplitude_periode_amplitudee] dargestellt *Amplitude* [index:Schwingung:Amplitude].
+La distance maximale entre la ligne de zéro et le point le plus haut ou le plus bas de la tension alternative s’appelle, comme illustré dans la figure [ref:amplitude_periode_amplitudee], *amplitude* [index:Schwingung:Amplitude].
 
 <margin>
-[picture:726:amplitude_periode_amplitudee: Amplitude einer Sinusschwingung]
+[picture:726:amplitude_periode_amplitudee: Amplitude d’une oscillation sinusoïdale]
 </margin>
 
 [question:NB404]
 
 <tip>
-Die zeitlichen Verläufe von Schwingungen kann man gut mit einem *Oszilloskop* [index:Oszilloskop] darstellen. Auf dem Bildschirm wird waagerecht die Zeit und senkrecht die Spannung von Schwingungen angezeigt. Diese bildliche Darstellung nennt man *Oszillogramm* [index:Oszillogramm].
+Les évolutions temporelles des oscillations peuvent être bien représentées à l’aide d’un *oscilloscope* [index:Oszilloskop]. Sur l’écran, le temps est affiché horizontalement et la tension des oscillations verticalement. Cette représentation visuelle s’appelle un *oscillogramme* [index:Oszillogramm].
 </tip>
 
 ---
 
-Eine Sinusschwingung besteht aus einer positiven und einer negativen Halbwelle [index:Schwingung:Halbwelle] (Abbildung [ref:amplitude_periode_halbwellen]). Dafür benötigt die Sinusschwingung eine gewisse Zeit ($t$). Die Zeitspanne vom Beginn einer positiven Halbwelle bis zum Ende der darauffolgenden negativen Halbwelle nennt man *Periode* [index:Schwingung:Periode] oder auch Periodendauer (Abbildung [ref:amplitude_periode_perioden]). Nach Ablauf einer Periode beginnt der Vorgang von Neuem.
+Une oscillation sinusoïdale est composée d’une demi-onde positive et d’une demi-onde négative [index:Schwingung:Halbwelle] (figure [ref:amplitude_periode_halbwellen]). Pour cela, l’oscillation sinusoïdale nécessite un certain temps ($t$). L’intervalle de temps entre le début d’une demi-onde positive et la fin de la demi-onde négative suivante s’appelle *période* [index:Schwingung:Periode] ou durée d’une période (figure [ref:amplitude_periode_perioden]). Une fois la période écoulée, le processus recommence.
 
 <margin>
-[picture:727:amplitude_periode_halbwellen:Positive und negative Halbwellen einer Sinusschwingung]
+[picture:727:amplitude_periode_halbwellen: Demi-ondes positive et négative d’une oscillation sinusoïdale]
 </margin>
 
 <margin>
-[picture:728:amplitude_periode_perioden:Perioden einer Sinusschwingung]
+[picture:728:amplitude_periode_perioden: Périodes d’une oscillation sinusoïdale]
 </margin>
 
 [include:applet_sinus_amplitude_und_periode]
 
 [question:NB405]
 
-Wie wir gerade gelernt haben, entspricht eine Periode genau einer Schwingung. Und wir erinnern uns: Eine Schwingung pro Sekunde entspricht genau $\qty{1}{\hertz}$. Kombiniert man dieses Wissen, sollte die folgende Frage beantwortbar sein.
+Comme nous venons de l’apprendre, une période correspond exactement à une oscillation. Et nous nous souvenons : une oscillation par seconde correspond exactement à $\qty{1}{\hertz}$. En combinant ces connaissances, la question suivante devrait pouvoir être résolue.
 
 [question:NA213]

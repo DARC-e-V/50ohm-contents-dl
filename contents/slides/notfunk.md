@@ -1,21 +1,19 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+### Assistance par les radioamateurs
 
-### Hilfeleistung durch Funkamateure
-
-* Funkamateure dürfen in Not- und Katastrophenfällen durch Übermittlung von Nachrichten für und an Dritte bei der Bewältigung einer Notlage unterstützen
-* Es besteht sogar eine *Pflicht zur Hilfeleistung*: Unterlassene Hilfeleistung ist nach Art. 128 StGB – Unterlassung der Nothilfe strafbar.
+* Les radioamateurs sont autorisés à soutenir la gestion d’une situation d’urgence ou de catastrophe en transmettant des messages pour des tiers
+* Il existe même une *obligation d’assistance* : l’omission d’assistance est passible de sanctions selon l’article 323c du Code pénal suisse
 
 ---
 
-### Verhalten bei einer Notmeldung
+### Comportement en cas d’appel de détresse
 
-* Bei einer Notmeldung sollte man zunächst aufmerksam zuhören und alle wichtigen Informationen notieren
-* Hilfreich sind dabei die *5 W-Fragen*:
-  * *Wo* ist das Ereignis?
-  * *Wer* meldet es?
-  * *Was* ist geschehen?
-  * *Wie* viele Betroffene?
-  * *Warten* auf Rückfragen!
+* En cas d’appel de détresse, il convient d’abord d’écouter attentivement et de noter toutes les informations importantes
+* Les *5 questions W* sont utiles :
+  * *Où* l’événement a-t-il lieu ?
+  * *Qui* fait le signalement ?
+  * *Quoi* s’est-il passé ?
+  * *Combien* de personnes sont concernées ?
+  * *Attendre* les questions complémentaires !
 
 ---
 
@@ -23,10 +21,10 @@
 
 ---
 
-### Übernahme durch eine Rettungsorganisation
+### Transmission à une organisation de secours
 
-* Wird die Notmeldung von einer Rettungsorganisation beantwortet, hält man sich zurück um den Funkbetrieb nicht zu stören
-* Anweisungen der notrufenden Station oder einer Leitstation befolgen
+* Si l’appel de détresse est pris en charge par une organisation de secours, il faut se retirer pour ne pas perturber les communications radio
+* Suivre les instructions de la station appelante ou d’une station de coordination
 
 ---
 
@@ -34,10 +32,10 @@
 
 ---
 
-### Falls zunächst niemand antwortet
+### Si personne ne répond initialement
 
-* Reagiert keine andere Funkstelle, beantwortet man den Ruf und informiert die Polizei oder Rettungsleitstelle
-* Meldung dabei vollständig und wörtlich weitergeben
+* Si aucune autre station ne répond, on prend l’appel et on informe la police ou le centre de coordination des secours
+* Transmettre le message de manière complète et littérale
 
 ---
 
@@ -45,23 +43,24 @@
 
 ---
 
-### Nach der Meldung an die zuständigen Stellen
+### Après le signalement aux services compétents
 
-* Idealerweise bleibt man erreichbar und gibt Informationen weiter, bis Hilfe eingetroffen ist
+* Idéalement, rester joignable et transmettre des informations jusqu’à l’arrivée des secours
 
 ---
+
 [question:BF107]
 
 ---
 
-### Internationale Beteiligung
+### Participation internationale
 
-* Bei internationaler Beteiligung nutzt man UTC anstelle von lokaler Zeit
-  * Winterzeit: UTC = MEZ $-$ 1 Stunde, also MEZ = UTC + 1 Stunde
-  * Sommerzeit: UTC = MESZ $-$ 2 Stunden, also MESZ = UTC + 2 Stunden
+* En cas de participation internationale, utiliser le temps universel coordonné (UTC) au lieu de l’heure locale
+  * Heure d’hiver : UTC = CET $-$ 1 heure, donc CET = UTC + 1 heure
+  * Heure d’été : UTC = CEST $-$ 2 heures, donc CEST = UTC + 2 heures
 
 <note>
-Das Notfunkreferat des DARC stellt Empfehlungen für die Organisation von Notfallkommunikation bereit
+Le service de secours par radioamateur de l’USKA fournit des recommandations pour l’organisation des communications d’urgence.
 </note>
 
 ---
@@ -70,13 +69,13 @@ Das Notfunkreferat des DARC stellt Empfehlungen für die Organisation von Notfal
 
 ---
 
-### Notzeichen
+### Signaux de détresse
 
-* Die Notzeichen außerhalb des Amateurfunks sind SOS und MAYDAY
-  * Im Sprechfunk "Mayday", in der Telegrafie "SOS"
-* Dringlichkeits- und Sicherheitszeichen: PAN PAN und SÉCURITÉ
-* Diese Zeichen sind dem See- und Flugfunk vorbehalten und dürfen im Amateurfunk nicht verwendet werden
-* Es dürfen trotzdem Notrufe abgesetzt werden, z.B. mit den Begriffen "Notfall" oder "Emergency"
+* Les signaux de détresse en dehors du service d'amateur sont SOS et MAYDAY
+  * En radiotéléphonie : « Mayday », en télégraphie : « SOS »
+* Signaux d’urgence et de sécurité : PAN PAN et SÉCURITÉ
+* Ces signaux sont réservés au service maritime et aérien et ne doivent pas être utilisés en radioamateurisme
+* Il est toutefois possible d’émettre des appels de détresse, par exemple avec les termes « Notfall » ou « Emergency »
 
 ---
 
@@ -88,27 +87,27 @@ Das Notfunkreferat des DARC stellt Empfehlungen für die Organisation von Notfal
 
 ---
 
-%[question:VD105]
+[question:VD105]
 
-%---
+---
 
 [question:BF103]
 
 ---
 
-###  Notfunkfrequenzen
+### Fréquences de secours radioamateur
 
-Die IARU hat für die ITU-Region 1 die folgenden Notfunkfrequenzen in den Bandplänen festgelegt, die für den Notfunkbetrieb frei zu halten sind:
-% TODO: Eigentlich sind die Bandangaben unnötig. Aber wenn nur die Frequenz da steht, werden die Abstände zwischen den Zeilen riesig
-* $\qty{3760}{\kilo\hertz}$ im $\qty{80}{\meter}$-Band
-* $\qty{7110}{\kilo\hertz}$ im $\qty{40}{\meter}$-Band
-* $\qty{14300}{\kilo\hertz}$ im $\qty{20}{\meter}$-Band
-* $\qty{18160}{\kilo\hertz}$ im $\qty{17}{\meter}$-Band
-* $\qty{21360}{\kilo\hertz}$ im $\qty{15}{\meter}$-Band
+L’IARU a défini dans ses plans de bande pour la région 1 de l’UIT les fréquences de secours radioamateur suivantes, qui doivent être réservées à cet usage :
+% TODO: En réalité, les indications de bande sont superflues. Mais si seule la fréquence est indiquée, les espaces entre les lignes deviennent énormes.
+* $\qty{3760}{\kilo\hertz}$ dans la bande des $\qty{80}{\meter}$
+* $\qty{7110}{\kilo\hertz}$ dans la bande des $\qty{40}{\meter}$
+* $\qty{14300}{\kilo\hertz}$ dans la bande des $\qty{20}{\meter}$
+* $\qty{18160}{\kilo\hertz}$ dans la bande des $\qty{17}{\meter}$
+* $\qty{21360}{\kilo\hertz}$ dans la bande des $\qty{15}{\meter}$
 
 <note>
-Zusätzlich werden zum Beispiel bei Erdbeben von lokalen Organisationen weitere Frequenzen in den "Amateurfunkmedien" kommuniziert.
-  </note>
+En cas de séisme, par exemple, d’autres fréquences sont communiquées par les organisations locales dans les « médias radioamateur ».
+</note>
 
 ---
 

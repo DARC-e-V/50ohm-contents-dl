@@ -1,31 +1,40 @@
-In den Abschnitten [sec:swr] und [sec:swr_2] haben wir das SWR und die entsprechenden Formeln für die vorlaufende und rücklaufende Leistung kennen gelernt. In vielen Fällen kann man das Stehwellenverhältnis einfach angeben, wenn der Speisewiderstand einer Antenne bekannt ist. Sofern sich eine Antenne (oder Dummy-Load) weder induktiv noch kapazitiv verhält, sie also einen reinen Wirkwiderstand ($R_a$) darstellt, ergibt sich das Stehwellenverhältnis aus dem Verhältnis zwischen Lastwiderstand und Wellenwiderstand der Leitung, wobei Zähler und Nenner so zu wählen sind, dass sich ein SWR von größer gleich eins ergibt.
+Dans les classes N et E, nous avons appris à connaître le ROS et les formules correspondantes pour la puissance incidente et la puissance réfléchie. Dans de nombreux cas, on peut simplement indiquer le rapport d’ondes stationnaires (ROS) si l’impédance d’alimentation d’une antenne est connue. À condition qu’une antenne (ou une charge fictive) ne présente ni comportement inductif ni comportement capacitif, c’est-à-dire qu’elle représente une résistance active pure ($R_a$), le ROS se calcule à partir du rapport entre la résistance de charge et l’impédance caractéristique de la ligne, le numérateur et le dénominateur étant choisis de manière à obtenir un ROS supérieur ou égal à un.
 
-Die Abbildung [ref:a_swr] zeigt die Spannungsverteilung einer stehenden Welle auf einer Leitung. An bestimmten Stellen erreicht die Spannung ein Maximum $U_\mathrm{max}$, an anderen ein Minimum $U_\mathrm{min}$. Der Abstand zwischen zwei benachbarten Spannungsmaxima beziehungsweise zwei benachbarten Spannungsminima beträgt dabei jeweils $\frac{\lambda}{2}$. Aus dem Verhältnis von maximaler zu minimaler Spannung lässt sich auch das Stehwellenverhältnis bestimmen:
+L’illustration [ref:a_swr] montre la répartition de la tension d’une onde stationnaire sur une ligne. À certains endroits, la tension atteint un maximum $U_\mathrm{max}$, à d’autres un minimum $U_\mathrm{min}$. La distance entre deux maxima de tension voisins ou deux minima de tension voisins est respectivement de $\frac{\lambda}{2}$. Le ROS peut également être déterminé à partir du rapport entre la tension maximale et la tension minimale :
 
-Mathematisch ausgedrückt bedeutet dies:
+Mathématiquement, cela s’exprime par :
 
-$s = \frac{U_\mathrm{max}}{U_\mathrm{min}} = \begin{cases} \dfrac{R_a}{Z}, & \text{für } R_a > Z, \\[6pt] 1, & \text{für } R_a = Z, \\[6pt] \dfrac{Z}{R_a}, & \text{für } R_a < Z. \end{cases}$
+$s = \frac{U_\mathrm{max}}{U_\mathrm{min}} = \begin{cases} \dfrac{R_a}{Z}, & \text{pour } R_a > Z, \[6pt] 1, & \text{pour } R_a = Z, \[6pt] \dfrac{Z}{R_a}, & \text{pour } R_a < Z. \end{cases}$
+
 
 <margin>
-[picture:978:a_swr:Stehende Welle]
+[picture:978:a_swr:Onde stationnaire]
 </margin>
 
-Eine Antenne mit einem Speisewiderstand von $\qty{100}{\ohm}$ verursacht bei Speisung mit einem $\qty{50}{\ohm}$ Kabel ein Stehwellenverhältnis von $\num{2}$, da der Speisewiderstand doppelt so groß ist. Eine Antenne mit einem Speisewiderstand von $\qty{10}{\ohm}$ hätte ein Stehwellenverhältnis von $\num{5}$, da der Wellenwiderstand der Leitung fünf mal so groß ist.
+Une antenne présentant une impédance d’alimentation de $\qty{100}{\ohm}$ provoque, lorsqu’elle est alimentée par un câble de $\qty{50}{\ohm}$, un ROS de $\num{2}$, car l’impédance d’alimentation est deux fois plus élevée. Une antenne avec une impédance d’alimentation de $\qty{10}{\ohm}$ aurait un ROS de $\num{5}$, car l’impédance caractéristique de la ligne est cinq fois plus élevée.
 
-Zur Beantwortung der folgenden Frage müssen wir uns außerdem daran erinnern, dass der Widerstand eines Faltdipols knapp $\qtyrange{240}{300}{\ohm}$ beträgt.
+
+Pour répondre aux questions suivantes, nous devons également nous rappeler que la résistance d’un dipôle replié est d’environ $\qtyrange{240}{300}{\ohm}$.
+
 
 [question:AG405]
 [question:AI403]
 
-Ein trügerischer Effekt ist die Auswirkung von Leitungsdämpfung auf das Stehwellenverhältnis. Je mehr Verluste eine Leitung aufweist, umso kleiner (also "besser") kann das Stehwellenverhältnis auf dieser Leitung ausfallen. Dies liegt daran, dass eine verlustbehaftete Leitung sowohl die vorlaufende als auch die rücklaufende Leistung reduziert. Selbst wenn am Ende einer Leitung keine Antenne angeschlossen ist (Leerlauf oder Kurzschluss), und dort $\qty{100}{\percent}$ der Energie reflektiert wird, also das Stehwellenverhältnis dort $\infty$ beträgt, so kann man am anderen Ende ein deutlich besseres Stehwellenverhältnis messen. Geht z. B. in Hin-Richtung die Hälfte der Leistung verloren und in Rück-Richtung erneut die Hälfte verloren, so reduziert sich die Energie auf ein Viertel ($\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$). Entsprechend zeigt ein Stehwellenmessgerät an der Senderseite des Kabels ein Stehwellenverhältnis von $\num{3}$ an, was $\qty{25}{\percent}$ reflektierter Leistung entspricht, obwohl am Ende $\qty{100}{\percent}$ reflektiert werden – es kommen jedoch nur $\qty{25}{\percent}$ am Stehwellenmessgerät an.
+
+Un effet trompeur est l’impact de l’atténuation de la ligne sur le ROS. Plus une ligne présente de pertes, plus le ROS mesuré sur cette ligne peut être faible (donc « meilleur »). Cela s’explique par le fait qu’une ligne présentant des pertes réduit à la fois la puissance incidente et la puissance réfléchie. Même si, à l’extrémité d’une ligne, aucune antenne n’est connectée (circuit ouvert ou court-circuit) et que $\qty{100}{\percent}$ de l’énergie y est réfléchie, donc que le ROS y est de $\infty$, on peut mesurer à l’autre extrémité un ROS nettement meilleur. Par exemple, si la moitié de la puissance est perdue en direction aller et que la moitié de la puissance restante est perdue en direction retour, l’énergie est réduite à un quart ($\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$). Ainsi, un ROS-mètre placé à l’extrémité émettrice du câble indique un ROS de $\num{3}$, ce qui correspond à $\qty{25}{\percent}$ de puissance réfléchie, bien que $\qty{100}{\percent}$ soient réfléchis à l’extrémité – seulement $\qty{25}{\percent}$ parviennent au ROS-mètre.
+
 
 [question:AG402]
 [question:AG403]
 
-Bei einer Leitungsdämpfung von $\qty{5}{\dB}$ und vollständiger Reflektion am Ende des Kabels, z. B. aufgrund einer abgeklemmten Antenne, messen wir gar ein überraschend gutes SWR, obwohl gar keine Antenne angeschlossen ist! Dies können wir wie folgt berechnen:
+
+Avec une atténuation de ligne de $\qty{5}{\dB}$ et une réflexion totale à l’extrémité du câble, par exemple en raison d’une antenne débranchée, nous mesurons un ROS étonnamment bon, bien qu’aucune antenne ne soit connectée ! Cela peut être calculé comme suit :
+
 
 $s = \frac{\sqrt{P_\mathrm{v}}+\sqrt{P_\mathrm{r}}}{\sqrt{P_\mathrm{v}}-\sqrt{P_\mathrm{r}}}$
 
-Damit lässt sich die folgende Frage berechnen, sofern wir beachten, dass die gemessene rücklaufende Welle nur ein Zehntel der Energie der vorlaufenden Welle ausmacht: $\qty{5}{\dB}$ Dämpfung in Hin-Richtung und $\qty{5}{\dB}$ Dämpfung in Rück-Richtung, entsprechend $\qty{10}{\dB}$ Dämpfung insgesamt. $P_\mathrm{r}$ ist also in diesem Falle nur ein Zehntel von $P_\mathrm{v}$.
+
+Cela permet de calculer la question suivante, à condition de noter que l’onde réfléchie mesurée ne représente qu’un dixième de l’énergie de l’onde incidente : $\qty{5}{\dB}$ d’atténuation en direction aller et $\qty{5}{\dB}$ en direction retour, soit une atténuation totale de $\qty{10}{\dB}$. $P_\mathrm{r}$ ne représente donc dans ce cas qu’un dixième de $P_\mathrm{v}$.
+
 
 [question:AG404]

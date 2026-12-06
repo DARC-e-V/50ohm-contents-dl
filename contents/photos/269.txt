@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Kurzfassung: Vektordiagramm eines rechtwinkligen Impedanzdreiecks mit den Achsen R und X_L, dem diagonalen Zeiger Z sowie den Markierungen I und φ.
+Résumé court : Diagramme vectoriel d'un triangle d'impédance rectangle avec les axes R et X_L, le vecteur diagonal Z ainsi que les annotations I et φ.
 
-Detailbeschreibung: Unten verläuft eine schwarze horizontale Achse nach rechts, mit der Beschriftung R; am rechten Ende steht eine schwarze vertikale Achse nach oben, beschriftet X_L. Vom linken unteren Eckpunkt führt eine blaue Diagonale mit Pfeilspitze schräg nach oben rechts zur Spitze der vertikalen Achse und ist mit Z gekennzeichnet. Auf der unteren Horizontalen liegt ein roter Pfeil nach rechts, beschriftet I. Zwischen der roten Horizontalen und der blauen Diagonalen ist am linken Eck der Winkel φ in Magenta eingezeichnet.
+Description détaillée : En bas s'étend un axe horizontal noir vers la droite, avec l'annotation R ; à l'extrémité droite part un axe vertical noir vers le haut, annoté X_L. Depuis le coin inférieur gauche part une diagonale bleue avec une pointe de flèche oblique vers le haut à droite jusqu'à la pointe de l'axe vertical, et est annotée Z. Sur l'horizontale inférieure se trouve une flèche rouge vers la droite, annotée I. Entre l'horizontale rouge et la diagonale bleue, l'angle φ est dessiné en magenta au coin inférieur gauche.

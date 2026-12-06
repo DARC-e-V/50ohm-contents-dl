@@ -1,9 +1,9 @@
-% TODO Titel ändern - Titel tbd definieren nachdem Inhalt steht. - Issue eröffnen für Titeländerung
-% TODO erfassen von Erklärtexten zu den nachfolgenden Fragen
-% Hinweis: Evtl. steht das was nutzbares drin https://uska.ch/wp-content/uploads/2025/08/darc_Erlaeuterungen_zum_IARU_Region_1_Bandplan_17Juni2016.pdf 
+% TODO Modifier le titre - À définir après avoir établi le contenu. Ouvrir une issue pour le changement de titre.
+% TODO Rédiger les explications pour les questions suivantes
+% Remarque : Peut-être que le contenu suivant est exploitable : https://uska.ch/wp-content/uploads/2025/08/darc_Erlaeuterungen_zum_IARU_Region_1_Bandplan_17Juni2016.pdf
 
-In der Amateurfunkprüfung wird nur das allgemeine Verständnis der IARU-Bandpläne wie auf dieser Seite beschrieben geprüft.
-Zum Verständnis der Bandpläne werden hier en paar "Lesebeispiele" erklärt.
+À l’examen de radioamateur, seule la compréhension générale des plans de bandes de l’IARU, tels que décrits sur cette page, est évaluée.
+Pour comprendre les plans de bandes, voici quelques « exemples de lecture » expliqués.
 [question:BC223]
 [question:BC224]
 [question:BC226]

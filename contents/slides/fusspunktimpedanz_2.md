@@ -1,15 +1,15 @@
-## Horizontaler Dipol im Freiraum
+## Dipôle horizontal en espace libre
 
-* Ein horizontaler, mittengespeister Dipol hat ab ca. 1‑λ Aufbauhöhe über dem Erdboden den gleichen Speisewiderstand wie im Freiraum ($\qty{73,1}{\ohm}$).
+* Un dipôle horizontal alimenté au centre, dont la hauteur de construction au-dessus du sol est d’environ 1 λ, présente la même impédance d’alimentation que dans l’espace libre ($\qty{73,1}{\ohm}$).
 
 ---
 [question:AG211]
 ---
-## Impedanzverhalten bei zu kurzen bzw. zu langen Antennen
+## Comportement de l’impédance pour des antennes trop courtes ou trop longues
 
-* Ist ein Halbwellendipol oder eine gegenüber Erde erregte λ/4‑Antenne zu kurz, wirkt sie kapazitiv (Strom eilt der Spannung voraus).  
-* Ist sie zu lang, erhält die Speiseimpedanz einen induktiven Anteil (Strom eilt der Spannung nach).  
-* Im Resonanzfall fallen Spannungs- und Strommaximum zusammen – es entsteht ein reiner Wirkwiderstand.
+* Si un dipôle demi-onde ou une antenne λ/4 excitée par rapport à la terre est trop court, il se comporte de manière capacitive (le courant précède la tension).
+* S’il est trop long, l’impédance d’alimentation présente une composante inductive (le courant est en retard sur la tension).
+* En cas de résonance, les maxima de tension et de courant coïncident : il en résulte une résistance active pure.
 
 ---
 [question:AG209]

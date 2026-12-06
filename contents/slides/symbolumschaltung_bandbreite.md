@@ -1,10 +1,10 @@
-* Als Symbol werden in der Digitaltechnik die verschiedenen Zeicheneinheiten zur Übertragung des Informationsgehaltes bezeichnet.
-* Die Anzahl der pro Zeitspanne übertragenen Symbole ist die Symbolrate und wird in der Einheit Baud ($\unit{\baud}$) ausgedrückt.
+* En technique numérique, les différentes unités de caractères transmettant le contenu informationnel sont appelées symboles.
+* Le nombre de symboles transmis par unité de temps est le débit de symboles et s’exprime en bauds ($\unit{\baud}$).
 
 ---
-* Bei jeder Umschaltung zwischen zwei Symbolen wird die Amplitude, Frequenz oder Phase eines Trägers geändert.
-* Je schneller Amplitude, Frequenz oder Phase verändert werden, umso breitbandiger wird das erzeugte Signal.
-* Je häufiger zwischen verschiedenen Symbolen umgeschaltet wird, um so größer ist die Bandbreite.
+* À chaque commutation entre deux symboles, l’amplitude, la fréquence ou la phase d’une porteuse est modifiée.
+* Plus les variations d’amplitude, de fréquence ou de phase sont rapides, plus le signal généré est large bande.
+* Plus les commutations entre différents symboles sont fréquentes, plus la bande passante est grande.
 
 ---
 [question:AE415]
@@ -14,8 +14,8 @@
 
 ---
 
-* Von der Morsetelegrafie kennen wir bereits Tastklicks, die breitbandige Störungen darstellen.
-* Sie entstehen, wenn beim Drücken bzw. Loslassen der Morsetaste der Träger plötzlich ein- bzw. ausgeschaltet wird.
+* La télégraphie Morse nous est déjà familière avec les clics de manipulation, qui représentent des perturbations large bande.
+* Ils apparaissent lorsque la porteuse est allumée ou éteinte brusquement en appuyant ou relâchant la clé Morse.
 
 ---
 [question:AJ221]

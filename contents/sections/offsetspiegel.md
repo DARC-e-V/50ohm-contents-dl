@@ -1,9 +1,9 @@
-Da ein Parabolspiegel die Welle vor dem Spiegel bündelt, muss sich eine Erregerantenne entsprechend vor dem Spiegel und damit im Stahlengang befinden. Die Erregerantenne schattet also einen Teil der abgestrahlten Welle ab.
+Comme un réflecteur parabolique concentre l'onde devant le miroir, une antenne d’excitation doit se trouver devant le miroir et donc dans le trajet du faisceau. L'antenne d’excitation masque donc une partie de l'onde rayonnée.
 
-Eine Verbesserung stellt der *Offsetspiegel* (auch Offsetantenne genannt) dar, bei dem die Erregerantenne außerhalb des Strahlengangs (meist darunter) platziert wird und die Form des Spiegels entsprechend angepasst wird (Wahl eines geeigneten Ausschnitts des Paraboloiden).
+Une amélioration est apportée par le *réflecteur offset* (également appelé antenne offset), dans lequel l'antenne d’excitation est placée en dehors du trajet du faisceau (généralement en dessous) et la forme du réflecteur est adaptée en conséquence (choix d'une section appropriée du paraboloïde).
 
 <margin>
-[picture:1104:a_offset:Offsetspiegel mit Erregerantenne]
+[picture:1104:a_offset:Réflecteur offset avec antenne d’excitation]
 </margin>
 
 [question:AG127]

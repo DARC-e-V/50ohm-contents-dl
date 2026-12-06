@@ -1,26 +1,7 @@
-% Gibt es das in der Schweiz? Will man die Seite stehen lassen und DL als Beispiel nennen (Text leicht anpassen) oder die Seite ersatzlos streichen, wenn HB %%eine solche Stationen hat.
-%Hinweis auf Rufzeichenpan und Fragen gelöscht, weil eh nicht anwendbar in HB.
+% Cela existe-t-il en Suisse ? Veut-on conserver la page et citer DL comme exemple (adapter légèrement le texte) ou supprimer la page sans remplacement si HB ne dispose pas de telles stations.
+% Remarque sur le plan des indicatifs et questions supprimée, car de toute façon non applicable en HB.
 
-%Für besondere experimentelle und technisch-wissenschaftliche Studien können von der BNetzA im Bedarfsfall besondere Amateurfunkrufzeichen zugeteilt werden. v
-%Diese sind jedoch zeitlich und im Berechtigungsumfang eingeschränkt. Sie werden gemäß § 16 Absatz 2 Satz 2 AFuV betrieben. Laut Rufzeichenplan können für die %Klasse A Rufzeichen aus dem Bereich DA5AA bis DA5ZZZ zugewiesen werden. Für die Klasse E stehen die Rufzeichen DA4AA bis DA4ZZZ von der BNetzA zur Verfügung.
-
-%ARK: Gemäss Angaben auf der BAKOM Webseite für die Schweiz angepasst.
-
-**Meldung Spezielle Frequenznutzung**
-
-Die spezifische Nutzung von Frequenzen für die folgenden Anwendungen muss dem BAKOM gemeldet werden:
-
-- Unbediente Anlagen z.B. Relais
-
-- Fernbediente Anlagen (Remotestationen)
-
-- Satellitenlinks (z.B. QO-100 mit mehr als 20 W Senderleistung)
-
-- Conteststationen
-
-
-**Spezialanwendungen**
-Um eine störungsfreie Frequenznutzung auf der unbedienten Anlage sicherzustellen, empfiehlt es sich vorgängig eine Frequenzkoordination durchzuführen. Hierfür können Sie sich an die USKA (Kontakt: mailto:qrg@uska.ch) wenden, die sie auf freiwilliger Basis dabei unterstützt. Danach können Sie die Meldung beim BAKOM über das eGov Portal durchführen.
+Pour des études expérimentales particulières ainsi que des études technico-scientifiques, la BNetzA peut, si nécessaire, attribuer des indicatifs radioamateurs spéciaux. Ceux-ci sont toutefois limités dans le temps et dans l’étendue des autorisations. Ils sont exploités conformément au § 16, alinéa 2, phrase 2 de l’AFuV. Selon le plan des indicatifs, des indicatifs de la plage DA5AA à DA5ZZZ peuvent être attribués pour la classe A. Pour la classe E, les indicatifs DA4AA à DA4ZZZ sont mis à disposition par la BNetzA.
 
 <latexonly>
 \newpage

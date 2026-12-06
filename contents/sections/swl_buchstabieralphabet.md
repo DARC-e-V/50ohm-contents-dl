@@ -1,7 +1,7 @@
-Rufzeichen müssen auch bei schwachen und verrauschten Signalen eindeutig verstanden werden. Deshalb wird im Amateurfunk das internationale Buchstabieralphabet verwendet (vgl. Tabelle [ref:swl_buchstabieralphabet_tabelle]). Für jeden Buchstaben gibt es ein festes Wort. *DL1FLO* wird beispielsweise als *Delta Lima Eins Foxtrot Lima Oscar* gesprochen.
+Les indicatifs d’appel doivent être compris sans ambiguïté même en cas de signaux faibles et bruités. C’est pourquoi le radioamateurisme utilise l’alphabet phonétique international (cf. tableau [ref:swl_buchstabieralphabet_tabelle]). Chaque lettre est associée à un mot fixe. Par exemple, *DL1FLO* se prononce *Delta Lima Un Foxtrot Lima Oscar*.
 
 <margin>
-| c: Buchstabe | l: Wort | c: Buchstabe | l: Wort |
+| c: Lettre | l: Mot | c: Lettre | l: Mot |
 | A | Alfa | N | November |
 | B | Bravo | O | Oscar |
 | C | Charlie | P | Papa |
@@ -15,14 +15,14 @@ Rufzeichen müssen auch bei schwachen und verrauschten Signalen eindeutig versta
 | K | Kilo | X | X-ray |
 | L | Lima | Y | Yankee |
 | M | Mike | Z | Zulu |
-[table:swl_buchstabieralphabet_tabelle:Das internationale Buchstabieralphabet]
+[table:swl_buchstabieralphabet_tabelle:L’alphabet phonétique international]
 </margin>
 
-In Deutschland ist bei der Nennung eines Amateurfunkrufzeichens zur Identifikation dieses internationale Alphabet zu verwenden. Nationale Buchstabiertafeln oder frei erfundene Wörter sind dafür nicht vorgesehen.
+En Allemagne, pour l’identification, il est obligatoire d’utiliser cet alphabet international lors de la prononciation d’un indicatif d’appel. Les alphabets nationaux ou les mots inventés ne sont pas autorisés à cette fin.
 
 [question:VD206]
 
-Bei Rufzeichenzusätzen wird der Schrägstrich als *stroke* gesprochen. Der Zusatz `/p` wird häufig als *stroke portable* buchstabiert.
+Pour les suffixes d’indicatifs, la barre oblique est prononcée *stroke*. Le suffixe `/p` est souvent épelé *stroke portable*.
 
 [question:BA101]
 [question:BA102]

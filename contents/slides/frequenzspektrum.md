@@ -1,35 +1,33 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen mit den Fragen auf der Webseite abgeglichen.
-%ARK: Die Fragen BC101, BC102 und BC103 kommen auf der Webseite nicht vor. Da sie passen wurden sie auf den Slides stehengelassen. 
-
-* Frequenzbereich elektromagnetischer Wellen ist sehr groß
-* Funkwellen nutzen nur ein Teil dieses Spektrums
-* Überlicherweise zwischen $\qty{30}{\kilo\hertz}$ und $\qty{300}{\giga\hertz}$
-* Für Prüfung $\qty{3}{\mega\hertz}$-$\qty{3}{\giga\hertz}$ mit Bezeichnungen wichtig
+* La bande de fréquences des ondes électromagnétiques est très étendue
+* Les ondes radio n’en utilisent qu’une partie
+* Généralement entre $\qty{30}{\kilo\hertz}$ et $\qty{300}{\giga\hertz}$
+* Pour l’examen, les plages de $\qty{3}{\mega\hertz}$ à $\qty{3}{\giga\hertz}$ avec leurs désignations sont importantes
 
 ---
 
-[picture:471:n_frequenzspektrum:Spektrum der elektromagnetischen Wellen]
+[picture:471:n_frequenzspektrum:Spectre des ondes électromagnétiques]
 
 <note>
-* Es werden Abkürzungen verwendet
+* Des abréviations sont utilisées
 </note>
 
---- style="font-size: 0.5em;"
+--- style=« font-size: 0.5em; »
 | r: | c: | r: | X: | l: |
 | $\qty{30}{\kilo\hertz}$ | - | $\qty{300}{\kilo\hertz}$ | Low Frequency | LF |
-| | | | (Langwelle) | (LW) |
+| | | | (Onde longue) | (OL) |
 | $\qty{300}{\kilo\hertz}$ | - | $\qty{3000}{\kilo\hertz}$ | Medium Frequency | MF |
-| | | | (Mittelwelle) | (MW) |
+| | | | (Onde moyenne) | (OM) |
 | $\qty{3}{\mega\hertz}$ | - | $\qty{30}{\mega\hertz}$ | *High Frequency* | *HF* |
-| | | | Short Wave | SW |
-| | | | (Kurzwelle) | (KW) |
+| | | | Onde courte | OC |
+| | | | (KW) | |
 | $\qty{30}{\mega\hertz}$ | - | $\qty{300}{\mega\hertz}$ | *Very High Frequency* | *VHF* |
-| | | | (Ultrakurzwelle) | (UKW) |
+| | | | Onde ultracourte | OUC |
+| | | | (UKW) | |
 | $\qty{300}{\mega\hertz}$ | - | $\qty{3000}{\mega\hertz}$ | *Ultra High Frequency* | *UHF* |
-| | | | (Dezimeterwelle) | |
+| | | | (Onde décimétrique) | |
 | $\qty{3}{\giga\hertz}$ | - | $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF |
-| $\qty{30}{\giga\hertz}$ | - | $\qty{300}{\giga\hertz}$ | Extemely High Frequency | EHF |
-[table:n_frequenzspektrum_bereiche:Die Frequenzbereiche von $\qty{30}{\kilo\hertz}$ bis $\qty{300}{\giga\hertz}$ und ihre üblichen Bezeichnungen.]
+| $\qty{30}{\giga\hertz}$ | - | $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF |
+[table:n_frequenzspektrum_bereiche:Les bandes de fréquences de $\qty{30}{\kilo\hertz}$ à $\qty{300}{\giga\hertz}$ et leurs désignations courantes.]
 ---
 [question:BC104]
 ---
@@ -38,8 +36,16 @@
 [question:BC106]
 ---
 [question:BC101]
+<note>
+Bande pertinente pour la classe N
+</note>
 ---
 [question:BC102]
+<note>
+Bande pertinente pour la classe N
+</note>
 ---
 [question:BC103]
-
+<note>
+Bande pertinente pour la classe N
+</note>

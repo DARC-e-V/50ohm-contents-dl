@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Diagramm mit einer Frequenzskala von 30 kHz bis 300 MHz. Die Skala ist vertikal geteilt in Abschnitte mit Bezeichnungen: LW, MF, HF (KW), VHF (UKW). Rote Marker zeigen Wellenlängen in Metern: 2,2 km, 630 m, 160 m, bis zu 2 m. Frequenzen in kHz oder MHz sind neben den Markern aufgeführt.
+Un diagramme avec une échelle de fréquences de 30 kHz à 300 MHz. L'échelle est divisée verticalement en sections portant les désignations : LW, MF, HF (OC), VHF (ondes ultracourtes). Des marqueurs rouges indiquent les longueurs d'onde : 2,2 km, 630 m, 160 m, jusqu'à 2 m. Les fréquences en kHz ou MHz sont indiquées à côté des marqueurs.

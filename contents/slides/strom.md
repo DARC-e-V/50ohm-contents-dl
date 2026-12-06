@@ -1,12 +1,12 @@
-## Stromkreis
+## Circuit électrique
 
-* Beim Anschluss eines elektrischen Verbrauchers an die Pole einer Spannungsquelle, fangen die Ladungen an sich zu bewegen
-* Das ist ein *geschlossener Stromkreis*
-* Je nach Spannung und Verbraucher fließt mehr oder weniger Strom
-* Die *elektrische Stromstärke* wird in Ampere ($\unit{\ampere}$) gemessen
+* Lorsqu’un consommateur électrique est branché aux pôles d’une source de tension, les charges commencent à se déplacer
+* Il s’agit d’un *circuit électrique fermé*
+* Selon la tension et le consommateur, un courant plus ou moins intense circule
+* L’*intensité du courant* s’exprime en ampères ($\unit{\ampere}$)
 
 <note>
-Benannt nach dem französischen Physiker und Mathematiker André-Marie Ampère, der in den 1820er Jahren Spannung und Strom wissenschaftlich erklärte
+Nommé d’après le physicien et mathématicien français André-Marie Ampère, qui a expliqué scientifiquement la tension et le courant dans les années 1820.
 </note>
 
 ---
@@ -15,13 +15,13 @@ Benannt nach dem französischen Physiker und Mathematiker André-Marie Ampère, 
 
 ---
 
-## Beispiele für Stromstärke
+## Exemples d’intensité du courant
 
-| l: Verbraucher | r: | c: | l: |
-| Leuchtdiode (LED) | $\qty{5}{\milli\ampere}$ | = | $\qty{0,005}{\ampere}$ |
-| Transceiver im Empfangsbetrieb | $\qty{900}{\milli\ampere}$ | = | $\qty{0,9}{\ampere}$ |
-| Transceiver im Sendebetrieb | $\qty{21}{\ampere}$ | = | $\qty{21}{\ampere}$ |
-[table:strom_beispiele:Beispiele für Ströme]
+| l: Consommateur | r: | c: | l: |
+| Diode électroluminescente (LED) | $\qty{5}{\milli\ampere}$ | = | $\qty{0,005}{\ampere}$ |
+| Émetteur-récepteur en mode réception | $\qty{900}{\milli\ampere}$ | = | $\qty{0,9}{\ampere}$ |
+| Émetteur-récepteur en mode émission | $\qty{21}{\ampere}$ | = | $\qty{21}{\ampere}$ |
+[table:strom_beispiele:Exemples d’intensités de courant]
 
 ---
 

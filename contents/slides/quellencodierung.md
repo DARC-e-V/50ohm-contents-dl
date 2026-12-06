@@ -1,15 +1,14 @@
 <left>
-[picture:675:quellencodierer:Quellencodierer]
+[picture:675:quellencodierer:Codeur de source]
 </left>
 <right>
-* Möglichst effiziente Nutzung des Frequenzspektrums.
-* $\rightarrow$ Kompression der Nutzdaten, die sogenannte Quellencodierung.
-* Entfernung von Redundanzen (z. B. Wiederholungen) oder Irrelevanzen (weniger wichtige Informationsteile) aus dem Datenstrom.
+* Utilisation aussi efficace que possible du spectre de fréquences.
+* $\rightarrow$ Compression des données utiles, appelée codage de source.
+* Suppression des redondances (par exemple, répétitions) ou des informations non pertinentes (parties d’information moins importantes) du flux de données.
 </right>
 <note>
-Bekannte Verfahren: MP3, JPEG oder MPEG-4. Im Amateurfunk: FreeDV oder M17.
+Méthodes connues : MP3, JPEG ou MPEG-4. En radioamateurisme : FreeDV ou M17.
 </note>
 
 ---
 [question:AE408]
-

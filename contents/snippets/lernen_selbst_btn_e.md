@@ -1,1 +1,1 @@
-Aufstockungskurs N nach E
+Cours de mise à niveau de N vers E

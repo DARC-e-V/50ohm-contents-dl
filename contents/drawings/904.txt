@@ -1,5 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Résumé court : Diagramme avec une onde sinusoïdale régulière, de couleur bleu clair, d'amplitude constante en fonction du temps.
 
-Kurzfassung: Diagramm mit einer regelmäßigen, hellblauen Sinuswelle konstanter Amplitude über der Zeit.
-
-Details: Links steht eine vertikale Achse mit Pfeil nach oben und der Beschriftung "Amplitude"; eine horizontale Achse mit Pfeil nach rechts und der Beschriftung "t" verläuft mittig durch das Bild und schneidet die vertikale Achse links. Entlang dieser horizontalen Linie ist eine durchgehende, hellblau gezeichnete Sinuskurve mit vielen gleichmäßig beabstandeten Perioden dargestellt. Die Kurve schwingt symmetrisch ober- und unterhalb der horizontalen Achse; Spitzenhöhe und Periodenlänge bleiben über die gesamte Breite gleich. Weitere Beschriftungen, Raster oder Zahlen sind nicht vorhanden.
+Détails : À gauche se trouve un axe vertical avec une flèche vers le haut et l'étiquette « amplitude » ; un axe horizontal avec une flèche vers la droite et l'étiquette « t » traverse le centre de l'image et coupe l'axe vertical à gauche. Le long de cet axe horizontal est tracée une courbe sinusoïdale continue, de couleur bleu clair, avec de nombreuses périodes régulièrement espacées. La courbe oscille symétriquement au-dessus et en dessous de l'axe horizontal ; l'amplitude et la longueur des périodes restent constantes sur toute la largeur. Aucune autre étiquette, grille ou nombre n'est présent.

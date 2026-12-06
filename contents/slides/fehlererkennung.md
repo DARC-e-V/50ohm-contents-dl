@@ -1,53 +1,53 @@
-## Fehlererkennung: Parity Bit
+## Détection d'erreurs : bit de parité
 
-* Zusätzliches Prüfbit (Parity Bit) wird an Daten angehängt  
-* Zwei Varianten:  
-* *Even Parity*: Anzahl der Einsen wird auf gerade Anzahl festgelegt  
-* *Odd Parity*: Anzahl der Einsen wird auf ungerade Anzahl festgelegt  
-* Sender und Empfänger müssen sich über das verwendete Verfahren einigen
+* Un bit de parité supplémentaire est ajouté aux données
+* Deux variantes :
+* *Parité paire* : le nombre de bits à 1 est ajusté pour obtenir un nombre pair
+* *Parité impaire* : le nombre de bits à 1 est ajusté pour obtenir un nombre impair
+* L'émetteur et le récepteur doivent convenir du procédé utilisé
 
 ---
 
-## Even Parity: Beispiel 1
+## Parité paire : exemple 1
 
 <left>
-[picture:677:byte:Ein Byte]
+[picture:677:byte:Un octet]
 </left>
 <right>
-* Zu übertragendes Byte  
-* Es werden 5 Einsen gezählt → ungerade Anzahl  
-* Prüfbit muss auf $\num{1}$ gesetzt werden, um eine gerade Anzahl zu erreichen
+* Octet à transmettre
+* On compte 5 bits à 1 → nombre impair
+* Le bit de parité doit être mis à $\num{1}$ pour obtenir un nombre pair
 </right>
 
 ---
 
 <left>
-[picture:678:even_parity:Das Byte mit Even Parity Bit]
+[picture:678:even_parity:L'octet avec bit de parité paire]
 </left>
 <right>
-* Das Prüfbit wurde auf $\num{1}$ gesetzt  
-* Das resultierende Byte hat eine gerade Anzahl an Einsen
-* Bei einer Fehlerübertragung stimmt das Prüfbit nicht mehr
+* Le bit de parité a été mis à $\num{1}$
+* L'octet résultant a un nombre pair de bits à 1
+* En cas d'erreur de transmission, le bit de parité ne correspond plus
 </right>
 
 ---
 
-## Even Parity: Beispiel 2
+## Parité paire : exemple 2
 
 <left>
-[picture:679:even_parity:Byte mit Even Parity]
+[picture:679:even_parity:Octet avec bit de parité paire]
 </left>
 <right>
-* Ursprüngliches Byte: 4 Einsen (gerade)  
-* Prüfbit wird auf $\num{0}$ gesetzt
+* Octet d'origine : 4 bits à 1 (pair)
+* Le bit de parité est mis à $\num{0}$
 </right>
 
 ---
-## Fehlererkennung bei Bitfehlern
+## Détection d'erreurs en cas d'erreurs de bits
 
-* Bei einem Ein-Bit-Fehler wird die Parität umgekehrt → Fehler erkannt  
-* Bei zwei Fehlern bleibt die Parität gleich → Fehler unentdeckt  
-* Bei drei Fehlern ändert sich die Parität wieder → Fehler erkannt
+* En cas d'erreur sur un seul bit, la parité est inversée → erreur détectée
+* En cas de deux erreurs, la parité reste inchangée → erreur non détectée
+* En cas de trois erreurs, la parité change à nouveau → erreur détectée
 
 ---
 
@@ -59,14 +59,14 @@
 
 ---
 
-## Erweiterte Fehlererkennung
+## Détection d'erreurs avancée
 
-* Zusätzliche Prüfbits können Mehrbitfehler erkennen  
-* Bei variablen Nachrichten werden oft Prüfsummenverfahren wie die *zyklische Redundanzprüfung (CRC)* eingesetzt  
-* CRC erkennt Fehler bis auf eine gewisse Restwahrscheinlichkeit
+* Des bits de parité supplémentaires permettent de détecter des erreurs sur plusieurs bits
+* Pour des messages variables, on utilise souvent des méthodes de somme de contrôle comme le *contrôle de redondance cyclique (CRC)*
+* Le CRC détecte les erreurs avec une certaine probabilité résiduelle
 
 <note>
-Wird bei der IBAN oder bei Ausweisnummern eingesetzt
+Utilisé pour l'IBAN ou les numéros de pièce d'identité
 </note>
 
 ---

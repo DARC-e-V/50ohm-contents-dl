@@ -84,8 +84,8 @@
     ]
         \addplot[smooth, draw=DARCblue, thick] table [x=a, y=b, col sep=comma] {sql.csv};
 
-        \draw[DARCblue](axis cs: 14,18) node[](){Signal};
-        \draw[DARCblue](axis cs: 30,2) node[](){Rauschen};
+        \draw[DARCblue](axis cs: 14,18) node[](){signal};
+        \draw[DARCblue](axis cs: 30,2) node[](){bruit};
 
         \draw[Triangle-Triangle, DARCred] (axis cs: 28,5.25) -- (axis cs: 28,16) node[midway, right](){SNR};
     \end{axis}

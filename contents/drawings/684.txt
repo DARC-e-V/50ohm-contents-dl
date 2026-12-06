@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1. Kurzzusammenfassung: Ein 4×4-Raster mit schwarzen Gitterlinien; einige Felder enthalten schwarze Kleinbuchstaben von a bis k.
+1. Résumé : Une grille 4×4 avec des lignes de grille noires ; certaines cases contiennent des lettres minuscules noires de a à k.
 
-2. Detaillierte Beschreibung: Weißer Hintergrund, dicke schwarze Linien bilden ein 4 Spalten × 4 Zeilen großes Quadratgitter. Die Buchstaben stehen mittig in bestimmten Zellen. Bezeichnung der Positionen (Zeilen von oben nach unten 1–4, Spalten von links nach rechts 1–4): Zeile 1: Spalte 1–3 leer, Spalte 4 „a“. Zeile 2: Spalte 1 leer, Spalte 2 „b“, Spalte 3 „c“, Spalte 4 „d“. Zeile 3: Spalte 1 leer, Spalte 2 „e“, Spalte 3 „f“, Spalte 4 „g“. Zeile 4: Spalte 1 „h“, Spalte 2 „i“, Spalte 3 „j“, Spalte 4 „k“. Alle Buchstaben sind schwarz und in Kleinbuchstaben dargestellt.
+2. Description détaillée : Fond blanc, lignes noires épaisses formant une grille carrée de 4 colonnes × 4 lignes. Les lettres sont centrées dans certaines cases. Désignation des positions (lignes de haut en bas 1–4, colonnes de gauche à droite 1–4) : Ligne 1 : colonnes 1–3 vides, colonne 4 « a ». Ligne 2 : colonne 1 vide, colonne 2 « b », colonne 3 « c », colonne 4 « d ». Ligne 3 : colonne 1 vide, colonne 2 « e », colonne 3 « f », colonne 4 « g ». Ligne 4 : colonne 1 « h », colonne 2 « i », colonne 3 « j », colonne 4 « k ». Toutes les lettres sont noires et en minuscules.

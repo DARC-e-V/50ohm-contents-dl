@@ -1,65 +1,83 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
 
---- style="font-size: smaller;"
-## Beim Senden
+--- style=« font-size: smaller; »
+
+## Lors de l’émission
 
 <left>
-Funkwellen von
-* Antennen
-* Transceivern
-* Zuleitungen
+Ondes radio émises par
+* antennes
+* émetteurs-récepteurs
+* câbles d’alimentation
 </left>
 <right>
-Elektrische Schwingungen gelangen in andere Leitungen
-* Geräusche aus Lautsprechern
-* Internetausfall (z.B. WLAN)
-* Schwierigkeiten beim Radio- oder Fernsehempfang
-* Fehler in Heizungssteuerung
+Oscillations électriques transmises à d’autres lignes
+* bruits dans les haut-parleurs
+* coupures Internet (par ex. Wi-Fi)
+* perturbations de la réception radio ou télévision
+* dysfonctionnements dans la régulation du chauffage
 </right>
 
----
-[question:VS001]
 
----
-[question:VS002]
-
----
-[question:VS003]
-
-----
-
-## Beim Senden
-
-* *Verordnung über die elektromagnetische Verträglichkeit* [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
-* Kein Gerät darf so starke Störungen erzeugen, dass andere Geräte nicht mehr funktionieren
 
 ---
 
-## Beim Empfang
+## Lors de l’émission
 
-* Geräte und Anlagen müssen eine gewisse Störfestigkeit aufweisen
-* Funkamateur darf Störfestigkeit der eigenen Geräte und Anlagen selbst bestimmen
-* Die Abweichung vom VEMV ist ein Privileg
+* Respect des *exigences de protection pour garantir la compatibilité électromagnétique* au sens de la *loi sur la compatibilité électromagnétique des équipements (LCEM)*
+* Aucun appareil ne doit générer d’interférences telles que d’autres appareils ne puissent plus fonctionner
+
 
 ---
-## Maßnahmen
 
-Zur Einhaltung der vorgeschriebenen elektromagnetischen Verträglichkeit (EMV)
+[question:VC118]
 
-* Abschirmen
-* Erden
 
-von allen Geräten und Geräteteilen mit hochfrequenten Schwingungen.
+
+---
+
+## Lors de la réception
+
+* Les appareils et installations doivent présenter une certaine immunité aux perturbations
+* Le radioamateur peut déterminer lui-même l’immunité de ses propres appareils et installations
+* L’écart par rapport à la LCEM est une prérogative
+
+
+---
+
+[question:VC120]
+
+
+---
+
+[question:VC119]
+
+
+---
+
+## Mesures
+
+Pour respecter la compatibilité électromagnétique (CEM) prescrite :
+
+* Blindage
+* Mise à la terre
+
+de tous les appareils et composants parcourus par des oscillations haute fréquence.
 
 <fragment>
-Schutz vor Störungen in beide Richtungen
+Protection contre les perturbations dans les deux sens
 </fragment>
 
+
 ---
+
 [question:NK101]
 
----
-[question:NJ101]
 
 ---
+
+[question:NJ101]
+
+
+---
+
 [question:NK102]

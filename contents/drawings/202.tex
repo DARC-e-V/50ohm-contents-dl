@@ -12,8 +12,8 @@
         width=21cm,
         height=29cm,
         legend columns=2,
-        xlabel={\textbf{\large Frequenz [MHz]}},
-        ylabel={\textbf{\large Grunddämpfung $\mathbf{\mathrm{a}_0}$ je 100\,m Leitungslänge in dB}},
+        xlabel={\textbf{\large Fréquence [MHz]}},
+        ylabel={\textbf{\large Atténuation de base $\mathbf{\mathrm{a}_0}$ par 100\,m de longueur de câble en dB}},
         xmin=1.0, xmax=11000,
         ymin=0.5, ymax=400,
         xtick={1.0,3.5,5,7,10,14,20,29,50,100,145.0,200.0,300.0,435.0,1000.0,1296.1,2350.1,4000.2,
@@ -51,42 +51,42 @@
         {(   1,  3.5)
          (1000,  100.0)
          (2000,  140.0)
-         } node[above,pos=1,rotate=\gradzahl] {Voll-PE 2,8\,mm RG174}; % RG 174
+         } node[above,pos=1,rotate=\gradzahl] {PE plein 2,8 mm RG174}; % RG 174
     
         \addplot[smooth, line width=2pt] coordinates
         {(   1,  1.5)
          (1000, 55.0)
          (2000, 79.0)
-         } node[above,pos=1,rotate=\gradzahl] {Voll-PE 4,95\,mm RG58}; % RG 58
+         } node[above,pos=1,rotate=\gradzahl] {PE plein 4,95 mm RG58}; % RG 58
     
     
         \addplot[smooth, line width=2pt, line cap=round] coordinates
         {(   1,  0.6)
          (2000, 40.0)
          (4000, 58.55)
-         } node[above,pos=1,rotate=\gradzahl] {Voll-PE  10,3\,mm RG213}; % RG 213
+         } node[above,pos=1,rotate=\gradzahl] {PE plein 10,3 mm RG213}; % RG 213
     
         \addplot[smooth, line width=2pt, line cap=round] coordinates
         {(   5, 1.5)
          (6000, 55.0)
-         } node[above,pos=1,rotate=\gradzahl] {PE-Schaum 7,3\,mm};
+         } node[above,pos=1,rotate=\gradzahl] {Mousse de PE 7,3 mm};
     
     
         \addplot[smooth, line width=2pt, line cap=round] coordinates
         {( 3.5,  1.0)
          (6000, 45.0)
-         } node[above,pos=1,rotate=\gradzahl] {PE-Schaum 10,3\,mm};
+         } node[above,pos=1,rotate=\gradzahl] {Mousse de PE 10,3 mm};
     
         \addplot[smooth, line width=2pt, line cap=round] coordinates
         {( 3.5,  0.55)
          (6000, 28.70)
-         } node[above,pos=1,rotate=\gradzahl] {PE-Schaum 12,7\,mm};
+         } node[above,pos=1,rotate=\gradzahl] {Mousse de PE 12,7 mm};
     
     
         \addplot[smooth, line width=2pt, line cap=round] coordinates
         {( 10,  0.67)
          (6000, 19.60)
-         } node[above,pos=0.95,rotate=\gradzahl] {PE-Schaum Massivschirm 16,4\,mm};
+         } node[above,pos=0.95,rotate=\gradzahl] {Mousse de PE blindage massif 16,4 mm};
     
     \end{loglogaxis}%
     \begin{loglogaxis}[

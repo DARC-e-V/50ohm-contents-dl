@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Modulationshüllkurve eines AM-Signals mit stark abgeflachten Enden der einzelnen Schwingungen und großem Abstand der Schwingungen zueinander.
+1) Résumé : Représentation de l'enveloppe de modulation d'un signal AM avec des extrémités fortement aplaties des oscillations individuelles et un grand espacement entre les oscillations.
 
-2) Ausführliche Beschreibung: Die Abbildung zeigt die horizontale Modulationshüllkurve eines AM-Signals. Die stark abgeflachten Enden jeder einzelnen Schwingung berühren sich jeweils auf der Nulllinie. Die Schwingungen selbst haben einen großen Abstand zueinander. Die Kurve ist mit einer grauen Innenfläche und schwarzer Umrandung gezeichnet.
+2) Description détaillée : L'illustration montre l'enveloppe de modulation horizontale d'un signal AM. Les extrémités fortement aplaties de chaque oscillation individuelle se touchent sur la ligne de zéro. Les oscillations elles-mêmes présentent un grand espacement entre elles. La courbe est dessinée avec une surface intérieure grise et un contour noir.

@@ -1,153 +1,151 @@
 <attention>
-*Dieser Stoff ist nicht prüfungsrelevant.*
-Satelliten und Raumfahrt spielen eine immer wichtigere Rolle. Wir Funkamateure können dank des Amateurfunkdiensts über Satelliten auch auf diesem spannenden Feld tätig werden. Deshalb sind wir der Meinung, dass diese Einführung in einen Amateurfunkkurs reingehört, auch wenn das Thema aktuell nicht geprüft wird.
+*Ce contenu n'est pas pertinent pour l'examen.*
+Les satellites et les voyages spatiaux jouent un rôle de plus en plus important. Grâce au service de radioamateurisme, nous, radioamateurs, pouvons également être actifs dans ce domaine passionnant via les satellites. C'est pourquoi nous pensons que cette introduction mérite sa place dans un cours de radioamateurisme, même si le sujet n'est actuellement pas examiné.
 </attention>
 
-Ein paar Grundlagen sind aus dem Kapitel [sec:satelliten] bereits bekannt. Hier werden weitere Begriffe aus der Satellitenkommunikation behandelt.
+Quelques bases sont déjà connues du chapitre [sec:satelliten]. Ici, d'autres termes de la communication par satellite sont abordés.
 
-## Umlaufbahnen und Keplersche Gesetze
+## Orbites et lois de Kepler
 
-Satelliten bewegen sich nicht beliebig um die Erde. Ihre Bahnen werden durch die Gravitation bestimmt und lassen sich mit den Keplerschen Gesetzen beschreiben. Eine Kreisbahn ist dabei ein Sonderfall einer elliptischen Bahn ([ref:a_kepler_ellipse]).
+Les satellites ne se déplacent pas arbitrairement autour de la terre. Leurs trajectoires sont déterminées par la gravitation et peuvent être décrites par les lois de Kepler. Une orbite circulaire est un cas particulier d'une orbite elliptique ([ref:a_kepler_ellipse]).
 
-### 1. Keplersches Gesetz - Ellipsengesetz
+### 1ère loi de Kepler - Loi des ellipses
 
-Die Bahn eines Satelliten um die Erde ist grundsätzlich eine Ellipse. Die Erde befindet sich dabei in einem der beiden Brennpunkte der Ellipse. Bei einer kreisförmigen Bahn fallen die beiden Brennpunkte zusammen.
+La trajectoire d'un satellite autour de la terre est fondamentalement une ellipse. La terre se trouve alors dans l'un des deux foyers de l'ellipse. Pour une orbite circulaire, les deux foyers coïncident.
 
 ---
 
-### 2. Keplersches Gesetz - Flächengesetz
+### 2ème loi de Kepler - Loi des aires
 
-Die Verbindungslinie zwischen Erde und Satellit überstreicht in gleichen Zeiten gleiche Flächen. Daraus folgt: Ein Satellit bewegt sich auf einer elliptischen Bahn beim erdnächsten Punkt, dem Perigäum, schneller und beim erdfernsten Punkt, dem Apogäum, langsamer.
+La ligne reliant la terre et le satellite balaie des aires égales en des temps égaux. Il en résulte : un satellite se déplace plus rapidement au point le plus proche de la terre, le périgée, et plus lentement au point le plus éloigné de la terre, l'apogée, sur une orbite elliptique.
 
-Dieses Verhalten ist auch für die Funkpraxis interessant, weil sich dadurch die Relativgeschwindigkeit zwischen Satellit und Funkstation während eines Überflugs verändert.
+Ce comportement est également intéressant pour la pratique radio, car la vitesse relative entre le satellite et la station radio change pendant un passage.
 
-### 3. Keplersches Gesetz - Umlaufgesetz
+### 3ème loi de Kepler - Loi des périodes
 
-Für Satelliten, die dasselbe Zentralobjekt umkreisen, gilt:
+Pour les satellites orbitant autour du même objet central, on a :
 
 $$T^2 \propto a^3$$
 
-Dabei ist $T$ die Umlaufzeit und $a$ die grosse Halbachse der Bahnellipse. Je grösser die grosse Halbachse der Bahn ist, desto länger dauert ein Umlauf.
-Für die Satellitenpraxis bedeutet dies: Satelliten in niedrigen Umlaufbahnen umkreisen die Erde wesentlich schneller als Satelliten in höheren Umlaufbahnen.
+Où $T$ est la période orbitale et $a$ le demi-grand axe de l'ellipse orbitale. Plus le demi-grand axe de l'orbite est grand, plus la durée d'une révolution est longue.
+Pour la pratique satellitaire, cela signifie : les satellites en orbite basse tournent autour de la terre beaucoup plus rapidement que les satellites en orbite plus haute.
 
 <margin>
-[picture:10100:a_kepler_ellipse:Kepler Ellipse mit Satellit im Umlauf] 
+[picture:10100:a_kepler_ellipse:Ellipse de Kepler avec satellite en orbite]
 </margin>
 
-### Umlaufzeit eines Satelliten
+### Période orbitale d'un satellite
 
-Im Kapitel [sec:satelliten] haben wir verschiedene Satellitenbahnen kennengelernt. Die Umlaufzeit eines Satelliten um die Erde hängt von der grossen Halbachse seiner Bahn ab. Bei Kreisbahnen entspricht diese der Bahnhöhe plus dem Erdradius. Dieser Zusammenhang ist im Bild 
-[ref:a_umlaufzeiten] dargestellt. 
+Dans le chapitre [sec:satelliten], nous avons découvert différentes orbites de satellites. La période orbitale d'un satellite autour de la terre dépend du demi-grand axe de son orbite. Pour les orbites circulaires, cela correspond à l'altitude de l'orbite plus le rayon terrestre. Cette relation est illustrée dans l'image [ref:a_umlaufzeiten].
 
 <indepth>
-*Umlaufzeit eines Satelliten* 
-[picture:10101:a_umlaufzeiten:Umlaufzeiten in Funktion der Höhe der Bahn] 
+*Période orbitale d'un satellite*
+[picture:10101:a_umlaufzeiten:Périodes orbitales en fonction de l'altitude de l'orbite]
 </indepth>
 
-Für den praktischen Satellitenfunk sind insbesondere Umlaufzeit, Sichtbarkeit und die Geschwindigkeit des Satelliten von Bedeutung.
+Pour la pratique du satellite radio, la période orbitale, la visibilité et la vitesse du satellite sont particulièrement importantes.
 
-## Sichtbarkeit eines Satelliten
+## Visibilité d'un satellite
 
-Für eine Funkstation auf der Erde ist nicht entscheidend, ob ein Satellit grundsätzlich die Erde umkreist, sondern ob er sich gerade über dem lokalen Horizont befindet. Ein Überflug beginnt mit dem "Acquisition of Signal" (AOS), wenn der Satellit für die Station sichtbar beziehungsweise empfangbar wird. Er endet mit dem "Loss of Signal" (LOS), wenn er wieder unter den Horizont sinkt.
+Pour une station radio sur terre, ce qui compte n'est pas de savoir si un satellite orbite fondamentalement autour de la terre, mais s'il se trouve actuellement au-dessus de l'horizon local. Un passage commence avec l'« Acquisition of Signal » (AOS), lorsque le satellite devient visible ou recevable pour la station. Il se termine avec le « Loss of Signal » (LOS), lorsqu'il redescend sous l'horizon.
 
-Die Position eines Satelliten am Himmel wird durch das Azimut, also die Richtung entlang des Horizonts, und die Elevation, also den Winkel über dem Horizont, angegeben. Während eines Überflugs ändern sich beide Werte laufend.
+La position d'un satellite dans le ciel est indiquée par l'azimut, c'est-à-dire la direction le long de l'horizon, et l'élévation, c'est-à-dire l'angle au-dessus de l'horizon. Pendant un passage, ces deux valeurs changent continuellement.
 
-Der Bereich auf der Erdoberfläche, in dem ein Satellit bzw. seine Funknutzlast empfangen werden kann, wird als Footprint bezeichnet. Je höher der Satellit fliegt, desto grösser kann dieser Bereich sein.
+La zone sur la surface de la terre où un satellite ou sa charge utile radio peut être reçu est appelée empreinte. Plus le satellite vole haut, plus cette zone peut être grande.
 
 ---
 
-## Dopplereffekt beim Satellitenfunk
+## Effet Doppler en radio par satellite
 
-Da sich ein Satellit relativ zur Funkstation auf der Erde bewegt, tritt bei einer Funkverbindung mit dem Satelliten der Dopplereffekt auf. Dabei verändert sich die empfangene Frequenz gegenüber der tatsächlich ausgesendeten Frequenz.
+Comme un satellite se déplace par rapport à la station radio sur terre, l'effet Doppler se produit lors d'une liaison radio avec le satellite. La fréquence reçue change par rapport à la fréquence réellement émise.
 
-Nähert sich der Satellit der Funkstation, wird die empfangene Frequenz gegenüber der Nennfrequenz erhöht. Entfernt sich der Satellit wieder, wird die empfangene Frequenz erniedrigt.
+Lorsque le satellite se rapproche de la station radio, la fréquence reçue est augmentée par rapport à la fréquence nominale. Lorsque le satellite s'éloigne à nouveau, la fréquence reçue est diminuée.
 
-Für kleine Geschwindigkeiten gegenüber der Lichtgeschwindigkeit kann die Frequenzverschiebung näherungsweise mit
+Pour de petites vitesses par rapport à la vitesse de la lumière, le décalage de fréquence peut être approximé par
 
 $$\Delta f \approx f_0 \frac{v_r}{c}$$
 
-beschrieben werden. Dabei ist $f_0$ die Sendefrequenz, $v_r$ die Relativgeschwindigkeit in Richtung der Funkstrecke und $c$ die Lichtgeschwindigkeit. Entscheidend ist also die radiale Geschwindigkeit und nicht die gesamte Bahngeschwindigkeit des Satelliten. Dabei sei $v_r > 0$, wenn sich Sender und Empfänger einander nähern.
+Où $f_0$ est la fréquence d’émission, $v_r$ la vitesse relative dans la direction du lien radio et $c$ la vitesse de la lumière. La vitesse radiale est donc déterminante, et non la vitesse orbitale totale du satellite. On considère $v_r > 0$ lorsque l'émetteur et le récepteur se rapprochent.
 
-Bei LEO-Satelliten kann die Dopplerverschiebung insbesondere bei höheren Frequenzen und bei schmalbandigen Betriebsarten deutlich bemerkbar sein. Deshalb muss die Frequenz während eines Satellitenüberflugs gegebenenfalls laufend nachgeführt werden. Moderne Satellitenstationen können die Dopplerkompensation automatisch durchführen.
+Pour les satellites LEO, le décalage Doppler peut être particulièrement notable, surtout aux fréquences plus élevées et avec des modes de fonctionnement à bande étroite. Par conséquent, la fréquence doit éventuellement être ajustée en continu pendant un passage de satellite. Les stations satellitaires modernes peuvent effectuer automatiquement la compensation Doppler.
 
 <indepth>
-Dieses Applet visualisiert den Dopplereffekt. Mit dem Schieberegler kann die *Relativgeschwindigkeit zwischen Sender und Empfänger* eingestellt werden.
-  
-- Wenn sich die *Quelle auf den Empfänger zubewegt*, treffen mehr Wellenfronten pro Zeiteinheit ein, was einer *Erhöhung der empfangenen Frequenz* entspricht. Obwohl der Sender immer mit der gleichen Frequenz sendet. 
-  
-- Wenn sich die *Quelle vom Empfänger wegbewegt*, treffen weniger Wellenfronten pro Zeiteinheit ein, was einer *Erniedrigung der empfangenen Frequenz* entspricht. Obwohl der Sender immer mit der gleichen Frequenz sendet.
+Cette applet visualise l'effet Doppler. Avec le curseur, la *vitesse relative entre l'émetteur et le récepteur* peut être réglée.
+
+- Lorsque la *source se déplace vers le récepteur*, plus de fronts d'onde arrivent par unité de temps, ce qui correspond à une *augmentation de la fréquence reçue*. Bien que l'émetteur émette toujours à la même fréquence.
+
+- Lorsque la *source s'éloigne du récepteur*, moins de fronts d'onde arrivent par unité de temps, ce qui correspond à une *diminution de la fréquence reçue*. Bien que l'émetteur émette toujours à la même fréquence.
 
 [include:doppler_visualisierung]
 
 </indepth>
 
-## Freiraumdämpfung und Funkverbindung
+## Affaiblissement en espace libre et liaison radio
 
-Das Funksignal eines Satelliten muss eine grosse Entfernung zwischen Bodenstation und Satellit zurücklegen. Dabei entsteht die sogenannte Freiraumdämpfung. Sie nimmt mit zunehmender Entfernung und mit steigender Frequenz zu.
+Le signal radio d'un satellite doit parcourir une grande distance entre la station au sol et le satellite. Cela crée ce qu'on appelle l'affaiblissement en espace libre. Il augmente avec la distance croissante et avec la fréquence croissante.
 
-Für eine ideale Freiraumverbindung gilt die Friis'sche Freiraumformel, welche die Basis für jedes Linkbudget bildet:
+Pour une liaison en espace libre idéale, la formule de Friis pour l'espace libre s'applique, qui constitue la base de tout budget de liaison :
 
 $$L_{FS}=20\log_{10}\left(\frac{4\pi d}{\lambda}\right)$$
 
-Dabei ist $d$ die Entfernung zwischen Sender und Empfänger und $\lambda$ die Wellenlänge.
+Où $d$ est la distance entre l'émetteur et le récepteur et $\lambda$ la longueur d’onde.
 
-Für eine funktionierende Satellitenverbindung müssen deshalb Sendeleistung, Antennengewinn, Kabelverluste, Freiraumdämpfung und Empfängerempfindlichkeit gemeinsam betrachtet werden. Diese Betrachtung wird als Linkbudget bezeichnet.
+Pour une liaison satellitaire fonctionnelle, la puissance d'émission, le gain d'antenne, les pertes de câble, l'affaiblissement en espace libre et la sensibilité du récepteur doivent donc être considérés ensemble. Cette analyse est appelée budget de liaison.
 
 <indepth>
-*Vereinfachtes Downlink-Budget eines LEO-CubeSats im 2-Meterband*
-Der Begriff dB (Dezibel) wird erst im Kapitel [sec:dezibel_1] ausführlich behandelt. Hier genügt es, zu wissen, dass dB eine Verhältniszahl und dBm einen absoluten Leistungspegel darstellt.
-Ein stark vereinfachtes Beispiel für einen Downlink von einem LEO-CubeSat zu einer Bodenstation könnte so aussehen:
+*Budget de liaison descendant simplifié d'un CubeSat LEO dans la bande des 2 mètres*
+Le terme dB (décibel) ne sera traité en détail que dans le chapitre [sec:dezibel_1]. Ici, il suffit de savoir que dB représente un rapport et dBm un niveau de puissance absolu.
+Un exemple très simplifié pour une liaison descendante d'un CubeSat LEO vers une station au sol pourrait ressembler à ceci :
 
-| Grösse | Beispielwert |
-| Frequenz | 145.9 MHz |
-| Sendeleistung 1 W | 30 dB<sub>m</sub>  |
-| Verluste TX-Kabel und Stecker | −1 dB |
-| Gewinn Sendeantenne | +3 dB<sub>i</sub> |
-| EIRP | +32 dB<sub>m</sub> |
-| Entfernung | 2000 km |
-| Freiraumdämpfung | −141.7 dB |
-| Gewinn Empfangsantenne | +8 dB<sub>i</sub> |
-| Vorverstärker | +15 dB |
-| Verluste RX-Kabel und Stecker | −2 dB |
-| Leistung am Rx-Eingang| −88.7 dB<sub>m</sub> |
-| angenommene Empfängerempfindlichkeit | -104 dB<sub>m</sub>  |
-|  |   | 
-| Linkmargin  |  +15.3 dB |
+| Grandeur | Valeur exemple |
+| Fréquence | 145.9 MHz |
+| Puissance d'émission 1 W | 30 dB<sub>m</sub>  |
+| Pertes câble TX et connecteurs | −1 dB |
+| Gain antenne d'émission | +3 dB<sub>i</sub> |
+| PIRE | +32 dB<sub>m</sub> |
+| Distance | 2000 km |
+| Affaiblissement espace libre | −141.7 dB |
+| Gain antenne de réception | +8 dB<sub>i</sub> |
+| Préamplificateur | +15 dB |
+| Pertes câble RX et connecteurs | −2 dB |
+| Puissance à l'entrée du Rx | −88.7 dB<sub>m</sub> |
+| sensibilité supposée du récepteur | -104 dB<sub>m</sub>  |
+|  |   |
+| Marge de liaison  |  +15.3 dB |
 
-In einem echten Linkbudget kommen weitere Faktoren hinzu, z. B. Modulationsart, Datenrate, Empfängerrauschen und Rauschboden.
+Dans un vrai budget de liaison, d'autres facteurs s'ajoutent, par exemple le type de modulation, le débit de données, le bruit du récepteur et le plancher de bruit.
 </indepth>
 
-## Antennen und Polarisation
+## Antennes et polarisation
 
-Da sich der Satellit während eines Überflugs bewegt, verändert sich auch seine Richtung relativ zur Bodenstation. Für viele Satellitenverbindungen werden deshalb Antennen mit geeignetem Gewinn und einer ausreichenden Richtwirkung eingesetzt. Bei stärker richtenden Antennen kann eine Nachführung der Antenne erforderlich sein.
+Comme le satellite se déplace pendant un passage, sa direction relative à la station au sol change également. Pour de nombreuses liaisons par satellite, des antennes avec un gain approprié et une directivité suffisante sont donc utilisées. Pour les antennes plus directives, un suivi de l'antenne peut être nécessaire.
 
-Auch die Polarisation des Signals muss berücksichtigt werden. Durch die Bewegung und die Lage des Satelliten kann sich die Orientierung der Polarisation relativ zur Bodenstation verändern. Bei Satellitenfunk werden deshalb je nach Anwendung lineare oder zirkulare Polarisationen eingesetzt.
+La polarisation du signal doit également être prise en compte. En raison du mouvement et de l'orientation du satellite, l'orientation de la polarisation par rapport à la station au sol peut changer. En radio par satellite, des polarisations linéaires ou circulaires sont donc utilisées selon l'application.
 
-## Transponder und Digipeater
+## Transpondeurs et digipeaters
 
-Amateurfunksatelliten können unterschiedliche Arten von Funknutzlasten besitzen.
+Les satellites de radioamateurisme peuvent avoir différents types de charges utiles radio.
 
-Ein linearer Transponder empfängt einen Frequenzbereich und setzt ihn in einen anderen Frequenzbereich um. Mehrere Signale können gleichzeitig innerhalb der verfügbaren Transponderbandbreite übertragen werden. Typische Betriebsarten sind beispielsweise SSB und CW.
+Un transpondeur linéaire reçoit une bande de fréquences et la convertit en une autre bande de fréquences. Plusieurs signaux peuvent être transmis simultanément dans la largeur de bande du transpondeur disponible. Les modes de fonctionnement typiques sont par exemple SSB et CW.
 
-Ein FM-Transponder arbeitet dagegen mit FM-Signalen für die gleichzeitige Übertragung eines einzelnen Gesprächs.
+Un transpondeur FM fonctionne quant à lui avec des signaux FM pour la transmission simultanée d'une seule conversation.
 
-Ein Digipeater empfängt digitale Daten und sendet sie nach einem definierten Verfahren wieder aus. Er unterscheidet sich damit grundsätzlich von einem linearen Transponder, der das empfangene Frequenzspektrum umsetzt, ohne die einzelnen Nutzsignale als Datenpakete zu verarbeiten.
+Un digipeater reçoit des données numériques et les retransmet selon une procédure définie. Il diffère donc fondamentalement d'un transpondeur linéaire, qui convertit le spectre de fréquences reçu sans traiter les signaux individuels comme des paquets de données.
 
-## Satellitenbaken
+## Balises de satellites
 
-Viele Amateurfunksatelliten verfügen über eine Bake. [sec:baken] senden automatisch in regelmässigen Abständen oder kontinuierlich definierte Signale aus. Sie können dazu dienen, die Empfangbarkeit des Satelliten, die Ausbreitungsbedingungen und den Zustand der Funknutzlast zu beobachten.
+De nombreux satellites de radioamateurisme sont équipés d'une balise. [sec:baken] émettent automatiquement à intervalles réguliers ou en continu des signaux définis. Elles peuvent servir à observer la réceptabilité du satellite, les conditions de propagation et l'état de la charge utile radio.
 
-Beim Empfang einer Bake kann eine Funkstation beispielsweise feststellen, ob der Satellit bereits über dem Horizont steht, wie sich die Empfangsfrequenz durch den Dopplereffekt verändert und wie gut die Funkverbindung funktioniert.
+Lors de la réception d'une balise, une station radio peut par exemple déterminer si le satellite est déjà au-dessus de l'horizon, comment la fréquence de réception change en raison de l'effet Doppler et comment fonctionne la liaison radio.
 
-## Satellitenverfolgung
+## Suivi de satellites
 
-Für den praktischen Satellitenfunk werden die aktuelle Bahn und die Position des Satelliten benötigt. Dazu werden Bahnelemente, beispielsweise sogenannte TLE (Two-Line Elements), verwendet. Tracking-Programme berechnen daraus die voraussichtliche Position des Satelliten und zeigen unter anderem Azimut, Elevation, AOS und LOS sowie den zu erwartenden Dopplereffekt an.
+Pour la pratique du satellite radio, l'orbite actuelle et la position du satellite sont nécessaires. Pour cela, des éléments orbitaux, par exemple les TLE (Two-Line Elements), sont utilisés. Les programmes de suivi calculent à partir de ceux-ci la position prévue du satellite et affichent, entre autres, l'azimut, l'élévation, l'AOS et le LOS ainsi que l'effet Doppler attendu.
 
-Damit lassen sich Überflüge planen und Funkgeräte sowie Antennen automatisch nachführen.
+Cela permet de planifier les passages et de suivre automatiquement les équipements radio et les antennes.
 
 ---
 
 <tip>
-Mit Amateurfunk über Satelliten befassen sich weltweit die AMSAT-Organisationen, in der Schweiz ist das [AMSAT-HB](https://amsat-hb.org/). 
+Les organisations AMSAT dans le monde entier s'occupent de la radio par satellite en radioamateurisme, en Suisse c'est [AMSAT-HB](https://amsat-hb.org/).
 </tip>
-

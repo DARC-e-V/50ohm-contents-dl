@@ -1,33 +1,33 @@
 <left>
-[photo:124:n_satellit_oscar1:Modell des ersten Amateurfunksatelliten OSCAR 1, der 1961 für 22 Tage aus dem Orbit der Erde eine Bake im $\qty{2}{\meter}$-Band sendete und von 570 Funkamateuren aus 28 Ländern gehört wurde]
+[photo:124:n_satellit_oscar1:Modèle du premier satellite radioamateur OSCAR 1, qui a émis depuis son orbite autour de la Terre pendant 22 jours en 1961 un signal de balise sur la bande des $\qty{2}{\meter}$ et a été capté par 570 radioamateurs issus de 28 pays]
 </left>
 <right>
-* Umrunden die Erde in kreis- oder elliptischen Bahnen und in unterschiedlichen Höhen
-* Erster Amateurfunksatellit bereits 1961 (OSCAR 1)
-* OSCAR: "Orbiting Satellite Carrying Amateur Radio"
-* Bis heute mehrere 100 Satelliten im Orbit (gewesen)
+* Gravitent autour de la Terre sur des orbites circulaires ou elliptiques et à différentes altitudes
+* Premier satellite radioamateur déjà en 1961 (OSCAR 1)
+* OSCAR : « Orbiting Satellite Carrying Amateur Radio »
+* Plusieurs centaines de satellites en orbite (ou l’ont été) à ce jour
 </right>
 <note>
-* 4 Jahre nach Sputnik
-* OSCAR: "Umkreisender Satellit, der Amateurfunk mitführt"
+* 4 ans après Spoutnik
+* OSCAR en allemand : « Satellite en orbite transportant du radioamateurisme »
 </note>
 
 ---
 [question:BE415]
 ---
 
-## Transponder
-Relais auf dem Satelliten wird "Transponder" genannt
+## Transpondeur
+Une station relais à bord d’un satellite est appelée « transpondeur »
 
-* Uplink: Funkstrecke von der Erde zum Satelliten
-* Downlink: Funkstrecke vom Satelliten zur Erde
-* Unterschiedliche Frequenzbänder für Up- und Downlink
-* Einfachere Trennung von Sende- und Empfangssignal
-* Baugröße von Filtern wird reduziert
+* Liaison montante (Uplink) : liaison radio de la Terre vers le satellite
+* Liaison descendante (Downlink) : liaison radio du satellite vers la Terre
+* Bandes de fréquences différentes pour l’Uplink et le Downlink
+* Séparation plus simple entre signal émis et signal reçu
+* Réduction de la taille des filtres nécessaires
 
 <note>
-* z.B. Downlink auf $\qty{2}{\meter}$ und Uplink auf $\qty{70}{\centi\meter}$
-* Vertiefung zu Umlaufbahnen (LEO, MEO, GEO, HEO, Polar) im gleichen Abschnitt auf 50ohm.de
+* Par exemple, downlink sur $\qty{2}{\meter}$ et uplink sur $\qty{70}{\centi\meter}$
+* Approfondissement sur les orbites (LEO, MEO, GEO, HEO, polaire) dans la même section sur 50ohm.de
 </note>
 
 ---
@@ -40,37 +40,37 @@ Relais auf dem Satelliten wird "Transponder" genannt
 [question:NF113]
 ---
 
-## Azimut und Elevation
-Satellitenantennen müssen ausgerichtet sein
+## Azimut et élévation
+Les antennes de satellite doivent être orientées
 
 <left>
 *Azimut*
-* stammt von arabisch السموت (as-sumūt, "die Wege")
-* Richtung entlang des Horizonts
-* Wird wie beim Kompass in Grad gemessen
+* Vient de l’arabe السموت (as-sumūt, « les chemins »)
+* Direction le long de l’horizon
+* Mesuré en degrés, comme avec une boussole
 </left>
 <right>
-[picture:876:n_azimut_elevation:Azimut und Elevation im Raum]
-* $\qty{0}{\degree}$/$\qty{360}{\degree}$ Norden
-* $\qty{90}{\degree}$ Osten
-* $\qty{180}{\degree}$ Süden
-* $\qty{270}{\degree}$ Westen
+[picture:876:n_azimut_elevation:Azimut et élévation dans l’espace]
+* $\qty{0}{\degree}$/$\qty{360}{\degree}$ : Nord
+* $\qty{90}{\degree}$ : Est
+* $\qty{180}{\degree}$ : Sud
+* $\qty{270}{\degree}$ : Ouest
 </right>
 
----  data-transition="none"
+---  data-transition=« none »
 
-## Azimut und Elevation
-Satellitenantennen müssen ausgerichtet sein
+## Azimut et élévation
+Les antennes de satellite doivent être orientées
 
 <left>
-*Elevation*
-* leitet sich von lateinisch elevare ("erheben") ab
-* Vertikaler Winkel über dem Horizont
+*Élévation*
+* Dérivé du latin elevare (« élever »)
+* Angle vertical au-dessus de l’horizon
 </left>
 <right>
-[picture:876:n_azimut_elevation:Azimut und Elevation im Raum]
-* $\qty{0}{\degree}\rightarrow$ direkt am Horizont
-* $\qty{90}{\degree}\rightarrow$ senkrecht über einem
+[picture:876:n_azimut_elevation:Azimut et élévation dans l’espace]
+* $\qty{0}{\degree}\rightarrow$ juste au-dessus de l’horizon
+* $\qty{90}{\degree}\rightarrow$ directement au-dessus de soi
 </right>
 
 ---
@@ -79,13 +79,13 @@ Satellitenantennen müssen ausgerichtet sein
 [question:BE414]
 ---
 
-## Steuersignale
-* Im Amateurfunkdienst gibt es eine Pflicht zur offenen Sprache
-* Ausnahme: Steuersignale zwischen Bodenstationen und Amateurfunksatelliten
-* Dürfen zum Zwecke der Verschleierung verschlüsselt werden
-* Damit können Dritte die Signale nicht mitlesen
-* Dient der Sicherheit der Satelliten vor Steuerkommandos von Unbefugten
-* In Deutschland gilt das auch für automatische und fernbediente Stationen sowie Remote-Stationen
+## Signaux de commande
+* Dans le service d’amateur, l’utilisation d’une langue claire est obligatoire
+* Exception : les signaux de commande entre les stations au sol et les satellites radioamateurs
+* Peuvent être chiffrés afin d’être masqués
+* Empêche des tiers de lire ces signaux
+* Contribue à la sécurité des satellites contre des commandes de contrôle par des personnes non autorisées
+* En Allemagne, cela s’applique également aux stations automatiques, télécommandées ou à distance
 
 ---
 [question:VA303]

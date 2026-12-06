@@ -1,15 +1,16 @@
-Die eigenen Geräte zu reparieren ist für viele Funkamateure Ehrensache. Dabei darf man aber vor lauter Tatendrang die eigene Sicherheit nicht vergessen und den vorhanden Schaden nicht vergrößern. 
+Réparer soi-même ses appareils est une question d'honneur pour de nombreux radioamateurs. Cependant, dans l'enthousiasme de l'action, il ne faut pas oublier sa propre sécurité ni aggraver les dommages existants.
 
-Jede Reparatur beginnt mit der Fehlersuche. Selbstverständlich wird das Gerät zuerst vom Netz getrennt. Danach kann es geöffnet werden. Vor einem elektrischen Schlag ist man aber noch nicht sicher. Die Kondensatoren im Netzteil sind auch ohne Netzstromversorgung weiterhin geladen. 
+Toute réparation commence par la recherche de la panne. Bien sûr, l'appareil est d'abord débranché du secteur. On peut ensuite l'ouvrir. Mais on n'est pas encore à l'abri d'un choc électrique . Les condensateurs de l'alimentation restent chargés même sans alimentation secteur.
 
-Gerade bei den heute üblichen Schaltnetzteilen für Transistorendstufen ist die Spannung, die an einigen Kondensatoranschlüssen anliegt, höher als die Nennspannung des Netzes. Bei Röhrenendstufen ist die Spannung noch einmal deutlich höher! Das ist lebensgefährlich! 
+C'est particulièrement vrai pour les alimentations à découpage modernes utilisées dans les étages de puissance à transistors, où la tension présente sur certains raccordements de condensateurs est supérieure à la tension nominale du secteur. Dans les étages de puissance à tubes, la tension est encore bien plus élevée ! Cela est extrêmement dangereux !
 
-Ohne weitere Eingriffe würde sich die Ladung erst nach und nach abbauen. Zur Sicherheit können wir die Kondensatoren entladen. Sie einfach kurzzuschließen ist keine gute Idee. Bei dieser Vorgehensweise ist ein tödlicher Stromschlag durchaus möglich. Im harmloseren Fall können die hohen Kurzschlussströme die Kondensatoren und andere Bauteile zerstören und einen Brand auslösen. 
+Sans intervention supplémentaire, la charge ne se dissiperait que progressivement. Pour plus de sécurité, nous pouvons décharger les condensateurs. Les court-circuiter directement n'est pas une bonne idée. Cette méthode peut entraîner un choc électrique mortel. Dans le meilleur des cas, les courants de court-circuit élevés peuvent détruire les condensateurs et d'autres composants, voire provoquer un incendie.
 
-Mit einem hochohmigen, isolierten Widerstand erfolgt die Entladung langsam und sicher. Die Belastbarkeit des Widerstandes muss an die Kapazität des Kondensators anpasst werden. 
+Une décharge lente et sûre s'effectue à l'aide d'une résistance isolante de valeur ohmique élevée. La capacité de charge  de la résistance doit être adaptée à la capacité du condensateur.
 
 [question:AK201]
 
+
 <tipp>
-Um wirklich auf der sicheren Seite zu sein, können Isolierhandschuhe in einer ausreichenden Schutzklasse getragen werden. Selbstverständlich ist nur isoliertes Werkzeug zu benutzen.
+Pour être vraiment en sécurité, il est recommandé de porter des gants isolants d'une classe de protection suffisante. Bien entendu, seul un outillage isolé doit être utilisé.
 </tipp>

@@ -1,47 +1,49 @@
-Das Thema Vorschriften betreffend die Ausgangsleistung wurde bereits im Kapitel [sec:frequenzzuteilung] ausführlich behandelt. 
-Hier folgt zur Erinnerung nur noch eine kurze Zusammenfassung. Dann betrachten wir hier technische Aspekte der Ausgangsleistung.
+Le sujet des réglementations concernant la puissance de sortie a déjà été traité en détail dans le chapitre [sec:frequenzzuteilung]. 
+Voici un bref résumé à titre de rappel. Ensuite, nous aborderons les aspects techniques de la puissance de sortie.
 
 ---
 
-Die zulässige Senderausgangsleistung unterscheidet sich je nach Konzessionklasse und Frequenzbereich.
-Die maximal zulässige Senderausgangsleistung (PEP) ist begrenzt:
+La puissance de sortie de l'émetteur autorisée varie selon la classe de licence et la bande de fréquences. 
+La puissance de sortie maximale autorisée (PEP) est limitée :
 
-* Sendekonzession HB3:  100 Watt
+* Licence HB3 : 100 watts
 
-* Sendekonzession HB9: 1000 Watt
+* Licence HB9 : 1000 watts
 
-Auf gewissen Frequenzbändern gibt es bei beiden Konzessionsklassen weitere Einschränkungen, die einzuhalten sind. 
+Sur certaines bandes de fréquences, il existe des restrictions supplémentaires pour les deux classes de licence qui doivent être respectées.
 
-Die detaillierten Frequenzbereiche und Leistungsgrenzen sind auf der [BAKOM-Webseite](https://www.bakom.admin.ch/dam/de/sd-web/oW59XCrgOEpK/20251028_Hilfstabellen%20en.pdf) aufgeführt. Dieses Hilfsblatt darf an der Prüfung verwendet werden.
+Les bandes de fréquences détaillées et les limites de puissance sont disponibles sur le site web de l'[OFCOM](https://www.bakom.admin.ch/dam/de/sd-web/oW59XCrgOEpK/20251028_Hilfstabellen%20en.pdf). Cette fiche d'aide peut être utilisée lors de l'examen.
 
 <indepth>
-Begrifflichkeiten:
+Terminologie :
   
-* die *Strahlungsleistung* ist die Leistung, die eine Sendeantenne abgeben kann. Der Gewinn (gain) der Antenne wird dabei berücksichtigt.
+* La *puissance rayonnée* est la puissance qu'une antenne d'émission peut émettre. Le gain de l'antenne est pris en compte.
 
-* die *Senderausgangsleistung* ist die am Antennenausgang des Funkgeräts gemessene Leistung. 
+* La *puissance de sortie de l'émetteur* est la puissance mesurée à la sortie de l'appareil radio.
 </indepth>
 
-Die Senderausgangsleistung ist die Leistung, die ein Funkgerät am Antennenausgang abgibt, bevor Zusatzgeräte durchlaufen werden, wie z. B. ein externes SWR-Meter oder Anpassgeräte. Sie wird als sogenannte *peak envelope power (PEP)* angegeben. Wir werden darauf in einem späteren Kapitel zurückkommen, wenn wir uns im Zusammenhang mit dem [sec:personenschutzabstand] die Strahlungsleistung von Antennen besprechen. Viele Funkgeräte verfügen über ein *Power-Meter*, das die aktuelle Senderausgangsleistung anzeigt. Es ist beispielsweise mit "P" oder "PO" oder "PWR" beschriftet.
+La puissance de sortie de l'émetteur est la puissance que l'appareil radio fournit à la sortie de l'antenne, avant le passage par des appareils supplémentaires tels qu'un ROS-mètre externe ou des adaptateurs. Elle est indiquée comme *peak envelope power* (PEP). Nous y reviendrons dans un chapitre ultérieur lorsque nous aborderons la puissance rayonnée des antennes dans le contexte de la [sec:personenschutzabstand]. De nombreux appareils radio disposent d'un *Power-Meter* affichant la puissance de sortie actuelle de l'émetteur. Il est par exemple étiqueté « P », « PO » ou « PWR ».
 
 <indepth>
-Um die peak envelope power (PEP) zu ermitteln, misst man - vereinfacht gesagt - am Senderausgang die durchschnittliche Leistung jeder einzelnen Periode der Hochfrequenzschwingung und verwendet dann den höchsten gemessenen Wert. In der Fachsprache nennt man dies die "effektive Wirkleistung am Ausgang einer Sendeendstufe während einer Periode der Hochfrequenzschwingung bei der höchsten Spitze der Modulationshüllkurve". Der selten verwendete deutsche Begriff für PEP ist Hüllkurvenspitzenleistung.
+Pour déterminer la peak envelope power (PEP), on mesure - simplifié - à la sortie de l'émetteur la puissance moyenne de chaque période de l'oscillation haute fréquence, puis on utilise la valeur la plus élevée mesurée. Dans le langage technique, cela s'appelle « puissance efficace utile à la sortie d'un étage final d'émission pendant une période de l'oscillation haute fréquence au sommet le plus élevé de l'enveloppe de modulation ». Le terme allemand rarement utilisé pour PEP est Hüllkurvenspitzenleistung.
 </indepth>
 
 [question:NF102]
 
+
 <margin>
-Im Kapitel [sec:frequenzzuteilung] wurden die Frequenzen der Amateurfunkbänder, die zulässigen Senderausgangsleistungen und weitere Punkte ausführlich behandelt. 
+Dans le chapitre [sec:frequenzzuteilung], les fréquences des bandes de radioamateur, les puissances de sortie de l'émetteur autorisées et d'autres points ont été traités en détail.
 </margin>
 
-% @YPA: Vielleicht willst Du die nachfolgenden zwei Tabellen auch ins Kapitel Frequenzzuteilung verschieben? de ARK
+% @YPA: Peut-être souhaitez-vous déplacer les deux tableaux suivants dans le chapitre sur l'attribution des fréquences ? de ARK
+
 
 <law>
   
- Zur Erinnerung: Erlaubte Bänder und maximal zulässige Sendeleistung für **HB3**
+Pour rappel : bandes autorisées et puissance d'émission maximale pour **HB3**
   
-| Frequenzband | Max. Leistung |
-|              |               |
+| Bande de fréquences | Puissance max. |
+|-------------------|----------------|
 | 1810–1850 kHz | 100 W |
 | 1850–2000 kHz | 100 W |
 | 3500–3800 kHz | 100 W |
@@ -53,10 +55,11 @@ Im Kapitel [sec:frequenzzuteilung] wurden die Frequenzen der Amateurfunkbänder,
 
 <law>
 
-Zur Erinnerung: Erlaubte Bänder und maximal zulässige Sendeleistung für **HB9**
+Pour rappel : bandes autorisées et puissance d'émission maximale pour **HB9**
 
-| Frequenzband | Max. Leistung |
-|              |               |
+
+| Bande de fréquences | Puissance max. |
+|-------------------|----------------|
 | 1810–2000 kHz | 1000 W |
 | 3500–3800 kHz | 1000 W |
 | 5351.5–5366.5 kHz | 15 W EIRP |

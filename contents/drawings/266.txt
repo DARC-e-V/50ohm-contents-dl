@@ -1,11 +1,11 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung:
-Polares Strahlungsdiagramm mit einer dicken, nach rechts gerichteten Hauptkeule und einer sehr kleinen Rückkeule nach links, überlagert von einer waagerechten Achse mit Skala und Beschriftungen.
+1) Résumé court :
+Diagramme de rayonnement polaire avec un lobe principal épais dirigé vers la droite et un très petit lobe arrière vers la gauche, superposé à un axe horizontal avec échelle et annotations.
 
-2) Detaillierte Beschreibung:
-- Im Bild liegt ein graues Polargitter mit konzentrischen Kreisbögen und radialen Linien; am rechten Rand sind Winkelangaben „40°“, „30°“, „20°“, „10°“, „0°“, „350°“, „340°“, „330°“ und „320°“ eingetragen. Die Richtung 0° zeigt nach rechts.
-- Eine waagerechte Linie bildet die Bezugsachse und endet rechts in einem Pfeil. Am Pfeil steht „0°“ sowie darunter die Achsenbeschriftung „E / E_max“. Rechts neben der Achse steht die Zahl „1“. Entlang der rechten Achsenhälfte sind von rechts nach links die Buchstaben „a“, „b“, „c“, „d“ über der Skala vermerkt; auf der Linie darunter stehen die Zahlen „0,8“, „0,6“ und „0,4“.
-- Eine dicke, geschlossene schwarze Kurve zeigt die Richtcharakteristik: Sie bildet nach rechts (um 0°) eine breite, tropfenförmige Hauptkeule, deren Spitze die Marke „1“ an der Achse erreicht. Die Kurve verläuft oberhalb der Achse etwas flacher und unterhalb stärker ausladend, bleibt jedoch grob annähernd symmetrisch zur Horizontalen.
-- Nach links (um 180°) befindet sich eine sehr kleine, geschlossene Nebenkeule nahe dem Achsenmittelpunkt.
-- Links der Bildmitte, auf der waagerechten Achse, stehen mehrere schmale, senkrechte Striche unterschiedlicher Höhe dicht nebeneinander.
+2) Description détaillée :
+- L'image montre une grille polaire grise avec des arcs de cercle concentriques et des lignes radiales ; sur le bord droit sont indiqués les angles « 40° », « 30° », « 20° », « 10° », « 0° », « 350° », « 340° », « 330° » et « 320° ». La direction 0° pointe vers la droite.
+- Une ligne horizontale forme l'axe de référence et se termine à droite par une flèche. À côté de la flèche figure « 0° » ainsi qu'en dessous l'annotation de l'axe « E / E_max ». À droite de l'axe sont indiquées, de droite à gauche, les lettres « a », « b », « c », « d » au-dessus de l'échelle ; sur la ligne en dessous sont notés les chiffres « 0,8 », « 0,6 » et « 0,4 ».
+- Une courbe noire épaisse et fermée représente la caractéristique directionnelle : vers la droite (autour de 0°), elle forme un large lobe principal en forme de goutte dont le sommet atteint la marque « 1 » sur l'axe. La courbe est légèrement plus plate au-dessus de l'axe et plus large en dessous, tout en restant approximativement symétrique par rapport à l'horizontale.
+- Vers la gauche (autour de 180°), un très petit lobe secondaire fermé se trouve près du centre de l'axe.
+- À gauche du centre de l'image, sur l'axe horizontal, plusieurs traits verticaux étroits de hauteurs différentes sont disposés côte à côte.

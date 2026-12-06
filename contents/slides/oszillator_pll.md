@@ -1,17 +1,17 @@
-* Stabilisierung eines variablen, potenziell instabilen Oszillators (z.B. VCO) mittels eines stabilen Referenzoszillators
-* Phasenvergleich zwischen den beiden Signalen
-* Ausgangsfrequenz entspricht der Referenzfrequenz oder einem Vielfachen und bleibt stabil
+* Stabilisation d'un oscillateur variable et potentiellement instable (par exemple, VCO) à l'aide d'un oscillateur de référence stable
+* Comparaison de phase entre les deux signaux
+* La fréquence de sortie correspond à la fréquence de référence ou à un multiple et reste stable
 
---- style="font-size: smaller;"
-[picture:45:a_oszillator_pll_pll:Darstellung einer Phasenregelschleife (PLL)]
+--- style=« font-size: smaller; »
+[picture:45:a_oszillator_pll_pll:Schéma d'une boucle à verrouillage de phase (PLL)]
 
-* *Phasenvergleicher* vergleicht Phasen von VCO und Referenzoszillator
-* *Tiefpassfilter* wandelt Impulse des Phasenvergleichers in Gleichspannung um
-* *VCO* erzeugt die Ausgangsfrequenz abhängig von der Gleichspannung aus dem Tiefpassfilter
-* *Frequenzteiler* (optional) synchronisiert VCO-Frequenz auf ein Vielfaches der Referenzfrequenz
+* Le *comparateur de phase* compare les phases du VCO et de l'oscillateur de référence
+* Le *filtre passe-bas* convertit les impulsions du comparateur de phase en tension continue
+* Le *VCO* génère la fréquence de sortie en fonction de la tension continue issue du filtre passe-bas
+* Le *diviseur de fréquence* (optionnel) synchronise la fréquence du VCO sur un multiple de la fréquence de référence
 
 <note>
-Phasenvergleicher gibt bei Phasenabweichungen Impulse aus, die vom Tiefpassfilter in eine Gleichspannung geglättet werden. Durch die Frequenzänderung am VCO wird die Phasendifferenz schrittweise reduziert.
+Le comparateur de phase émet des impulsions en cas d'écart de phase, qui sont lissées en une tension continue par le filtre passe-bas. La modification de la fréquence du VCO réduit progressivement la différence de phase.
 </note>
 
 ---
@@ -19,36 +19,36 @@ Phasenvergleicher gibt bei Phasenabweichungen Impulse aus, die vom Tiefpassfilte
 ---
 [question:AD702]
 ---
-### Genauigkeit und Stabilität
+### Précision et stabilité
 
-* Ist abhängig von der Qualität des Referenzoszillators
-* Oft ein Quarzoszillator
+* Dépend de la qualité de l'oscillateur de référence
+* Souvent un oscillateur à quartz
 
 ---
 [question:AD705]
 ---
-### Frequenzteilung und Abstimmbarkeit
+### Division de fréquence et accordabilité
 
-* Frequenzteiler erlaubt die Einstellung der PLL auf verschiedene Frequenzen
-* Ausgangsfrequenz ist ganzzahliges Vielfaches der Referenzfrequenz
-* Kleinste wählbare Frequenz entspricht dem Referenzoszillator
+* Le diviseur de fréquence permet de régler la PLL sur différentes fréquences
+* La fréquence de sortie est un multiple entier de la fréquence de référence
+* La plus petite fréquence sélectionnable correspond à celle de l'oscillateur de référence
 
 ---
 [question:AD703]
 ---
 [question:AD704]
---- style="font-size: 0.7em;"
-#### Lösungsweg
-* gegeben: $f_\text{Osc} = \qty{12,5}{\kilo\hertz}$
-* gegeben: $f_\text{Out,low} = \qty{12,000}{\mega\hertz}$
-* gegeben: $f_\text{Out,high} = \qty{14,000}{\mega\hertz}$
-* gesucht: $n$
+--- style=« font-size: 0.7em; »
+#### Démarche
+* donné : $f_\text{Osc} = \qty{12,5}{\kilo\hertz}$
+* donné : $f_\text{Out,low} = \qty{12,000}{\mega\hertz}$
+* donné : $f_\text{Out,high} = \qty{14,000}{\mega\hertz}$
+* recherché : $n$
 
 <fragment>
-Bei $f_{Out,low} = \qty{12,000}{\mega\hertz}$:
+Pour $f_{Out,low} = \qty{12,000}{\mega\hertz}$ :
 $n = \frac{f_\text{Out,low}}{f_\text{Osc}} = \frac{\qty{12,000}{\mega\hertz}}{\qty{12,5}{\kilo\hertz}} = 960$
 </fragment>
 <fragment>
-Bei $f_\text{Out,high} = \qty{14,000}{\mega\hertz}$:
+Pour $f_\text{Out,high} = \qty{14,000}{\mega\hertz}$ :
 $n = \frac{f_\text{Out,high}}{f_\text{Osc}} = \frac{\qty{14,000}{\mega\hertz}}{\qty{12,5}{\kilo\hertz}} = 1120$
 </fragment>

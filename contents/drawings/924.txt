@@ -1,9 +1,9 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Kurzbeschreibung: Vier nebeneinander angeordnete Schaltsymbole von Kondensatoren, oben jeweils mit „a.“, „b.“, „c.“ und „d.“ beschriftet; Varianten mit Pluszeichen, diagonaler Pfeilmarkierung und diagonaler Linie mit kurzem Querstrich sind gezeigt.
+Description brève : Quatre <i>symboles de circuit</i> de <i>condensateurs</i> disposés côte à côte, chacun étiqueté en haut par « a. », « b. », « c. » et « d. » ; les variantes avec un signe plus, une marque de flèche diagonale et une ligne diagonale avec un court trait transversal sont représentées.
 
-Detaillierte Beschreibung: 
-- a.: Über dem Symbol steht „a.“. Ein normales Kondensatorsymbol mit zwei kurzen, parallelen, horizontalen Platten; eine durchgehende senkrechte Anschlusslinie verläuft mittig durch das Symbol. 
-- b.: Über dem Symbol steht „b.“. Wie bei a., jedoch ist die untere Platte als breiter, ausgefüllter schwarzer Balken gezeichnet; an der rechten Seite der oberen, dünnen Platte steht ein kleines „+“. Eine senkrechte Anschlusslinie verläuft durch die Mitte. 
-- c.: Über dem Symbol steht „c.“. Zwei parallele horizontale Platten mit mittiger senkrechter Anschlusslinie; eine diagonale Linie mit Pfeilspitze verläuft von links unten nach rechts oben über die Platten. 
-- d.: Über dem Symbol steht „d.“. Zwei parallele horizontale Platten mit mittiger senkrechter Anschlusslinie; eine diagonale Linie ohne Pfeil kreuzt die Platten und endet oben rechts in einem kurzen, senkrecht dazu stehenden Querstrich.
+Description détaillée : 
+- a. : Au-dessus du symbole figure « a. ». Un symbole de <i>condensateur</i> normal avec deux plaques horizontales parallèles courtes ; une ligne de connexion verticale continue traverse le symbole par son centre.
+- b. : Au-dessus du symbole figure « b. ». Identique à a., mais la plaque inférieure est dessinée comme une barre noire épaisse remplie ; un petit signe « + » est placé sur le côté droit de la plaque supérieure, fine. Une ligne de connexion verticale traverse le centre.
+- c. : Au-dessus du symbole figure « c. ». Deux plaques horizontales parallèles avec une ligne de connexion verticale centrale ; une ligne diagonale avec une pointe de flèche s'étend du coin inférieur gauche vers le coin supérieur droit au-dessus des plaques.
+- d. : Au-dessus du symbole figure « d. ». Deux plaques horizontales parallèles avec une ligne de connexion verticale centrale ; une ligne diagonale sans flèche traverse les plaques et se termine en haut à droite par un court trait perpendiculaire.

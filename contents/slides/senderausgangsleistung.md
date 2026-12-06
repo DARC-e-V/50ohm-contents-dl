@@ -1,31 +1,34 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Frage EJ209 stehen gelassen, obwohl sie auf der Webseite nicht vorkommt, da sie schon passt.
-
-* Verpflichtung von Funkamateuren die Leistungsgrenzwerte ihrer Funkanlage einzuhalten
-* Auf vielen Amateurfunkbändern gilt eine *maximale Senderausgangsleistung* (*PEP*, Peak-Envelope-Power) als Grenzwert
-* Auch unerwünschte Aussendungen sind von Bedeutung
+* Obligation pour les radioamateurs de respecter les limites de puissance de leur installation radio
+* Sur de nombreuses bandes radioamateurs, une *puissance de sortie maximale de l’émetteur* (PEP, *Peak-Envelope-Power*) est fixée comme limite
+* Les émissions non désirées sont également importantes
 
 ---
-### Messung von unerwünschten Aussendungen
+### Mesure des émissions non désirées
 
-* Am Senderausgang
-* Unter Einbeziehung von Stehwellenmessgerät, Anpassgerät(e), Tiefpassfilter etc.
-* Messung von unerwünschten Aussendungen, die die Antenne erreichen können
+* Au niveau de la sortie de l’émetteur
+* En incluant le ROS-mètre, les adaptateurs, les filtres passe-bas, etc.
+* Mesure des émissions non désirées pouvant atteindre l’antenne
 
 ---
 [question:EJ209]
 ---
-### Messung der Senderausgangsleistung
+### Mesure de la puissance de sortie de l’émetteur
 
-* Direkt am Senderausgang
-* Ohne Zusatzgeräte, Filter oder Kabel
-* Bei SSB $\rightarrow$ mit Modulation
-* Ein- oder Zweitonaussteuerung, aber keine Sprache
-* Messung der maximalen *Hüllkurvenleistung* (PEP)
-* Spitzenleistung des Senders bei maximaler Aussteuerung
-* Leistung bei der höchsten Spitze einer Hochfrequenzschwingung
+* Directement à la sortie de l’émetteur
+* Sans appareils supplémentaires, filtres ou câbles
+* En BLU → avec modulation
+* Excitation à un ou deux tons, mais pas avec de la voix
+* Mesure de la *puissance d’enveloppe* maximale (PEP)
+* Puissance de crête de l’émetteur à excitation maximale
+* Puissance au sommet le plus élevé d’une oscillation haute fréquence
+
+<note>
+* La voix varie
+* Intéressant pour les classes E et A, car leur puissance maximale autorisée dans l’annexe 1 de l’AFuV est indiquée en PEP
+</note>
 
 ---
-[picture:875:e_senderausgangsleisung_2:Höchste Spitze der Modulationshüllkurve]
+[picture:875:e_senderausgangsleisung_2:Sommet le plus élevé de l’enveloppe de modulation]
 ---
 [question:EF401]
 ---
@@ -33,9 +36,9 @@
 ---
 [question:EB501]
 ---
-## Mittlere Leistung
+## Puissance moyenne
 
-* Durchschnittliche Leistung eines Senders
+* Puissance moyenne d’un émetteur
 
 ---
 [question:EB502]

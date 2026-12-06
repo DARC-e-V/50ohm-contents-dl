@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-1) Kurzbeschreibung: Eine waagerechte Reihe aus elf gleich großen, umrahmten Kästchen, jeweils mit den Kleinbuchstaben „a“ bis „k“ beschriftet.
+1) Description brève : Une rangée horizontale de onze cases de même taille, chacune étiquetée avec les minuscules « a » à « k ».
 
-2) Detaillierte Beschreibung: Von links nach rechts sind elf rechteckige Felder mit dünnem schwarzen Rahmen zu sehen, durch senkrechte Linien voneinander getrennt. In jedem Feld steht zentriert ein einzelner Kleinbuchstabe, in Reihenfolge: „a“, „b“, „c“, „d“, „e“, „f“, „g“, „h“, „i“, „j“, „k“. Weitere Beschriftungen, Achsen oder Symbole sind nicht vorhanden; Hintergrund und Felder sind hell.
+2) Description détaillée : De gauche à droite, onze champs rectangulaires avec un cadre noir fin sont visibles, séparés par des lignes verticales. Dans chaque champ, une seule minuscule est centrée, dans l’ordre : « a », « b », « c », « d », « e », « f », « g », « h », « i », « j », « k ». Aucune autre étiquette, axe ou symbole n’est présent ; l’arrière-plan et les champs sont clairs.

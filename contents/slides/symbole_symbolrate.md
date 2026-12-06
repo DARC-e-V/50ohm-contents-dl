@@ -1,34 +1,34 @@
 ---
 
-### Symbol
-* Ein *Symbol* ist ein unterscheidbarer Signalzustand.
-* Symbole können sich z. B. durch Amplitude, Frequenz oder Phase unterscheiden.
-* Mehr mögliche Symbole ermöglichen mehr Bits pro Symbol.
+### Symbole
+* Un *symbole* est un état de signal identifiable.
+* Les symboles peuvent différer, par exemple, par l’amplitude, la fréquence ou la phase.
+* Plus il y a de symboles possibles, plus le nombre de bits par symbole est élevé.
 
 ---
 
-### Symbolrate
-* Die *Symbolrate* gibt die Anzahl der übertragenen Symbole pro Sekunde an, die Einheit der Symbolrate ist *Baud*
-* Datenrate und Symbolrate sind daher nicht immer identisch.
-* Werden nur zwei Symbole verwendet und somit jedes Bit einzeln gesendet, entspricht die Symbolrate in Baud der Datenrate in $\unit{\bit\per\second}$.
-* Werden jedoch mehr Symbole verwendet und somit mehrere Bits gleichzeitig übertragen, ist die Datenrate höher als die Symbolrate.
+### Débit de symboles
+* Le *débit de symboles* indique le nombre de symboles transmis par seconde. L’unité du débit de symboles est le *baud*.
+* Le débit de transmission de données et le débit de symboles ne sont donc pas toujours identiques.
+* Si seulement deux symboles sont utilisés et que chaque bit est envoyé individuellement, le débit de symboles en baud correspond au débit de données en $\unit{\bit\per\second}$.
+* En revanche, si davantage de symboles sont utilisés et que plusieurs bits sont transmis simultanément, le débit de transmission de données est supérieur au débit de symboles.
 
 ---
 
-**Beispiele**
+**Exemples**
 
-* 2 Symbole → 1 Bit/Symbol
-* 4 Symbole → 2 Bit/Symbol
-* 8 Symbole → 3 Bit/Symbol
+* 2 symboles → 1 bit/symbole
+* 4 symboles → 2 bits/symbole
+* 8 symboles → 3 bits/symbole
 
 ---
 
-* Die Formel $R_\mathrm{D} = R_\mathrm{S} \cdot N$ stellt den Zusammenhang dar:
+* La formule $R_\mathrm{D} = R_\mathrm{S} \cdot N$ exprime la relation :
 
 <fragment>
-* $R_\mathrm{D}$ → Datenübertragungsrate in $\unit{\bit\per\second}$
-* $R_\mathrm{S}$ → Symbolrate in $\unit{\baud}$
-* $N$ → Symbolgröße in $\unit{\bit\per\text{Symbol}}$
+* $R_\mathrm{D}$ → débit de transmission de données en $\unit{\bit\per\second}$
+* $R_\mathrm{S}$ → débit de symboles en $\unit{\baud}$
+* $N$ → taille des symboles en $\unit{\bit\per\text{symbole}}$
 </fragment>
 
 ---
@@ -37,16 +37,16 @@
 
 ---
 
-Beispiele:
+Exemples :
 
 <fragment>
-*RTTY*: Umschaltung zwischen zwei Symbolfrequenzen, sodass pro Symbol ein Bit ($\num{0}$ oder $\num{1}$) übertragen werden kann.
-→ Datenrate = Symbolrate
+*RTTY* : Commutation entre deux fréquences de symbole, permettant de transmettre un bit par symbole ($\num{0}$ ou $\num{1}$).
+→ Débit de transmission de données = débit de symboles
 </fragment>
 
 <fragment>
-*FT4*: Umschaltung zwischen vier Symbolfrequenzen, so dass pro Symbol zwei Bit ($\num{00}$, $\num{01}$, $\num{10}$ oder $\num{11}$) übertragen werden können.
-→ Datenrate = 2 $\cdot$ Symbolrate
+*FT4* : Commutation entre quatre fréquences de symbole, permettant de transmettre deux bits par symbole ($\num{00}$, $\num{01}$, $\num{10}$ ou $\num{11}$).
+→ Débit de transmission de données = 2 × débit de symboles
 </fragment>
 
 ---
@@ -55,13 +55,13 @@ Beispiele:
 
 ---
 
-#### Lösungsweg
-* gegeben: $R_S = \qty{45,45}{\baud}$
-* gegeben: $N=\qty{1}{\bit\per\text{Symbol}}$
-* gesucht: $R_\mathrm{D}$
+#### Méthode de résolution
+* donné : $R_S = \qty{45,45}{\baud}$
+* donné : $N=\qty{1}{\bit\per\text{symbole}}$
+* recherché : $R_\mathrm{D}$
 
 <fragment>
-$R_\mathrm{D} = R_\mathrm{S} \cdot N = \qty{45,45}{\baud} \cdot \qty{1}{\bit\per\text{Symbol}} = \qty{45,45}{\bit\per\second}$
+$R_\mathrm{D} = R_\mathrm{S} \cdot N = \qty{45,45}{\baud} \cdot \qty{1}{\bit\per\text{symbole}} = \qty{45,45}{\bit\per\second}$
 </fragment>
 
 ---
@@ -70,11 +70,11 @@ $R_\mathrm{D} = R_\mathrm{S} \cdot N = \qty{45,45}{\baud} \cdot \qty{1}{\bit\per
 
 ---
 
-#### Lösungsweg
-* gegeben: $R_S = \qty{23,4}{\baud}$
-* gegeben: $N=\qty{2}{\bit\per\text{Symbol}}$
-* gesucht: $R_\mathrm{D}$
+#### Méthode de résolution
+* donné : $R_S = \qty{23,4}{\baud}$
+* donné : $N=\qty{2}{\bit\per\text{symbole}}$
+* recherché : $R_\mathrm{D}$
 
 <fragment>
-$R_\mathrm{D} = R_\mathrm{S} \cdot N = \qty{23,4}{\baud} \cdot \qty{2}{\bit\per\text{Symbol}} = \qty{46,8}{\bit\per\second}$
+$R_\mathrm{D} = R_\mathrm{S} \cdot N = \qty{23,4}{\baud} \cdot \qty{2}{\bit\per\text{symbole}} = \qty{46,8}{\bit\per\second}$
 </fragment>

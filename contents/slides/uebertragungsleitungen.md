@@ -1,61 +1,61 @@
-Die im Sender erzeugte Sendeleistung möchte man möglichst vollständig und ohne Verluste von der Antenne abstrahlen
+La puissance d'émission générée par l'émetteur doit être rayonnée par l'antenne de manière aussi complète et sans pertes que possible
 
 ---
-## Koaxialkabel
+## Câble coaxial
 <left>
-[photo:65:n_Koax_Detail:Koaxialkabel im Detail]
+[photo:65:n_Koax_Detail:Câble coaxial en détail]
 </left>
 <right>
-* Am weitesten verbreitet
-* Voneinander isolierter Innen- und Außenleiter
-* Umgeben von Schutzmantel
-* Unterschiedliche Ausführungen möglich
+* Le plus répandu
+* Conducteur intérieur et extérieur isolés l'un de l'autre
+* Entouré d'une gaine de protection
+* Différentes exécutions possibles
 </right>
 <note>
-Umgangssprachlich: "Koaxkabel"
+Langage courant : « câble coaxial »
 </note>
 
 ---
-## Unterschiedliche Koaxialkabel
-[photo:66:n_Koaxialkabel:Beispiele gebräuchlicher Koaxialkabel]
+## Différents câbles coaxiaux
+[photo:66:n_Koaxialkabel:Exemples de câbles coaxiaux courants]
 
 ---
-## Kabeldämpfung
-* Im Koaxialkabel entsteht Verlust durch Umsetzung von Sendeleistung in Wärme
-* Der Verlust wird *Kabeldämpfung* genannt
-* Messung in Dezibel ($\unit{\dB}$) je $\qty{100}{\meter}$
-* Verluste steigen mit zunehmender Länge und Frequenz
+## Affaiblissement du câble
+* Dans le câble coaxial, une perte se produit par conversion de la puissance d'émission en chaleur
+* Cette perte est appelée *affaiblissement du câble*
+* Mesure en décibels ($\unit{\dB}$) par $\qty{100}{\meter}$
+* Les pertes augmentent avec la longueur et la fréquence
 
 ---
 [question:NG207]
 
 ---
-## Wellenwiderstand
+## Impédance caractéristique
 
 <left>
-* Wird in Ohm ($\unit{\ohm}$) angegeben
-* Eigenschaft der Leitung, wie den Aufbau (z.B. Abstand zwischen Innen- und Außenleiter)
-* Länge hat keine Auswirkung
+* Exprimée en ohms ($\unit{\ohm}$)
+* Propriété de la ligne, dépendant de sa structure (par exemple, distance entre le conducteur intérieur et extérieur)
+* La longueur n'a pas d'influence
 </left>
 <right>
 <fragment>
-* Antennenanschluss von Amateurfunkgeräten: $\qty{50}{\ohm}$
-* Koaxialkabel im Amateurfunk: $\qty{50}{\ohm}$
-* Fernsehtechnik: $\qty{75}{\ohm}$
-* Selten sind $\qty{60}{\ohm}$ anzufinden
+* Connexion d'antenne des appareils radioamateur : $\qty{50}{\ohm}$
+* Câbles coaxiaux en radioamateurisme : $\qty{50}{\ohm}$
+* Technique de télévision : $\qty{75}{\ohm}$
+* On trouve rarement des câbles de $\qty{60}{\ohm}$
 </fragment>
 </right>
 <note>
-* Es gibt Ausnahmen zu den $\qty{50}{\ohm}$
+* Il existe des exceptions aux $\qty{50}{\ohm}$
 </note>
 
 ---
 
-## Fehlanpassung
+## Désadaptation
 
-* Unterschiedliche Wellenwiderstände verbunden $\rightarrow$ Reflexionen an der Verbindungsstelle
-* Sendeleistung wird teils zurück zum Sender reflektiert und nicht abgestrahlt
-* Kann im schlimmsten Fall den Sender beschädigen
+* Connexion de lignes d'impédances différentes $\rightarrow$ réflexions au niveau de la jonction
+* Une partie de la puissance d'émission est réfléchie vers l'émetteur et n'est pas rayonnée
+* Dans le pire des cas, cela peut endommager l'émetteur
 
 ---
 [question:NG201]

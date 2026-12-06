@@ -39,7 +39,7 @@
     \node (pointB3) [punkt, right=0cm of byteB3.345] {};
     \node (byteB4) [dezimalboxBlau, right=0cm of pointB3.east, anchor=195] {\small 0};	
     
-    \node [left=1.45cm of byteB1.west, anchor=west, inner sep=0] {\tiny Netzmaske};
+    \node [left=1.45cm of byteB1.west, anchor=west, inner sep=0] {\tiny masque de sous-réseau};
 
     % Dualschreibweise Netzmaske
     \node (dualB1) [dualboxGrau, below=0.05 cm of byteB1, anchor=north] {\tiny 11111111};
@@ -55,7 +55,7 @@
     \draw [densely dotted, draw=DARCred, inner sep=0] (pointB3) -- (helper2);
     
     % Beschriftung unten
-    \node [below=0.1 cm of dualB2, anchor=north, text=DARCred, inner sep=0] {\tiny Netzanteil};
-    \node [below=0.1 cm of dualB4, anchor=north, text=DARCred, inner sep=0] {\tiny Hostanteil};
+    \node [below=0.1 cm of dualB2, anchor=north, text=DARCred, inner sep=0] {\tiny partie réseau};
+    \node [below=0.1 cm of dualB4, anchor=north, text=DARCred, inner sep=0] {\tiny partie hôte};
     
 \end{tikzpicture}

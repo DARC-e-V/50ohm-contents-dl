@@ -1,39 +1,39 @@
-Ein Oszilloskop ist ein Spannungsmessgerät, das den zeitlichen Verlauf von Spannungen visualisieren kann. Genau wie andere Spannungsmessgeräte besitzen Oszilloskope einen hohen Innenwiderstand. Meist lassen sich zwei oder mehr Spannungen gleichzeitig messen. Das Gerät in Abbildung [ref:e_oszilloskop_digital] ist beispielsweise so eingestellt, dass sich zwei Signale den Bildschirm teilen.
+Un oscilloscope est un voltmètre qui permet de visualiser l’évolution temporelle des tensions. Comme les autres voltmètres, les oscilloscopes possèdent une résistance interne élevée. La plupart du temps, il est possible de mesurer simultanément deux tensions ou plus. L’appareil illustré dans la figure [ref:e_oszilloskop_digital] est par exemple réglé de manière à partager l’écran entre deux signaux.
 
 <margin>
-[photo:212:e_oszilloskop_digital: Oszilloskop mit zahlreichen Zusatzfunktionen]
+[photo:212:e_oszilloskop_digital: Oscilloscope doté de nombreuses fonctions supplémentaires]
 </margin>
 
-Betrachten wir die Anzeige des Oszilloskops in Abbildung [ref:e_oszilloskop_bildschirmfoto_sinus] nun etwas genauer. Mit einem Oszilloskop lassen sich beispielsweise die Kenngrößen einer sinusförmigen Wechselspannung ($T$, $\hat{U}$, $U_\text{SS}$ und $U_\text{eff}$) bestimmen. Neben dem Signalverlauf werden eine Zeit- und eine Spannungsangabe eingeblendet – im Beispiel $\qty{50,0}{\nano\second}$ und $\qty{500}{\milli\volt}$. Das bedeutet, dass ein Kästchen in horizontaler Richtung 50 Nanosekunden und in vertikaler Richtung 500 Millivolt entspricht. Diese Kästchen werden oft als Divisionen oder Skalenteile bezeichnet, daher auch die Schreibweise $\qty{500}{\milli\volt\per\oszidiv}$.
+Examinons plus en détail l’affichage de l’oscilloscope dans la figure [ref:e_oszilloskop_bildschirmfoto_sinus]. Un oscilloscope permet par exemple de déterminer les grandeurs caractéristiques d’une tension alternative sinusoïdale ($T$, $\hat{U}$, $U_\text{SS}$ et $U_\text{eff}$). Outre l’évolution du signal, une indication de temps et de tension est superposée à l’écran – dans l’exemple, $\qty{50,0}{\nano\second}$ et $\qty{500}{\milli\volt}$. Cela signifie qu’un carré en direction horizontale correspond à 50 nanosecondes et qu’un carré en direction verticale correspond à 500 millivolts. Ces carrés sont souvent appelés divisions ou échelons de l’échelle, d’où la notation $\qty{500}{\milli\volt\per\oszidiv}$.
 
 <margin>
-[photo:214:e_oszilloskop_bildschirmfoto_sinus:eine sinusförmige Spannung, dargestellt auf einem digitalen Oszilloskop]
+[photo:214:e_oszilloskop_bildschirmfoto_sinus: Une tension sinusoïdale affichée sur un oscilloscope numérique]
 </margin>
 
 ---
 
-Wir können uns das als Koordinatensystem vorstellen und die Periodendauer ($T$) und die Amplitude ($\hat{U}$) ablesen. Im Beispiel ist eine Periode 5 Kästchen oder Skalenteile lang. Multipliziert mit $\qty{50,0}{\nano\second}$ pro Skalenteil ergibt das die Periodendauer $\qty{250,0}{\nano\second}$. Die Amplitude, also die größte Abweichung von der Nulllage, beträgt $\qty{1500}{\milli\volt}$ oder $\qty{1,5}{\volt}$, denn sie ist 3 Skaltenteile hoch und jeder Teil entspricht $\qty{500}{\milli\volt}$. 
+On peut se représenter cela comme un système de coordonnées et lire la durée d’une période ($T$) ainsi que l’amplitude ($\hat{U}$). Dans l’exemple, une période s’étend sur 5 carrés ou échelons. Multipliée par $\qty{50,0}{\nano\second}$ par échelon, cela donne une durée de période de $\qty{250,0}{\nano\second}$. L’amplitude, c’est-à-dire la plus grande déviation par rapport à la position nulle, est de $\qty{1500}{\milli\volt}$ ou $\qty{1,5}{\volt}$, car elle s’élève sur 3 échelons et chaque échelon correspond à $\qty{500}{\milli\volt}$.
 
 [question:EI301]
 
 <tip>
-Für einfache Messungen haben viele digitale Oszilloskope eine AUTO-Taste. Wenn man sie drückt, werden einige Einstellungen automatisch vorgenommen und meistens erscheint ein stehendes Bild der angelegten Signale. Die Anzeige lässt ich in der Waagerechten verschieben. Ein Drehknopf mit dieser Funktion ist oft mit X-Position beschriftet. Zum Ablesen der Periodendauer schiebt man einen markanten Punkt wie einen Nulldurchgang auf eine senkrechte Linie des Gitters und zählt, wie viele Skalenteile einer Periode entsprechen.
+Pour des mesures simples, de nombreux oscilloscopes numériques disposent d’une touche AUTO. En appuyant dessus, certains réglages sont effectués automatiquement et une image stable des signaux appliqués apparaît généralement. L’affichage peut être déplacé horizontalement. Un bouton rotatif doté de cette fonction est souvent étiqueté X-Position. Pour lire la durée d’une période, on déplace un point marquant, comme un passage par zéro, sur une ligne verticale du quadrillage et on compte le nombre d’échelons correspondant à une période.
 </tip>
- 
+
 ---
 
-Sobald die Periodendauer einer Schwingung bekannt ist, lässt sich daraus auch die Frequenz bestimmen. Im Abschnitt [sec:amplitude_periode] haben wir bereits den qualitativen Zusammenhang kennengelernt: Die Frequenz gibt die Zahl der Schwingungen pro Sekunde an. Beträgt die Periodendauer eine Sekunde, so ergibt sich eine Frequenz von $\qty{1}{\hertz}$. Halbieren wir die Periodendauer auf eine halbe Sekunde, passen zwei Schwingungen in eine Sekunde – die Frequenz liegt dann bei $\qty{2}{\hertz}$.
+Dès que la durée d’une période d’une oscillation est connue, il est possible d’en déduire la fréquence. Dans la classe N, nous avons déjà appris la relation qualitative : la fréquence indique le nombre d’oscillations par seconde. Si la durée d’une période est d’une seconde, la fréquence est de $\qty{1}{\hertz}$. Si l’on divise la durée de la période par deux, soit une demi-seconde, deux oscillations s’inscrivent en une seconde – la fréquence est alors de $\qty{2}{\hertz}$.
 
-Hier betrachten wir diesen Zusammenhang nun als Formel:
-  
-$f=\dfrac{1}{T} \qquad \text{oder} \qquad T=\dfrac{1}{f}$
+Dans la classe E, nous considérons maintenant cette relation sous forme de formule :
 
-Die Frequenz in Hertz ist der Kehrwert der Periodendauer in Sekunden.
+$f=\dfrac{1}{T}$ ou $T=\dfrac{1}{f}$
 
-Das Signal in Abbildung [ref:e_oszilloskop_bildschirmfoto_sinus] hat also die Frequenz
+La fréquence en hertz est l’inverse de la durée de la période en secondes.
 
-$f = \dfrac{1}{\qty{250}{\nano\second}} = \qty{4}{\mega\hertz}$
- 
+Le signal dans la figure [ref:e_oszilloskop_bildschirmfoto_sinus] a donc la fréquence
+
+$f = \dfrac{1}{\qty{250}{\nano\second}} = \qty{4}{\mega\hertz}$.
+
 [question:EB408]
 [question:EB409]
 [question:EB411]
@@ -42,15 +42,15 @@ $f = \dfrac{1}{\qty{250}{\nano\second}} = \qty{4}{\mega\hertz}$
 
 ---
 
-Manchmal werden Signale ungewollt verformt. Das geschieht zum Beispiel, wenn in einen Verstärker eine zu hohe Eingangsspannung eingespeist wird. Man sagt dann, der Verstärker ist übersteuert und sein Ausgangssignal verzerrt. Starke Verzerrungen wie in Abbildung [ref:e_oszilloskop_verzerrt] kann man mit einem Oszilloskop erkennen. Für die Beurteilung von Audio-Signalen im Amateurfunk reicht das meistens aus.
+Parfois, les signaux sont déformés de manière indésirable. Cela se produit par exemple lorsqu’une tension d’entrée trop élevée est appliquée à un amplificateur. On dit alors que l’amplificateur est surmodulé et que son signal de sortie est distordu. Des distorsions marquées comme dans la figure [ref:e_oszilloskop_verzerrt] peuvent être détectées à l’aide d’un oscilloscope. Pour évaluer les signaux audio en radioamateurisme, cela suffit généralement.
 
 <margin>
-[photo:215:e_oszilloskop_verzerrt:sinusförmiges Eingangssignal (oben) und verzerrtes Ausgangsignal eines übersteuerten Verstärkers]
+[photo:215:e_oszilloskop_verzerrt: Signal d’entrée sinusoïdal (en haut) et signal de sortie distordu d’un amplificateur surmodulé]
 </margin>
 
 <indepth>
-Ob ein Hochfrequenzsignal frei von Verzerrungen ist, die andere Frequenzbereiche beeinträchtigen, kann man mit einem Oszilloskop nicht gut genug einschätzen. Dafür ist ein Spektrum-Analysator das richtige Messgerät.
+Un oscilloscope ne permet pas d’évaluer correctement si un signal haute fréquence est exempt de distorsions pouvant affecter d’autres bandes de fréquences. Pour cela, un analyseur de spectre est l’appareil de mesure approprié.
 </indepth>
 
-% EI304 NF-Verzerrungen 
+% EI304 Distorsions BF
 [question:EI304]

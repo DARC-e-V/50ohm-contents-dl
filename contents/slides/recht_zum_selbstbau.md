@@ -1,55 +1,53 @@
-%ARK: Grundhelvetisierung durchgeführt, alte Fragen entfernt, neue Fragen eingefügt
-
-* Sender und Sendeanlagen benötigen normalerweise eine behördliche Zulassung
-* Funkamateure mit einer HB9-Konzession sind davon ausgenommen
-* Sie sind berechtigt, *im Handel erhältliche, selbstgefertigte oder auf Amateurfunkfrequenzen umgebaute Sendeanlagen* zu betreiben
-* Dieses Privileg erhalten Funkamateure durch die technisch anspruchsvolle Prüfung
+* Les émetteurs et installations d’émission nécessitent généralement une autorisation officielle
+* Les radioamateurs en sont exemptés
+* Ils sont autorisés à utiliser des *installations d’émission disponibles dans le commerce, fabriquées par eux-mêmes ou modifiées pour les fréquences radioamateur*
+* Ce privilège est accordé aux radioamateurs grâce à l’examen technique exigeant
 
 ---
 
-[question:VN018]
+[question:VC109]
 
 ---
 
-## Bauteile
+## Composants
 
-* Zum Selbstbau werden verschiede elektronische Bauteile benötigt
-* Diese weisen unterschiedliche Eigenschaften auf
-* Im HB3-Kurs gibt es nur wenige, einfache Schaltungen $\rightarrow$ mehr dazu wird im HB9-Kurs behandelt
-* Kenntnisse der Symbole und Bezeichnungen sind für die HB3-Prüfung erforderlich.
-* Umfangreichere Berechnungen sind für die HB9-Prüfung erforderlich
+* Pour la construction personnelle, divers composants électroniques sont nécessaires
+* Ceux-ci présentent des propriétés différentes
+* En classe N, il n’y a que quelques circuits simples $\rightarrow$ plus en classe E et A
+* La connaissance des symboles et désignations suffit
 
 <note>
-Mehr dazu in den kommenden Abschnitten
+Plus d’informations dans les sections suivantes
 </note>
 
 ---
 
-## Anforderungen an Funkgeräte
+## Exigences relatives aux appareils radio
 
-* Alle *im Handel erhältlichen, seriengefertigten Funkanlagen* müssen die *grundlegenden Anforderungen und Normen einhalten
-* EU-Konformitätserklärung (*CE-Kennzeichnung*) vor in Verkehr bringen erstellen
-* Nur dann dürfen vom Markt bereitgestellte Anlagen in Betrieb genommen werden
+* Tous les *appareils radio disponibles dans le commerce et fabriqués en série* doivent respecter les *exigences et réglementations de base de la loi sur les installations radio (FuAG)*
+* Déclaration de conformité UE (*marquage CE*) doit être établie avant leur mise sur le marché
+* Seuls les appareils conformes peuvent être mis en service
 
 <note>
-* Kommerziell gefertigte Amateurfunkgeräte
+* Appareils radioamateur commerciaux
 </note>
 
 ---
-[question:VN019]
+[question:VE401]
 ---
-[question:VN020]
+[question:VE402]
 ---
-[question:VN025]
+[question:VE403]
 ---
-[question:VQ008]
+[question:VE404]
 ---
-[question:VS001]
----
-[question:VS002]
 
-%## Selbstbau
+## Construction personnelle
 
-%* Ausnahme: von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen
-%* Müssen nicht die Anforderungen des Funkanlagengesetzes erfüllen
-%* Müssen keine CE-Kennzeichnung tragen
+* Exception : installations radio *construites ou modifiées par des radioamateurs*
+* Ne sont pas tenues de respecter les exigences de la loi sur les installations radio
+* N’ont pas besoin de porter le marquage CE
+
+---
+
+[question:VE405]

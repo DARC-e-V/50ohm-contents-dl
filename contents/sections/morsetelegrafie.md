@@ -1,24 +1,22 @@
-Auch im Amateurfunk werden viele digitale Übertragungsverfahren eingesetzt. Ein sehr einfaches haben wir schon besprochen. Bei der Morsetelegrafie mit Continuous Wave (CW) wird ein Träger in einem bestimmten Rhythmus ein- und wieder ausgeschaltet. Es gibt also nur zwei Stufen, $\qty{0}{\percent}$ und $\qty{100}{\percent}$ der maximalen Amplitude. Die Übertragung erfolgt also digital.
+Dans le radioamateurisme, de nombreuses méthodes de transmission digitales sont utilisées. Nous en avons déjà abordé une très simple. En télégraphie Morse avec une onde entretenue (CW), une porteuse est allumée et éteinte selon un rythme précis. Il n’y a donc que deux niveaux, $\qty{0}{\percent}$ et $\qty{100}{\percent}$ de l’amplitude maximale. La transmission est donc numérique.
 
-Morsetelegrafie ist das älteste Übertragungsverfahren, das im Funk benutzt wird. Die ersten Funksender kannten kein anderes Verfahren. Die einzige Möglichkeit der Informationsübermittlung war, mit einer Taste den Sender immer wieder kurz ein- und auszuschalten. Beim Empfänger ist das dann als Ton zu hören, der in dem gegebenen Rhythmus an- und wieder ausgeht.
+La télégraphie Morse est la plus ancienne méthode de transmission utilisée en radio. Les premiers émetteurs radio ne connaissaient pas d’autre procédé. La seule façon de transmettre des informations consistait à allumer et éteindre brièvement l’émetteur à l’aide d’une touche. À la réception, cela se traduit par un son qui s’allume et s’éteint selon le rythme donné.
 
-Um verschiedene Zeichen, also Buchstaben, Ziffern und Satzzeichen, zu übertragen, wird der Morsecode verwendet. Für jedes Zeichen ist eine bestimmte Abfolge an kurzen und langen Tönen festgelegt. In den Tabellen [ref:n_morsetelegrafie_morsecode_buchstaben], [ref:n_morsetelegrafie_morsecode_ziffern_satzzeichen] und [ref:n_morsetelegrafie_morsecode_spezial] findet sich ein Teil des Morsecodes. Ein Punkt ([morse:e])  (gesprochen: "dit") steht für einen kurzen Ton und ein Strich ([morse:t]) (gesprochen: "dah") für einen langen Ton. Die Decodierung, also die Übersetzung der Töne in Zeichen beim Empfänger, erfolgt mit den Ohren und dem Gehirn - oder heutzutage auch mit dem Computer.
+Pour transmettre différents caractères, c’est-à-dire des lettres, des chiffres et des signes de ponctuation, on utilise le code Morse. Chaque caractère est défini par une séquence précise de sons courts et longs. Les tableaux [ref:n_morsetelegrafie_morsecode_buchstaben], [ref:n_morsetelegrafie_morsecode_ziffern_satzzeichen] et [ref:n_morsetelegrafie_morsecode_spezial] présentent une partie du code Morse. Un point ([morse:e]) (prononcé « dit ») représente un son court et un trait ([morse:t]) (prononcé « dah ») un son long. Le décodage, c’est-à-dire la traduction des sons en caractères à la réception, se fait à l’oreille et avec le cerveau – ou, de nos jours, également avec un ordinateur.
 
-**Morsen ist eine zeitlich definierte Tastung eines Trägers. Information entsteht nicht nur durch Punkt und Strich, sondern auch durch die exakt definierten Pausen.**
+**Le Morse est une manipulation temporellement définie d’une porteuse. L’information ne provient pas seulement des points et des traits, mais aussi des pauses strictement définies.**
 
-Die Zeitverhältnisse von Punkt, Strich und Pausen sind wie folgt definiert:
+Les rapports de temps entre point, trait et pauses sont définis comme suit :
 
-* Punkt = 1 Zeiteinheit
-* Strich = 3 Zeiteinheiten
-* Pause zwischen Elementen eines Zeichens = 1 Zeiteinheit
-* Pause zwischen zwei Zeichen = 3 Zeiteinheiten
-* Pause zwischen Wörtern = 7 Zeiteinheiten
+* Point = 1 unité de temps
+* Trait = 3 unités de temps
+* Pause entre les éléments d’un même caractère = 1 unité de temps
+* Pause entre deux caractères = 3 unités de temps
+* Pause entre deux mots = 7 unités de temps
 
-Die „Geschwindigkeit“ wird in Worten pro Minute [WPM] (Words Per Minute) angegeben, wobei die international übliche Referenz das Wort PARIS ist.
+La « vitesse » est exprimée en mots par minute [WPM] (Words Per Minute), le mot de référence international étant PARIS.
 
 <webmargin>
-Beim Anklicken ertönt das entsprechende Morsezeichen.
-
 | c: | l: | c: | l: | c: | l: |
 |  |  |  |  |  |  |
 | A | [morse:a] | K | [morse:k] | U | [morse:u] |
@@ -31,11 +29,11 @@ Beim Anklicken ertönt das entsprechende Morsezeichen.
 | H | [morse:h] | R | [morse:r] | Ö | [morse:ö] |
 | I | [morse:i] | S | [morse:s] | Ü | [morse:ü] |
 | J | [morse:j] | T | [morse:t] |  |  |
-[table:n_morsetelegrafie_morsecode_buchstaben:Morsecode (Buchstaben)]
+[table:n_morsetelegrafie_morsecode_buchstaben:Code Morse (lettres)]
 </webmargin>
 
 <webmargin>
-| c: | l: | c: | l: | c: | l: |
+| c: | l: | c: | l: | c: | l: | 
 |  |  |  |  |  |  | 
 | 0 | [morse:0] | 5 | [morse:5] | / | [morse:/] |
 | 1 | [morse:1] | 6 | [morse:6] | . | [morse:.] |
@@ -43,32 +41,30 @@ Beim Anklicken ertönt das entsprechende Morsezeichen.
 | 3 | [morse:3] | 8 | [morse:8] | ? | [morse:?] |
 | 4 | [morse:4] | 9 | [morse:9] | - | [morse:-] |
 |  |  |  |  | @ | [morse:@] |
-[table:n_morsetelegrafie_morsecode_ziffern_satzzeichen:Morsecode (Ziffern und Satzzeichen)]
+[table:n_morsetelegrafie_morsecode_ziffern_satzzeichen:Code Morse (chiffres et signes de ponctuation)]
 </webmargin>
 
-% TODO ARK: Die Prosigns bk, sk und irrung funktionieren noch nicht ohne den störenden Zwischenraum. Das Programm morse.py im Generator muss ersetzt
-% werden durch das im issue xxx angegebene Programm morse.py.
+% TODO ARK: Les prosignaux bk, sk et irrung ne fonctionnent pas encore sans l’espace gênant. Le programme morse.py dans le générateur doit être remplacé par le programme morse.py indiqué dans l’issue xxx.
 
 <webmargin>
 | l: | l: |
 |  |  |
-| Unterbrechung (BK) | [morse:bk] |
-| Trennung innerhalb eines Durchgangs (BT,=) | [morse:=] |
-| Ende des Durchgangs (AR)  | [morse:ar] |
-| Ende der Sendung (SK) | [morse:sk] |
-| Fehler, Irrung | [morse:correction] |
-[table:n_morsetelegrafie_morsecode_spezial:Morsecode (besondere Zeichen, Auswahl)]
+| Interruption (BK) | [morse:bk] |
+| Séparation dans un même passage (BT,=) | [morse:=] |
+| Fin du passage (AR) | [morse:ar] |
+| Fin de l’émission (SK) | [morse:sk] |
+| Erreur, rectification | [morse:correction] |
+[table:n_morsetelegrafie_morsecode_spezial:Code Morse (signes particuliers, sélection)]
 </webmargin>
 
-Lange Zeit war es weltweit vorgeschrieben, dass jeder Funkamateur eine Morseprüfung ablegen musste, bevor er auf der Kurzwelle funken durfte. Seit den 1990er Jahren darf jedes Land selber entscheiden, ob es eine Morseprüfung verlangt. In den meisten Ländern, so auch in der Schweiz ist keine Morseprüfung erforderlich. Obwohl Übertragungsverfahren für Sprache, Bilder und sogar Video erfunden wurden, wird Morsetelegrafie bis heute im Amateurfunk praktiziert. Es hat seinen speziellen Reiz, mit einfachsten Mitteln weltweit zu kommunizieren.
+Pendant longtemps, il était obligatoire dans le monde entier que chaque radioamateur réussisse l’examen de Morse avant de pouvoir émettre sur ondes courtes. Depuis les années 1990, chaque pays peut décider s’il exige un examen de Morse. Dans la plupart des pays, dont la Suisse, aucun examen de Morse n’est requis. Bien que des méthodes de transmission pour la voix, les images et même la vidéo aient été inventées, la télégraphie Morse est toujours pratiquée dans le radioamateurisme. Elle conserve un charme particulier : communiquer à l’échelle mondiale avec des moyens des plus simples.
 
 [question:VA304]
 
-Eine Besonderheit gibt es bei Betriebsabwicklung in Morsetelegrafie zu beachten: Die Wahl einer geeigneten Geschwindigkeit. Morsezeichen können unterschiedlich schnell gegeben werden. Allerdings braucht es viel Übung, um auch schnell gegebene Morsezeichen aufnehmen zu können. Daher ist es wichtig, darauf zu achten, die Gegenstelle mit der Geschwindigkeit nicht zu überfordern. Es ist eine gute Faustregel, nicht schneller zu geben als die andere Station und auch nicht schneller, als man selber aufnehmen kann. So ist sichergestellt, dass alle mitkommen.
+Il existe une particularité à prendre en compte lors des échanges en télégraphie Morse : le choix d’une vitesse adaptée. Les signaux Morse peuvent être envoyés à différentes vitesses. Cependant, il faut beaucoup d’entraînement pour pouvoir capter des signaux Morse envoyés rapidement. Il est donc important de veiller à ne pas surcharger la station correspondante avec une vitesse trop élevée. Une bonne règle empirique consiste à ne pas envoyer plus vite que l’autre station et à ne pas dépasser la vitesse à laquelle on est capable de recevoir soi-même. Ainsi, tout le monde suit sans difficulté.
 
 <indepth>
-Es ist kein Zufall, dass häufigen Buchstaben (n, t, i, .. ) kurze Morsezeichen und seltenen Buchstaben (x, y, ...) lange Morsezeichen zugeordnet sind.
-Das spart Zeit bei der Übertragung einer Nachricht. Man nennt das auch Datenkompression an der Quelle. 
+Ce n’est pas un hasard si les lettres fréquentes (n, t, i, etc.) sont associées à des signaux Morse courts et les lettres rares (x, y, etc.) à des signaux longs. Cela permet d’économiser du temps lors de la transmission d’un message. On parle aussi de compression de données à la source.
 </indepth>
 
 [question:BE117]

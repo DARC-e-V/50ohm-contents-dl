@@ -1,37 +1,37 @@
 <left>
 [photo:92:n_computersteuerung_funkfernschreiber:Funkfernschreiber]
-* Weiterentwicklung der Morsetelegrafie: Fernschreiber per Modem ans Funkgerät angeschlossen
+* Évolution de la télégraphie Morse : téléimprimeur connecté à l’appareil radio via un modem
 </left>
 <right>
-* Dadurch ist der *Funkfernschreiber* entstanden, um Texte automatisiert per Funk zu senden/empfangen
-* Abkürzung *RTTY* (radio teletype) hat sich bis heute gehalten
-* Heute übernimmt meist der Computer diese Aufgabe $\rightarrow$ viele weitere *Digimodes* möglich
+* Cela a donné naissance au *téléimprimeur radio* pour envoyer et recevoir des textes de manière automatisée
+* L’abréviation *RTTY* (radio teletype) est toujours utilisée aujourd’hui
+* Aujourd’hui, c’est généralement l’ordinateur qui prend en charge cette tâche → de nombreux autres *modes numériques* sont possibles
 </right>
 <note>
-Fernschreiber: Gerät, um Nachrichten in Textform mittels elektrischer Signale zu übermitteln
+Téléimprimeur : appareil permettant de transmettre des messages sous forme de texte à l’aide de signaux électriques
 </note>
 
 ---
 
-## Steuersignale
+## Signaux de commande
 
 <left>
-* Übertragung von Audio- sowie Steuersignalen (CAT) zwischen Computer und Transceiver
-* Z.B. Transceiver auf Sendung schalten und Signal vom Computer übertragen
+* Transmission de signaux audio et de signaux de commande (CAT) entre l’ordinateur et l’émetteur-récepteur
+* Par exemple, activer l’émission sur l’émetteur-récepteur et transmettre le signal depuis l’ordinateur
 </left>
 <right>
 [picture:630:n_computersteuerung_verbindungen:Beispiele für Verbindungen zwischen Computer und Funkgerät]
 </right>
 
 ---
-## Datenanschluss
+## Connexion de données
 
-* Hinter dem Mikrofonanschluss im Funkgerät können Verstärker- und Filterstufen für Sprachübertragung liegen $\rightarrow$ ungeeignet für Datenübertragung
-* Eigener Datenanschluss am Transceiver
-* Lässt Signale vom Computer unverfälscht passieren
+* Derrière la prise du microphone dans l’appareil radio, il peut y avoir des étages d’amplification et de filtrage pour la transmission vocale → inadapté à la transmission de données
+* Prise de données dédiée sur l’émetteur-récepteur
+* Permet au signal provenant de l’ordinateur de passer sans altération
 
 <note>
-Oft mit DATA oder 9600 bezeichnet
+Souvent désignée par DATA ou 9600
 </note>
 
 ---
@@ -43,8 +43,8 @@ Oft mit DATA oder 9600 bezeichnet
 ---
 [question:NF117]
 <note>
-* Es ist darauf zu achten, dass das Funkgerät nicht unerwartet auf Sendung geht.
-* Anekdotisch: Windows-Startsound über Funk
+* Il faut veiller à ce que l’appareil radio ne passe pas accidentellement en émission.
+* Anecdote : le son de démarrage de Windows diffusé par radio
 </note>
 
 ---

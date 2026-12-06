@@ -1,27 +1,25 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
-* Ziel beim Aufbau einer Funkanlage: Nur die Antenne soll Signale abstrahlen bzw. aufnehmen
-* Dazu eignen sich geschirmte Leitungen, z.B. Koaxialkabel
-* Im Idealfall strahlen sie selbst nicht oder nehmen keine Strahlung auf
+* L’objectif lors de la construction d’une installation radio est que seule l’antenne émette ou reçoive des signaux
+* Pour cela, on utilise des lignes blindées, par exemple un câble coaxial
+* Dans l’idéal, elles n’émettent pas elles-mêmes ou ne captent pas de rayonnement
 
 ---
 <left>
-* Unsymmetrisches Koaxialkabel wird an symmetrischen Dipol angeschlossen
-* Auf der Außenseite des Koaxialkabels können hochfrequente Ströme fließen
-* Dadurch strahlt das Kabel selbst $\rightarrow$ *Mantelwellen*
-* Mantelströme fehlen, was zur Verformung der Richtcharakteristik führt
+* Un câble coaxial asymétrique est connecté à un dipôle symétrique
+* Des courants haute fréquence peuvent circuler sur la face externe du câble coaxial
+* Le câble lui-même émet alors → *courants de gaine*
+* Les courants de gaine manquent, ce qui déforme le diagramme de rayonnement
 </left>
 <right>
-[picture:633:e_mantelwelle_effekt:Mantelstrom bei $I_3$]
+[picture:633:e_mantelwelle_effekt:Courant de gaine pour $I_3$]
 </right>
 <note>
-Koaxialkabel kann man sich als drei Leiter vorstellen:
+On peut imaginer un câble coaxial comme trois conducteurs :
   
-1. Außenseite des Innenleiters
-2. Innenseite des Außenleiters
-3. Außenseite des Außenleiters
+1. Face externe du conducteur intérieur
+2. Face interne du conducteur extérieur
+3. Face externe du conducteur extérieur
 
-Mantelströme hängen mit dem Skineffekt zusammen, der im HB9-Kurs behandelt wird 
+Les courants de gaine sont liés à l’effet de peau, abordé dans la classe A
 </note>
 ---
 [question:EG405]
@@ -30,10 +28,10 @@ Mantelströme hängen mit dem Skineffekt zusammen, der im HB9-Kurs behandelt wir
 ---
 [question:EG404]
 ---
-## Mantelwellen verhindern
+## Éviter les courants de gaine
 
-* Durch ein *Symmetrierglied*, einen Balun (balanced-unbalanced)
-* Oder zur Dämpfung Koaxialkabel auf einen Ferritkern wickeln
+* Grâce à un *symétriseur*, un balun (balanced-unbalanced)
+* Ou, pour atténuer les courants de gaine, enrouler le câble coaxial sur un noyau de ferrite
 
 ---
 [question:EG407]

@@ -20,12 +20,12 @@
     %
     \draw[DARCgreen, ultra thick] (tx.right) -- ++(0.5,0.5) coordinate(end);
     %
-    \draw(tx.left) node[below left]() {Sender};
-    \draw(rx.right) node[below right]() {Empfänger};
+    \draw(tx.left) node[below left]() {émetteur};
+    \draw(rx.right) node[below right]() {récepteur};
     %
     \draw(c4) to [open, name={h1}] (c2);
-    \draw[DARCred](h1.center) node[above, rotate=-44](){\small~~~Raumwelle};
+    \draw[DARCred](h1.center) node[above, rotate=-44](){\small~~~onde spatiale};
     %
-    \draw[DARCgreen](end) node[above](){\footnotesize\quad\quad~~Bodenwelle};
+    \draw[DARCgreen](end) node[above](){\footnotesize\quad\quad~~Onde de sol};
     %
 \end{circuitikz}

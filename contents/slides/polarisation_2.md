@@ -1,27 +1,25 @@
-%ARK: Grundhelvetisierung kontrolliert, Fragen abgeglichen, alle vorhanden, andere Reihenfolge
-
-* Polarisation einer Antenne bezieht sich auf die Ausrichtung des elektrischen Feldes
-* In Hauptstrahlrichtung
-* In Bezug zur Erdoberfläche
-* Die Polarisationsrichtung kann nicht immer an der Bauform der Antenne erkannt werden
+* La polarisation d’une antenne se réfère à l’orientation du champ électrique
+* Dans la direction principale de rayonnement
+* Par rapport à la surface de la terre
+* La direction de polarisation ne peut pas toujours être déduite de la forme de l’antenne
 
 <note>
-* Beispielsweise Magloop oder Delta-Loop
+* Par exemple, boucle magnétique ou delta-loop
 </note>
 
 ---
 [question:EG222]
 ---
 
-## Horizontale Polarisation
+## Polarisation horizontale
 
 <left>
-* Die Lage des E-Feldes gibt die Polarisation an
-* Breitet sich das E-Feld horizontal aus, wird von horizontaler Polarisation gesprochen
-* Ist von Bauform der Antenne abhängig
+* La position du champ E indique la polarisation
+* Si le champ E se propage horizontalement, on parle de polarisation horizontale
+* Dépend de la forme de l’antenne
 </left>
 <right>
-[picture:194:e_horizontale_polarisation:Horizontale Polarisation in einem Feld]
+[picture:194:e_horizontale_polarisation:Polarisation horizontale dans un champ]
 </right>
 
 ---
@@ -31,32 +29,31 @@
 ---
 [question:EB309]
 ---
-## Vertikale Polarisation
+## Polarisation verticale
 
 <left>
-* Die Lage des E-Feldes gibt die Polarisation an
-* Breitet sich das E-Feld vertikal aus, wird von vertikaler Polarisation gesprochen
-* Ist von Bauform der Antenne abhängig
+* La position du champ E indique la polarisation
+* Si le champ E se propage verticalement, on parle de polarisation verticale
+* Dépend de la forme de l’antenne
 </left>
 <right>
-[picture:203:e_vertikale_polarisation:Vertikale Polarisation in einem Feld]
+[picture:203:e_vertikale_polarisation:Polarisation verticale dans un champ]
 </right>
 ---
 [question:EB307]
 ---
 [question:EB310]
 ---
-## Zirkulare Polarisation
+## Polarisation circulaire
 
 <left>
-* Die Lage des E-Feldes gibt die Polarisation an
-* Breitet sich das E-Feld zirkular aus, wird von zirkularer Polarisation gesprochen
-* Es ist rechts- und linksdrehend möglich
-* Ist von Bauform der Antenne abhängig
+* La position du champ E indique la polarisation
+* Si le champ E se propage de manière circulaire, on parle de polarisation circulaire
+* Peut être droite ou gauche
+* Dépend de la forme de l’antenne
 </left>
 <right>
-[picture:204:e_zirkulare_polarisation:Zirkulare Polarisation in einem Feld]
+[picture:204:e_zirkulare_polarisation:Polarisation circulaire dans un champ]
 </right>
 ---
 [question:EB308]
-

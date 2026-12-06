@@ -1,23 +1,23 @@
-Im Freiraum (Vakuum) und auch näherungsweise in der Luft lassen sich Wellenlänge ($\lambda$) und Frequenz ($f$), wie wir gelernt haben, mittels der Vakuumlichtgeschwindigkeit ($c$) ineinander umrechnen:
+Dans l’espace libre (vide) et, de manière approchée, dans l’air, on peut convertir la longueur d’onde ($\lambda$) et la fréquence ($f$), comme nous l’avons appris, à l’aide de la vitesse de la lumière dans le vide ($c$) :
 
 $\lambda = \dfrac{c}{f}$
 
-Bei Leitungen, einschließlich Antennendrähten, auf denen sich Wellen ausbilden, kann man nicht die Lichtgeschwindigkeit im Vakuum ansetzen, sondern benötigt einen Korrekturfaktor, den sogenannten Verkürzungsfaktor $k_\mathrm{v}$, der oft in der Größenordnung von $\qty{95}{\percent}$, also $\num{0,95}$ liegt. Dieser gibt an, wieviel langsamer die Ausbreitung *entlang einer bestimmten Leitung* im Vergleich zum Freiraum stattfindet, und wird mit der Vakuumlichtgeschwindigkeit multipliziert:
+Sur les lignes de transmission, y compris les fils d’antenne où se propagent des ondes, on ne peut pas utiliser la vitesse de la lumière dans le vide, mais il faut appliquer un facteur de correction, appelé facteur de vélocité $k_\mathrm{v}$, qui est souvent de l’ordre de $\qty{95}{\percent}$, soit $\num{0,95}$. Ce facteur indique à quelle vitesse l’onde se propage *le long d’une ligne donnée* par rapport à l’espace libre, et il est multiplié par la vitesse de la lumière dans le vide :
 
-$\lambda_\mathrm{Leitung} = k_\mathrm{v} \cdot \dfrac{c}{f}$
+$\lambda_\mathrm{ligne} = k_\mathrm{v} \cdot \dfrac{c}{f}$
 
-Der Verkürzungsfaktor ist also das Verhältnis der Ausbreitungsgeschwindigkeit entlang einer Leitung zur Ausbreitungsgeschwindigkeit im Vakuum. 
+Le facteur de vélocité est donc le rapport entre la vitesse de propagation le long d’une ligne et la vitesse de propagation dans le vide.
 
 [question:EG201]
 
 ---
 
-Der Korrekturfaktor hängt unter anderem vom Drahtdurchmesser, der Drahtisolierung (Dielektrikum) und Umgebungseinflüssen ab.
+Le facteur de correction dépend notamment du diamètre du fil, de l’isolation du fil (matériau isolant) et des influences environnementales.
 
 <indepth>
-Wie wir später sehen werden spielt für den Verkürzungsfaktor eines *Koaxialkabels* nur das verwendete Dielektrikum eine Rolle und die sonstige Geometrie des Kabels (z. B. Durchmesser) kann vernachlässigt werden.
+Comme nous le verrons plus tard, pour un *câble coaxial*, seul le diélectrique utilisé joue un rôle dans le facteur de vélocité, et la géométrie du câble (par exemple, le diamètre) peut être négligée.
 </indepth>
 
-Da der Korrekturfaktor oftmals ca. $\num{0,95}$ (also $\qty{95}{\percent}$) beträgt, sind Antennen oft um etwa $\qty{5}{\percent}$ zu kürzen, damit sie resonant werden.
+Comme le facteur de correction est souvent d’environ $\num{0,95}$ (soit $\qty{95}{\percent}$), les antennes doivent généralement être raccourcies d’environ $\qty{5}{\percent}$ pour être résonantes.
 
 [question:EG202]

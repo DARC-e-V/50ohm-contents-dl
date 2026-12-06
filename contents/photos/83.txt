@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Metallmast auf einem Dach mit mehreren Antennen.
+1) Description courte : Mât métallique sur un toit avec plusieurs antennes.
 
-2) Ausführliche Beschreibung: Das Foto zeigt einen Antennenmast, der auf einem Hausdach installiert ist. Unten befindet sich eine große Kurzwellen-Richtantenne mit zwei Elementen, darüber eine kleinere 2-Element-Antenne für VHF und darüber eine UHF-Richtantenne mit mehreren Elementen. An der Spitze ist eine vertikale Rundstrahlantenne für UKW montiert.
+2) Description détaillée : La photo montre un mât d'antenne installé sur un toit de maison. En bas se trouve une grande antenne directionnelle pour ondes courtes à deux éléments, au-dessus une antenne plus petite à deux éléments pour la VHF et encore au-dessus une antenne directionnelle UHF à plusieurs éléments. À la pointe est montée une antenne omnidirectionnelle verticale pour la FM.

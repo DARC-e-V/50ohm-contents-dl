@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurze Zusammenfassung: Eine waagerechte Reihe von elf nebeneinanderliegenden, schwarz umrahmten Kästchen, in denen abwechselnd die Ziffern 0 und 1 stehen.
+1) Résumé court : Une rangée horizontale de onze cases bordées de noir, adjacentes, contenant alternativement les chiffres 0 et 1.
 
-2) Detaillierte Beschreibung: Die Kästchen sind rechteckig, gleich groß und auf weißem Grund dargestellt, jeweils mit einer einzelnen Ziffer zentriert. Von links nach rechts lauten die Ziffern: 1, 1, 0, 0, 1, 0, 1, 1, 0, 1, 1. Es sind keine Achsen, Pfeile oder zusätzlichen Beschriftungen vorhanden.
+2) Description détaillée : Les cases sont rectangulaires, de taille égale et représentées sur fond blanc, chacune contenant un seul chiffre centré. De gauche à droite, les chiffres sont : 1, 1, 0, 0, 1, 0, 1, 1, 0, 1, 1. Aucun axe, flèche ou étiquette supplémentaire n'est présent.

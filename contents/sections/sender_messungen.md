@@ -1,27 +1,27 @@
-Wichtige Messungen für den Funkamateur an Sendern sind Messungen von Ausgangsleistungen an Sendern oder die Messung von HF-Spannungen in HF-Schaltungsteilen. Bei Messung von Senderausgangsleistungen muss der Sender mit einer definierten Impedanz, die zur Ausgangsimpedanz des Senders passt, abgeschlossen werden. Im Amateurfunk beträgt die übliche Impedanz (Senderabschluss) $\qty{50}{\ohm}$. Der Abschluss kann auch direkt in der Messschaltung erfolgen, was jedoch nur bei kleinen Leistungen sinnvoll ist.
+Les mesures importantes pour le radioamateur sur les émetteurs sont les mesures de puissances de sortie des émetteurs ou la mesure de tensions HF dans des parties de circuits HF. Lors de la mesure de puissances de sortie d'émetteur, l'émetteur doit être terminé par une impédance définie, qui correspond à l'impédance de sortie de l'émetteur. En radioamateurisme, l'impédance habituelle (terminaison de l'émetteur) est de $\qty{50}{\ohm}$. La terminaison peut également être réalisée directement dans le circuit de mesure, ce qui n'est cependant judicieux que pour de faibles puissances.
 
-Die Messung von HF-Spannungen erfolgt mittels eines HF-Tastkopfes über Diodengleichrichtung und anschließende Glättung der entstehenden Gleichspannung mit einem nachgeschalteten Kondensator. Abbildung [ref:hf_messkopf_0] zeigt das Prinzip eines HF-Tastkopfes mit einfacher Gleichrichtung und Glättung der Gleichspannung. Die HF-Spannung wird über einen Widerstand (oder eine Kombination aus Widerständen) am Eingang impedanzrichtig abgeschlossen. Anschließend erfolgt die Gleichrichtung mittels Diode, deren Ausgangsspannung sich als Spitzenwert abzüglich der Forward-Spannung der Diode berechnet und im nachgeschalteten Kondensator gepuffert wird. Abbildung [ref:hf_messkopf_1] zeigt einen selbstgebauten HF-Tastkopf, Abbildung [ref:hf_messkopf_2] den Schaltplan dazu.
+La mesure des tensions HF s'effectue à l'aide d'une sonde HF via une détection par diode et un lissage ultérieur de la tension continue résultante avec un condensateur en aval. La figure [ref:hf_messkopf_0] montre le principe d'une sonde HF avec détection simple et lissage de la tension continue. La tension HF est terminée de manière adaptée en impédance à l'entrée via une résistance (ou une combinaison de résistances). Ensuite, la détection est effectuée par une diode, dont la tension de sortie est calculée comme la valeur de crête moins la tension directe de la diode, et est mise en mémoire tampon dans le condensateur en aval. La figure [ref:hf_messkopf_1] montre une sonde HF construite soi-même, la figure [ref:hf_messkopf_2] montre le schéma électrique correspondant.
 
 <margin>
-[picture:576:hf_messkopf_0:Prinzip eines HF-Tastkopfes mit einfacher Gleichrichtung und Glättung der Gleichspannung]
-[photo:338:hf_messkopf_1:Selbstgebauter HF-Tastkopf von DL3JOP]
-[photo:339:hf_messkopf_2:Schaltplan HF-Tastkopf von DL3JOP]
+[picture:576:hf_messkopf_0:Principe d'une sonde HF avec détection simple et lissage de la tension continue]
+[photo:338:hf_messkopf_1:Sonde HF construite par DL3JOP]
+[photo:339:hf_messkopf_2:Schéma électrique de la sonde HF de DL3JOP]
 </margin>
 
 [question:AI608]
 
-Bei höheren HF-Leistungen muss ein entsprechend belastbares Dämpfungsglied vorgeschaltet werden, das einen Großteil der Senderausgangsleistung, die gemessen werden soll, aufnimmt. Das Dämpfungsglied ist bei der Berechnung der Leistung zu berücksichtigen.
+Pour des puissances HF plus élevées, un atténuateur capable de supporter la charge correspondante doit être placé en amont, qui absorbe la majeure partie de la puissance de sortie de l'émetteur à mesurer. L'atténuateur doit être pris en compte dans le calcul de la puissance.
 
 [question:AI609]
 
 ---
 
-Für eine möglichst genaue Messung von HF-Spannungen und -Leistungen muss die verwendete Messschaltung zunächst kalibriert werden. Dazu werden bekannte Referenzsignale eingespeist und die Abweichungen zwischen dem tatsächlichen und dem gemessenen Wert bestimmt. Aus diesen Abweichungen können frequenz- und pegelabhängige Korrekturwerte ermittelt und beispielsweise in einer Tabelle wie in [ref:a_frequenzgang_messwerte] gespeichert werden.
+Pour une mesure aussi précise que possible des tensions et puissances HF, le circuit de mesure utilisé doit d'abord être étalonné. Pour cela, des signaux de référence connus sont injectés et les écarts entre la valeur réelle et la valeur mesurée sont déterminés. À partir de ces écarts, des valeurs de correction dépendantes de la fréquence et du niveau peuvent être déterminées et stockées, par exemple dans un tableau comme dans [ref:a_frequenzgang_messwerte].
 
-Bei einer späteren Messung wird der angezeigte Messwert mit dem entsprechenden Korrekturwert berichtigt. Werden die Messwerte in $\unit{\dBm}$ angegeben, kann z. B. die bei der Kalibrierung bestimmte Abweichung für die entsprechende Frequenz als Korrekturwert in $\unit{\dB}$ zum Messwert addiert werden.
+Lors d'une mesure ultérieure, la valeur mesurée affichée est corrigée avec la valeur de correction correspondante. Si les valeurs mesurées sont indiquées en $\unit{\dBm}$, l'écart déterminé lors de l'étalonnage pour la fréquence correspondante peut par exemple être ajouté comme valeur de correction en $\unit{\dB}$ à la valeur mesurée.
 
 <margin>
-| c: Frequenz in MHz | c: Sendeleistung $\qty{-40}{\dBm}$ | c: Sendeleistung $\qty{-20}{\dBm}$ |
+| c: Fréquence en MHz | c: Puissance d'émission $\qty{-40}{\dBm}$ | c: Puissance d'émission $\qty{-20}{\dBm}$ |
 | 10   | $\qty{-40,24}{\dBm}$ | $\qty{-20}{\dBm}$    |
 | 50   | $\qty{-40,24}{\dBm}$ | $\qty{-20}{\dBm}$    |
 | 100  | $\qty{-40,26}{\dBm}$ | $\qty{-20,12}{\dBm}$ |
@@ -44,53 +44,53 @@ Bei einer späteren Messung wird der angezeigte Messwert mit dem entsprechenden 
 | 1800 | $\qty{-41,47}{\dBm}$ | $\qty{-20,92}{\dBm}$ |
 | 1900 | $\qty{-43,1}{\dBm}$  | $\qty{-23,27}{\dBm}$ |
 | 2000 | $\qty{-42,34}{\dBm}$ | $\qty{-21,89}{\dBm}$ |
-[table:a_frequenzgang_messwerte:Gemessene Pegel in Abhängigkeit von der Frequenz für den HF-Tastkopf von DL3JOP]
+[table:a_frequenzgang_messwerte:Niveaux mesurés en fonction de la fréquence pour la sonde HF de DL3JOP]
 </margin>
 
-% Bemerkung:
-% Eine Angabe auf Hundertstel Dezibel genau scheint mir etwas praxisfremd zu sein. So genau kann man kaum
-% messen. Das kann im Unterricht einen Diskussionspunkt geben.
+% Remarque :
+% Une indication précise au centième de décibel me semble quelque peu éloignée de la pratique. On peut difficilement
+% mesurer avec une telle précision. Cela peut donner un point de discussion en cours.
 
 [question:AI612]
 
-Betrachten wir nun die Berechnung der Schaltungen im Detail. Bei HF-Tastköpfen mit nur einer Diode ist am Messausgang die Spitzenspannung der zugeführten HF-Spannung abzüglich der Forward-Spannung der verwendeten Diode und eines ggf. vorhandenen vorgeschalteten Spannungsteilers messbar. Ein HF-Tastkopf mit einfacher Gleichrichtung und anschließender Glättung wird wie folgt berechnet:
+Examinons maintenant le calcul des circuits en détail. Pour les sondes HF avec une seule diode, la tension de crête de la tension HF appliquée, moins la tension directe de la diode utilisée et d'un éventuel diviseur de tension en amont, est mesurable à la sortie de mesure. Une sonde HF avec détection simple et lissage ultérieur est calculée comme suit :
 
-Das HF-Eingangssignal wird durch den vorhandenen Widerstand (oder Kombination aus Einzelwiderständen) am Eingang impedanzrichtig abgeschlossen. In der dargestellten Schaltung (vgl. Abbildung [ref:hf_messkopf_0]) wird die HF-Spannung durch den nachfolgenden Spannungsteiler halbiert (wobei dieser ebenfalls bzgl. der Impedanz wirksam ist). Anschließend erfolgt die Spitzenwert-Gleichrichtung mittels Diode, deren Ausgangsspannung sich als Spitzenwert abzüglich der Forward-Spannung der Diode berechnet und im nachgeschalteten Kondensator gepuffert wird.
+Le signal d'entrée HF est terminé de manière adaptée en impédance à l'entrée par la résistance présente (ou une combinaison de résistances individuelles). Dans le circuit représenté (cf. figure [ref:hf_messkopf_0]), la tension HF est divisée par deux par le diviseur de tension suivant (qui est également efficace en termes d'impédance). Ensuite, la détection de la valeur de crête est effectuée par une diode, dont la tension de sortie est calculée comme la valeur de crête moins la tension directe de la diode et est mise en mémoire tampon dans le condensateur en aval.
 
 ---
 
 [question:AI610]
 
 <tip>
-Bei allen Schaltungen mit HF-Messköpfen kann man pauschal davon ausgehen, dass der Eingangswiderstand $\qty{50}{\ohm}$ ist. Man muss es nicht nochmal nachrechnen sondern man kann diesen Schritt für die Prüfungsfragen überspringen.
+Pour tous les circuits avec sondes de mesure HF, on peut généralement supposer que la résistance d'entrée est de $\qty{50}{\ohm}$. Il n'est pas nécessaire de la recalculer, et on peut sauter cette étape pour les questions d'examen.
 </tip>
 
-Umgekehrt kann aus der gemessenen Gleichspannung die der Schaltung zugeführte Leistung berechnet werden. Probier aus, ob du auf die Lösung kommst!
+Inversement, la puissance fournie au circuit peut être calculée à partir de la tension continue mesurée. Essaie de trouver la solution !
 
 [question:AI611]
 
-Neben HF-Tastköpfen mit nur einer Diode gibt es Schaltungen mit zwei Dioden. Ihr Vorteil besteht darin, dass sowohl die positive als auch die negative Spitze des HF-Signals erfasst wird. Dadurch steht am Ausgang eine ungefähr doppelt so große Messspannung zur Verfügung wie bei einer einfachen Spitzenwertgleichrichtung. Dies ist insbesondere dann hilfreich, wenn kleine HF-Spannungen mit einem nachgeschalteten Gleichspannungsmessgerät erfasst werden sollen.
+Outre les sondes HF avec une seule diode, il existe des circuits avec deux diodes. Leur avantage est que la pointe positive et la pointe négative du signal HF sont captées. Ainsi, une tension de mesure environ deux fois plus grande est disponible à la sortie que pour une détection de valeur de crête simple. Ceci est particulièrement utile lorsque de petites tensions HF doivent être captées par un appareil de mesure de tension continue en aval.
 
 [question:AI605]
 [question:AI604]
 
-Die positive und die negative Spitze des HF-Signals werden dabei getrennt erfasst und in Kondensatoren gespeichert. Die beiden Spannungen addieren sich am Ausgang. Idealerweise entspricht die Ausgangsspannung damit der Spitze-Spitze-Spannung des HF-Signals:
+La pointe positive et la pointe négative du signal HF sont captées séparément et stockées dans des condensateurs. Les deux tensions s'additionnent à la sortie. Idéalement, la tension de sortie correspond ainsi à la tension crête à crête du signal HF :
 
 $U_\mathrm{A} \approx U_\mathrm{SS} = 2\hat U$
 
-In der realen Schaltung müssen zusätzlich die Durchlassspannungen der beiden Dioden berücksichtigt werden. Näherungsweise gilt daher:
+Dans le circuit réel, les tensions de seuil des deux diodes doivent également être prises en compte. En approximation, on a donc :
 
 $U_\mathrm{A} \approx 2\hat U - 2U_\mathrm{F}$
 
-Soll aus der gemessenen Ausgangsspannung wieder auf die HF-Spannung geschlossen werden, ergibt sich:
+Si l'on veut déduire à nouveau la tension HF à partir de la tension de sortie mesurée, on obtient :
 
 $\hat{U} \approx \frac{U_\mathrm{A}+2U_\mathrm{F}}{2}$
 
-Aus dem Spitzenwert kann anschließend der Effektivwert und daraus bei bekanntem Widerstand die HF-Leistung berechnet werden.
+À partir de la valeur de crête, on peut ensuite calculer la valeur efficace et, avec une résistance connue, la puissance HF.
 
 [question:AI607]
 [question:AI606]
 
-Um anzuzeigen, dass ein Sender über seine Antenne Leistung abstrahlt, kann ein Feldstärkeanzeiger verwendet werden. Hierbei wird über eine Messantenne der Diode die empfangene HF zugeführt und durch die Diode gleichgerichtet. Anschließend wird die gleichgerichtete Spannung über HF-Drosseln einem Kondensator zugeführt, der die gleichgerichtete Spannung puffert. Die Anzeige erfolgt durch ein empfindliches Strommessgerät. Je höher der Zeigerausschlag des Messinstruments ausfällt, desto höher ist die an der Antenne gemessene HF-Feldstärke. Um exakte Messungen vornehmen zu können, muss sowohl die Messantenne als auch der Feldstärkemesser kalibriert werden.
+Pour indiquer qu'un émetteur rayonne de la puissance via son antenne, un indicateur d'intensité de champ peut être utilisé. Ici, le HF reçu est fourni à la diode via une antenne de mesure et redressé par la diode. Ensuite, la tension redressée est fournie via des selfs HF à un condensateur, qui met en mémoire tampon la tension redressée. L'affichage se fait par un ampèremètre sensible. Plus la déviation de l'aiguille de l'instrument de mesure est grande, plus l'intensité de champ HF mesurée à l'antenne est élevée. Pour effectuer des mesures exactes, l'antenne de mesure ainsi que le mesureur d'intensité de champ doivent être étalonnés.
 
 [question:AI613]

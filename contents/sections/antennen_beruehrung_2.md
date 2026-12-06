@@ -1,13 +1,13 @@
-Beim Senden entstehen auf jeder Antenne hohe Spannungen. Diese Spannungen sind nicht gleich verteilt. Beim klassischen Dipol bilden sich an beiden Enden Spannungsbäuche, von denen selbst bei geringen Sendeleistungen von wenigen Watt eine erhebliche Verletzungsgefahr ausgeht.
+Lors de l’émission, des tensions élevées apparaissent sur toute antenne. Ces tensions ne sont pas réparties uniformément. Sur un dipôle classique, des ventres de tension se forment aux deux extrémités, et même avec de faibles puissances d’émission de quelques watt, ils présentent un danger considérable.
 
-Wo die Spannungsbäuche entstehen hängt vom Antennentyp ab (Monobandantenne, Mehrbandantenne u.a.).
+L’emplacement des ventres de tension dépend du type d’antenne (antenne monobande, multibande, etc.).
 
-Eine Sendeantenne in Betrieb berührt man nicht!
+Une antenne en émission ne doit jamais être touchée !
 
 [question:AK204]
 
 <margin>
-[picture:851:a_spannungsbauch:Wie beim klassischen Dipol bilden sich bei der endgespeisten Halbwellenantenne an beiden Enden Spannungsbäuche. Dort ist eine Berührung besonders gefährlich]
-[picture:852:a_spannungsbauch_multiband:Eine endgespeiste Halbwellenantenne für das $\qty{80}{\meter}$-Band kann ohne Probleme auch für das $\qty{20}{\meter}$-Band genutzt werden. In diesem Fall bilden sich mehrere Spannungsbäuche aus. Deshalb ist Verletzungsgefahr nicht nur an den Antennenenden besonders hoch, das ist sie auch bei den Spannungsbäuchen dazwischen.]
-Eine Sendeantenne in Betrieb berührt man nicht!
+[picture:851:a_spannungsbauch:Comme sur un *dipôle* classique, des ventres de tension se forment aux extrémités d’une antenne demi-onde alimentée en bout. Le contact y est particulièrement dangereux]
+[picture:852:a_spannungsbauch_multiband:Une antenne demi-onde alimentée en bout, conçue pour la *bande* $\qty{80}{\meter}$, peut être utilisée sans problème sur la *bande* $\qty{20}{\meter}$. Dans ce cas, plusieurs ventres de tension se forment. Le risque de blessure n’est donc pas seulement élevé aux extrémités de l’*antenne*, mais aussi au niveau des ventres de tension intermédiaires.]
+Une antenne en émission ne doit jamais être touchée !
 </margin>

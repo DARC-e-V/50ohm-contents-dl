@@ -1,19 +1,19 @@
-Der Antrag auf ein DE-Kennzeichen wird mit dem dafür vorgesehenen Formblatt gestellt. Bei einer DE-Prüfung bestätigt die Prüfungskommission das Ergebnis. Eine Kopie der Prüfungsunterlagen oder einer Amateurfunkgenehmigung wird nur auf besondere Anforderung beigefügt.
+La demande d’indicatif DE s’effectue à l’aide du formulaire prévu à cet effet. Lors d’un examen DE, la commission d’examen confirme le résultat. Une copie des documents d’examen ou d’une licence de radioamateur n’est jointe qu’à la demande expresse.
 
-Für eine zügige Bearbeitung sind insbesondere wichtig:
+Pour un traitement rapide, il est particulièrement important de fournir :
 
-* vollständiger Name in der gewünschten Schreibweise
-* DARC- oder VFDB-Mitgliedsnummer
-* Ortsverband und DOK
-* gegebenenfalls gewünschte Suffixkombination
-* Bestätigung der erfüllten Voraussetzung
+* le nom complet dans la graphie souhaitée
+* le numéro de membre du DARC ou du VFDB
+* l’association locale et le DOK
+* éventuellement la combinaison de suffixe souhaitée
+* la confirmation des conditions remplies
 
-Die in den aktuellen DARC-Regularien genannte Antragsgebühr beträgt 5 Euro. Da Gebühren, Kontodaten und Zuständigkeiten geändert werden können, werden sie vor dem Antrag auf der aktuellen [DARC-SWL-Seite](https://50ohm.de/swl/) oder beim Ortsverbandsvorsitzenden geprüft.
+Les frais de dossier mentionnés dans les réglementations actuelles du DARC s’élèvent à 5 euros. Comme les frais, les coordonnées bancaires et les services compétents peuvent changer, ils doivent être vérifiés avant la demande sur la [page SWL actuelle du DARC](https://50ohm.de/swl/) ou auprès du président de l’association locale.
 
-Nach Erhalt der Urkunde sollte das neue DE-Kennzeichen dem Ortsverbandsvorsitzenden und dem QSL-Manager des Ortsverbandes mitgeteilt werden. Nur so können eingehende QSL-Karten zuverlässig zugeordnet werden. Auch Änderungen von Anschrift oder Ortsverband werden der DARC-Geschäftsstelle zeitnah gemeldet.
+Une fois le certificat reçu, le nouvel indicatif DE doit être communiqué au président de l’association locale et au responsable QSL de l’association. Cela permet d’assurer un classement fiable des cartes QSL entrantes. Les changements d’adresse ou d’association locale doivent également être signalés rapidement au secrétariat du DARC.
 
 <tip>
-Lehrgänge können die Anträge nach Absprache mit der Vergabestelle gesammelt vorbereiten. Dann lassen sich die Urkunden häufig gemeinsam überreichen.
+Les cours de formation peuvent préparer les demandes en accord avec le service de délivrance. Les certificats peuvent ainsi souvent être remis ensemble.
 </tip>
 
-Die QSL-Vermittlung verbindet die örtlichen QSL-Manager mit den Vermittlungsbüros anderer Amateurfunkverbände. Karten werden nach Präfixen vorsortiert; Rückantworten aus dem Ausland brauchen deshalb Geduld.
+La transmission QSL relie les responsables QSL locaux aux bureaux de liaison des autres associations de radioamateur. Les cartes sont pré-triées par préfixes ; les réponses en provenance de l’étranger nécessitent donc de la patience.

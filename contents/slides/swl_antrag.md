@@ -1,46 +1,49 @@
-# Der Antrag
+# La demande
 
-Das DE-Kennzeichen wird mit dem vorgesehenen Formular beantragt.
+L’indicatif DE s’obtient en remplissant le formulaire prévu à cet effet.
 
-Benötigt werden unter anderem:
+Sont notamment requis :
 
-- Name und Mitgliedsnummer
-- Ortsverband und DOK
-- gegebenenfalls das gewünschte Suffix
-- die Bestätigung über die bestandene Prüfung
+- le nom et le numéro de membre
+- l’association locale et le DOK
+- éventuellement le suffixe souhaité
+- la confirmation de la réussite à l’examen
 
 ---
 
-# Urkunde und Gebühr
+# Certificat et frais
 
-Nach der Bearbeitung erhältst du eine Urkunde mit deinem DE-Kennzeichen.
+Après traitement, tu reçois un certificat avec ton indicatif DE.
 
-Für die Vergabe wird derzeit eine Gebühr von **5 Euro** erhoben.
+Pour l’attribution, des frais de **5 euros** sont actuellement perçus.
+
 
 <note>
 
-Gebühren und Verfahren können sich ändern. Maßgeblich sind die jeweils aktuellen Informationen des DARC.
+Les frais et les procédures peuvent évoluer. Les informations en vigueur sont celles publiées par le DARC.
 
 </note>
 
 ---
 
-# Nach der Vergabe
+# Après l’attribution
 
-Informiere den Ortsverbandsvorsitzenden und den QSL-Manager über dein neues DE-Kennzeichen.
+Informe le président de ton association locale et le responsable QSL de ton nouvel indicatif DE.
 
-Änderungen deiner Anschrift oder des Ortsverbands meldest du der DARC-Geschäftsstelle.
+Toute modification de ton adresse ou de ton association locale doit être signalée au secrétariat du DARC.
+
 
 ---
 
-# QSL-Vermittlung
+# Échange de cartes QSL
 
-Mit deinem DE-Kennzeichen kannst du Empfangsberichte eindeutig kennzeichnen und über den DARC QSL-Karten austauschen.
+Avec ton indicatif DE, tu peux identifier clairement tes rapports de réception et échanger des cartes QSL via le service QSL du DARC.
 
-Für eine zuverlässige Zustellung sind ein korrektes Kennzeichen, der DOK und eine gut lesbare Karte besonders wichtig.
+Pour une transmission fiable, un indicatif correct, le DOK et une carte bien lisible sont particulièrement importants.
+
 
 <note>
 
-Bei Karten aus dem Ausland kann die Antwort mehrere Monate dauern.
+Pour les cartes en provenance de l’étranger, la réponse peut prendre plusieurs mois.
 
 </note>

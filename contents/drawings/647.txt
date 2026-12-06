@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Schaltplan in rechteckiger Leitungsführung mit einer Spannungsquelle links, einem Widerstand rechts und einem nach rechts zeigenden Pfeil im oberen Leiter.
+1) Description courte : Schéma électrique en forme de ligne rectangulaire avec une source de tension à gauche, une résistance à droite et une flèche pointant vers la droite dans le conducteur supérieur.
 
-2) Ausführliche Beschreibung: Der Schaltplan enthält einen geschlossenen Schaltkreis mit einer Spannungsquelle links (unten eine kurze, dickere Linie, oben eine längere, schmale Linie), einem Widerstand rechts und einem nach rechts zeigenden Pfeil im oberen horizontalen Leiter.
+2) Description détaillée : Le schéma électrique contient un circuit fermé avec une source de tension à gauche (en bas une ligne courte et épaisse, en haut une ligne plus longue et fine), une résistance à droite et une flèche pointant vers la droite dans le conducteur horizontal supérieur.

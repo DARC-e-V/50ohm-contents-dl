@@ -1,3 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Ein Diagramm zeigt eine Spule auf der linken Seite mit einem magnetischen Feld, das durch grüne Linien dargestellt ist. Die Spule ist mit einem Kondensator auf der rechten Seite verbunden. Die Verbindung erfolgt durch Leitungen, die eine rechteckige Schleife bilden. Der Buchstabe "H" steht innerhalb der Feldlinien.
+Un schéma montre une bobine sur le côté gauche avec un champ magnétique représenté par des lignes vertes. La bobine est reliée à un condensateur situé à droite. La connexion s'effectue par des conducteurs formant une boucle rectangulaire. La lettre « H » est placée à l'intérieur des lignes de champ.

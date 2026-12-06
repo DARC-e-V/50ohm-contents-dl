@@ -1,56 +1,54 @@
-%ARK: Grundhelvetisierung durchgeführt
-
 <left>
-[picture:589:n_dipol:Darstellung einer Dipol-Antenne]
+[picture:589:n_dipol:Représentation d’une antenne dipôle]
 </left>
 <right>
-* Grundform der Antenne
-* Besteht aus zwei Teilen, üblicherweise Drähte oder Metallstäbe
-* Je ein Leiter des Antennenkabels wird an ein Teil angeschlossen
+* Forme de base de l’antenne
+* Composée de deux éléments, généralement des fils ou des tiges métalliques
+* Un conducteur du câble d’antenne est relié à chaque élément
 </right>
 <note>
-Dipol (griechisch): Zweipol
+Dipôle (grec) : bipôle
 </note>
 
 ---
 
 <left>
-* In der Praxis wird häufig der Halbwellendipol verwendet
-* Ist eine halbe Wellenlänge lang
+* En pratique, on utilise souvent le dipôle demi-onde
+* Sa longueur totale correspond à une demi-longueur d’onde
 </left>
 <right>
 <fragment>
-Beispiel:
-* Wellenlänge von $\qty{10}{\meter}$
-* halbe Wellenlänge $\qty{5}{\meter}$
-* Jedes Teilstück des Dipols ca. $\qty{2,5}{\meter}$
+Exemple :
+* Longueur d’onde de $\qty{10}{\meter}$
+* demi-longueur d’onde $\qty{5}{\meter}$
+* Chaque élément du dipôle mesure environ $\qty{2,5}{\meter}$
 </fragment>
 </right>
 <note>
-* Weitere Varianten: Ganzwellendipol, verkürzter Dipol, asymmetrisch gespeister Dipol (Kabel nicht in der Mitte angeschlossen)
-* Verkürzungsfaktor kommen später dran 
+* Autres variantes : dipôle onde entière, dipôle raccourci, dipôle alimenté de manière asymétrique (câble non connecté au centre)
+* Le facteur de vélocité n’est abordé qu’au niveau de la classe E
 </note>
 
 ---
 
-## Abstrahlung
-* Dipol richtiger Länge $\rightarrow$ gute Abstrahlung/Aufnahme der Funkwelle
-* Auf höheren oder niedrigeren Frequenzen funktioniert er zunehmend schlechter
+## Émission
+* Dipôle de longueur adaptée → bonne émission/réception de l’onde radio
+* À des fréquences plus élevées ou plus basses, il fonctionne de moins en moins bien
 
 <note>
-Wie bei Instrumenten: Kontrabass (lange Saiten) für tiefe Töne, Geige (kurze Saiten) für hohe Töne. Bei Antennen genauso: lange Dipole für tiefe, kurze Dipole für hohe Frequenzen.
+Comme pour les instruments de musique : contrebasse (cordes longues) pour les sons graves, violon (cordes courtes) pour les sons aigus. Avec les antennes, c’est la même chose : dipôles longs pour les basses fréquences, dipôles courts pour les hautes fréquences.
 </note>
 
 ---
 [question:NG103]
 
 ---
-## Anpassung
+## Adaptation
 
-Dipol-Antenne auf die gewünschte Frequenz bringen durch gleichmäßiges Kürzen oder Verlängern
+Adapter l’antenne dipôle à la fréquence souhaitée en raccourcissant ou en allongeant uniformément ses éléments
 
-* Zu hohe Resonanzfrequenz: Beide Seiten gleichmäßig verlängern
-* Zu niedrige Resonanzfrequenz: Beide Seiten gleichmäßig verkürzen
+* Fréquence de résonance trop élevée : allonger uniformément les deux côtés
+* Fréquence de résonance trop basse : raccourcir uniformément les deux côtés
 
 ---
 [question:NG304]

@@ -1,38 +1,46 @@
-Mit einer *SWL-QSL-Karte* bittet ein Hörer eine gehörte Amateurfunkstation um Bestätigung seines Empfangsberichts. Die Abbildungen [ref:swl_qsl_beispiel1] und [ref:swl_qsl_beispiel2] zeigen Beispiele für die Gestaltung solcher Karten. Die Angaben müssen mit dem Logbuch der angeschriebenen Station übereinstimmen.
+Avec une *carte QSL SWL*, un auditeur demande à une station de service d’amateur entendue une confirmation de son rapport de réception. Les illustrations [ref:swl_qsl_beispiel1] et [ref:swl_qsl_beispiel2] montrent des exemples de conception de telles cartes. Les informations doivent correspondre au journal de bord de la station contactée.
 
-Eine SWL-QSL-Karte enthält mindestens:
+Une carte QSL SWL contient au minimum :
 
-* das Rufzeichen der gehörten und angeschriebenen Station (TO RADIO)
-* das Rufzeichen ihrer Gegenstation, häufig als *QSO with* oder *Working* (WKG) bezeichnet
-* Datum und Uhrzeit in UTC
-* Frequenz oder Band
-* Übertragungsverfahren
-* den Empfangsrapport
-* die eigene SWL-Nummer oder das DE-Kennzeichen
+
+* l’indicatif d’appel de la station entendue et contactée (TO RADIO)
+* l’indicatif d’appel de sa station correspondante, souvent indiqué sous *QSO with* ou *Working* (WKG)
+* la date et l’heure en UTC
+* la fréquence ou la bande
+* le mode de transmission
+* le rapport de réception
+* son propre numéro SWL ou son indicatif DE
 
 [question:BG105]
 
+
 <margin>
-[photo:347:swl_qsl_beispiel1:Beispiel für die Vorderseite einer SWL-QSL-Karte]
-[photo:348:swl_qsl_beispiel2:Beispiel für die Datenseite einer SWL-QSL-Karte]
+[photo:347:swl_qsl_beispiel1:Exemple de face avant d’une carte QSL SWL]
+[photo:348:swl_qsl_beispiel2:Exemple de page de données d’une carte QSL SWL]
 </margin>
 
-Die Uhrzeit muss korrekt in UTC umgerechnet werden. Nochmal zur Erinnerung: In Deutschland gilt im Winter UTC = MEZ minus 1 Stunde, im Sommer UTC = MESZ minus 2 Stunden.
+L’heure doit être correctement convertie en UTC. Rappel : en hiver en Allemagne, UTC = CET moins 1 heure, en été UTC = CEST moins 2 heures.
 
 [question:BG106]
 [question:BG107]
 [question:BG108]
 
-Für den direkten Postversand können Anschriften in internationalen Rufzeichenlisten, sogenannten Callbooks, oder im Internet gesucht werden.
+Pour un envoi postal direct, les adresses peuvent être recherchées dans des listes d’indicatifs internationales, appelées callbooks, ou sur Internet.
 
 [question:BG110]
 
-DARC-Mitglieder können QSL-Karten über die QSL-Vermittlung verschicken und empfangen. Ausgehende Karten werden im Ortsverband vorsortiert abgegeben. Eingehende Bestätigungen kommen auf demselben Weg zurück. Das kann bei Auslandskarten mehrere Monate dauern.
 
-Nach DARC- und IARU-Empfehlung hat eine QSL-Karte ungefähr das Format $\qty{9}{\centi\meter}$ mal $\qty{14}{\centi\meter}$ und besteht aus stabilem Karton. Eine übersichtliche, gut lesbare Datenseite ist wichtiger als eine aufwendige Gestaltung.
+Les membres du DARC peuvent envoyer et recevoir des cartes QSL via le service de transmission QSL. Les cartes à envoyer sont triées au niveau de la section locale avant d’être déposées. Les confirmations reçues reviennent par le même canal, ce qui peut prendre plusieurs mois pour les cartes internationales.
+
+
+Selon les recommandations du DARC et de l’IARU, une carte QSL mesure environ $\qty{9}{\centi\meter}$ sur $\qty{14}{\centi\meter}$ et est en carton rigide. Une page de données claire et lisible est plus importante qu’un design élaboré.
+
 
 <tip>
-Alle Informationen zu der QSL-Vermittlung sind auf der [Website des DARC](https://50ohm.de/qsl) zu finden. Dort gibt es auch Hinweise zur Gestaltung der eigenen QSL-Karte. 
 
-[Jetzt Mitglied im DARC werden!](https://50ohm.de/mw)
+Toutes les informations concernant le service de transmission QSL sont disponibles sur le [site web du DARC](https://50ohm.de/qsl). Vous y trouverez également des conseils pour concevoir votre propre carte QSL.
+
+
+[Devenir membre du DARC maintenant !](https://50ohm.de/mw)
+
 </tip>

@@ -1,29 +1,31 @@
-% Halbleiter II
+% Semi-conducteurs II
 % DF2DR 2024-08-19
 
-Der Grundstoff unserer modernen Welt sind Halbleitermaterialien. Grund genug, sich damit ein wenig eingehender zu beschäftigen. Halbleiter haben eine Kristallgitterstruktur, das heißt, ihre Atome sind periodisch angeordnet. 
+La matière première de notre monde moderne est constituée de matériaux semi-conducteurs. Une raison suffisante pour s'y intéresser de plus près. Les semi-conducteurs ont une structure cristalline, c'est-à-dire que leurs atomes sont disposés de manière périodique.
 
 <margin>
 [picture:854:a_silizium_halbleiter:Silizium Halbleiterkristall]
 </margin>
 
-Alle Halbleitermaterialien haben zwei Eigenschaften gemeinsam:
+Tous les matériaux semi-conducteurs partagent deux propriétés communes :
+
 
 ---
 
-Es existiert eine *Energiebandlücke*, die eine Folge der periodischen Struktur ist. Das bedeutet, dass Elektronen im Kristall bestimmte Energien nicht einnehmen können. Die höchste Energie, die an Atome gebundene Elektronen haben, nennen wir *Valenzbandenergie*. Da die Elektronen aber alle an Gitteratome gebunden sind, können sie nicht zum Stromfluss beitragen. Es gibt noch weitere Energiezustände, die die Elektronen erreichen können - sie liegen im *Leitungsband*, das um den Betrag der Bandlücke oberhalb der Valenzbandkante liegt. Elektronen im Leitungsband können zum Stromfluss beitragen, wenn wir eine Spannung an die Halbleiterprobe anlegen. Sie brauchen dazu eine Energie, die größer ist als die Energiebandlücke. Diese Energie können sie in Form von thermischer Energie aufnehmen, weshalb hochreine Halbleiter bei niedrigen Temperaturen sehr gute Isolatoren sind.
+Il existe une *bande interdite* (ou gap), qui résulte de la structure périodique. Cela signifie que les électrons dans le cristal ne peuvent pas occuper certaines énergies. L'énergie maximale que les électrons liés aux atomes peuvent avoir est appelée *énergie de la bande de valence*. Comme les électrons sont tous liés aux atomes du réseau, ils ne peuvent pas contribuer au flux de courant. Il existe d'autres états d'énergie que les électrons peuvent atteindre : ils se situent dans la *bande de conduction*, qui se trouve à une énergie supérieure à celle de la bande de valence, d'une valeur égale à la bande interdite. Les électrons dans la bande de conduction peuvent contribuer au flux de courant si une tension est appliquée à l'échantillon semi-conducteur. Pour cela, ils ont besoin d'une énergie supérieure à celle de la bande interdite. Ils peuvent l'absorber sous forme d'énergie thermique, c'est pourquoi les semi-conducteurs très purs sont d'excellents isolants à basse température.
 
 [question:AB104]
 
 <margin>
-Die Bandlückenenergie wird durch die chemische Zusammensetzung des Halbleiters bestimmt. Verglichen mit Si hat Ge eine deutlich kleinere, GaAs und InP eine etwas größere und GaN eine viel größere Bandlückenenergie.
+L'énergie de la bande interdite est déterminée par la composition chimique du semi-conducteur. Comparé au Si, le Ge possède une bande interdite nettement plus petite, le GaAs et l'InP une bande interdite légèrement plus grande, et le GaN une bande interdite bien plus grande.
 </margin>
 
-Silizium (Si) und Germanium (Ge) sind *Elementhalbleiter* (wie übrigens auch Diamant, der kristalliner Kohlenstoff ist). Es gibt aber auch chemische Verbindungen, die Halbleiter sind (*Verbindungshalbleiter*), wie Gallium-Arsenid (GaAs), Indium-Phosphid (InP) oder auch Gallium-Nitrid (GaN). 
+Le silicium (Si) et le germanium (Ge) sont des *semi-conducteurs élémentaires* (comme le diamant, qui est du carbone cristallin). Il existe également des composés chimiques qui sont des semi-conducteurs (*semi-conducteurs composés*), comme l'arséniure de gallium (GaAs), le phosphure d'indium (InP) ou encore le nitrure de gallium (GaN).
+
 
 ---
 
-Materialien mit Energiebandlücke werden nur dann als Halbleiter bezeichnet, wenn sie zusätzlich *dotierbar* sind. Ihre Leitfähigkeit kann durch gezielte Verunreinigung des hochreinen Halbleitermaterials in weiten Grenzen verändert werden. So hat Arsen (As), verglichen mit den Elementhalbleitern, ein Elektron mehr in der äußeren Elektronenschale. Dieses Elektron kann sehr einfach und mit wenig Energie zu einem freien Elektron im Leitungsband werden. So eine Dotierung nennen wir *n-Dotierung*.
+Les matériaux à bande interdite ne sont qualifiés de semi-conducteurs que s'ils sont en outre *dopables*. Leur conductivité peut être modifiée dans de larges limites par une contamination ciblée du matériau semi-conducteur très pur. Par exemple, l'arsenic (As) possède, comparé aux semi-conducteurs élémentaires, un électron de plus dans sa couche électronique externe. Cet électron peut devenir très facilement et avec peu d'énergie un électron libre dans la bande de conduction. Un tel dopage est appelé *dopage de type N*.
 
 <margin>
 [picture:855:a_n_dotierung:n-Dotierung]
@@ -31,15 +33,15 @@ Materialien mit Energiebandlücke werden nur dann als Halbleiter bezeichnet, wen
 
 ---
 
-Was aber passiert, wenn wir den Halbleiter mit einem Material verunreinigen, das in der äußeren Elektronenschale ein Elektron zu wenig hat? Eine solche Elektronenfehlstelle nennen wir ein *Loch*. Da das Atom vorher neutral war, hat die Elektronenfehlstelle eine positive Ladung. Die Löcher können sich ebenfalls im Kristall bewegen und zu einem Stromfluss beitragen. So eine Dotierung nennen wir *p-Dotierung*.
+Mais que se passe-t-il si nous contaminons le semi-conducteur avec un matériau qui possède un électron de moins dans sa couche électronique externe ? Un tel manque d'électron est appelé un *trou*. Comme l'atome était neutre auparavant, le manque d'électron porte une charge positive. Les trous peuvent également se déplacer dans le cristal et contribuer au flux de courant. Un tel dopage est appelé *dopage de type P*.
 
 <margin>
 [picture:856:a_p_dotierung:p-Dotierung]
 </margin>
 
-Zusammenfassend können wir feststellen:
-* Die n-Dotierung erzeugt im Halbleiter einen Elektronenüberschuss.
-* Die p-Dotierung erzeugt im Halbleiter einen Löcherüberschuss.
+En résumé, nous pouvons constater que :
+* Le dopage de type N produit un excès d'électrons dans le semi-conducteur.
+* Le dopage de type P produit un excès de trous dans le semi-conducteur.
 
 [question:AB105]
 [question:AB106]
@@ -47,9 +49,10 @@ Zusammenfassend können wir feststellen:
 
 ---
 
-Kombiniert man in einem Kristall, aber räumlich getrennt, p-dotierte und n-dotierte Zonnen, so findet in der Kontaktebene ein Ladungsträger-Austausch statt: Elektronen bewegen sich aus dem n-dotierten Gebiet in Richtung p-dotiertes Gebiet, Löcher bewegen sind aus dem p-dotierten Gebiet in Richtung n-dotiertes Gebiet. Diese Ladungsträgerbewegung, die durch die Dichteunterschiede von Elektronen und Löchern hervorgerufen wird, nennen wir Diffusionsstrom.
+Si l'on combine, dans un cristal mais séparées spatialement, des zones dopées de type P et de type N, un échange de porteurs de charge se produit au niveau du contact : les électrons se déplacent de la zone dopée de type N vers la zone dopée de type P, et les trous de la zone dopée de type P vers la zone dopée de type N. Ce mouvement de porteurs de charge, provoqué par les différences de densité d'électrons et de trous, est appelé courant de diffusion.
 
-Diese Ladungstrennung erzeugt andererseits ein elektrisches Feld mit entgegengesetzter Wirkung, das zu einem Feldstrom führt. Im Gleichgewicht (ohne von außen angelegte Spannung) halten sich die Wirkungen von Diffusion und elektrischem Feld gerade die Waage. Zwischen den p- und n-Zonen entsteht ein Gebiet ohne freie Ladungsträger, die man als *Verarmungszone* oder *Sperrschicht* bezeichnet. Eine solche Struktur stellt eine *pn-Diode* dar.
+
+Cette séparation de charge génère par ailleurs un champ électrique qui s'oppose à ce mouvement et entraîne un courant de champ. À l'équilibre (sans tension appliquée de l'extérieur), les effets du courant de diffusion et du champ électrique s'équilibrent. Entre les zones P et N se forme une région sans porteurs de charge libres, appelée *zone d'appauvrissement* ou *couche de blocage*. Une telle structure constitue une *diode PN*.
 
 [question:AB108]
 
@@ -59,7 +62,7 @@ Diese Ladungstrennung erzeugt andererseits ein elektrisches Feld mit entgegenges
 
 ---
 
-Jetzt legen wir von außen eine Spannung an, die an dem p-Gebiet (*Anode*) positiver ist als am n-Gebiet (*Kathode*). Die positive Elektrode zieht über die Verarmungszone hinweg Elektronen an und die negative Elektrode Löcher. Die Verarmungszone wird abgebaut, es kommt zu einem Stromfluss. Dies stellt den Betrieb in *Durchlassrichtung* dar.
+Maintenant, appliquons une tension de l'extérieur, positive au niveau de la zone P (*anode*) et négative au niveau de la zone N (*cathode*). L'électrode positive attire les électrons à travers la zone d'appauvrissement, et l'électrode négative attire les trous. La zone d'appauvrissement se réduit, ce qui permet un flux de courant. C'est le fonctionnement en *sens direct*.
 
 <margin>
 [picture:956:a_pn_uebergang_mit_spannung:PN-Übergang mit externer Spannung]
@@ -69,11 +72,10 @@ Jetzt legen wir von außen eine Spannung an, die an dem p-Gebiet (*Anode*) posit
 
 ---
 
-Drehen wir die Spannung nun um, weitet sich die Verarmungszone aus, der Stromfluss kommt zum Erliegen. Dies ist der *Sperrbetrieb* der Diode.
+Si nous inversons la tension, la zone d'appauvrissement s'élargit et le flux de courant s'interrompt. C'est le *mode bloqué* de la diode.
 
 <margin>
 [picture:957:a_pn_uebergang_mit_spannung:PN-Übergang mit externer Spannung]
 </margin>
-
 
 [question:AB109]

@@ -1,11 +1,11 @@
-## Frequenzmodulation
+## Modulation de fréquence
 <left>
-* Konstante Amplitude
-* Veränderliche Frequenz
-* Relativ unempfindlich gegenüber Amplitudenstörungen (z.B. Motorfahrzeug, Blitze)
+* Amplitude constante
+* Fréquence variable
+* Peu sensible aux perturbations d'amplitude (ex. : véhicules, éclairs)
 </left>
 <right>
-[picture:301:e_fm:Frequenzmodulation]
+[picture:301:e_fm:Modulation de fréquence]
 </right>
 
 ---
@@ -16,13 +16,13 @@
 [question:EE303]
 ---
 
-## Frequenzhub
+## Excursion de fréquence porteuse
 <left>
-* Lautstärkeinformation wird bei FM durch *Trägerfrequenzauslenkung* (Frequenzhub) übertragen
-* Lautes NF-Signal $\rightarrow$ größerer Hub $\rightarrow$ höhere Bandbreite
+* L'information audio est transmise par une *déviation de la fréquence porteuse* (excursion de fréquence)
+* Signal BF fort → excursion plus grande → bande passante plus large
 </left>
 <right>
-[picture:827:e_frequenzmodulation_frequenzhub:Trägerauslenkung bei Frequenzmodulation]
+[picture:827:e_frequenzmodulation_frequenzhub:Déviation de la porteuse en modulation de fréquence]
 </right>
 
 ---
@@ -32,9 +32,9 @@
 ---
 
 ## Modulation
-* Zur Einschränkung der Bandbreite wird das Mikrofonsignal in der Amplitude begrenzt
-* Dieses Signal wird auf den Träger mittels FM aufmoduliert
-* Der Frequenzhub kann dabei fest sein oder einstellbar mittels eines Hub-Reglers
+* Pour limiter la bande passante, le signal du microphone est limité en amplitude
+* Ce signal est ensuite modulé sur la porteuse via la FM
+* L'excursion de fréquence peut être fixe ou réglable à l'aide d'un régulateur d'excursion
 
 ---
 [question:EE305]

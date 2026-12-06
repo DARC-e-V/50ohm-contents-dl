@@ -1,22 +1,22 @@
-%ARK: Grundhelvetisierung durchgeführt
+## Trafic radio de formation
 
-## Ausbildungsfunkbetrieb mit Sprecherlaubnis des BAKOM
+Il existe une exception permettant à des non-radioamateurs d’émettre sur les fréquences du radioamateurisme à des fins de formation.
 
-Funkamateurclubs können im Rahmen von Ausbildungskursen und und speziellen Events auf Gesuch hin vom BAKOM eine zeitlich befristete "Sprecherlaubnis" erhalten.
-Damit (und nur damit) dürfen auch Nicht-Funkamateure, also Personen ohne eigene Amateurfunkkonzession, unter Anleitung und Aufsicht eines konzessionierten Funkamateurs auf Amateurfunkfrequenzen senden.
+Sous la direction immédiate et la supervision d’un radioamateur titulaire d’une licence de classe E ou A.
 
 ---
 [question:VD303]
 
 ---
 
-### Abwicklung Ausbildungsfunkbetrieb
+### Déroulement du trafic radio de formation
 
-* Der Auszubildende benutzt das Rufzeichen des Ausbildners und hängt den Zusatz Operator <Name> an
-* Komplett: "HB9HSLU Operator Kevin"
+* L’apprenant utilise l’indicatif d’appel de l’instructeur et ajoute le suffixe « /T » : DG2RON/T
+* Le T se prononce Trainee
+* En entier : « DG2RON Trainee »
 
 <note>
-* Ausgesprochen: HB9HSLU Operator Kevin
+* Prononciation : DG2RON Trainee
 </note>
 
 ---

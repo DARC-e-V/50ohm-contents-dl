@@ -1,70 +1,70 @@
-NUR DOKUMENTATIONSPFLICHT
-Titel ändern
-Texte sinngemäss übernehmen
+OBLIGATION DE DOCUMENTATION UNIQUEMENT
+Modifier le titre
+Reprendre les textes dans leur sens
 
 
-Bevor wir auf die Strahlungsleistung eingegangen sind, haben wir besprochen, dass der Nachweis der Einhaltung der Personenschutzgrenzwerte erst dann erforderlich ist, wenn eine bestimmte Strahlungsleistung erreicht wird. Da wir jetzt wissen, was EIRP bedeutet, können wir diese jetzt auch beziffern: Für ortsfeste Amateurfunkstellen muss das Nachweisverfahren nur dann durchgeführt werden, wenn die Sendeanlage eine Strahlungsleistung von $\qty{10}{\watt}$ EIRP oder höher erreicht.
+Avant d’aborder la puissance rayonnée, nous avons expliqué qu’il n’est nécessaire de prouver le respect des valeurs limites de protection des personnes que si une certaine puissance rayonnée est atteinte. Maintenant que nous savons ce que signifie l’EIRP, nous pouvons aussi le quantifier : pour les installations de radioamateur fixes, la procédure de preuve n’est requise que si l’installation d’émission atteint une puissance rayonnée de $\qty{10}{\watt}$ EIRP ou plus.
 
 [question:VE508]
 [question:VE507]
 
 ---
 
-% Da für Klasse N die Strahlungsleistung ohnehin auf $\qty{10}{\watt}$ EIRP beschränkt ist, spielt das Nachweisverfahren eigentlich erst für Inhaber der Klassen E und A eine praktische Rolle. Da aber der Bereich Vorschriften auch in Klasse N bereits komplett geprüft wird, können wir es in keinem Fall vermeiden, uns mit den folgenden Fragen zum Nachweisverfahren zu beschäftigen.
+% Puisque pour la classe N, la puissance rayonnée est de toute façon limitée à $\qty{10}{\watt}$ EIRP, la procédure de preuve ne joue en pratique un rôle que pour les détenteurs des classes E et A. Cependant, comme la section « Règlements » est déjà entièrement examinée dans la classe N, nous ne pouvons éviter de nous pencher sur les questions suivantes concernant la procédure de preuve.
 
 <indepth>
-*Spitzfindig* betrachtet muss man darauf hinweisen, dass Funkamateure der Klasse N berechtigt sind, Sendeanlagen mit bis zu $\qty{10}{\watt}$ EIRP zu betreiben und der Nachweis der Einhaltung der Personenschutzgrenzwerte bereits ab $\qty{10}{\watt}$ EIRP erforderlich ist. Würde man also eine Sendeanlage mit genau $\qty{10}{\watt}$ EIRP betreiben, wäre man verpflichtet, den Nachweis gegenüber der Behörde zu führen. In der Praxis sollte man den Maximalwert aber ohnehin nicht ausreizen, sondern zumindest geringfügig darunterbleiben. Dann vermeidet man, die zulässige Strahlungsleistung durch Messfehler oder andere Ungenauigkeiten versehentlich zu überschreiten. Zugleich besteht dann auch keine Pflicht, das Nachweisverfahren durchzuführen.
+*À la lettre*, il faut préciser que les radioamateurs de classe N sont autorisés à utiliser des installations d’émission jusqu’à $\qty{10}{\watt}$ EIRP et que la preuve du respect des valeurs limites de protection des personnes est déjà requise à partir de $\qty{10}{\watt}$ EIRP. Si l’on exploitait une installation d’émission avec exactement $\qty{10}{\watt}$ EIRP, on serait donc tenu de fournir cette preuve à l’autorité. En pratique, il est toutefois recommandé de ne pas exploiter la valeur maximale, mais de rester légèrement en dessous. Cela permet d’éviter de dépasser accidentellement la puissance rayonnée admissible en raison d’erreurs de mesure ou d’autres imprécisions. Par ailleurs, aucune obligation de fournir la preuve ne s’applique alors.
 </indepth>
 
 ---
 
 <margin>
-[photo:79:n_Deckblatt_Anleitung:Deckblatt der Anleitung]
+[photo:79:n_Deckblatt_Anleitung:Page de couverture du guide]
 </margin>
 
-Die Anzeige über die Einhaltung der Personenschutzgrenzwerte für eine Amateurfunkstelle mit mehr als $\qty{10}{\watt}$ EIRP im Rahmen des Nachweisverfahrens zur Begrenzung elektromagnetischer Felder (BEMFV) ist bereits vor Aufnahme des Betriebs der Amateurfunkanlage bei der zuständigen Außenstelle der BNetzA einzureichen.
+La déclaration de conformité aux valeurs limites de protection des personnes pour une installation de radioamateur de plus de $\qty{10}{\watt}$ EIRP dans le cadre de la procédure de preuve de limitation des champs électromagnétiques (BEMFV) doit être soumise à l’antenne compétente de la BNetzA avant la mise en service de l’installation de radioamateur.
 
 <tip>
-Die zuständige Außenstelle kann auf der [Webseite der Bundesnetzagentur](https://50ohm.de/so) ermittelt werden.
+L’antenne compétente peut être déterminée sur le [site web de l’Agence fédérale des réseaux](https://50ohm.de/so).
 </tip>
 
-Wichtiger Kern des Nachweisverfahrens ist die Berechnung des sogenannten *Personenschutz-Sicherheitsabstands*, der auch als *standortbezogener Sicherheitsabstand* bezeichnet wird. Das ist der Abstand um eine Antenne herum, in dem die Grenzwerte zum Schutz von Personen *nicht* eingehalten werden. Es muss sichergestellt werden, dass sich während des Sendebetriebs keine unbefugten Personen in diesem Bereich aufhalten. Dies wird grundsätzlich dann angenommen, wenn sich dieser Bereich komplett auf dem eigenen Grundstück, im sogenannten *kontrollierbaren Bereich*, befindet.
+L’élément central de la procédure de preuve est le calcul de la *distance de sécurité pour la protection des personnes*, également appelée *distance de sécurité liée au site*. Il s’agit de la zone autour d’une antenne dans laquelle les valeurs limites de protection des personnes ne sont *pas* respectées. Il doit être garanti qu’aucune personne non autorisée ne se trouve dans cette zone pendant l’émission. Cela est généralement considéré comme acquis si cette zone se situe entièrement sur sa propre propriété, dans la *zone contrôlable*.
 
-Außer der Anzeige, die aus einigen Formblättern besteht, ist eine *nachvollziehbare* zeichnerische Darstellung des standortbezogenen Sicherheitsabstands und des vom Betreiber der Amateurfunkstelle kontrollierbaren Bereiches beizufügen. Für das Erstellen der Anzeige stellt die BNetzA eine Anleitung zum Download bereit.
+Outre la déclaration, composée de plusieurs formulaires, une représentation *compréhensible* de la distance de sécurité liée au site et de la zone contrôlable par l’exploitant de l’installation de radioamateur doit être jointe. Pour établir la déclaration, l’Agence fédérale des réseaux met à disposition un guide à télécharger.
 
 [question:VE509]
 
 ---
 
 <tip>
-Das Schlüsselwort für die richtige Antwort ist bei dieser und der nächsten Frage jeweils der Begriff "nachvollziehbar".
+Le mot-clé pour la bonne réponse dans cette question et la suivante est à chaque fois le terme « compréhensible ».
 </tip>
 
 [question:VE512]
 [question:VN021]
 
-Es müssen weitere technische Unterlagen erstellt werden, z. B. eine *nachvollziehbare* Dokumentation über die Einhaltung der Anforderungen, Antennendiagramme, Lagepläne, Bauzeichnung oder Skizze mit Bemaßung. Diese sind allerdings nicht mit der Anzeige einzureichen, sondern an der Amateurfunkstation bereitzuhalten und auf Verlangen der Bundesnetzagentur vorzulegen.
+D’autres documents techniques doivent être établis, par exemple une documentation *compréhensible* sur le respect des exigences, des diagrammes d’antenne, des plans de situation, des plans de construction ou des croquis cotés. Ceux-ci ne doivent pas être joints à la déclaration, mais doivent être conservés à la station de radioamateur et présentés sur demande de l’Agence fédérale des réseaux.
 
 [question:VE513]
 [question:VD107]
 
-Alle erstellten Unterlagen müssen regelmäßig auf Aktualität geprüft werden. Wenn an der Amateurfunkanlage etwas so verändert wurde, dass sie nicht mehr den bisherigen Gegebenheiten entspricht, muss eine neue Anzeige eingereicht werden. Das trifft z. B. bei Aufbau eines weiteren Antennenmastes zu oder wenn durch einen Antennenwechsel oder höhere Sendeleistung ein größerer Abstand als bisher erforderlich wird.
+Tous les documents établis doivent être régulièrement vérifiés pour s’assurer qu’ils sont à jour. Si des modifications sont apportées à l’installation de radioamateur de telle sorte qu’elle ne correspond plus aux conditions précédentes, une nouvelle déclaration doit être soumise. Cela s’applique par exemple lors de l’installation d’un nouveau mât d’antenne ou si un changement d’antenne ou une puissance d’émission plus élevée nécessite une distance plus grande qu’auparavant.
 
 [question:VE514]
 [question:VE510]
 
 ---
 
-Die Einhaltung der Grenzwerte und der sich ergebende Sicherheitsabstand für Personen ist entweder durch Berechnungen oder durch Feldstärkemessungen nachzuweisen und nachvollziehbar zu dokumentieren. Die Berechnung darf mit dem vereinfachten Bewertungsverfahren, per Fern- oder Nahfeldberechnung sowie mit der von der Bundesnetzagentur herausgegebenen Software "[Watt Wächter](https://50ohm.de/ww)" erfolgen. Die Berechnungsverfahren sind in einem bei der Behörde zum Download erhältlichen Dokument beschrieben.
+Le respect des valeurs limites et la distance de sécurité qui en découle pour les personnes doivent être prouvés et documentés de manière compréhensible, soit par des calculs, soit par des mesures de champ. Le calcul peut être effectué à l’aide de la procédure d’évaluation simplifiée, par calcul en champ proche ou lointain, ou avec le logiciel « [Watt Wächter](https://50ohm.de/ww) » publié par l’Agence fédérale des réseaux. Les méthodes de calcul sont décrites dans un document téléchargeable sur le site de l’autorité.
 
 <margin>
-[photo:80:n_Bewertungsverfahren:In diesem Dokument sind die Bewertungsverfahren beschrieben.]
+[photo:80:n_Bewertungsverfahren:Ce document décrit les procédures d’évaluation.]
 </margin>
 
 [question:VE506]
 [question:VE515]
 
-Manchmal senden Funkamateure auf mehreren Frequenzen gleichzeitig. Bei der Berechnung des Personenschutzabstands müssen deshalb alle zeitgleichen Aussendungen einer ortsfesten Amateurfunkstelle berücksichtigt werden. Wird dabei mit mehr als einer Antenne gleichzeitig gesendet, so müssen alle Antennen für den Personenschutzabstand zusammen betrachtet werden. Das ist immer dann der Fall, wenn sich die jeweiligen Sicherheitsabstände überschneiden.
+Parfois, les radioamateurs émettent simultanément sur plusieurs fréquences. Lors du calcul de la distance de sécurité pour la protection des personnes, il faut donc prendre en compte toutes les émissions simultanées d’une installation de radioamateur fixe. Si l’on émet simultanément avec plusieurs antennes, il faut considérer l’ensemble des antennes pour la distance de sécurité pour la protection des personnes. Cela s’applique chaque fois que les distances de sécurité respectives se chevauchent.
 
 [question:VE516]
 [question:VE517]

@@ -1,7 +1,7 @@
-### Netzgerät
+### Bloc d’alimentation
 
-* Die für uns Funkamateure wichtigste Spannungsquelle ist, neben Batterien, das Netzgerät. Es wird über das Stromnetz mit $\qty{230}{\volt}$ Wechselspannung versorgt und erzeugt eine Gleichspannung von $\qty{13,8}{\volt}$. Damit lassen sich Funkgeräte und Zubehör versorgen.
-* Wichtig ist, dass die Ausgangsspannung bei Last konstant bleibt.
+* La source de tension la plus importante pour nous radioamateurs, en plus des batteries, est le bloc d’alimentation. Il est alimenté par le réseau électrique en tension alternative de $\qty{230}{\volt}$ et génère une tension continue de $\qty{13,8}{\volt}$. Cela permet d’alimenter les émetteurs-récepteurs et les accessoires.
+* Il est important que la tension de sortie reste constante sous charge.
 
 ---
 
@@ -9,23 +9,24 @@
 
 ---
 
-### Elektrische Sicherheit
+### Sécurité électrique
 
-Bei Netzgeräten, besonders mit einem Metallgehäuse, ist ein normgerechter Anschluss an das Stromnetz wichtig. Der Schutzleiter (grün/gelb) hat dabei die Aufgabe im Fehlerfall die Spannung zur "Erde" abzuleiten und damit die Haussicherung auszulösen, damit keine gefährliche Spannung am Metallgehäuse anliegt. Bei einer 3-adrigen Leitung sind die Adernkennfarben wie folgt festgelegt:
+Pour les blocs d’alimentation, en particulier ceux avec un boîtier métallique, un branchement conforme aux normes au réseau électrique est essentiel. Le conducteur de protection (vert/jaune) a pour rôle, en cas de défaut, de dériver la tension vers la « terre » et de déclencher ainsi le disjoncteur différentiel afin qu’aucune tension dangereuse ne s’applique sur le boîtier métallique. Pour un câble à 3 conducteurs, les couleurs de repérage des conducteurs sont définies comme suit :
 
 ---
-### Aderfarben
+
+### Couleurs des conducteurs
 
 <left>
-* Außenleiter (L) $\rightarrow$ braun
-* Neutralleiter (N) $\rightarrow$ blau
-* Schutzleiter (PE) $\rightarrow$ grün/gelb
+* Conducteur de phase (L) $\rightarrow$ brun
+* Conducteur neutre (N) $\rightarrow$ bleu
+* Conducteur de protection (PE) $\rightarrow$ vert/jaune
 </left>
 <right>
-[picture:791:e_NYM_Aderfarben:Aderfarben einer 3-adrigen Leitung]
+[picture:791:e_NYM_Aderfarben:Couleurs des conducteurs d’un câble à 3 conducteurs]
 </right>
 <note>
-Nicht drauf verlassen, sondern messen!
+Ne pas s’y fier aveuglément, mais mesurer !
 </note>
 
 ---

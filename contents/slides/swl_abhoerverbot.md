@@ -1,15 +1,15 @@
-# Was darfst du hören?
+# Que peux-tu écouter ?
 
-Du darfst Funksendungen empfangen, die bestimmt sind für:
+Tu es autorisé à recevoir les émissions radio qui sont destinées à :
 
-- dich als Betreiber der Funkanlage
-- Funkamateure
-- die Allgemeinheit
-- einen unbestimmten Personenkreis
+- toi en tant qu’exploitant de l’installation radio
+- les radioamateurs
+- le grand public
+- un public indéterminé
 
 <note>
 
-Die rechtliche Grundlage ist § 5 TDDDG.
+La base légale est l’article 5 du TDDDG.
 
 </note>
 
@@ -17,41 +17,47 @@ Die rechtliche Grundlage ist § 5 TDDDG.
 
 [question:SWL001]
 
+
 ---
 
-# Nicht für dich bestimmt
+# Non destiné à toi
 
-Nachrichten, die weder für Funkamateure noch für die Allgemeinheit oder einen unbestimmten Personenkreis bestimmt sind, darfst du nicht gezielt empfangen.
+Tu n’es pas autorisé à recevoir intentionnellement des messages qui ne sont ni destinés aux radioamateurs, ni au grand public, ni à un public indéterminé.
 
-Auch das Verwerten oder Weitergeben solcher Nachrichten ist unzulässig.
+Il est également interdit d’exploiter ou de transmettre de tels messages.
+
 
 ---
 
 [question:SWL002]
 
+
 ---
 
-# Versehentlich mitgehört?
+# Entendu par accident ?
 
-Hast du eine nicht für dich bestimmte Nachricht unbeabsichtigt empfangen, gilt:
+Si tu as reçu par inadvertance un message non destiné à toi, les règles suivantes s’appliquent :
 
-- Inhalt geheim halten
-- auch die Tatsache des Empfangs nicht weitergeben
 
-Ausnahmen gelten insbesondere bei Notrufen und Katastrophenfällen.
+- Garder le contenu secret
+- Ne pas divulguer non plus le fait même de la réception
+
+Des exceptions s’appliquent notamment en cas d’appels de détresse et de situations de catastrophe.
+
 
 ---
 
 [question:SWL003]
 
+
 ---
 
-# Sicher auf der richtigen Seite
+# Rester du bon côté
 
-Konzentriere dich beim Empfang auf:
+Concentre-toi lors de la réception sur :
 
-- Amateurfunkverkehr
-- Rundfunkaussendungen
-- andere ausdrücklich öffentliche Signale
+- le trafic radioamateur
+- les émissions de radiodiffusion
+- d’autres signaux expressément publics
 
-Private oder nichtöffentliche Nachrichten werden weder aufgezeichnet noch weitererzählt.
+Les messages privés ou non publics ne sont ni enregistrés ni transmis.

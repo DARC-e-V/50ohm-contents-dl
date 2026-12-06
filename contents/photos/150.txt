@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Frontansicht eines Frequenzzählers mit leuchtend grünem 7‑Segment‑Display und der Anzeige „029.6000“, mehreren Drehknöpfen, Tastern und BNC‑Anschlüssen.	
+1) Description brève : Vue de face d'un compteur de fréquence avec un affichage vert vif à 7 segments affichant « 029.6000 », plusieurs boutons rotatifs, des touches et des connecteurs BNC.
 
-2) Ausführliche Beschreibung: Das Foto zeigt die Frontansicht eines Frequenzzählers mit Metallgehäuse mit Lüftungsschlitzen oben. Die Frontplatte ist schwarz mit weißer Beschriftung und rundum von einem grünen Rahmen eingefasst. Es gibt mehrere Drucktasten und Drehknöpfe. Oben rechts gibt es ein grünes 7-Segment-Display mit der Anzeige „029.6000“.
+2) Description détaillée : La photo montre la face avant d'un compteur de fréquence avec un boîtier métallique doté de fentes de ventilation en haut. La plaque frontale est noire avec des inscriptions blanches et bordée d'un cadre vert. Plusieurs boutons-poussoirs et boutons rotatifs sont présents. En haut à droite se trouve un affichage à 7 segments vert affichant « 029.6000 ».

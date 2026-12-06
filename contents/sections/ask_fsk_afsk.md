@@ -1,21 +1,21 @@
-Genauso wie es verschiedene analoge Modulationsverfahren (z. B. FM, AM, SSB) gibt, gibt es auch verschiedene digitale Modulationsverfahren. Die grundlegenden Möglichkeiten, ein Signal zu modulieren, also auf einen Hochfrequenzträger aufzuprägen, sind dieselben: Veränderung der Amplitude, der Frequenz oder der Phase des Trägers.
+Tout comme il existe différents procédés de modulation analogiques (par exemple FM, AM, BLU), il existe également différents procédés de modulation numériques. Les possibilités fondamentales de moduler un signal, c'est-à-dire de l'imprimer sur une porteuse haute fréquence, sont les mêmes : modification de l'amplitude, de la fréquence ou de la phase de la porteuse.
 
-Bei der Amplitudenumtastung (Amplitude Shift Keying, ASK) wird im einfachsten Fall zwischen zwei Amplituden gewechselt. Dabei kann eine kleine Amplitude für ein Bit mit dem Wert $\num{0}$ und eine große Amplitude für ein Bit mit dem Wert $\num{1}$ stehen, wie in Abbildung [ref:e_ask] dargestellt. Es kann aber auch genau andersherum sein. Oftmals, beispielsweise bei CW, wird einfach zwischen aus- und eingeschaltetem Träger unterschieden. Dieser Sonderfall der ASK wird als On-Off-Keying (OOK) bezeichnet. Später zeigen wir noch Verfahren, bei denen zwischen mehr als zwei verschiedenen Amplituden umgeschaltet wird.
+Dans le cas de la modulation par déplacement d'amplitude (Amplitude Shift Keying, ASK), on bascule dans le cas le plus simple entre deux amplitudes. Une petite amplitude peut représenter un bit de valeur $\num{0}$ et une grande amplitude un bit de valeur $\num{1}$, comme illustré dans la figure [ref:e_ask]. Cela peut également être l'inverse. Souvent, par exemple dans le cas du CW, on distingue simplement entre porteuse éteinte et allumée. Ce cas particulier de l'ASK est appelé On-Off-Keying (OOK). Plus tard, nous présenterons des procédés où l'on bascule entre plus de deux amplitudes différentes.
 
 [question:EE406]
 
 <margin>
-[picture:700:e_ask:Amplitudenumtastung (Amplitude-shift Keying)]
+[picture:700:e_ask:Modulation par déplacement d'amplitude (Amplitude-shift Keying)]
 </margin>
 
 ---
 
-Bei der Frequenzumtastung (Frequency Shift Keying, FSK) wechselt der Sender anstelle der Amplituden zwischen bestimmten Frequenzen, wie in Abbildung [ref:e_fsk] dargestellt.
+Dans le cas de la modulation par déplacement de fréquence (Frequency Shift Keying, FSK), l'émetteur bascule entre certaines fréquences au lieu des amplitudes, comme illustré dans la figure [ref:e_fsk].
 
 <margin>
-[picture:703:e_fsk:Frequenzumtastung (Frequency-shift Keying)]
+[picture:703:e_fsk:Modulation par déplacement de fréquence (Frequency-shift Keying)]
 </margin>
-  
-Die festgelegten Amplituden und Frequenzen zwischen denen umgeschaltet wird, werden als "Symbole" bezeichnet.
+
+Les amplitudes et fréquences fixes entre lesquelles on bascule sont appelées « symboles ».
 
 [question:EE407]

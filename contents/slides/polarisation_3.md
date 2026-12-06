@@ -1,16 +1,14 @@
-%ARK: Grundhelvetisierung kontrolliert
+--- style=« font-size: 0.7em; »
 
---- style="font-size: 0.7em;"
+### Polarisation circulaire
 
-### Zirkulare Polarisation
+[picture:935:a_polarisation_rechts_zirkular:Polarisation circulaire droite]
 
-[picture:935:a_polarisation_rechts_zirkular:Rechtshändige zirkulare Polarisation]
-
-* Wird primär im VHF-Bereich und höheren Frequenzen eingesetzt  
-* Kurzwellenantennen in zirkularer Polarisation sind bei niedrigen Frequenzen unpraktisch
-* In der Satelliten- und Weltraumkommunikation:
-* Mechanische Antennendrehung spielt keine Rolle
-* Verlustfreie Übertragung trotz wechselnder Ausrichtung
+* Utilisée principalement dans la gamme VHF et aux fréquences plus élevées
+* Les antennes HF en polarisation circulaire sont peu pratiques aux basses fréquences
+* Dans les communications par satellite et spatiales :
+* La rotation mécanique de l'antenne n'a pas d'importance
+* Transmission sans perte malgré l'orientation changeante
 
 ---
 

@@ -1,18 +1,16 @@
-%ARK: Grundhelvetisierung durchgeführt
-
-* Drei weitere grundlegende Bauteile
-* Funktionsweise ist Stoff für HB3 und HB9
-* Für die Prüfung: Schaltzeichen erkennen
+* Trois autres composants de base
+* Leur fonctionnement relève du programme de la classe E et A
+* Pour l’examen : reconnaître les symboles de circuit
 
 ---
-## Kondensator
+## Condensateur
 
 <left>
-* Speichert eine kleine Menge Energie
-* Besteht oft aus zwei parallelen Platten
+* Stocke une petite quantité d’énergie
+* Se compose souvent de deux plaques parallèles
 </left>
 <right>
-[photo:206:n_bauelemente_kondensator:Schaltzeichen und Bauformen von Kondensatoren]
+[photo:206:n_bauelemente_kondensator:Symboles de circuit et formes de construction des condensateurs]
 </right>
 
 ---
@@ -20,15 +18,15 @@
 [question:NC201]
 
 ---
-## Spule
+## Bobine
 
 <left>
-* Speichert auch eine kleine Menge Energie
-* Funktioniert technisch aber komplett anders als der Kondensator
-* Besteht in den einfachen Fällen aus einem aufgewickelten Draht
+* Stocke également une petite quantité d’énergie
+* Fonctionne cependant techniquement de manière totalement différente du condensateur
+* Se compose dans les cas simples d’un fil enroulé
 </left>
 <right>
-[photo:207:n_bauelemente_spule:Schaltzeichen und Bauformen von Spulen]
+[photo:207:n_bauelemente_spule:Symboles de circuit et formes de construction des bobines]
 </right>
 
 ---
@@ -39,15 +37,17 @@
 ## Transistor
 
 <left>
-* Je nach Beschaltung
-  * Elektrischer Schalter
-  * Verstärker
-* Hat drei Anschlüsse
+* Selon le câblage
+  * Interrupteur électrique
+  * Amplificateur
+* Possède trois connexions
 </left>
 <right>
-[photo:208:n_bauelemente_transistor:Schaltzeichen und Bauformen von Transistoren]
+[photo:208:n_bauelemente_transistor:Symboles de circuit et formes de construction des transistors]
 </right>
 <note>
+En classe N, aucun autre composant ne possède trois connexions
+</note>
 
 ---
 
@@ -57,11 +57,11 @@
 ## Masse
 
 <left>
-* Bezugspunkt für Spannungen in einer Schaltung, z.B. das Gehäuse
-* Nicht zu verwechseln mit der Erdung
+* Point de référence pour les tensions dans un circuit, par exemple le boîtier
+* À ne pas confondre avec la mise à la terre
 </left>
 <right>
-[picture:545:n_bauelemente_masse:Schaltzeichen Masse]
+[picture:545:n_bauelemente_masse:Symbole de circuit Masse]
 </right>
 
 ---
@@ -69,8 +69,8 @@
 
 ---
 
-## Übersicht
+## Récapitulatif
 
-Alle bisher kennengelernten Schaltzeichen im Überblick
+Tous les symboles de circuit appris jusqu’à présent en un coup d’œil
 
-[picture:694:n_bauelemente_bauteile:Elektrische Bauteile, Messgeräte und ihre Schaltzeichen]
+[picture:694:n_bauelemente_bauteile:Composants électriques, appareils de mesure et leurs symboles de circuit]

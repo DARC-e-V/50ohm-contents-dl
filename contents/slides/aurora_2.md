@@ -1,21 +1,21 @@
-## Auftreten von Aurora
+## Apparition des aurores boréales
 
 <left>
-[photo:217:e_aurora:Aurora am Notfunk Ausbildungswochenende im Mai 2024]
+[photo:217:e_aurora:Aurore lors du week-end de formation radio d'urgence en mai 2024]
 </left>
 <right>
-* Die Aurora findet in der Nähe der Pole statt
-* Die Aurora ist auf Höhe der E-Region ($\num{90}$ bis $\qty{130}{\kilo\meter}$)
-* Geladene Teilchen der Sonne dringen in die Atmosphäre ein
+* Les aurores boréales se produisent près des pôles
+* L'aurore boréale se situe à la hauteur de la couche E (entre $\qty{90}{\kilo\meter}$ et $\qty{130}{\kilo\meter}$)
+* Des particules chargées en provenance du Soleil pénètrent dans l'atmosphère
 </right>
 
 <note>
-Die richtigen Fragen enthalten "Pole" oder "Polarregion" und für uns in Europa ist die Polarregion im Norden.
+Les bonnes réponses contiennent le terme « pôles » ou « régions polaires » et, pour nous en Europe, la région polaire se trouve au nord.
 </note>
 
 ---
 
-Das Ende eines Aurora-CW-QSO zwischen GM4YXI und OK/DF7TR/P:
+La fin d'un QSO en CW via aurore boréale entre GM4YXI et OK/DF7TR/P :
 
 [include:applet_aurora]
 
@@ -27,12 +27,12 @@ Das Ende eines Aurora-CW-QSO zwischen GM4YXI und OK/DF7TR/P:
 [question:AH306]
 
 ---
-## Nutzung für Wellenausbreitung
+## Utilisation pour la propagation des ondes
 
-* Die Aurora ist ein stark ionisierter Bereich, die Funkwellen über $\qty{30}{\mega\hertz}$ reflektiert
-* Wird also hauptsächlich mit UHF und VHF verwendet
-* Sprache ist zu breitbandig, deshalb eignet sich CW am besten
-* Trotzdem ist das Signal "flatternd" und "verbrummt"
+* L'aurore boréale est une zone fortement ionisée qui réfléchit les ondes radio au-dessus de $\qty{30}{\mega\hertz}$
+* Elle est donc principalement utilisée en UHF et VHF
+* La voix est trop large bande, c'est pourquoi le CW est le mieux adapté
+* Malgré cela, le signal est « tremblotant » et « brouillé »
 
 ---
 [question:AH304]

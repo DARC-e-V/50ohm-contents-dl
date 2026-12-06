@@ -1,40 +1,40 @@
-## Das SWL-Logbuch
+## Le journal de réception (SWL)
 
-Das Logbuch kann auf Papier, in einer Tabellenkalkulation oder mit spezieller Software geführt werden.
+Le journal peut être tenu sur papier, dans un tableur ou à l’aide d’un logiciel spécialisé.
 
-Mindestens notieren:
+À noter au minimum :
 
-* Datum und Uhrzeit in UTC
-* Rufzeichen der gehörten Station und ihrer Gegenstation
-* Frequenz oder Band
-* Übertragungsverfahren
-* Empfangsrapport
+* Date et heure en UTC
+* Indicatif d’appel de la station entendue et de sa station correspondante
+* Fréquence ou bande
+* Mode de transmission
+* Rapport de réception
 
 ---
 
-### Zusätzliche Beobachtungen
+### Observations supplémentaires
 
-* verwendeter Empfänger und Antenne
-* eigener Standort
-* Störungen und Empfangsbedingungen
-* besondere Ausbreitungsbedingungen
+* Récepteur et antenne utilisés
+* Position personnelle
+* Perturbations et conditions de réception
+* Conditions de propagation particulières
 
 <fragment>
-Die Daten während des QSOs notieren – nicht später aus dem Gedächtnis ergänzen.
+Noter les données pendant le QSO – ne pas les compléter ultérieurement de mémoire.
 </fragment>
 
 ---
 
-### Koordinierte Weltzeit – UTC
+### Temps universel coordonné – UTC
 
-* Winter: UTC = MEZ minus 1 Stunde
-* Sommer: UTC = MESZ minus 2 Stunden
+* Hiver : UTC = CET moins 1 heure
+* Été : UTC = CEST moins 2 heures
 
-Beispiele:
+Exemples :
 
-* 15:30 MEZ $\rightarrow$ 14:30 UTC
-* 13:30 MESZ $\rightarrow$ 11:30 UTC
+* 15:30 CET $\rightarrow$ 14:30 UTC
+* 13:30 CEST $\rightarrow$ 11:30 UTC
 
 <note>
-Einheitliche UTC-Zeiten ermöglichen der angeschriebenen Station, den Hörbericht sicher in ihrem eigenen Logbuch wiederzufinden.
+Des horaires en UTC uniformes permettent à la station contactée de retrouver facilement le rapport d’écoute dans son propre journal.
 </note>

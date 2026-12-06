@@ -1,7 +1,7 @@
-Bei analogen Modulationsverfahren (FM, SSB, AM etc.) ist die belegte Bandbreite des Sendesignals direkt abhängig von der maximalen Modulationsfrequenz des aufmodulierten NF-Signals. Um die gesetzlichen Bestimmungen bzgl. der maximal zulässigen Bandbreite des Sendesignals einzuhalten, ist bei diesen Modulationsarten die maximale NF-Modulationsfrequenz zu begrenzen. Dies kann z.B. über ein Tiefpassfilter oder ein Bandpassfilter im Mikrofonverstärker erfolgen, das hohe Frequenzanteile unterdrückt (vgl. Abbildung [ref:bandbreite_begrenzung]).
+Pour les procédés de modulation analogiques (FM, BLU, AM, etc.), la bande passante occupée du signal émis dépend directement de la fréquence de modulation maximale du signal BF modulant. Pour respecter les réglementations légales concernant la bande passante maximale autorisée du signal émis, il est nécessaire de limiter la fréquence de modulation BF maximale. Cela peut être réalisé, par exemple, par un filtre passe-bas ou un filtre passe-bande dans l’amplificateur du microphone, qui supprime les composantes de haute fréquence (cf. figure [ref:bandbreite_begrenzung]).
 
 <margin>
-[picture:354:bandbreite_begrenzung:Begrenzung der Bandbreite eines NF-Signals durch ein Bandpassfilter an der Position zwischen 1 und 2]
+[picture:354:bandbreite_begrenzung:Limitation de la bande passante d’un signal BF par un filtre passe-bande à la position entre 1 et 2]
 </margin>
 
 [question:AD433]

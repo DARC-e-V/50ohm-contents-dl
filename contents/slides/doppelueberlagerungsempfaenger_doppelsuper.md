@@ -1,31 +1,31 @@
-[picture:810:doppelsuper_blockschaltbild:Blockschaltbild eines Doppelsuper]
+[picture:810:doppelsuper_blockschaltbild:Schéma bloc d'un double superhétérodyne]
 
-1. HF-Teil mit Vorselektion
-2. Erster Mischer mit VFO
-3. Erster ZF-Verstärker mit Roofing-Filter
-4. Zweiter Mischer mit CO
+1. Partie HF avec présélection
+2. Premier mélangeur avec oscillateur local
+3. Premier amplificateur FI avec filtre Roofing
+4. Deuxième mélangeur avec oscillateur de conversion
 
---- data-transition="none"
-[picture:810:doppelsuper_blockschaltbild:Blockschaltbild eines Doppelsuper]
+--- data-transition=« none »
+[picture:810:doppelsuper_blockschaltbild:Schéma bloc d'un double superhétérodyne]
 
-5. Zweiter ZF-Verstärker mit Filter
-6. Dritter Mischer als Produktdetektor oder Demodulator ggf. mit BFO
-7. NF-Verstärker
+5. Deuxième amplificateur FI avec filtre
+6. Troisième mélangeur en tant que détecteur de produit ou démodulateur, éventuellement avec oscillateur de battement
+7. Amplificateur BF
 
---- data-transition="none"
-[picture:810:doppelsuper_blockschaltbild:Blockschaltbild eines Doppelsuper]
+--- data-transition=« none »
+[picture:810:doppelsuper_blockschaltbild:Schéma bloc d'un double superhétérodyne]
 
-* Verwendung von zwei Zwischenfrequenzen
-* Hohe 1. ZF $\rightarrow$ gute Spiegelfrequenzunterdrückung
-* Niedrige 2. ZF $\rightarrow$ hohe Trennschärfe
+* Utilisation de deux fréquences intermédiaires
+* 1ère FI élevée → bonne suppression de la fréquence image
+* 2ème FI basse → haute sélectivité
 
 ---
-* Nach 1. ZF ist ein Eingangsfilter vor 2. Mischer
-* Spiegelfrequenz lässt sich durch großen Abstand gut unterdrücken
-* Nach 2. ZF Filter mit hoher Güte
-* Lässt sich für niedrige Frequenzen gut realisieren
-* ZF und gewünschte Empfangsfrequenz weit entfernt legen $\rightarrow$ Vermeidung des Direktempfangs der ZF
-* Die 1. ZF sollte das Doppelte der maximalen Empfangsfrequenz sein
+* Après la 1ère FI, un filtre d'entrée est placé avant le 2ème mélangeur
+* La fréquence image peut être bien supprimée grâce à un grand écart
+* Après la 2ème FI, un filtre à haut facteur de qualité
+* Facile à réaliser pour des fréquences basses
+* Éloigner la FI et la fréquence de réception souhaitée → éviter la réception directe de la FI
+* La 1ère FI devrait être le double de la fréquence de réception maximale
 
 ---
 [question:AF112]
@@ -34,11 +34,11 @@
 ---
 [question:AF114]
 ---
-### Roofing Filter
+### Filtre Roofing
 
-* Nach 1. Mischer schmales Filter (*Roofing Filter*)
-* Auf 1. ZF abgestimmt
-* Bandbreite mindestens so groß wie größte benötigte Empfangsbandbreite
+* Filtre étroit (*Roofing Filter*) après le 1er mélangeur
+* Accordé sur la 1ère FI
+* Bande passante au moins aussi grande que la plus grande largeur de bande de réception nécessaire
 
 ---
 [question:AF116]
@@ -47,110 +47,110 @@
 ---
 [question:AF117]
 ---
-### Oszillator-Frequenzen
-* Oszillatorfrequenzen sind jeweils ober- oder unterhalb der gewünschten Eingangsfrequenz
-* Es existieren für jeden Mischer zwei Lösungsmöglichkeiten
+### Fréquences des oscillateurs
+* Les fréquences des oscillateurs sont respectivement au-dessus ou en dessous de la fréquence d'entrée souhaitée
+* Il existe deux solutions possibles pour chaque mélangeur
 
 <fragment>
-1. $f_\text{OSZ} = f_\text{ZF}\,+\,f_\text{E}$
-2. $f_\text{OSZ} = f_\text{ZF}\,-\,f_\text{E}$
+1. $f_\text{OSC} = f_\text{FI}\,+\,f_\text{E}$
+2. $f_\text{OSC} = f_\text{FI}\,-\,f_\text{E}$
 </fragment>
 
 ---
 [question:AF210]
---- style="font-size: smaller;"
-#### Lösungsweg
-* gegeben: $f_\text{E} = 3\dots\qty{30}{\mega\hertz}$
-* gegeben: $f_\text{ZF1} = \qty{50}{\mega\hertz}$
-* gesucht: $f_\text{OSZ}$
+--- style=« font-size: smaller; »
+#### Méthode de résolution
+* donné : $f_\text{E} = 3\dots\qty{30}{\mega\hertz}$
+* donné : $f_\text{FI1} = \qty{50}{\mega\hertz}$
+* recherché : $f_\text{OSC}$
 
 <fragment>
-$f_\text{ZF} = |f_\text{E} − f_\text{OSZ}| \Rightarrow f_\text{OSZ} = f_\text{ZF} \pm f_\text{E}$
+$f_\text{FI} = |f_\text{E} − f_\text{OSC}| \Rightarrow f_\text{OSC} = f_\text{FI} \pm f_\text{E}$
 </fragment>
 <fragment>
 <left>
-1. Lösung:
-$\begin{split}f_\text{OSZ} &= f_\text{ZF} \, + \, f_\text{E}\\ &= \qty{50}{\mega\hertz} \, + \, 3\dots\qty{30}{\mega\hertz}\\ &= 53\dots\qty{80}{\mega\hertz}\end{split}$
+1. Solution :
+$\begin{split}f_\text{OSC} &= f_\text{FI} \, + \, f_\text{E}\\ &= \qty{50}{\mega\hertz} \, + \, 3\dots\qty{30}{\mega\hertz}\\ &= 53\dots\qty{80}{\mega\hertz}\end{split}$
 </left>
 </fragment>
 <fragment>
 <right>
-2. Lösung:
-$\begin{split}f_\text{OSZ} &= f_\text{ZF} \, - \, f_\text{E}\\ &= \qty{50}{\mega\hertz} \, - \, 3\dots\qty{30}{\mega\hertz}\\ &= 47\dots\qty{20}{\mega\hertz}\end{split}$
+2. Solution :
+$\begin{split}f_\text{OSC} &= f_\text{FI} \, - \, f_\text{E}\\ &= \qty{50}{\mega\hertz} \, - \, 3\dots\qty{30}{\mega\hertz}\\ &= 47\dots\qty{20}{\mega\hertz}\end{split}$
 </right>
 </fragment>
 ---
 [question:AF120]
---- style="font-size: smaller;"
-### Lösungsweg
+--- style=« font-size: smaller; »
+### Méthode de résolution
 <left>
-* gegeben: $f_\text{E} = \qty{3,65}{\mega\hertz}$
-* gegeben: $f_\text{ZF1} = \qty{50}{\mega\hertz}$
+* donné : $f_\text{E} = \qty{3,65}{\mega\hertz}$
+* donné : $f_\text{FI1} = \qty{50}{\mega\hertz}$
 </left>
 <right>
-* gegeben: $f_\text{ZF2} = \qty{9}{\mega\hertz}$
-* gegeben: $f_\text{NF} = \qty{455}{\kilo\hertz}$
+* donné : $f_\text{FI2} = \qty{9}{\mega\hertz}$
+* donné : $f_\text{BF} = \qty{455}{\kilo\hertz}$
 </right>
-* gesucht: $f_\text{OSZ}$ für $f_\text{VFO}$, $f_\text{CO1}$, $f_\text{CO2}$
+* recherché : $f_\text{OSC}$ pour $f_\text{VFO}$, $f_\text{CO1}$, $f_\text{CO2}$
 
 <fragment>
-$f_\text{ZF1} = \begin{cases}f_\text{E}\,+\,f_\text{OSZ}\\ f_\text{OSZ}\,-\,f_\text{E}\\ f_\text{E}\,-\,f_\text{OSZ}\end{cases} \Rightarrow f_\text{OSZ} = \begin{cases}f_\text{ZF}\,-\,f_\text{E}\\ f_\text{E}\,+\,f_\text{ZF}\\ f_\text{E}\,-\,f_\text{ZF}\end{cases}$
+$f_\text{FI1} = \begin{cases}f_\text{E}\,+\,f_\text{OSC}\\ f_\text{OSC}\,-\,f_\text{E}\\ f_\text{E}\,-\,f_\text{OSC}\end{cases} \Rightarrow f_\text{OSC} = \begin{cases}f_\text{FI}\,-\,f_\text{E}\\ f_\text{E}\,+\,f_\text{FI}\\ f_\text{E}\,-\,f_\text{FI}\end{cases}$
 </fragment>
 <fragment>
-$f_\text{VFO} = \begin{cases}f_\text{ZF1}\,-\,f_\text{E} = \qty{50}{\mega\hertz}\,-\,\qty{3,65}{\mega\hertz} = \qty{46,35}{\mega\hertz}\\ f_\text{E}\,+\,f_\text{ZF1} = \qty{3,65}{\mega\hertz}\,+\,\qty{50}{\mega\hertz} = \qty{53,64}{\mega\hertz}\\ f_\text{E}\,-\,f_\text{ZF1} = \qty{3,65}{\mega\hertz}\,-\,\qty{50}{\mega\hertz} = \cancel{\qty{-46,35}{\mega\hertz}}\end{cases}$
+$f_\text{VFO} = \begin{cases}f_\text{FI1}\,-\,f_\text{E} = \qty{50}{\mega\hertz}\,-\,\qty{3,65}{\mega\hertz} = \qty{46,35}{\mega\hertz}\\ f_\text{E}\,+\,f_\text{FI1} = \qty{3,65}{\mega\hertz}\,+\,\qty{50}{\mega\hertz} = \qty{53,65}{\mega\hertz}\\ f_\text{E}\,-\,f_\text{FI1} = \qty{3,65}{\mega\hertz}\,-\,\qty{50}{\mega\hertz} = \cancel{\qty{-46,35}{\mega\hertz}}\end{cases}$
 </fragment>
---- style="font-size: smaller;"‚
+--- style=« font-size: smaller; »
 <fragment>
-$f_\text{CO1} = \begin{cases}f_\text{ZF2}\,-\,f_\text{ZF1} = \qty{9}{\mega\hertz}\,-\,\qty{50}{\mega\hertz} = \cancel{\qty{-41}{\mega\hertz}}\\ f_\text{ZF1}\,+\,f_\text{ZF2} = \qty{50}{\mega\hertz}\,+\,\qty{9}{\mega\hertz} = \qty{59}{\mega\hertz}\\ f_\text{ZF1}\,-\,f_\text{ZF2} = \qty{50}{\mega\hertz}\,-\,\qty{9}{\mega\hertz} = \qty{41}{\mega\hertz}\end{cases}$
-</fragment>
-<fragment>
-$f_\text{CO2} = \begin{cases}f_\text{NF}\,-\,f_\text{ZF2} = \qty{455}{\kilo\hertz}\,-\,\qty{9}{\mega\hertz} = \cancel{\qty{-8,545}{\mega\hertz}}\\ f_\text{ZF2}\,+\,f_\text{NF} = \qty{9}{\mega\hertz}\,+\,\qty{455}{\kilo\hertz} = \qty{9,455}{\mega\hertz}\\ f_\text{ZF2}\,-\,f_\text{NF} = \qty{9}{\mega\hertz}\,-\,\qty{455}{\kilo\hertz} = \qty{8,545}{\mega\hertz}\end{cases}$
+$f_\text{CO1} = \begin{cases}f_\text{FI2}\,-\,f_\text{FI1} = \qty{9}{\mega\hertz}\,-\,\qty{50}{\mega\hertz} = \cancel{\qty{-41}{\mega\hertz}}\\ f_\text{FI1}\,+\,f_\text{FI2} = \qty{50}{\mega\hertz}\,+\,\qty{9}{\mega\hertz} = \qty{59}{\mega\hertz}\\ f_\text{FI1}\,-\,f_\text{FI2} = \qty{50}{\mega\hertz}\,-\,\qty{9}{\mega\hertz} = \qty{41}{\mega\hertz}\end{cases}$
 </fragment>
 <fragment>
-VFO: $\bold{\qty{46,35}{\mega\hertz}} \And \qty{53,65}{\mega\hertz}$, CO1: $\bold{\qty{41}{\mega\hertz}} \And \qty{59}{\mega\hertz}$, CO2: $\qty{8,545}{\mega\hertz} \And \bold{\qty{9,455}{\mega\hertz}}$
+$f_\text{CO2} = \begin{cases}f_\text{BF}\,-\,f_\text{FI2} = \qty{455}{\kilo\hertz}\,-\,\qty{9}{\mega\hertz} = \cancel{\qty{-8,545}{\mega\hertz}}\\ f_\text{FI2}\,+\,f_\text{BF} = \qty{9}{\mega\hertz}\,+\,\qty{455}{\kilo\hertz} = \qty{9,455}{\mega\hertz}\\ f_\text{FI2}\,-\,f_\text{BF} = \qty{9}{\mega\hertz}\,-\,\qty{455}{\kilo\hertz} = \qty{8,545}{\mega\hertz}\end{cases}$
+</fragment>
+<fragment>
+VFO : $\bold{\qty{46,35}{\mega\hertz}} \And \qty{53,65}{\mega\hertz}$, CO1 : $\bold{\qty{41}{\mega\hertz}} \And \qty{59}{\mega\hertz}$, CO2 : $\qty{8,545}{\mega\hertz} \And \bold{\qty{9,455}{\mega\hertz}}$
 </fragment>
 ---
 [question:AF118]
---- style="font-size: smaller;"‚
-#### Lösungsweg
+--- style=« font-size: smaller; »
+#### Méthode de résolution
 <left>
-* gegeben: $f_\text{E} = \qty{21,1}{\mega\hertz}$
-* gegeben: $f_\text{ZF1} = \qty{9}{\mega\hertz}$
+* donné : $f_\text{E} = \qty{21,1}{\mega\hertz}$
+* donné : $f_\text{FI1} = \qty{9}{\mega\hertz}$
 </left>
 <right>
-* gegeben: $f_\text{ZF2} = \qty{460}{\kilo\hertz}$
+* donné : $f_\text{FI2} = \qty{460}{\kilo\hertz}$
 </right>
-* gesucht: $f_\text{VFO} \gt f_\text{E}$, $f_\text{CO} \lt f_\text{ZF1}$
+* recherché : $f_\text{VFO} > f_\text{E}$, $f_\text{CO} < f_\text{FI1}$
 
 <fragment>
-$f_\text{ZF} = \begin{cases}f_\text{OSZ}\,-\,f_\text{E}\\ f_\text{E}\,-\,f_\text{OSZ}\end{cases} \Rightarrow f_\text{OSZ} = \begin{cases}f_\text{E}\,+\,f_\text{ZF}\\ f_\text{E}\,-\,f_\text{ZF}\end{cases}$
+$f_\text{FI} = \begin{cases}f_\text{OSC}\,-\,f_\text{E}\\ f_\text{E}\,-\,f_\text{OSC}\end{cases} \Rightarrow f_\text{OSC} = \begin{cases}f_\text{E}\,+\,f_\text{FI}\\ f_\text{E}\,-\,f_\text{FI}\end{cases}$
 </fragment>
 <fragment>
-$f_\text{VFO} = f_\text{E}\,+\,f_\text{ZF1} = \qty{21,1}{\mega\hertz}\,+\,\qty{9}{\mega\hertz} = \qty{30,1}{\mega\hertz}$
+$f_\text{VFO} = f_\text{E}\,+\,f_\text{FI1} = \qty{21,1}{\mega\hertz}\,+\,\qty{9}{\mega\hertz} = \qty{30,1}{\mega\hertz}$
 </fragment>
 <fragment>
-$f_\text{CO} = f_\text{ZF1}\,-\,f_\text{ZF2} = \qty{9}{\mega\hertz}\,-\,\qty{460}{\kilo\hertz} = \qty{8,54}{\mega\hertz}$
+$f_\text{CO} = f_\text{FI1}\,-\,f_\text{FI2} = \qty{9}{\mega\hertz}\,-\,\qty{460}{\kilo\hertz} = \qty{8,54}{\mega\hertz}$
 </fragment>
 
 ---
 [question:AF119]
---- style="font-size: smaller;"‚
-#### Lösungsweg
+--- style=« font-size: smaller; »
+#### Méthode de résolution
 <left>
-* gegeben: $f_\text{E} = \qty{28}{\mega\hertz}$
-* gegeben: $f_\text{ZF1} = \qty{10,7}{\mega\hertz}$
+* donné : $f_\text{E} = \qty{28}{\mega\hertz}$
+* donné : $f_\text{FI1} = \qty{10,7}{\mega\hertz}$
 </left>
 <right>
-* gegeben: $f_\text{ZF2} = \qty{460}{\kilo\hertz}$
+* donné : $f_\text{FI2} = \qty{460}{\kilo\hertz}$
 </right>
-* gesucht: $f_\text{VFO} \gt f_\text{E}$, $f_\text{CO} \gt f_\text{ZF1}$
+* recherché : $f_\text{VFO} > f_\text{E}$, $f_\text{CO} > f_\text{FI1}$
 
 <fragment>
-$f_\text{ZF} = \begin{cases}f_\text{OSZ}\,-\,f_\text{E}\\ f_\text{E}\,-\,f_\text{OSZ}\end{cases} \Rightarrow f_\text{OSZ} = \begin{cases}f_\text{E}\,+\,f_\text{ZF}\\ f_\text{E}\,-\,f_\text{ZF}\end{cases}$
+$f_\text{FI} = \begin{cases}f_\text{OSC}\,-\,f_\text{E}\\ f_\text{E}\,-\,f_\text{OSC}\end{cases} \Rightarrow f_\text{OSC} = \begin{cases}f_\text{E}\,+\,f_\text{FI}\\ f_\text{E}\,-\,f_\text{FI}\end{cases}$
 </fragment>
 <fragment>
-$f_\text{VFO} = f_\text{E}\,+\,f_\text{ZF1} = \qty{28}{\mega\hertz}\,+\,\qty{10,7}{\mega\hertz} = \qty{38,70}{\mega\hertz}$
+$f_\text{VFO} = f_\text{E}\,+\,f_\text{FI1} = \qty{28}{\mega\hertz}\,+\,\qty{10,7}{\mega\hertz} = \qty{38,70}{\mega\hertz}$
 </fragment>
 <fragment>
-$f_\text{CO} = f_\text{ZF1}\,+\,f_\text{ZF2} = \qty{10,7}{\mega\hertz}\,+\,\qty{460}{\kilo\hertz} = \qty{11,16}{\mega\hertz}$
+$f_\text{CO} = f_\text{FI1}\,+\,f_\text{FI2} = \qty{10,7}{\mega\hertz}\,+\,\qty{460}{\kilo\hertz} = \qty{11,16}{\mega\hertz}$
 </fragment>

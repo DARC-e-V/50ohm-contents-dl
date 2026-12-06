@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Schaltbild eines Stromkreises mit einer Spule links und einem Kondensator rechts. Ein Pfeil mit der Aufschrift "I" zeigt die Stromrichtung an. Neben der Spule sind Linien mit der Beschriftung "H" eingezeichnet und beim Kondensator Pfeile mit der Beschriftung "E".
+Schéma électrique d'un circuit avec une bobine à gauche et un condensateur à droite. Une flèche avec l'inscription « I » indique le sens du courant. À côté de la bobine sont tracées des lignes avec l'étiquette « H » et près du condensateur, des flèches avec l'étiquette « E ».

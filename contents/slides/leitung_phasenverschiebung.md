@@ -1,17 +1,17 @@
-## Ausbreitung und Phasenverschiebung elektromagnetischer Wellen  
+## Propagation et déphasage des ondes électromagnétiques
 
-* Elektromagnetische Wellen breiten sich mit Lichtgeschwindigkeit aus  
-* Im Freiraum entspricht dies der Vakuumlichtgeschwindigkeit; im Leiter muss der Verkürzungsfaktor berücksichtigt werden  
+* Les ondes électromagnétiques se propagent à la vitesse de la lumière
+* Dans l’espace libre, cela correspond à la vitesse de la lumière dans le vide ; dans un conducteur, il faut tenir compte du facteur de vélocité
 
 ---
 
-* Zeitverzögerung in Leitern führt zu einer messbaren Phasenverschiebung ($\qty{0}{\degree}$ bis $\qty{360}{\degree}$)  
-* 360° entspricht einer kompletten Schwingungsperiode, d.h. $\qty{360}{\degree} = \qty{0}{\degree}$  
-* Bei der *elektrischen Länge* eines Koaxialkabels ist der Verkürzungsfaktor bereits einberechnet  
-* Eine Wellenlänge ($\lambda$) entspricht $\qty{360}{\degree}$; z. B. entspricht $\lambda/2$ genau $\frac{\qty{360}{\degree}}{2} = \qty{180}{\degree}$  
+* Le retard dans les conducteurs entraîne un déphasage mesurable (de $\qty{0}{\degree}$ à $\qty{360}{\degree}$)
+* 360° correspond à une période complète d’oscillation, c’est-à-dire $\qty{360}{\degree} = \qty{0}{\degree}$
+* Pour la *longueur électrique* d’un câble coaxial, le facteur de vélocité est déjà pris en compte
+* Une longueur d’onde ($\lambda$) correspond à $\qty{360}{\degree}$ ; par exemple, $\lambda/2$ correspond exactement à $\frac{\qty{360}{\degree}}{2} = \qty{180}{\degree}$
 
----  
+---
 [question:AG407]
 
----  
+---
 [question:AG408]

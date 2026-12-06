@@ -1,43 +1,43 @@
-% OriginalText von DARC: Die Remotestation ist nach §2 Nr. 6a AFuV wie folgt definiert: "*Remote-Betrieb: der unbesetzte, fernbediente Betrieb einer ortsfesten  Amateurfunkstelle unter ununterbrochener, mittelbarer und vollständiger Kontrolle eines zur Teilnahme am Amateurfunkdienst zugelassenen Funkamateurs, einschließlich der Einstellung der für den Sende- und Empfangsbetrieb genutzten Frequenzen und Bestimmung von Zeitpunkt und Dauer der Amateurfunk-Aussendungen.*"
-% Gibt es in HB eine Definition, bzw Rechtsgrundlage, ausser Merkblatt 1.7? Wo sinnvoll kann der Text auch ohne Rechtsgrundlage als Information übernommen werden
+% Texte originaux du DARC : La station à distance est définie à l’article 2, chiffre 6a de l’AFuV comme suit : "*Exploitation à distance : l’exploitation non occupée et télécommandée d’une station d’amateur fixe, sous le contrôle permanent, indirect et complet d’un radioamateur autorisé à participer au service d’amateur, y compris le réglage des fréquences utilisées pour l’émission et la réception ainsi que la détermination du moment et de la durée des émissions radioamateur.*"
+% Existe-t-il une définition ou une base légale en Suisse (HB), en dehors de la notice 1.7 ? Le texte peut être repris comme information, même sans base légale, si cela est pertinent.
 
 <margin>
-[picture:668:n_remotestation:Remotestation]
+[picture:668:n_remotestation:Station à distance]
 </margin>
 
-Die Nutzung von Remotestationen ermöglicht es Funkamateuren, eine Station an einem anderen Standort zu betreiben, beispielsweise wenn am Wohnort keine eigene Station realisiert werden kann. Die gesamte Bedienung, Ein- und Ausschalten des Senders, Einstellen der Frequenz, Übertragen der Sende- und Empfangssignale, erfolgt hierbei ferngesteuert z. B. über das Internet. Die Mitbenutzung einer Remotestation ist unter bestimmten Umständen möglich, auf die wir noch eingehen werden.
+L’utilisation de stations à distance permet aux radioamateurs d’exploiter une station située à un autre endroit, par exemple lorsque l’installation d’une station personnelle n’est pas possible à leur domicile. Toutes les commandes, l’allumage et l’extinction de l’émetteur, le réglage de la fréquence ainsi que la transmission des signaux d’émission et de réception sont effectués à distance, par exemple via Internet. L’utilisation partagée d’une station à distance est possible sous certaines conditions, que nous aborderons plus tard.
 
 [question:VU010]
 
 ---
 <law>
-Direktlink ins eGov zur [Meldung einer Remotestation](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
+Lien direct vers eGov pour la [déclaration d’une station à distance](https://www.egov.swiss/fr/amateurfunk/spezielle-frequenznutzung-detail)
 
-Merkblatt Amateurfunk des BAKOM: [1.7 Fernbediente Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=5) (Seite 5)
+Les conditions d’utilisation sont décrites dans la [notice sur le radioamateurisme](https://www.bakom.admin.ch/fr/amateurfunk#Merkblatt-Amateurfunk) sous le point 1.7.
 </law>
 
 
-%Merkblatt 1.7 Fernbediente Stationen
-Abgesetzte Stationen, die über das Internet fernbedient werden, unterliegen der Meldepflicht an das BAKOM. Diese muss vor der Inbetriebnahme beim BAKOM gemeldet werden. Aus dem Gesuch muss der genaue Standort der Anlage, der Name und das Rufzeichen des verantwortlichen technischen Leiters hervorgehen. Die Bewilligung für fernbediente Stationen wird auch an Einzelpersonen, die Inhaber einer entsprechenden Berechtigung sind, erteilt.
+%Notice 1.7 Stations télécommandées
+Les stations déportées, télécommandées via Internet, sont soumises à une obligation de déclaration auprès de l’OFCOM. Cette déclaration doit être effectuée avant la mise en service auprès de l’OFCOM. La demande doit indiquer la position exacte de l’installation, le nom et l’indicatif d’appel du responsable technique. L’autorisation pour les stations télécommandées peut également être accordée à des particuliers titulaires d’une autorisation correspondante.
 
 
-[question:VN005] 
+[question:VN005]
 [question:VN027]
 
-Während der gesamten Betriebszeit muss eine ununterbrochene, mittelbare und vollständige Kontrolle der Station sichergestellt sein. Mittelbar bedeutet dabei, dass die Kontrolle über Hilfsmittel oder Helfer erfolgen darf und man eben nicht persönlich vor Ort sein muss. Praktisch muss man dafür sorgen, dass die Remotestation bei Störungen, wie z. B. Verbindungsverlust, in einen sicheren Zustand versetzt werden kann, beispielsweise durch eine Netzabschaltung. 
-%DARC: Der bedienende Funkamateur muss jederzeit den Zeitpunkt und die Dauer seiner Aussendung bestimmen können. Dies bedeutet, dass das Funkgerät an der Station nur solange Senden darf, wie du die Sendetaste aktiv betätigst. Unbeabsichtigte Aussendungen sind somit ausgeschlossen.
+Pendant toute la durée de fonctionnement, un contrôle permanent, indirect et complet de la station doit être assuré. Le terme indirect signifie que le contrôle peut être exercé par des moyens auxiliaires ou des assistants, sans que l’on doive être physiquement sur place. En pratique, il faut veiller à ce que la station à distance passe en état sûr en cas de perturbations, par exemple une perte de connexion, par exemple en coupant l’alimentation électrique.
+%DARC : Le radioamateur qui commande la station doit pouvoir déterminer à tout moment le moment et la durée de ses émissions. Cela signifie que l’appareil radio de la station ne peut émettre que tant que vous maintenez la touche d’émission enfoncée. Les émissions involontaires sont ainsi exclues.
 [question:VD605]
-% Gibt es dafür eine Rechtsgrundlage in HB, bzw was gilt in HB? eGov sagt nur "Der technische Leiter muss während dem Betrieb permanent erreichbar sein"
+% Existe-t-il une base légale en Suisse (HB) à ce sujet, ou que prévoit la réglementation suisse ? eGov indique simplement que "le responsable technique doit être joignable en permanence pendant le fonctionnement".
 
-Für die Benutzung der Remotestation eines anderen Funkamateures benötigt man die Erlaubnis des Betreibers. Der Betreiber muss sicherstellen, dass nur von ihm berechtigte Funkamateure seine Remotestation benutzen können.
-%DARC: Unbefugte Benutzung ist zu unterbinden. Eine Remotestation darf nicht öffentlich zugänglich sein. Im Schadensfall ist hierdurch die notwendige Nachvollziehbarkeit gewährleistet.
+Pour utiliser la station à distance d’un autre radioamateur, il est nécessaire d’obtenir l’autorisation de l’exploitant. Ce dernier doit s’assurer que seuls les radioamateurs autorisés par lui peuvent utiliser sa station à distance.
+%DARC : L’utilisation non autorisée doit être empêchée. Une station à distance ne doit pas être accessible au public. En cas de dommage, cela garantit la traçabilité nécessaire.
 [question:VD606]
-% Gibt es dafür eine Rechtsgrundlage in HB, bzw was gilt in HB?
+% Existe-t-il une base légale en Suisse (HB) à ce sujet, ou que prévoit la réglementation suisse ?
 
-Auch Klubstationen dürfen als Remotestation betrieben werden. Der Zugriff auf die Klubstation im Remotebetrieb muss allerdings auf die Mitglieder der Gruppe von Funkamateuren begrenzt werden, die die Klubstation betreiben.
+Les stations de club peuvent également être exploitées en mode à distance. Cependant, l’accès à la station de club en exploitation à distance doit être limité aux membres du groupe de radioamateurs qui exploitent la station de club.
 [question:VD609]
-% Gibt es dafür eine Rechtsgrundlage in HB, bzw was gilt in HB?
-% Absatz evtl. verschieben nach Zeile 15. Allerdings ist Zeile 15 der Originaltext aus Merkblatt 1.7. Da dort aber steht "Die Bewilligung ... wird auch an Einzelpersonen, ...erteilt.", muss Vereine irgendwie erwähnt werden.
+% Existe-t-il une base légale en Suisse (HB) à ce sujet, ou que prévoit la réglementation suisse ?
+% Ce paragraphe pourrait éventuellement être déplacé après la ligne 15. Cependant, la ligne 15 reprend le texte original de la notice 1.7. Comme celle-ci mentionne que "l’autorisation ... est également accordée à des particuliers", il faut mentionner les associations d’une manière ou d’une autre.
 
-An einer Remotestation ist auch Ausbildungsfunkbetrieb möglich. Hierfür gelten die gleichen Regeln wie auch sonst für den Ausbildungsbetrieb. Die Auszubildende ist unmittelbar, also persönlich, anzuleiten und zu beaufsichtigen. Dem personengebundenen Rufzeichen bzw. dem Rufzeichen der Klubstation ist "/T" bzw. "/Trainee" anzuhängen.
-% Gibt es dafür eine Rechtsgrundlage in HB, bzw was gilt in HB?
+Une station à distance permet également d’effectuer des trafics radio de formation. Les mêmes règles que pour l’exploitation de formation s’appliquent. L’élève doit être encadré et supervisé directement, c’est-à-dire en personne. L’indicatif d’appel personnel ou celui de la station de club doit être complété par « /T » ou « /Trainee ».
+% Existe-t-il une base légale en Suisse (HB) à ce sujet, ou que prévoit la réglementation suisse ?

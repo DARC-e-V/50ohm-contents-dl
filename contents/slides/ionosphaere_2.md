@@ -1,131 +1,171 @@
-%ARK: Grundhelvetisierung durchgeführt
+* Les bases sur l'ionosphère, l'activité des taches solaires et la « zone morte » sont abordées dans la classe N
+* Approfondissement dans le domaine de la propagation des ondes
+* Le rayonnement du Soleil arrache des électrons aux atomes et molécules d'oxygène et d'azote dans la haute atmosphère → ionisation
+* Les électrons libres sont excités par les ondes radio et vibrent → réfraction des ondes radio
 
-* Grundlagen zur Ionosphäre, Sonnenfleckenaktivität und "Tote Zone" sind Stoff für HB3
-* Vertiefung im Bereich Wellenausbreitung
-* Strahlung der Sonne schlägt Elektronen aus Sauerstoff- und Stickstoff-Atomen und -Molekülen in der Hochatmosphäre $\rightarrow$ Ionisation
-* Freie Elektronen werden von Funkwellen zum Schwingen angeregt $\rightarrow$ Refraktion der Funkwellen
 
 ---
+
 <left>
-* In ca. $\num{50}$ bis $\qty{450}{\kilo\meter}$ Höhe
-* Refraktion von Kurzwellen, wodurch weltweite Kommunikation ermöglicht wird
+* À une hauteur d'environ $\num{50}$ à $\qty{450}{\kilo\meter}$
+* Réfraction des ondes courtes, permettant une communication mondiale
 </left>
 <right>
-[picture:731:e_atmosphaeren_schichten:Für den Amateurfunk relevante Schichten in der Atmosphäre]
+[picture:731:e_atmosphaeren_schichten:Couches de l'atmosphère pertinentes pour le radioamateurisme]
 </right>
 
+
 ---
+
 [question:EH101]
+
 ---
-## Ausbreitung von Funkwellen
+
+## Propagation des ondes radio
 <left>
-* Ionisation verleiht Kurzwelle einzigartige Fähigkeiten
-* Dichte der freien Elektronen bestimmt die Brechungsfrequenz
-* Höhere Dichte $\rightarrow$ höhere Frequenz
+* L'ionisation confère aux ondes courtes des propriétés uniques
+* La densité des électrons libres détermine la fréquence de réfraction
+* Une densité plus élevée → fréquence plus élevée
 </left>
 <right>
-[picture:865:e_wellenausbreitung_refraktion:Refraktion an Schichten der Ionosphäre]
+[picture:865:e_wellenausbreitung_refraktion:Réfraction dans les couches de l'ionosphère]
 </right>
 
----
 
-* Mehr Sonnenstrahlung $\rightarrow$ Ausbreitung auf höherer Frequenz möglich
-* Besonders viel Strahlung tagsüber im Sonnenfleckenmaximum
-* $\qty{10}{\meter}$-Band selbst bei geringer Sendeleistung tagsüber nutzbar
 
 ---
+
+* Plus le rayonnement solaire est intense → propagation possible à des fréquences plus élevées
+* Un rayonnement particulièrement intense en journée lors du maximum des taches solaires
+* La bande des $\qty{10}{\meter}$ est utilisable en journée même avec une faible puissance d'émission
+
+
+---
+
 [question:EH219]
----
-## Rekombination
-
-* Freie Elektronen rekombinieren sich wieder mit Atomrümpfen
-* In bestimmten Höhen stellt sich ein Gleichgewicht zwischen Ionisation und Rekombination ein.
-* Diese Gebiete mit Gleichgewicht werden als Regionen oder Schichten bezeichnet.
-
 
 ---
-## Schichten der Ionosphäre
-* Es gibt in verschiedenen Höhen verschiedene "Schichten" bzw. Regionen mit unterschiedlich starker Ionisierung
-* Diese tragen die Namen
 
-1. D-Schicht
-2. E-Schicht
-3. $F_1$-Schicht
-4. $F_2$-Schicht
+## Recombinaison
 
----
-* Für die Prüfungsfragen der HB3-Konzession ist ein grundlegendes, qualitatives Verständnis der Regionen erforderlich
-* Die für die Kurzwellen-Fernausbreitung (DX) wichtigen F-Regionen der Ionosphäre befinden sich in einer Höhe von etwa $\num{130}$ bis $\qty{450}{\kilo\meter}$
-* In den Prüfungsfragen der HB9-Konzession müssen die genauen Höhenlagen der einzelnen Regionen für Tag und Nacht benannt werden können
+* Les électrons libres se recombinent avec les noyaux atomiques
+* À certaines altitudes, un équilibre s'établit entre ionisation et recombinaison.
+* Ces zones d'équilibre sont appelées régions ou couches.
+
+
 
 ---
+
+## Couches de l'ionosphère
+* À différentes altitudes, il existe des « couches » ou régions avec des degrés d'ionisation variables
+* Elles portent les noms suivants :
+
+1. Couche D
+2. Couche E
+3. Couche $F_1$
+4. Couche $F_2$
+
+
+---
+
+* Pour les questions d'examen de la classe E, une compréhension qualitative des régions est requise
+* Les régions F de l'ionosphère, importantes pour la propagation des ondes courtes (DX), se situent à une altitude d'environ $\num{130}$ à $\qty{450}{\kilo\meter}$
+* Dans la classe A, il faut connaître les altitudes exactes des différentes régions de jour comme de nuit
+
+
+---
+
 [question:EH102]
+
 ---
-### D-Region
-* In ca. $\qtyrange{50}{90}{\kilo\meter}$ Höhe
-* Existiert *nur am Tag*
-* Nach Sonnenuntergang sehr schnell verschwunden
-* Energieverlust durch Kollision der Elektronen mit anderen Teilchen
-* Starke *Dämpfung* von Funkwellen unter $\qty{10}{\mega\hertz}$
-* Keine Raumwelle für Amateurfunkbänder wie $\qty{160}{\meter}$ oder $\qty{80}{\meter}$
+
+### Couche D
+* À une altitude d'environ $\qtyrange{50}{90}{\kilo\meter}$
+* Existe *uniquement le jour*
+* Disparaît très rapidement après le coucher du Soleil
+* Perte d'énergie due aux collisions des électrons avec d'autres particules
+* Forte *atténuation* des ondes radio en dessous de $\qty{10}{\mega\hertz}$
+* Aucune onde spatiale pour les bandes radioamateur comme $\qty{160}{\meter}$ ou $\qty{80}{\meter}$
 
 <note>
-* Die Schichten verschwinden durch Rekombination der Ionen und Elektronen, wenn sie nicht mehr durch Sonnenstrahlung angeregt werden
+* Les couches disparaissent par recombinaison des ions et électrons lorsqu'elles ne sont plus excitées par le rayonnement solaire
 </note>
+
 ---
+
 [question:EH210]
+
 ---
+
 [question:EH105]
 
+
 ---
-### E-Region
-* In ca. $\qtyrange{90}{130}{\kilo\meter}$ Höhe
-* Entsteht *tagsüber* mit Maximum zur Mittagszeit
-* Verschwindet etwa 1 Stunde nach Sonnenuntergang
-* Sprungdistanz ca. $\qty{2000}{\kilo\meter}$ bis $\qty{10}{\mega\hertz}$
-* Starke Ionisation $\rightarrow$ Sporadic-E
-* Namensgebene: *E*(lektrische)*-Schicht*
+
+### Couche E
+* À une altitude d'environ $\qtyrange{90}{130}{\kilo\meter}$
+* Se forme *le jour* avec un maximum à midi
+* Disparaît environ 1 heure après le coucher du Soleil
+* Distance de saut d'environ $\qty{2000}{\kilo\meter}$ jusqu'à $\qty{10}{\mega\hertz}$
+* Ionisation intense → E sporadique
+* Nom : *couche* *E*(lectrique)
 
 <note>
-* Die Schichten darüber und darüber wurden mit Buchstaben davor und dahinter benannt
+* Les couches situées au-dessus et en dessous ont été nommées avec des lettres avant et après
 </note>
+
 ---
+
 [question:EH106]
 
+
 ---
-### F-Regionen
-* In ca. $\qtyrange{200}{400}{\kilo\meter}$ Höhe
-* Am stärksten ionisierte Schicht
-* $F_1$-Schicht existiert *nur am Tag*
-* $F_2$-Schicht bleibt *nachts* bestehen
-* Sprungdistanz ca. $\qty{4000}{\kilo\meter}$
+
+### Couches F
+* À une altitude d'environ $\qtyrange{200}{400}{\kilo\meter}$
+* Couche la plus fortement ionisée
+* La couche $F_1$ existe *uniquement le jour*
+* La couche $F_2$ persiste *la nuit*
+* Distance de saut d'environ $\qty{4000}{\kilo\meter}$
 
 <note>
-Wenig Restatmosphäre, weshalb die Elektronen lange brauchen, um ein Ion zur Rekombination zu finden
+Peu de reste d'atmosphère, ce qui explique que les électrons mettent longtemps à trouver un ion pour se recombiner
 </note>
 
+
 ---
+
 [question:EH103]
 
+
 ---
+
 [question:EH104]
+
 ---
-## Sonnenzyklus
+
+## Cycle solaire
 <left>
-* Im Schnitt alle 11 Jahre durch Umkehrung des Magnetfelds
-* Intensivere Ultraviolett- und Röntgenstrahlen
-* Führt zu starker Ionisation der $F_2$-Region
+* En moyenne tous les 11 ans par inversion du champ magnétique
+* Rayonnements ultraviolets et X plus intenses
+* Conduit à une forte ionisation de la couche $F_2$
 </left>
 <right>
-[picture:729:e_sonnenzyklus:Zählung der monatlichen Sonnenflecken seit 1749]
+[picture:729:e_sonnenzyklus:Nombre mensuel de taches solaires depuis 1749]
 </right>
 
+
 ---
+
 [question:EH107]
 
----
-* Während dieser Zeit können alle oberen Kurzwellenbänder und teilweise sogar das $\qty{6}{\meter}$-Band für DX-Verbindungen genutzt werden
-* Im Aktivitätsminimum sind die Frequenzbänder oberhalb des $\qty{20}{\meter}$-Bandes (z. B. $\qty{10}{\meter}$) meist nicht nutzbar
 
 ---
+
+* Pendant cette période, toutes les bandes supérieures des ondes courtes et même la bande des $\qty{6}{\meter}$ peuvent être utilisées pour des liaisons DX
+* Au minimum d'activité, les bandes de fréquences au-dessus de la bande des $\qty{20}{\meter}$ (par ex. $\qty{10}{\meter}$) ne sont généralement pas utilisables
+
+
+---
+
 [question:EH205]

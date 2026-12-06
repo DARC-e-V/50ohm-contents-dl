@@ -1,15 +1,15 @@
-Bei der Informationsübertragung unterscheidet man grundsätzlich zwischen *analogen* und *digitalen* Verfahren. Digital bedeutet, dass etwas in Stufen erfolgt, also nur bestimmte Werte annehmen kann und keine Werte dazwischen kennt (Abbildung [ref:n_digital_einleitung_digitales_signal]). Analog hingegen steht dafür, dass etwas kontinuierlich ist, also auch beliebige Zwischenwerte annehmen kann [ref:n_digital_einleitung_analoges_signal]).
+Pour la transmission d'informations, on distingue fondamentalement les procédés *analogiques* et *numériques*. Le numérique signifie que quelque chose se fait par étapes, c'est-à-dire qu'il ne peut prendre que certaines valeurs et ne connaît pas de valeurs intermédiaires (Figure [ref:n_digital_einleitung_digitales_signal]). L'analogique, en revanche, désigne quelque chose de continu, qui peut donc prendre n'importe quelle valeur intermédiaire [ref:n_digital_einleitung_analoges_signal]).
 
 <margin>
-[picture:411:n_digital_einleitung_digitales_signal:Digitales Signal (abgestuft)]
+[picture:411:n_digital_einleitung_digitales_signal:Signal numérique (par paliers)]
 </margin>
 
 <margin>
-[picture:408:n_digital_einleitung_analoges_signal:Analoges Signal (kontinuierlich)]
+[picture:408:n_digital_einleitung_analoges_signal:Signal analogique (continu)]
 </margin>
 
-Im Funk kann eine digitale Übertragung z. B. dadurch erreicht werden, dass die Amplitude des gesendeten Trägers nur auf bestimmte Stufen gesetzt wird, beispielsweise $\qty{25}{\percent}$, $\qty{50}{\percent}$, $\qty{75}{\percent}$, $\qty{100}{\percent}$ der Maximalstärke, aber nicht dazwischen. Viele im Alltag übliche Übertragungsverfahren arbeiten mittlerweile digital, beispielsweise WLAN, LTE oder DVB.
+En radio, une transmission numérique peut être obtenue, par exemple, en fixant l'amplitude de la porteuse émise à certains niveaux, par exemple $\qty{25}{\percent}$, $\qty{50}{\percent}$, $\qty{75}{\percent}$, $\qty{100}{\percent}$ de l'amplitude maximale, mais pas entre ces valeurs. De nombreux procédés de transmission couramment utilisés aujourd'hui fonctionnent en numérique, comme le Wi-Fi, le LTE ou le DVB.
 
 %<indepth>
-%Der Vorteil digitaler Verfahren liegt darin, dass kleine Fehler bei der Übertragung auf der Empfängerseite ausgeglichen werden können. Wird beispielsweise durch eine Störung eine Amplitude nicht als $\qty{25}{\percent}$ der Maximalstärke gemessen, sondern als $\qty{29}{\percent}$, dann kann man annehmen, dass die Amplitude eigentlich $\qty{25}{\percent}$ gewesen sein sollte und den Wert berichtigen.
+%L'avantage des procédés numériques réside dans le fait que de petites erreurs de transmission peuvent être corrigées côté récepteur. Si, par exemple, une perturbation fait que l'amplitude n'est pas mesurée à $\qty{25}{\percent}$ de l'amplitude maximale, mais à $\qty{29}{\percent}$, on peut supposer que l'amplitude était en réalité de $\qty{25}{\percent}$ et corriger la valeur.
 %</indepth>

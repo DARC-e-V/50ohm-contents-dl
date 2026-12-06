@@ -1,135 +1,164 @@
-% Issue 14 zu Titel eröffnet (Der Titel heisst Antennenformen II. Es gibt aber kein Kapitel Antennenformen I)
+% Le titre de l’édition 14 a été modifié (le titre original était « Antennenformen II », mais il n’existe pas de chapitre « Antennenformen I »)
 
-Wir haben bereits einige Antennenformen kennen gelernt. Jetzt wollen wir nun die Eigenschaften der verscheidenen Antennen genauer besprechen. Mittengespeiste Dipole sind *symmetrische Antennen*. Unter einer symmetrischen Antenne verstehen wir eine Antenne, die im Idealfall im Betrieb an beiden Polen (z. B. den Einspeisepunkten jedes Schenkels eines Dipols) bis auf das Vorzeichen die gleiche Spannung gegenüber Erde aufweist. Dies ist bei Dipolen einschließlich Faltdipol und auch den darauf basierenden Yagi-Uda-Antennen der Fall. Eine Groundplane-Antenne hingegen weist am Anschlusspunkt der Radiale idealerweise Erdpotential auf (also eine Spannung von Null gegenüber der Erde) und zählt damit nicht zu den symmetrischen Antennen.
+Nous avons déjà appris à connaître plusieurs formes d’antennes. Nous allons maintenant examiner plus en détail les propriétés des différentes antennes. Les dipôles alimentés au centre sont des *antennes symétriques*. Une antenne symétrique est, dans l’idéal, une antenne dont les deux pôles (par exemple les points d’alimentation de chaque branche d’un dipôle) présentent, à un signe près, la même tension par rapport à la terre en fonctionnement. C’est le cas des dipôles, y compris les dipôles repliés et les antennes Yagi-Uda qui en sont dérivées. Une antenne Groundplane, en revanche, présente au point de connexion des radiales un potentiel de terre idéal (c’est-à-dire une tension nulle par rapport à la terre) et ne fait donc pas partie des antennes symétriques.
+
 
 <indepth>
-Auch bei Kabeln zur Signalübertragung, z. B. der Speiseleitung einer Antenne, unterscheidet man zwischen *symmetrischen und asymmetrischen Kabeln*. Auch hier bezieht sich die Symmetrie auf die im Idealfall vorherrschenden elektrischen Spannungen gegenüber Erde. Bei einem Koaxialkabel sollten zwar die Ströme symmetrisch sein, jedoch nur der Innenleiter Spannung gegenüber Erde führen. Koaxialkabel gehören daher zu den asymmetrischen Speiseleitungen. Wie wir später lernen werden, sollten diese asymmetrischen Speiseleitungen nur mittels eines sogenannten Symmetrierglieds (Balun) an eine symmetrische Antenne angeschlossen werden.
+Pour les câbles servant au transport du signal, par exemple la ligne d’alimentation d’une antenne, on distingue également les *câbles symétriques et asymétriques*. Ici aussi, la symétrie concerne les tensions électriques idéales par rapport à la terre. Dans un câble coaxial, les courants doivent être symétriques, mais seul le conducteur intérieur présente une tension par rapport à la terre. Les câbles coaxiaux font donc partie des lignes d’alimentation asymétriques. Comme nous l’apprendrons plus tard, ces lignes d’alimentation asymétriques ne doivent être connectées à une antenne symétrique qu’au moyen d’un élément de symétrisation appelé balun.
 </indepth>
+
 
 [question:EG213]
 
+
 ---
 
-Eine beliebte Antennenbauform ist ein insgesamt etwa eine Wellenlänge langer Draht in Form eines Kreises, eines Quadrates, eines Dreiecks oder einer ähnlichen Form. Man spricht dann von sogenannten Ganzwellen-*Schleifenantennen*. Aufgrund ihres einfachen Aufbaus sehr beliebt ist die sogenannte Delta-Loop-Antenne, welche, wie das große Delta (Δ) aus dem griechischen Alphabet, die Form eines Dreiecks hat.
+
+Une forme d’antenne très populaire est un fil d’environ une longueur d’onde, disposé en cercle, en carré, en triangle ou sous une forme similaire. On parle alors d’*antennes en boucle à onde entière*. Très appréciée pour sa construction simple, l’antenne Delta-Loop, qui, comme le grand delta (Δ) de l’alphabet grec, a la forme d’un triangle.
+
 
 <margin>
-[picture:311:e_delta_loop:Beispiel für eine Delta-Loop-Antenne]
+[picture:311:e_delta_loop:Exemple d’une antenne Delta-Loop]
 </margin>
 
 [question:EG101]
 
+
 <indepth>
-Auf die genaue *Form* kommt es bei den Ganzwellen-Schleifenantennen nicht an, sofern die Drahtlänge etwa einer Wellenlänge entspricht. Je nach Form können sich jedoch andere Speisewiderstände oder geringfügig bessere oder schlechtere Antennengewinne ergeben.
+Dans le cas des antennes en boucle à onde entière, la *forme* exacte n’a pas d’importance tant que la longueur du fil correspond à environ une longueur d’onde. Selon la forme, la résistance d’alimentation ou le gain de l’antenne peuvent légèrement varier, pour le meilleur ou pour le pire.
 </indepth>
 
 ---
 
-Von den Ganzwellen-Schleifenantennen zu unterscheiden sind die sogenannten *magnetischen Ringantennen* (Magnetic-Loops), die in Bezug auf die Wellenlänge viel kleinere Abmessungen aufweisen und ein magnetisches Nahfeld erzeugen (vgl. Abbildung [ref:e_mag_loop]).
+
+À distinguer des antennes en boucle à onde entière, les *antennes à boucle magnétique* (Magnetic-Loops) ont des dimensions beaucoup plus petites par rapport à la longueur d’onde et génèrent un champ proche magnétique (cf. illustration [ref:e_mag_loop]).
+
 
 <margin>
-[picture:977:e_mag_loop:Beispiel für eine Magnetic-Loop-Antenne]
+[picture:977:e_mag_loop:Exemple d’une antenne Magnetic-Loop]
 </margin>
 
 [question:EG105]
 
+
 <indepth>
-Obwohl solche magnetischen Ringantennen grundsätzlich auch für den Sendebetrieb geeignet sind, ist es schwierig, einen hohen *Wirkungsgrad* zu erzielen. Wirkungsgrade zwischen $\qty{1}{\percent}$ und $\qty{10}{\percent}$ sind bei Magnetantennen im Sendebetrieb üblich. Dennoch können diese Magnetic-Loops gegenüber anderen Antennen Vorteile bieten: Neben dem kompakten Aufbau stören sie sich oft weniger an im Nahfeld befindlichen elektrisch leitfähigen oder dämpfenden Gegenständen, z. B. Mauern oder Dachziegeln bei Montage im Innenraum oder unter einem Hausdach. 
+Bien que ces antennes à boucle magnétique soient fondamentalement adaptées à l’émission, il est difficile d’obtenir un *rendement* élevé. Des rendements compris entre $\qty{1}{\percent}$ et $\qty{10}{\percent}$ sont courants pour les Magnetic-Loops en émission. Malgré cela, ces antennes offrent des avantages par rapport à d’autres : outre leur construction compacte, elles sont souvent moins perturbées par des objets conducteurs ou atténuants situés dans leur champ proche, par exemple des murs ou des tuiles en cas de montage à l’intérieur ou sous un toit.
 </indepth>
 
 ---
 
-*Endgespeiste Antennen* werden von einem Ende her gespeist. Meist beträgt ihre Länge eine halbe Wellenlänge. Man spricht dann auch von einem endgespeisten Halbwellendipol (englisch: end fed half wave, EFHW). Eine solche Antenne benötigt eine im Verhältnis zum Strom deutlich höhere Spannung, welche durch ein entsprechendes Anpassglied, z. B. einen Fuchskreis erzeugt werden kann. Endgespeiste Halbwellendipole, die mit einem Fuchskreis angepasst werden, bezeichnet man entsprechend als Fuchsantenne.
+
+Les *antennes alimentées en bout* sont alimentées depuis une extrémité. Leur longueur est généralement d’une demi-onde. On parle alors d’un dipôle demi-onde alimenté en bout (en anglais : end fed half wave, EFHW). Une telle antenne nécessite une tension bien plus élevée que le courant, tension qui peut être générée par un élément d’adaptation approprié, par exemple un circuit de Fuchs. Les dipôles demi-onde alimentés en bout et adaptés avec un circuit de Fuchs sont appelés antennes Fuchs en conséquence.
+
 
 [question:EG104]
 [question:EG103]
 
+
 <margin>
-[picture:310:e_fuchsantenne:Beispiel für eine Fuchs-Antenne]
+[picture:310:e_fuchsantenne:Exemple d’une antenne Fuchs]
 </margin>
 
 <person>
-Der Fuchskreis bzw. die Fuchs-Antenne ist benannt nach *Dr. Josef Fuchs* (Amateurfunkrufzeichen OE1JF, UO1JF und EAAA), der diese im Jahre 1927 auch patentieren ließ.
+Le circuit de Fuchs, respectivement l’antenne Fuchs, porte le nom du *Dr. Josef Fuchs* (indicatif d’appel de radioamateur OE1JF, UO1JF et EAAA), qui l’a également breveté en 1927.
 </person>
 
 <indepth>
-Auch eine endgespeiste Antenne benötigt ein *Gegengewicht*, z. B. in Form eines $\lambda / 4$-Drahtes oder einer anderen Form der HF-Erdung. Allerdings sind die auftretenden Ströme bei EFHWs am Speisepunkt deutlich kleiner, weshalb auch eine weniger gute Erdung ausreichend sein kann, z. B. ein kurzes Drahtende von nur einem zehntel oder gar zwanzigstel der Wellenlänge. Manchmal dienen sogar nur der Schirm der Speiseleitung oder andere (eigentlich anderen Zwecken dienende) Metallelemente als Erdung.
-  
-Nicht zu Verwechseln mit den endgespeisten Halbwellendipolen sind die endgespeisten *Langdrahtantennen*, bei denen die Länge deutlich über einer Wellenlänge liegt. Die Verwechselung rührt daher, dass endgespeiste Halbwellendipole oft auch auf höheren Frequenzen betrieben werden, wodurch sie für diese Frequenzen dann de-facto eine Langdrahtantenne darstellen.
+Une antenne alimentée en bout nécessite également un *contrepoids*, par exemple sous la forme d’un fil de $\lambda / 4$ ou d’une autre forme de mise à la terre HF. Cependant, les courants apparaissant aux points d’alimentation des EFHW sont nettement plus faibles, raison pour laquelle une mise à la terre moins bonne peut suffire, par exemple un court fil d’un dixième ou même d’un vingtième de la longueur d’onde. Parfois, même le blindage de la ligne d’alimentation ou d’autres éléments métalliques (destinés à d’autres usages) servent de mise à la terre.
+
+Il ne faut pas confondre les dipôles demi-onde alimentés en bout avec les *antennes filaires longues* dont la longueur dépasse nettement une longueur d’onde. La confusion vient du fait que les dipôles demi-onde alimentés en bout sont souvent utilisés sur des fréquences plus élevées, ce qui, pour ces fréquences, en fait de facto une antenne filaire longue.
 </indepth>
 
 ---
 
-Die Richtwirkung einer Antenne kann man in einem sogenannten Strahlungsdiagramm darstellen. Hierbei wird für eine Ebene in jede Richtung der Gewinn bzw. die Feldstärke oder Strahlungsleistung aufgetragen. Je weiter der Graphenverlauf vom Mittelpunkt entfernt ist, umso größer der Gewinn bzw. umso höher die Feldstärke und Strahlungsleistung im Fernfeld. Falls keine Skala mit Winkeln verwendet wird, stellt man auch oft die mechanische Anordnung der Antenne im selben Diagramm dar, um zu verdeutlichen, welche Richtung im Diagramm welcher Richtung in Bezug auf die Antennenanordnung entspricht.
 
-Ein Dipol strahlt nicht, wie man irrigerweise vermuten könnte, in Richtung des Drahtes, sondern rechtwinklig davon ab. In einer Ebene betrachtet und aufgetragen als Strahlungsdiagramm ergeben sich entsprechende Keulen (z. B. links und rechts) neben dem Dipol (vgl. Abbildung [ref:e_dipol_strahlungsdiagramm]). Ein vertikal aufgehängter Dipol strahlt also z. B. nach links und rechts sowie nach vorne und hinten ab. Da das Strahlungsdiagramm nur eine Ebene betrachtet, sieht man z. B. nur eine Keule für die Abstrahlung nach links und eine Keule für die Abstrahlung nach rechts. Je nach Skala können diese Keulen kreisförmig aussehen.
+La directivité d’une antenne peut être représentée dans un diagramme de rayonnement. Pour un plan donné, on y représente dans chaque direction le gain, l’intensité de champ ou la puissance rayonnée dans le champ lointain. Plus la courbe s’éloigne du centre, plus le gain, l’intensité de champ ou la puissance rayonnée sont élevés. Si aucune échelle angulaire n’est utilisée, on représente souvent également la disposition mécanique de l’antenne dans le même diagramme pour clarifier quelle direction du diagramme correspond à quelle direction par rapport à la disposition de l’antenne.
+
+Un dipôle ne rayonne pas, contrairement à ce que l’on pourrait croire à tort, dans la direction du fil, mais perpendiculairement à celui-ci. Dans un plan donné et représenté sous forme de diagramme de rayonnement, cela donne des lobes (par exemple à gauche et à droite) à côté du dipôle (cf. illustration [ref:e_dipol_strahlungsdiagramm]). Un dipôle suspendu verticalement rayonne donc, par exemple, vers la gauche et la droite ainsi que vers l’avant et l’arrière. Comme le diagramme de rayonnement ne considère qu’un seul plan, on ne voit par exemple qu’un lobe pour le rayonnement vers la gauche et un lobe pour le rayonnement vers la droite. Selon l’échelle, ces lobes peuvent apparaître circulaires.
 
 <margin>
-[picture:1045:e_dipol_strahlungsdiagramm:Beispiel für die Abstrahlung des Dipols]
+[picture:1045:e_dipol_strahlungsdiagramm:Exemple du rayonnement d’un dipôle]
 </margin>
 
 <indepth>
-Eine im Querschnitt *kreisförmige Keule* ergibt sich bei einer Skala, die linear zur Feldstärke ist, dann wenn ein stark verkürzter Dipol (hertzscher Dipol) betrachtet wird. Ein Halbwellendipol hat eigentlich einen etwas höheren Gewinn entsprechend einer etwas schmaleren Keule. Dennoch finden wir in den Prüfungsfragen eine kreisförmige Darstellung, die so nur näherungsweise stimmt. Bei einer Skala, die linear zur Strahlungsleistung in der jeweiligen Richtung wäre, müsste die Keule sogar noch schmaler ausfallen.
-% TODO: ggf. Fragenbild korrigieren
+Un *lobe de section circulaire* résulte d’une échelle linéaire par rapport à l’intensité de champ lorsque l’on considère un dipôle fortement raccourci (dipôle de Hertz). Un dipôle demi-onde a en réalité un gain légèrement plus élevé correspondant à un lobe légèrement plus étroit. Pourtant, dans les questions d’examen, on trouve une représentation circulaire qui n’est qu’approximative. Si l’échelle était linéaire par rapport à la puissance rayonnée dans chaque direction, le lobe devrait même être encore plus étroit.
+% TODO : éventuellement corriger l’image de la question
 </indepth>
 
 [question:EG215]
 [question:EG214]
 
+
 ---
 
-Aufgrund der zum Dipol senkrechten Abstrahlcharakteristik kann ein vertikal montierter Halbwellendipol entsprechend eine flache Abstrahlung ermöglichen, die z. B. im DX-Betrieb aber auch bei Kontakten über Direkt- oder Bodenwelle erwünscht sein kann.
+
+Grâce à sa caractéristique de rayonnement perpendiculaire au dipôle, un dipôle demi-onde monté verticalement permet un rayonnement plat, souhaitable par exemple en trafic DX ou lors de contacts via onde de sol ou onde directe.
+
 
 [question:EG219]
 
+
 <margin>
-[photo:316:e_vertikaldipol:Vertikaler $\frac{\lambda}{2}$-Dipol]
+[photo:316:e_vertikaldipol:Dipôle vertical $\frac{\lambda}{2}$]
 </margin>
 
 ---
 
-Einen Spezialfall einer Vertikalantenne stellt die gegen Erde (oder einer Fahrzeugkarosserie) erregte $\frac{5}{8}\lambda$-Antenne dar (vgl. Abbildung [ref:e_fuenf_achtel]). Hier ist die Länge mit umgerechnet $\qty{0.625}{\lambda}$ aus einem bestimmten Grund gewählt. Der Strahler ist damit mechanisch etwa 2,5-mal so lang wie der einer normalen $\frac{\lambda}{4}$-Groundplane ($\qty{0.25}{\lambda}$). Die größere Strahlerlänge verändert das vertikale Strahlungsdiagramm vorteilhaft, wie in Abbildung [ref:a_5_8_lambda_strahlung] dargestellt: Mehr von der abgestrahlten Leistung wird in Richtung Horizont gebündelt, weniger wird nach oben oder unten abgestrahlt. Das ergibt bei terrestrischen Verbindungen bei gleicher Leistung in der Regel eine höhere Reichweite. Eine Strahlerlänge von etwa $\frac{5}{8} \lambda$ ist für diesen Effekt optimal: Wird der Strahler weiter verlängert, geht wieder mehr Leistung nach oben und unten verloren.
+
+Un cas particulier d’antenne verticale est l’antenne $\frac{5}{8}\lambda$ excitée par rapport à la terre (ou à la carrosserie d’un véhicule) (cf. illustration [ref:e_fuenf_achtel]). Sa longueur de $\qty{0.625}{\lambda}$ a été choisie pour une raison précise. Le radiateur est ainsi mécaniquement environ 2,5 fois plus long qu’une Groundplane normale ($\qty{0.25}{\lambda}$). Cette longueur accrue modifie avantageusement le diagramme de rayonnement vertical, comme illustré dans l’image [ref:a_5_8_lambda_strahlung] : une plus grande partie de la puissance rayonnée est concentrée vers l’horizon, moins est rayonnée vers le haut ou vers le bas. Cela permet généralement d’obtenir une portée plus grande pour les liaisons terrestres à puissance égale. Une longueur de radiateur d’environ $\frac{5}{8} \lambda$ est optimale pour cet effet : si le radiateur est rallongé, une plus grande partie de la puissance est à nouveau perdue vers le haut et vers le bas.
+
 
 [question:EG108]
 
+
 <margin>
-[picture:1134:a_5_8_lambda_strahlung:Strahlungsmuster und Stromverteilung von Vertikalantennen bei idealer Erde]
-[picture:650:e_fuenf_achtel:$5/8 \lambda$-Antenne]
+[picture:1134:a_5_8_lambda_strahlung:Diagramme de rayonnement et répartition du courant d’antennes verticales avec sol idéal]
+[picture:650:e_fuenf_achtel:Antenne $\frac{5}{8}\lambda$]
 </margin>
 
 ---
 
-Auch eine Groundplane-Antenne strahlt rechtwinklig zum Strahler (nicht zu den Radialen) ab. Da das Strahlungsdiagramm die Groundplane-Antenne oft von oben betrachtet, ergibt sich nahezu ein Rundstrahler, der in alle Himmelsrichtungen nahezu den gleichen Gewinn aufweist (vgl. Abbildung [ref:e_ground_plane_abstrahlung]). Die Radiale haben nur geringen Einfluss und können das Strahlungsdiagramm leicht "verbeulen", was einem geringfügig abweichenden Gewinn in bestimmten Richtungen entspricht.
+
+Une antenne Groundplane rayonne également perpendiculairement au radiateur (pas aux radiales). Comme le diagramme de rayonnement de l’antenne Groundplane est souvent vu d’en haut, cela donne presque un antenne omnidirectionnelle dont le gain est presque identique dans toutes les directions (cf. illustration [ref:e_ground_plane_abstrahlung]). Les radiales n’ont qu’une faible influence et peuvent légèrement « déformer » le diagramme de rayonnement, ce qui correspond à un gain légèrement différent dans certaines directions.
+
 
 <margin>
-[picture:1046:e_ground_plane_abstrahlung:Abstrahlung Groundplane-Antenne]
+[picture:1046:e_ground_plane_abstrahlung:Rayonnement d’une antenne Groundplane]
 </margin>
 
 [question:EG216]
 
+
 <indepth>
-Auch wenn das Strahlungsdiagramm einer Groundplane-Antenne mit Radialen leicht *"verbeult"* ist, ist diese Abweichung in der Theorie viel kleiner als oftmals dargestellt. Daher ist eine Groundplane-Antenne tatsächlich ein beinahe idealer Rundstrahler in der Ebene.
+Bien que le diagramme de rayonnement d’une antenne Groundplane avec radiales soit légèrement « *déformé* », cet écart est en théorie bien plus faible que ce qui est souvent représenté. Une antenne Groundplane est donc en réalité un antenne omnidirectionnelle presque idéale dans le plan.
 </indepth>
 
 ---
 
-Richtantennen (z.B. die Yagi-Uda-Antenne) zeichnen sich dadurch aus, dass der Gewinn in einer Richtung deutlich höher ist, als in anderen Richtungen, wie in Abbildung [ref:e_richtantenne_abstrahlung] dargestellt.
+
+Les antennes directionnelles (par exemple l’antenne Yagi-Uda) se distinguent par un gain nettement plus élevé dans une direction que dans les autres, comme illustré dans l’image [ref:e_richtantenne_abstrahlung].
+
 
 [question:EG217]
 
+
 <margin>
-[picture:1047:e_richtantenne_abstrahlung:Abstrahlung Richtantenne]
+[picture:1047:e_richtantenne_abstrahlung:Rayonnement d’une antenne directionnelle]
 </margin>
 
 ---
 
-Bei höheren Frequenzen z. B. im UHF-Bereich oder darüber hinaus kommen auch Hornstrahler oder Parabolantennen (vgl. [ref:e_parabolantenne]) zum Einsatz. Ebenso finden sich auf Leiterplatten kleinerer Geräte Patchantennen. All diese Antennenbauformen sind für den Kurzwellenbereich unüblich, da sie unhandliche Größen erreichen würden. Deshalb bleiben für die folgenden Fragen nur noch Langdraht-Antenne, Yagi-Uda-Antenne, Dipol-Antenne, Windom-Antenne, Delta-Loop-Antenne übrig.
+
+Aux fréquences plus élevées, par exemple dans la bande UHF ou au-delà, on utilise également des antennes cornet ou des antennes paraboliques (cf. [ref:e_parabolantenne]). On trouve aussi des antennes patch sur les cartes de circuits imprimés de petits appareils. Toutes ces formes d’antennes sont inhabituelles en ondes courtes, car elles atteindraient des tailles peu maniables. C’est pourquoi, pour les questions suivantes, il ne reste plus que les antennes suivantes : antenne filaire longue, antenne Yagi-Uda, antenne dipôle, antenne Windom et antenne Delta-Loop.
+
 
 [question:EG106]
 
+
 <margin>
-[picture:850:e_parabolantenne:Parabolantenne]
+[picture:850:e_parabolantenne:Antenne parabolique]
 </margin>
 
-Die Sperrtopfantenne besteht aus einem $\lambda / 4$-langen Topf, der als Symmetrierglied bzw. Mantelwellensperre wirkt. Mit diesem Wissen lässt sich die folgende Frage beantworten, denn sowohl ein Sperrtopf als auch eine Kreuz-Yagi-Uda wären ebenso wie Parabolspiegel im $\qty{80}{\meter}$-Band unhandlich groß.
+L’antenne à manchon est composée d’un pot de $\lambda / 4$ qui agit comme élément de symétrisation, respectivement comme self de mode commun. Avec cette information, on peut répondre à la question suivante, car aussi bien un manchon que le croisement d’une antenne Yagi-Uda ou un réflecteur parabolique seraient aussi encombrants dans la bande des $\qty{80}{\meter}$.
 
 [question:EG107]

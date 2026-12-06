@@ -1,56 +1,116 @@
 <left>
-[photo:58:n_klubstationen_klubstation:Die Klubstation DL0AO des DARC-Ortsverbands Amberg]
+[photo:58:n_klubstationen_klubstation:La station club DL0AO de la section DARC d'Amberg]
 </left>
 <right>
-* Station eines Amateurfunkvereins = *Klubstation*
-* Eigenes Rufzeichen: *Vereinsrufzeichen*
+* Exploitation commune d'une station
+* Groupe d'au moins 3 radioamateurs
+* Peut demander un indicatif spécial
 </right>
 
 ---
+[question:VD117]
 
-## Vereinsrufzeichen
+--- style=« font-size: 0.7em; »
 
-* Nur für Amateurfunkvereine
-* Zweistelliges Suffix
-* Wunschrufzeichen möglich, wenn seit mindestens 5 Jahren frei
-* Antrag beim BAKOM über das eGov-Portal
+## Plan des indicatifs d’appel
+
+<left>
+| l: Indicatif d’appel | l: | l: | X: Classe |
+| DAØAA | - | DAØZZZ | A |
+| DAØA | - | DA3Z | A |
+| DBØA | - | DD9Z | A |
+| DFØA | - | DH9Z | A |
+| DJØA | - | DM9Z | A |
+| DFØAA | - | DFØZZZ | A |
+| DKØAA | - | DKØZZZ | A |
+[table:n_klubstation_rufzeichen_1:Indicatifs pour stations club]
+</left>
+<right>
+| l: Indicatif d’appel | l: | l: | l: Classe |
+| DLØAA | - | DLØZZZ | A |
+| DNØA | - | DNØZ | E |
+| DNØAA | - | DNØZZZ | E |
+| DOØA | - | DO9Z | E |
+| DP3A | - | DP9Z | A |
+| DQØA | - | DR9Z | A |
+[table:n_klubstation_rufzeichen_2:Indicatifs pour stations club]
+</right>
+<note>
+Extrait du [plan des indicatifs d’appel](https://50ohm.de/rzp)
+</note>
 
 ---
-
-## Unterlagen für den Antrag
-
-* Kopie der Vereinsstatuten
-* Aktuelle Zusammensetzung des Vorstands
-* Name und Rufzeichen des technischen Leiters
-  * Muss Inhaber eines Fähigkeitszeugnisses CEPT (HB9) sein
-
+[question:BD101]
 ---
 [question:BD103]
 ---
 
-## Nutzung
+## Responsable de station
 
-* Von jedem Funkamateur mit Zulassung
-* Nicht auf die Mitglieder des Vereins beschränkt
-* NOVICE (HB3): nur im Rahmen der eigenen Berechtigung (Bänder und Leistung)
-
----
-[question:VN028]
----
-[question:VU008]
----
-[question:VU009]
----
-
-## Contest- und Militärrufzeichen
-
-* Vereine können zusätzlich Contestrufzeichen beantragen
-  * HB1… / HB2… / HB5… / HB6… / HB7… / HB8…
-* HB4…: nur für Vereine und Stationen mit Militärbezug
+* Pour la demande, un responsable de station doit être désigné
+* Doit être lui-même radioamateur titulaire d’une licence
+* La classe de l’indicatif doit être identique à celle de la station club
+* Devient titulaire d’un indicatif attribué pour 5 ans
+* Le renouvellement doit être demandé à temps
+* Ne peut être utilisé qu’après attribution
 
 ---
-[question:BD111]
+[question:VD401]
 ---
-[question:BD110]
+[question:VD402]
 ---
-[question:BD116]
+[question:VD403]
+---
+
+## Utilisation
+
+* Par tout radioamateur titulaire d’une licence
+* Non limité aux membres du groupe
+
+---
+[question:VD404]
+---
+[question:VD405]
+---
+
+## Exploitation radio
+
+* Un radioamateur de classe N ou E peut exploiter une station club de classe A
+  * Mais uniquement dans le cadre des bandes et de la puissance autorisées
+* Un radioamateur de classe A peut exploiter une station club de classe E ou N
+  * Mais uniquement dans le cadre des bandes et de la puissance de la station club
+
+<fragment>
+La classe la plus basse détermine les droits maximaux.
+</fragment>
+
+--- style=« font-size: 0.8em; »
+| X: | c: Station N | c: Station E | c: Station A |
+| Radioamateur N | N | N | N |
+| Radioamateur E | N | E | E |
+| Radioamateur A | N | E | A |
+[table:n_klubstation_unterschiedliche_klassen:Représentation des classes dans lesquelles l’exploitation radio est autorisée lorsque la classe du radioamateur diffère de celle de la station club]
+
+
+---
+
+Deux exemples sur la bande des $\qty{40}{\meter}$, réservée uniquement aux titulaires d’une licence de classe A :
+
+
+* Le radioamateur de classe E peut utiliser la station club de classe A, mais pas la bande des $\qty{40}{\meter}$, car celle-ci n’est pas autorisée pour la classe E.
+* Le radioamateur de classe A peut utiliser la station club de classe E, mais pas la bande des $\qty{40}{\meter}$, car celle-ci n’est pas autorisée pour la classe E.
+
+---
+[question:VD406]
+---
+[question:VD407]
+---
+
+## Lieu d’exploitation
+
+* Une station club peut être exploitée *temporairement* à d’autres emplacements
+* Aucune notification à l’Agence fédérale des réseaux (BNetzA) n’est requise
+* Utile lors d’événements ou similaires
+
+---
+[question:VD408]

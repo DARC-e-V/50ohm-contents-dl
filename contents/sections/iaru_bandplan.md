@@ -1,18 +1,18 @@
-Die nationalen Amateurfunkverbände haben sich in der "International Amateur Radio Union" (IARU) [index:IARU] zusammengeschlossen. Durch die Zusammenarbeit in der IARU wird ein *weltweit geordnetes Nebeneinander der verschiedenen Betriebsarten auf den Amateurfunkbändern* erreicht. Neben der Interessenvertretung für alle Funkamateure gibt die IARU Bandpläne heraus. Diese enthalten wichtige Empfehlungen der IARU, die von jedem Funkamateur eingehalten werden sollen.
+Les associations nationales de radioamateurs se sont regroupées au sein de l'« International Amateur Radio Union » (IARU) [index:IARU]. Grâce à la collaboration au sein de l'IARU, une *coexistence mondiale organisée des différents modes de fonctionnement sur les bandes radioamateurs* est réalisée. Outre la représentation des intérêts de tous les radioamateurs, l'IARU publie des plans de bandes. Ceux-ci contiennent des recommandations importantes de l'IARU que chaque radioamateur devrait respecter.
 
 <margin>
-Die *USKA* ist als Verband der Schweizer Funkamateure in der International Amateur Radio Union (IARU) organisiert und vertritt dort die Interessen seiner Mitglieder in der weltweiten Gemeinschaft der Funkamateure.
+L'*USKA* est organisée en tant qu'association des radioamateurs suisses au sein de l'International Amateur Radio Union (IARU) et y représente les intérêts de ses membres dans la communauté mondiale des radioamateurs.
 
-[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+[Devenez membre de l'USKA maintenant !](https://uska.ch/de/uska-beitreten/)
 
 </margin>
 
 [question:BC201]
-Der IARU-Bandplan gliedert sich nach den Amateurfunkbändern. 
-Eines ist auf fast allen Bändern übrigens gleich geregelt. Bis auf wenige Ausnahmen ist der für Morsetelegrafie (CW) empfohlene Bereich am Bandanfang.
+Le plan de bandes de l'IARU est structuré selon les bandes radioamateurs.
+Une chose est d'ailleurs réglée de la même manière sur presque toutes les bandes. À quelques exceptions près, la zone recommandée pour la télégraphie Morse (CW) se trouve au début de la bande.
 
 [question:BC204]
 
-Die nächsten Abschnitte gehen auf die Bandpläne des $\qty{2}{\meter}$- und des $\qty{70}{\centi\meter}$-Bandes ein. Das ist allerdings nicht Prüfungsstoff, aber für den Funkbetrieb wichtiges Wissen.
+La section suivante aborde les plans de bandes des bandes de $\qty{2}{\meter}$ et $\qty{70}{\centi\meter}$. Cela ne fait toutefois pas partie du programme d'examen, mais constitue une connaissance importante pour l'activité radio.
 
-In der Amateurfunkprüfung wird nur das allgemeine Verständnis der IARU-Bandpläne geprüft, welches auf [sec:iaru_bandplan_70cm] beschrieben wird.
+Dans l'examen de radioamateur, seule la compréhension générale des plans de bandes de l'IARU est testée, comme décrit dans [sec:iaru_bandplan_70cm].

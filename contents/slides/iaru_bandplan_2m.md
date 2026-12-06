@@ -1,52 +1,73 @@
-* Aufteilung des Bandes in verschiedene Frequenzsegmente
-* Bevorzugte Übertragungsverfahren und Nutzung
+* Répartition de la bande en différents segments de fréquences
+* Procédures de transmission préférées et utilisation
 
 ---
 
-[photo:102:n_iaru_bandplan_2m:IARU-Bandplan $\qty{2}{\meter}$]
+[photo:102:n_iaru_bandplan_2m:Plan de bande IARU $\qty{2}{\meter}$]
 
 ---
 
-## Anruffrequenz
+## Fréquence d'appel
 
-Um schnell Funkpartner zu finden
+Pour trouver rapidement des partenaires radio
 
-* FM-Sprechfunk ("FM calling")
-* Digitale Telefonie ("digital voice calling")
-* FM calling: $\qty{145,500}{\mega\hertz}$ (2 m), $\qty{433,500}{\mega\hertz}$ (70 cm)
+* Radiotéléphonie FM (« FM calling »)
+* Téléphonie numérique (« digital voice calling »)
 
 <note>
-* FM-Sprechfunk ist analog
-* Digitale Telefonie fasst alle digitalen Sprechfunk-Verfahren zusammen
-* Mehr dazu später im Kurs
+* La radiotéléphonie FM est analogique
+* Les procédés de transmission numériques peuvent être de tout type numérique
+* Plus d'informations à ce sujet plus tard dans le cours
 </note>
 
 ---
+[question:BC205]
+---
+[question:BC207]
+---
 
-## Frequenzwechsel
+## Changement de fréquence
 
-* Anruffrequenzen für Anrufe freihalten
-* Nach Verbindungsaufbau auf eine andere Frequenz verständigen
-* Nützliche Frequenz aus dem Bandplan entnehmen
-* Frequenz wechseln
+* Conserver les fréquences d'appel pour les appels
+* Après l'établissement de la liaison, se mettre d'accord sur une autre fréquence
+* Utiliser une fréquence utile issue du plan de bande
+* Changer de fréquence
 
 ---
-## Analoge SSB-Telefonie
+[question:BC209]
+---
 
-* Es gibt keine Anruffrequenz
-* Stattdessen ein *Aktivitätszentrum* bzw. *center of activity*
-* Anrufe sollen im Umfeld dieser Frequenz stattfinden
-* Es kann aber der ganze "SSB"-Bereich genutzt werden
+## Téléphonie BLU analogique
+
+* Il n'existe pas de fréquence d'appel
+* À la place, un *centre d'activité* ou *center of activity*
+* Les appels doivent avoir lieu dans l'environnement de cette fréquence
+* Cependant, toute la bande « BLU » peut être utilisée
 
 ---
-## Reservierte Frequenzbereiche
+[question:BC211]
+---
+[question:BC210]
+---
 
-* Satelliten-Up- und Downlink ("satellite uplink", "satellite downlink")
-* Baken ("beacons")
-* Relaisfunkstellen, Eingabe und Ausgabe ("repeater input", "repeater output")
-* Weltraumkommunikation ("space communication")
-* Morsetelegrafie ("CW")
+## Bandes de fréquences réservées
+
+* Liaisons montantes et descendantes des satellites (« satellite uplink », « satellite downlink »)
+* Balises (« beacons »)
+* Stations relais, entrée et sortie (« repeater input », « repeater output »)
+* Communications spatiales (« space communication »)
+* Télégraphie Morse (« CW »)
 
 <note>
-* Andersartige Verbindungen darauf sollten vermieden werden
+* Les connexions de nature différente doivent être évitées
 </note>
+---
+[question:BC214]
+---
+[question:BC215]
+---
+[question:BC218]
+---
+[question:BC217]
+---
+[question:BC213]

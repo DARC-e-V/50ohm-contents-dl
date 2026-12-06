@@ -1,35 +1,35 @@
-## Sicherheit bei Reparaturen
+## Sécurité lors des réparations
 
-* Eigene Geräte zu reparieren ist für viele Funkamateure Ehrensache
-* Sicherheit nicht vergessen – Schäden dürfen nicht vergrößert werden
-* Tragen von Isolierhandschuhen in einer ausreichenden Schutzklasse
-* Isoliertes Werkzeug verwenden
-
----
-## Fehlersuche und Vorbereitung
-
-* Reparatur beginnt immer mit der Fehlersuche
-* Gerät wird zunächst vom Netz getrennt, bevor es geöffnet wird
-* *Achtung*: Kondensatoren im Netzteil bleiben auch ohne Netzstrom geladen
+* Réparer ses propres appareils est une question d'honneur pour de nombreux radioamateurs
+* Ne pas oublier la sécurité – les dommages ne doivent pas être aggravés
+* Porter des gants isolants d'une classe de protection suffisante
+* Utiliser des outils isolés
 
 ---
-### Gefährliche Spannungen
+## Recherche de pannes et préparation
 
-* Schaltnetzteile für Transistorendstufen können an Kondensatoranschlüssen Spannungen oberhalb der Netz-Nennspannung aufweisen
-* Bei Röhrenendstufen ist die Spannung noch deutlich höher
-* Das Verhalten kann lebensgefährlich sein
-
----
-### Sichere Entladung der Kondensatoren
-
-* Ohne Eingriffe baut sich die Ladung langsam ab – jedoch nicht schnell genug für die Sicherheit
-* Direktes Kurzschließen der Kondensatoren ist gefährlich und kann zu tödlichen Stromschlägen oder Bränden führen
+* La réparation commence toujours par la recherche de la panne
+* L'appareil est d'abord déconnecté du secteur avant d'être ouvert
+* *Attention* : Les condensateurs dans l'alimentation restent chargés même sans courant secteur
 
 ---
-### Sichere Entladung mit Widerstand
+### Tensions dangereuses
 
-* Entladung erfolgt mit einem hochohmigen, isolierten Widerstand – langsam und sicher
-* Die Belastbarkeit des Widerstandes muss an die Kapazität des Kondensators angepasst werden
+* Les alimentations à découpage pour étages de puissance à transistors peuvent présenter, aux bornes des condensateurs, des tensions supérieures à la tension nominale du secteur
+* Pour les étages de puissance à tubes, la tension est encore bien plus élevée
+* Ce comportement peut être mortel
+
+---
+### Décharge sûre des condensateurs
+
+* Sans intervention, la charge se dissipe lentement – mais pas assez rapidement pour garantir la sécurité
+* Court-circuiter directement les condensateurs est dangereux et peut provoquer des électrocutions mortelles ou des incendies
+
+---
+### Décharge sûre avec une résistance
+
+* La décharge s'effectue avec une résistance isolante de haute valeur ohmique – lentement et en toute sécurité
+* La capacité de charge de la résistance doit être adaptée à la capacité du condensateur
 
 ---
 [question:AK201]

@@ -1,14 +1,12 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Résumé court : Diagramme intitulé « 8QAM », montrant une oscillation sinusoïdale bleue U en fonction du temps t, divisée en huit segments, chacun avec des indications d'amplitude et de phase ainsi que des codes à trois bits ; aux transitions entre segments, la mention « Changement de phase » est indiquée.
 
-Kurzzusammenfassung: Diagramm mit dem Titel „8QAM“, das eine blaue Sinusschwingung U über der Zeit t zeigt, in acht Abschnitte unterteilt, jeweils mit Amplituden‑/Phasenangaben und dreibittigen Codes; an jedem Abschnittsübergang ist „Phasenwechsel“ markiert.
-
-Detaillierte Beschreibung: Oben mittig steht der Titel „8QAM“. Links ist die senkrechte Achse mit „U“ und Pfeil nach oben, unten rechts die waagerechte Achse mit „t“ und Pfeil nach rechts; in der Mitte verläuft eine dünne horizontale Nulllinie. Eine durchgehende blaue Sinuskurve ist durch sieben dünne vertikale Linien in acht gleich breite Zeitabschnitte geteilt. Über jeder Trennlinie befindet sich ein kleines gelbes Schild mit der Aufschrift „Phasenwechsel“ (insgesamt 7 Schilder). Unter jedem Abschnitt stehen zwei graue Kästen: oben Amplitude und Phase, unten ein dreibittiger Code. Von links nach rechts:
-- Abschnitt 1: „1 | 0°“, darunter „000“; die Sinusamplitude ist groß.
-- Abschnitt 2: „0,5 | 45°“, darunter „001“; die Amplitude ist kleiner.
-- Abschnitt 3: „0,5 | 135°“, darunter „010“; kleine Amplitude.
-- Abschnitt 4: „1 | 90°“, darunter „011“; große Amplitude.
-- Abschnitt 5: „0,5 | 315°“, darunter „100“; kleine Amplitude.
-- Abschnitt 6: „1 | 270°“, darunter „101“; große Amplitude.
-- Abschnitt 7: „1 | 180°“, darunter „110“; große Amplitude.
-- Abschnitt 8: „0,5 | 225°“, darunter „111“; kleine Amplitude.
-Die sichtbaren Phasenangaben (0°, 45°, 90°, 135°, 180°, 225°, 270°, 315°) und die Amplitudenwerte (1 bzw. 0,5) korrespondieren mit der relativen Lage und Höhe der Sinuskurve in den jeweiligen Abschnitten.
+Description détaillée : En haut au centre se trouve le titre « 8QAM ». À gauche se trouve l'axe vertical avec « U » et une flèche vers le haut, en bas à droite l'axe horizontal avec « t » et une flèche vers la droite ; au centre passe une fine ligne horizontale de référence. Une courbe sinusoïdale bleue continue est divisée par sept fines lignes verticales en huit segments de temps de même largeur. Au-dessus de chaque ligne de séparation se trouve une petite plaque jaune avec l'inscription « Changement de phase » (au total 7 plaques). Sous chaque segment se trouvent deux cases grises : en haut l'amplitude et la phase, en bas un code à trois bits. De gauche à droite :
+- Segment 1 : « 1 | 0° », en dessous « 000 » ; l'amplitude de la sinusoïde est grande.
+- Segment 2 : « 0,5 | 45° », en dessous « 001 » ; l'amplitude est plus petite.
+- Segment 3 : « 0,5 | 135° », en dessous « 010 » ; petite amplitude.
+- Segment 4 : « 1 | 90° », en dessous « 011 » ; grande amplitude.
+- Segment 5 : « 0,5 | 315° », en dessous « 100 » ; petite amplitude.
+- Segment 6 : « 1 | 270° », en dessous « 101 » ; grande amplitude.
+- Segment 7 : « 1 | 180° », en dessous « 110 » ; grande amplitude.
+- Segment 8 : « 0,5 | 225° », en dessous « 111 » ; petite amplitude.
+Les valeurs de phase visibles (0°, 45°, 90°, 135°, 180°, 225°, 270°, 315°) et les valeurs d'amplitude (1 ou 0,5) correspondent à la position et à la hauteur relatives de la courbe sinusoïdale dans les segments respectifs.

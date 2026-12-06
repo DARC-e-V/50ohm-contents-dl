@@ -1,38 +1,38 @@
-Zur Reduzierung der maximalen Bandbreite eines ausgestrahlten SSB-Signals und effizienten Nutzung des vorhandenen Frequenzspektrums, sollte die maximale NF-Modulationsbandbreite eines SSB-Signals nicht mehr als $\qty{2,7}{\kilo\hertz}$ betragen. Dies ermöglicht einen minimalen Abstand zwischen SSB-Signalen von $\qty{3}{\kilo\hertz}$, für störungsfreien Betrieb.
+Pour réduire la bande passante maximale d’un signal BLU émis et utiliser efficacement le spectre de fréquences disponible, la bande passante maximale du signal BF d’un signal BLU ne doit pas dépasser $\qty{2,7}{\kilo\hertz}$. Cela permet un espacement minimal de $\qty{3}{\kilo\hertz}$ entre les signaux BLU, pour un fonctionnement sans interférences.
 
 [question:AE208]
 [question:AE209]
 
-Wird ein SSB-Signal im Modulator des Senders übersteuert, so entstehen hierbei Verzerrungen, die zu Nebenaussendungen führen. Diese Nebenaussendungen werden umgangssprachlich auch als "Splatter" bezeichnet und können benachbarte Aussendungen stören, da die Bandbreite des Sendesignals in diesem Fall die geforderten $\qty{2,7}{\kilo\hertz}$ überschreitet.
+Si un signal BLU est surmodulé dans le modulateur de l’émetteur, cela génère des distorsions qui entraînent des émissions parasites. Ces émissions parasites sont communément appelées « splatter » et peuvent perturber les émissions voisines, car la bande passante du signal émis dépasse alors les $\qty{2,7}{\kilo\hertz}$ requis.
 [question:AE205]
 
-Die Sprache jedes Menschen hat ein individuelles Frequenzspektrum. Für die bestmögliche Verständlichkeit bei SSB-Aussendungen sollten Sprachfrequenzen im höheren Bereich angehoben werden und in tieferen Frequenzbereichen abgeschwächt werden. Hierfür dient ein Equalizer im Mikrofonverstärker des Senders, der eine individuelle Einstellung des Frequenzgangs des Modulationssignals ermöglicht. Hierdurch wird der Frequenzgang des Mikrofons optimal auf den jeweiligen Operator angepasst.
+La voix de chaque personne possède un spectre de fréquences individuel. Pour une intelligibilité optimale des émissions BLU, les fréquences vocales élevées doivent être renforcées et les fréquences basses atténuées. Un égaliseur intégré à l’amplificateur du microphone de l’émetteur permet d’ajuster individuellement la réponse en fréquence du signal de modulation. Cela permet d’adapter de manière optimale la réponse en fréquence du microphone à l’opérateur.
 [question:AE213]
 
 ---
 
-Um die Hüllkurvenform eines SSB-Senders bzgl. Qualität und Linearität beurteilen zu können kann ein Zweiton-Signal zur Modulation des SSB-Senders verwendet werden. Hierbei wird der SSB-Sender mit einem NF-Signal moduliert, das aus zwei überlagerten NF-Frequenzen besteht. Diese NF-Frequenzen dürfen in keinem ganzzahligen Verhältnis zueinander stehen. Durch die Überlagerung entstehen in der ausgesendeten HF Maxima und Minima (Nulldurchgänge) des HF-Signals. Zur Modulation können z.B. ein $\qty{700}{\hertz}$ und ein $\qty{1200}{\hertz}$ Ton verwendet werden. Hieraus ergibt sich bei Messung des HF-Signals mittels eines Oszilloskops (an einem Lastwiderstand) eine Schwebung der HF von $\qty{500}{\hertz}$, die im Idealfall sinusförmig sein sollte. Das Zweiton-Signal ermöglicht auch die Messung der Hüllkurvenleistung (PEP) eines SSB-Senders mittels Darstellung der Kurvenform auf dem Oszilloskop.
+Pour évaluer la qualité et la linéarité de la forme de l’enveloppe de modulation d’un émetteur BLU, un signal à deux tons peut être utilisé pour moduler l’émetteur BLU. Dans ce cas, l’émetteur BLU est modulé par un signal BF composé de deux fréquences BF superposées. Ces fréquences BF ne doivent pas être dans un rapport entier l’une par rapport à l’autre. La superposition de ces deux fréquences génère, dans le signal HF émis, des maxima et des minima (passages par zéro) du signal HF. Pour la modulation, on peut par exemple utiliser un ton de $\qty{700}{\hertz}$ et un ton de $\qty{1200}{\hertz}$. Cela produit, lors de la mesure du signal HF à l’aide d’un oscillogramme (sur une résistance de charge), une battement HF de $\qty{500}{\hertz}$, qui devrait idéalement être sinusoïdal. Le signal à deux tons permet également de mesurer la puissance d’enveloppe (PEP) d’un émetteur BLU en visualisant la forme d’onde sur l’oscilloscope.
 
 [question:AI304]
 
 <margin>
-[picture:1092:a_ssb_zweiton:Zweiton-Signal zur Beurteilung der Hüllkurvenform eines SSB-Senders]
+[picture:1092:a_ssb_zweiton:Signal à deux tons pour évaluer la forme de l’enveloppe de modulation d’un émetteur BLU]
 </margin>
 
-Die Abbildung [ref:a_ssb_zweiton] zeigt in 1. ein Eintonsignal, also einen einfachen sinusförmigen NF-Ton. In 2. und 3. ist dargestellt, wie dieses Eintonsignal bei AM beziehungsweise SSB auf die HF umgesetzt wird. Das SSB-Signal in 3. besteht aus einer einzelnen HF-Komponente mit konstanter Amplitude und erscheint damit wie ein unmodulierter HF-Träger auf einer gegenüber dem unterdrückten Träger verschobenen Frequenz. An einem solchen Eintonsignal lassen sich die Qualität und Linearität eines SSB-Senders jedoch nur eingeschränkt beurteilen; insbesondere treten keine aussagekräftigen Intermodulationsprodukte zwischen mehreren Nutzsignalen auf.
+L’illustration [ref:a_ssb_zweiton] montre en 1. un signal à un seul ton, c’est-à-dire un simple ton BF sinusoïdal. Les illustrations 2. et 3. montrent comment ce signal à un seul ton est transposé en HF en AM ou en BLU. Le signal BLU en 3. se compose d’un seul composant HF à amplitude constante et apparaît donc comme une porteuse HF non modulée sur une fréquence décalée par rapport à la porteuse supprimée. Un tel signal à un seul ton ne permet cependant qu’une évaluation limitée de la qualité et de la linéarité d’un émetteur BLU ; en particulier, aucun produit d’intermodulation significatif entre plusieurs signaux utiles n’apparaît.
 
-In 4. ist ein Zweiton-Nutzsignal zu sehen, das aus der Überlagerung zweier Sinustöne mit $\qty{700}{\hertz}$ und $\qty{1200}{\hertz}$ besteht. In 5. und 6. wird gezeigt, wie dieses Zweitonsignal bei AM beziehungsweise SSB auf die HF umgesetzt wird. Beim SSB-Zweitonsignal in 6. entstehen zwei HF-Komponenten im Abstand von $\qty{500}{\hertz}$. Durch deren Überlagerung entsteht eine periodische Schwebung der HF-Hüllkurve mit der Differenzfrequenz von $\qty{500}{\hertz}$. Diese Hüllkurve ermöglicht die Messung der Spitzen-Hüllkurvenleistung (PEP) und dient gleichzeitig zur Beurteilung der Linearität des Senders, da Nichtlinearitäten zu zusätzlichen Intermodulationsprodukten im Spektrum führen.
+En 4., un signal utile à deux tons composé de la superposition de deux tons sinusoïdaux de $\qty{700}{\hertz}$ et $\qty{1200}{\hertz}$ est représenté. Les illustrations 5. et 6. montrent comment ce signal à deux tons est transposé en HF en AM ou en BLU. Dans le cas du signal BLU à deux tons en 6., deux composants HF apparaissent, espacés de $\qty{500}{\hertz}$. Leur superposition génère une oscillation périodique de l’enveloppe HF avec une fréquence de battement de $\qty{500}{\hertz}$. Cette enveloppe permet de mesurer la puissance crête de l’enveloppe (PEP) et sert également à évaluer la linéarité de l’émetteur, car les non-linéarités entraînent des produits d’intermodulation supplémentaires dans le spectre.
 
 [question:AE207]
 
-Für die folgenden Aufgaben muss die Senderausgangsleistung als Spitzen-Hüllkurvenleistung (PEP) bestimmt werden. Die PEP beschreibt die effektive Leistung, die der Sender während der Spitze der Modulationshüllkurve abgibt. Sie bezieht sich also nicht auf die mittlere Leistung über die gesamte Modulation, sondern auf den Leistungswert im Maximum der Hüllkurve, wie in Abbildung [ref:a_pep_hüllkurve] dargestellt. Die Spitzenspannung zur Berechnung der Effektivleistung kann man im Oszillogramm ablesen. Dabei muss man auf das Tastkopfverhältnis achten.
+Pour les exercices suivants, la puissance de sortie de l’émetteur doit être déterminée en tant que puissance crête de l’enveloppe (PEP). La PEP décrit la puissance effective que l’émetteur délivre pendant le pic de l’enveloppe de modulation. Elle ne se réfère donc pas à la puissance moyenne sur l’ensemble de la modulation, mais à la valeur de puissance au maximum de l’enveloppe, comme illustré dans la figure [ref:a_pep_hüllkurve]. La tension de crête permettant de calculer la puissance efficace peut être lue sur l’oscillogramme. Il faut alors tenir compte du rapport de la sonde de mesure.
 
 <margin>
-[picture:875:a_pep_hüllkurve:Modulationshüllkurve zur Leistungsberechnung]
+[picture:875:a_pep_hüllkurve:Courbe d’enveloppe de modulation pour le calcul de la puissance]
 </margin>
 
-% Tastkopf 1:1 PEP
+% Sonde 1:1 PEP
 [question:AI305]
 
-% Tastkopf 10:1 PEP
+% Sonde 10:1 PEP
 [question:AI306]

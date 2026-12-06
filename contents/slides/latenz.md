@@ -1,17 +1,17 @@
-## Verzögerungen in der Signalübertragung
+## Retards dans la transmission du signal
 
-* Bei der Signalübertragung und -verarbeitung entstehen Verzögerungen  
-* Lichtgeschwindigkeit: Zeit, die elektromagnetische Wellen vom Sender zum Empfänger benötigen  
-* Weitere Verzögerungen durch Zwischenspeicherung (Buffer) und Filter
+* Des retards surviennent lors de la transmission et du traitement du signal
+* Vitesse de la lumière : temps nécessaire aux ondes électromagnétiques pour aller de l’émetteur au récepteur
+* Retards supplémentaires dus au stockage intermédiaire (buffer) et aux filtres
 
 ---
 
-## Latenz in der Signalverarbeitung
+## Latence dans le traitement du signal
 
-* Laufzeit zwischen Sender und Empfänger oder zwischen Verarbeitungsstufen  
-* Latenz wird in Sekunden gemessen  
-* Typische Werte: wenige Millisekunden bis einige Sekunden  
-* Analoge Verfahren haben oft geringere Latenzen als digitale, da weniger Zwischenspeicherung erfolgt
+* Temps de propagation entre l’émetteur et le récepteur ou entre les étapes de traitement
+* La latence est mesurée en secondes
+* Valeurs typiques : quelques millisecondes à plusieurs secondes
+* Les procédés analogiques ont souvent des latences plus faibles que les procédés numériques, car ils impliquent moins de stockage intermédiaire
 
 ---
 

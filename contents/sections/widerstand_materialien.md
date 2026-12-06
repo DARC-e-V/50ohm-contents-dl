@@ -1,51 +1,50 @@
-% TODO: Wenn der Fragenkatalog 4 kommt, dann fallen hier einige Fragen weg! 
+% TODO : Lorsque le catalogue de questions 4 sera disponible, certaines questions disparaîtront !
 
-Den elektrischen Widerstand haben wir bereits im Zusammenhang mit dem ohmschen Gesetz kennengelernt. Widerstände können aus unterschiedlichen Materialien realisiert werden. Aus diesem Grund unterscheidet man verschiedene Widerstandsmaterialien, z. B.:
+Nous avons déjà abordé la résistance électrique dans le contexte de la loi d'Ohm. Les résistances peuvent être réalisées à partir de différents matériaux. C'est pourquoi on distingue plusieurs types de matériaux résistifs, par exemple :
 
-- Drahtwiderstände
-- Kohleschichtwiderstände
-- Metallschichtwiderstände
-- Metalloxidschichtwiderstände
+- Résistances bobinées
+- Résistances à couche de carbone
+- Résistances à couche métallique
+- Résistances à couche d'oxyde métallique
 - ...
 
 <margin>
-| l: Widerstand | X: Eigenschaft |
-| Drahtwiderstände | Hochlastwiderstände für niedrige Frequenzen |
-| Metallschichtwiderstände | Geringe Fertigungstoleranzen und Temperaturabhängigkeit, Präzisionswiderstände |
-| Metalloxidschichtwiderstände | Für Frequenzen oberhalb von $\qty{30}{\mega\hertz}$ |
-[table:e_eigenschaften_widerstaende:Übersicht der Eigenschaften]
+| l: l : Résistance | X: X : Propriété |
+| Résistances bobinées | Résistances de puissance pour basses fréquences |
+| Résistances à couche métallique | Faibles tolérances de fabrication et faible dépendance en température, résistances de précision |
+| Résistances à couche d'oxyde métallique | Pour les fréquences supérieures à $\qty{30}{\mega\hertz}$ |
+[table:e_eigenschaften_widerstaende:Vue d'ensemble des propriétés]
 </margin>
 
-Im Folgenden gehen wir auf diese Materialien genauer ein - eine Zusammenfassung ist in Tabelle [ref:e_eigenschaften_widerstaende].
+Nous allons maintenant examiner ces matériaux plus en détail – un résumé est disponible dans le tableau [ref:e_eigenschaften_widerstaende].
 
-*Drahtwiderstände* zählen zu den ältesten Formen elektrischer Widerstände. Aufgrund ihrer günstigen Eigenschaften – wie hoher Überlastbarkeit und geringem Temperaturkoeffizienten – werden sie auch heute noch eingesetzt. Häufig werden sie auch als Wickelwiderstände bezeichnet, da lackisolierter Widerstandsdraht, beispielsweise aus Manganin oder Konstantan, auf einen Wickelkörper aus Keramik aufgewickelt wird. Ein einfach gewickelter Drahtwiderstand wirkt jedoch stets auch als Spule und besitzt daher eine vergleichsweise hohe Induktivität. Auf Spulen gehen wir in einem späteren Kapitel noch genauer ein; vorweg sei jedoch erwähnt, dass dadurch die Impedanz des Widerstands frequenzabhängig wird. In der Funktechnik ist dieses Verhalten in der Regel unerwünscht. Deshalb eignen sich Drahtwiderstände vor allem als Hochlastwiderstände für Gleichstrom oder für Anwendungen mit niedrigen Frequenzen.
+Les *résistances bobinées* comptent parmi les plus anciennes formes de résistances électriques. Grâce à leurs propriétés avantageuses – comme une grande capacité de surcharge et un faible coefficient de température – elles sont encore utilisées aujourd'hui. Elles sont souvent appelées résistances à enroulement, car un fil de résistance isolé (par exemple en manganin ou constantan) est enroulé sur un support en céramique. Cependant, une résistance bobinée simple agit toujours comme une bobine et possède donc une inductance relativement élevée. Nous aborderons les bobines plus en détail dans un chapitre ultérieur ; pour l'instant, retenons que cela rend l'impédance de la résistance dépendante de la fréquence. En radiofréquence, ce comportement est généralement indésirable. C'est pourquoi les résistances bobinées conviennent surtout comme résistances de puissance pour le courant continu ou pour des applications à basses fréquences.
 
-%EC101 Hochlast niedrige Frequenz -> Drahtwiderstand
+%EC101 Résistance de puissance, basses fréquences → Résistance bobinée
 [question:EC101]
 
-Bei Kohleschichtwiderständen wird als Widerstandswerkstoff eine dünne Kohleschicht auf einen Träger aufgedampft. Kohleschichtwiderstände sind kostengünstig, weisen jedoch eine vergleichsweise große Fertigungstoleranz auf.
+Dans les résistances à couche de carbone, une fine couche de carbone est vaporisée sur un support. Les résistances à couche de carbone sont économiques, mais présentent une tolérance de fabrication relativement importante.
 
-Bei *Metalloxidschichtwiderständen* wird das Widerstandsmaterial in Form einer dünnen Schicht auf ein Trägermaterial aufgebracht. Diese Widerstandsart ist weitgehend induktionsarm und weist eine gute Temperaturstabilität auf, sodass sie sich besonders für den Einsatz bei höheren Frequenzen oberhalb von $\qty{30}{\mega\hertz}$ eignet.
+Les *résistances à couche d'oxyde métallique* utilisent un matériau résistif sous forme de fine couche déposée sur un support. Ce type de résistance est largement exempt d'inductance parasite et présente une bonne stabilité thermique, ce qui le rend particulièrement adapté aux applications à fréquences élevées, au-dessus de $\qty{30}{\mega\hertz}$.
 
-%EC103 induktionsarm 30Mhz - >Metalloxid
+%EC103 Exempt d'inductance parasite, 30 MHz → Résistance à couche d'oxyde métallique
 [question:EC103]
 
-*Metallschicht*widerstände können mit hoher Genauigkeit das heißt mit geringer Fertigungstoleranz gefertigt werden. Sie eignen sich als Präzisionswiderstände. Sie sind temperaturunabhängig, allerdings weniger induktionsarm.
+Les *résistances à couche métallique* peuvent être fabriquées avec une grande précision, c'est-à-dire avec une faible tolérance de fabrication. Elles conviennent comme résistances de précision. Elles sont indépendantes de la température, mais moins exemptes d'inductance parasite.
 
-%EC102 Präzisionswiderstand >Metallschichtwiderstand
+%EC102 Résistance de précision → Résistance à couche métallique
 [question:EC102]
 
+Les antennes artificielles, ou charges fictives (dummy loads), ont déjà été abordées dans la classe N. Pour les hautes fréquences (par exemple VHF), il est recommandé de construire une charge fictive de préférence avec des résistances à couche d'oxyde métallique non bobinées. Pour les fréquences plus basses (par exemple $\qty{50}{\mega\hertz}$ ou $\qty{28}{\mega\hertz}$), des résistances à couche de carbone peuvent également être utilisées. L'essentiel est que la résistance ne possède pas de spires, donc pas d'inductance propre, et ne se comporte donc pas comme une bobine parasite, car une telle inductance rendrait la valeur de la résistance dépendante de la fréquence – ce qui est précisément indésirable pour une charge fictive. La résistance doit toujours être d'environ $\qty{50}{\ohm}$ indépendamment de la fréquence. C'est pourquoi il ne faut *pas* utiliser de résistances bobinées. De plus, la capacité parasite doit être aussi faible que possible pour cette raison. Enfin, les résistances utilisées doivent être suffisamment résistantes à la température, car elles transforment la puissance absorbée en chaleur.
 
-Künstliche Antennen, also Dummyloads, lernen wir im Abschnitt [sec:dummy_load_1] kennen. Für hohe Frequenzen (z. B. VHF) empfiehlt es sich, eine Dummyload vorzugsweise aus ungewendelten Metalloxidschichtwiderständen aufzubauen. Für niedrigere Frequenzen (z. B. $\qty{50}{\mega\hertz}$ oder $\qty{28}{\mega\hertz}$) können jedoch auch Kohleschichtwiderstände verwendet werden. Entscheidend ist vor allem, dass der Widerstand keine Windungen, also keine Eigeninduktivität besitzt und daher nicht als parasitäre Spule wirkt, denn eine solche Induktivität würde den Widerstandswert frequenzabhängig machen – genau das ist bei einer Dummyload unerwünscht. Der Widerstand soll unabhängig von der Frequenz stets etwa $\qty{50}{\ohm}$ betragen. Deshalb sollten _keine_ Drahtwiderstände verwendet werden. Auch die Eigenkapazität sollte aus diesem Grund möglichst gering sein. Zudem müssen die eingesetzten Widerstände ausreichend temperaturbeständig sein, da sie die aufgenommene Leistung in Wärme umsetzen.
-
-%EC107 DL
+%EC107 Charge fictive
 [question:EC107]
-%EC104 DL
+%EC104 Charge fictive
 [question:EC104]
 
-Für die Lösung der folgenden Fragen muss man wissen, dass zehn parallel geschaltete Widerstände mit jeweils $\qty{500}{\ohm}$ zusammen einen Gesamtwiderstand von $\qty{50}{\ohm}$ ergeben. Auf diesen Zusammenhang gehen wir in einem späteren Kapitel noch genauer ein, wenn wir über Reihen- und Parallelschaltungen von Widerständen sprechen.
+Pour résoudre les questions suivantes, il faut savoir que dix résistances de $\qty{500}{\ohm}$ montées en parallèle donnent une résistance totale de $\qty{50}{\ohm}$. Nous aborderons ce principe plus en détail dans un chapitre ultérieur, lorsque nous parlerons des montages en série et en parallèle de résistances.
 
 %EC106
 [question:EC106]
-%EC105 DL
+%EC105 Charge fictive
 [question:EC105]

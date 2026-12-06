@@ -1,25 +1,25 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Kurzfassung: Netzwerk-Blockdiagramm mit zwei als „Router“ beschrifteten Routersymbolen, den Bereichen „Server-netz“, „internes Netz“ und „Internet-anschluss“, einem Laptop und mehreren orange/blauen Zahlenblöcken an den Verbindungen.
+Résumé : Diagramme en blocs réseau composé de deux symboles de routeur étiquetés « Routeur », des zones « réseau serveur », « réseau interne » et « connexion Internet », d’un ordinateur portable et de plusieurs blocs de chiffres orange/bleus sur les liaisons.
 
-Detailbeschreibung:
-- Oben mittig befindet sich eine Wolke mit der Beschriftung „Server-netz“. Links und rechts führt jeweils eine horizontale Leitung zu einem runden Routersymbol (Kreis mit vier Pfeilen nach oben, rechts, unten, links), beide mit der Textbeschriftung „Router“.
-- Links unten ist eine Wolke mit der Beschriftung „internes Netz“, die über eine senkrechte Leitung mit dem linken Router verbunden ist. Rechts neben dieser Wolke steht ein Laptop, per kurzer horizontaler Linie mit der Wolke verbunden.
-- Rechts unten steht der Text „Internet-anschluss“, von dem eine senkrechte Leitung nach oben zum rechten Router führt.
+Description détaillée :
+- En haut au centre se trouve un nuage portant l’étiquette « réseau serveur ». À gauche et à droite partent des lignes horizontales menant chacune à un symbole de routeur (cercle avec quatre flèches pointant vers le haut, la droite, le bas et la gauche), tous deux étiquetés « Routeur ».
+- En bas à gauche se trouve un nuage portant l’étiquette « réseau interne », relié par une ligne verticale au routeur de gauche. À droite de ce nuage se trouve un ordinateur portable, relié par une courte ligne horizontale au nuage.
+- En bas à droite figure le texte « connexion Internet », d’où part une ligne verticale montant vers le routeur de droite.
 
-Zahlenblöcke (jeweils zwei Reihen mit vier kleinen Kästchen; Orange und Blau):
-- An der oberen Leitung zwischen linkem Router und „Server-netz“:
-  - obere Reihe: Orange „141“, Orange „17“, Orange „5“, Blau „18“
-  - untere Reihe: Orange „255“, Orange „255“, Orange „255“, Blau „0“
-- An der senkrechten Leitung zwischen linkem Router und „internes Netz“:
-  - obere Reihe: Orange „10“, Orange „33“, Orange „0“, Blau „1“
-  - untere Reihe: Orange „255“, Orange „255“, Orange „0“, Blau „0“
-- Neben dem Laptop (an der Verbindung zum „internes Netz“):
-  - obere Reihe: Orange „10“, Orange „33“, Orange „0“, Blau „100“
-  - untere Reihe: Orange „255“, Orange „255“, Orange „0“, Blau „0“
-- An der oberen Leitung zwischen rechtem Router und „Server-netz“:
-  - obere Reihe: Orange „141“, Orange „17“, Orange „5“, Blau „1“
-  - untere Reihe: Orange „255“, Orange „255“, Orange „255“, Blau „0“
-- An der senkrechten Leitung zwischen rechtem Router und „Internet-anschluss“:
-  - obere Reihe: Orange „46“, Orange „142“, Orange „171“, Blau „229“
-  - untere Reihe: Orange „255“, Orange „255“, Orange „255“, Blau „0“
+Blocs de chiffres (deux rangées de quatre petites cases ; orange et bleu) :
+- Sur la ligne supérieure entre le routeur de gauche et le « réseau serveur » :
+  - rangée supérieure : orange « 141 », orange « 17 », orange « 5 », bleu « 18 »
+  - rangée inférieure : orange « 255 », orange « 255 », orange « 255 », bleu « 0 »
+- Sur la ligne verticale entre le routeur de gauche et le « réseau interne » :
+  - rangée supérieure : orange « 10 », orange « 33 », orange « 0 », bleu « 1 »
+  - rangée inférieure : orange « 255 », orange « 255 », orange « 0 », bleu « 0 »
+- À côté de l’ordinateur portable (sur la liaison avec le « réseau interne ») :
+  - rangée supérieure : orange « 10 », orange « 33 », orange « 0 », bleu « 100 »
+  - rangée inférieure : orange « 255 », orange « 255 », orange « 0 », bleu « 0 »
+- Sur la ligne supérieure entre le routeur de droite et le « réseau serveur » :
+  - rangée supérieure : orange « 141 », orange « 17 », orange « 5 », bleu « 1 »
+  - rangée inférieure : orange « 255 », orange « 255 », orange « 255 », bleu « 0 »
+- Sur la ligne verticale entre le routeur de droite et la « connexion Internet » :
+  - rangée supérieure : orange « 46 », orange « 142 », orange « 171 », bleu « 229 »
+  - rangée inférieure : orange « 255 », orange « 255 », orange « 255 », bleu « 0 »

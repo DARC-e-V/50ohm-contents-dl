@@ -1,24 +1,24 @@
-### Sinusförmige Wechselspannung
+### Tension alternative sinusoïdale
 <left>
-[picture:878:a_phasenwinkel_zeit:Phasenwinkel in Grad und Bogenmaß oder Periodendauerangabe]
+[picture:878:a_phasenwinkel_zeit:Angle de phase en degrés et en radians ou indication de la période]
 </left>
 <right>
-* Erzeugung durch drehende Spule in einem Magnetfeld
-* Für eine Umdrehung wird eine bestimmte Zeit benötigt
-* Zu jedem Zeitpunkt steht die Spule in einem bestimmten Winkel $\rightarrow$ *Phasenwinkel*
+* Génération par une bobine en rotation dans un champ magnétique
+* Une rotation complète nécessite un temps déterminé
+* À chaque instant, la bobine se trouve à un angle précis → *angle de phase*
 </right>
 ---
 [question:AB302]
 ---
-### Phasenverschiebung
+### Décalage de phase
 
 <left>
-[picture:208:a_phasenverschiebung:Phasenverschiebung zwischen zwei Sinus-Signalen]
+[picture:208:a_phasenverschiebung:Décalage de phase entre deux signaux sinusoïdaux]
 </left>
 <right>
-* Phasenverschiebung beschreibt den zeitlichen Versatz zwischen zwei periodischen Signalen gleicher Frequenz
-* Sie wird meist in Grad (°) oder Radiant angegeben
-* Eine Phasenverschiebung von Strom und Spannung kann z. B. durch Bauteile wie Kondensatoren oder Spulen entstehen
+* Le décalage de phase décrit le décalage temporel entre deux signaux périodiques de même fréquence
+* Il est généralement exprimé en degrés (°) ou en radians
+* Un décalage de phase entre courant et tension peut par exemple être causé par des composants comme des condensateurs ou des bobines
 </right>
 
 ---

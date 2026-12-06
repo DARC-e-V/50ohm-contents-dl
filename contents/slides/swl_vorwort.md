@@ -1,42 +1,42 @@
-## Willkommen im SWL-Kurs
+## Bienvenue au cours d’écouteur d’ondes courtes
 
 <left>
-[photo:345:swl_vorwort_sdr_stick:Ein SDR-Stick als kostengünstiger Einstieg in den Amateurfunkempfang]
+[photo:345:swl_vorwort_sdr_stick:Un dongle SDR comme point d’entrée économique pour la réception en radioamateurisme]
 </left>
 <right>
-[photo:344:swl_vorwort_mini_whip:Eine aktive Mini-Whip-Antenne für den Amateurfunkempfang]
+[photo:344:swl_vorwort_mini_whip:Une antenne active Mini-Whip pour la réception en radioamateurisme]
 </right>
 
 <note>
-Zum Einstieg die beiden wichtigsten Bausteine zeigen: Empfänger und Antenne. Für die ersten Schritte ist weder ein Sender noch eine große Station erforderlich.
+Pour commencer, voici les deux composants essentiels : le récepteur et l’antenne. Pour les premiers pas, ni émetteur ni grande station ne sont nécessaires.
 </note>
 
 ---
 
-### Amateurfunk erleben – ohne selbst zu senden
+### Découvrir le radioamateurisme – sans émettre soi-même
 
-* Funkamateure aus der Umgebung und aus fernen Ländern hören
-* Rufzeichen und Betriebsabläufe kennenlernen
-* Empfangsbeobachtungen im Logbuch dokumentieren
-* Hörberichte durch QSL-Karten bestätigen lassen
+* Écouter des radioamateurs locaux et de pays lointains
+* Apprendre à reconnaître les indicatifs d’appel et les procédures de fonctionnement
+* Documenter les observations de réception dans un journal de bord
+* Faire confirmer les rapports d’écoute par des cartes QSL
 
 <note>
-SWL steht für Short Wave Listener. Das Hobby beschränkt sich trotz der deutschen Bezeichnung Kurzwellenhörer nicht auf die Kurzwelle.
+SWL signifie Short Wave Listener. Malgré la traduction allemande Kurzwellenhörer, ce hobby ne se limite pas aux ondes courtes.
 </note>
 
 ---
 
-### Was vermittelt dieser Kurs?
+### Que propose ce cours ?
 
-* technische Grundlagen des Funkempfangs
-* Sprache und Abläufe auf den Amateurfunkbändern
-* Logbuch und SWL-QSL-Karten
-* rechtliche Grundlagen und Vorbereitung auf die DE-Prüfung
+* Les bases techniques de la réception radio
+* Le langage et les procédures sur les bandes du radioamateurisme
+* Le journal de bord et les cartes QSL pour écouteurs
+* Les bases légales et la préparation à l’examen pour la classe N
 
 <fragment>
-Viele Inhalte bilden zugleich eine Grundlage für den späteren Amateurfunkkurs der Klasse N.
+De nombreux contenus servent également de base pour le futur cours de radioamateurisme de classe N.
 </fragment>
 
 <note>
-Der Kurs wurde von Matthias Jung, DL9MJ, und Florian Schmid, DL1FLO, geschrieben. Er verbindet die Prüfungsvorbereitung mit praktischen Hinweisen für den Einstieg.
+Ce cours a été rédigé par Matthias Jung, DL9MJ, et Florian Schmid, DL1FLO. Il allie la préparation à l’examen à des conseils pratiques pour débuter.
 </note>

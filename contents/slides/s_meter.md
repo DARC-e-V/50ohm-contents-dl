@@ -1,75 +1,74 @@
 <left>
-[photo:123:a_s_meter_balken:S-Meter als Balkenanzeigen im Display eines Funkgeräts]
-[picture:420:a_s_meter_nadel:S-Meter als analoges Messinstrument]
+[photo:123:a_s_meter_balken:S-mètre sous forme d'affichage à barres dans l'écran d'un émetteur-récepteur]
+[picture:420:a_s_meter_nadel:S-mètre sous forme d'instrument de mesure analogique]
 </left>
 <right>
-* Anzeige der Empfangsstärke des anliegenden HF-Signals
-* 9 S-Stufen und nachfolgender Bereich mit $\qty{+}{\dB}$
-* Bis S9: Eine S-Stufe entspricht $\qty{6}{\dB}$
-* $\qty{6}{\dB}$: $2\cdot U$ oder $4\cdot P$
+* Affichage de la force du signal HF reçu
+* 9 points S et plage suivante avec $\qty{+}{\dB}$
+* Jusqu'à S9 : un point S correspond à $\qty{6}{\dB}$
+* $\qty{6}{\dB}$ : $2\cdot U$ ou $4\cdot P$
 </right>
 
 ---
 [question:AA113]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* von S4 bis S7 sind 3-Stufen
+* De S4 à S7, il y a 3 points S
 * $3\cdot \qty{6}{\dB} = \qty{18}{\dB}$
 
 ---
 [question:AF104]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* von S7 auf S9$\qty{+8}{\dB}$ sind $\qty{6}{\dB} + \qty{6}{\dB} + \qty{8}{\dB} = \qty{20}{\dB}$
-* $\qty{20}{\dB}$ entsprechen der $\num{100}$-fachen Leistung
+* De S7 à S9$\qty{+8}{\dB}$, cela représente $\qty{6}{\dB} + \qty{6}{\dB} + \qty{8}{\dB} = \qty{20}{\dB}$
+* $\qty{20}{\dB}$ correspondent à une puissance multipliée par 100
 
 ---
 [question:AF101]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* von $\qty{25}{\watt}$ auf $\qty{100}{\watt}$ sind $\frac{\qty{100}{\watt}}{\qty{25}{\watt}} = 4$-fache Leistung
-* $\num{4}$-fache Leistung entspricht einer S-Stufe
+* De $\qty{25}{\watt}$ à $\qty{100}{\watt}$, la puissance est multipliée par 4
+* Une puissance multipliée par 4 correspond à un point S
 
 ---
 [question:AF102]
 ---
-### Lösungsweg
+### Méthode de résolution
 
-* von $\qty{100}{\watt}$ auf $\qty{400}{\watt}$ sind $\frac{\qty{400}{\watt}}{\qty{100}{\watt}} = 4$-fache Leistung
-* $\num{4}$-fache Leistung entspricht einer S-Stufe
+* De $\qty{100}{\watt}$ à $\qty{400}{\watt}$, la puissance est multipliée par 4
+* Une puissance multipliée par 4 correspond à un point S
 
 ---
 [question:AF103]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* von $\qty{10}{\watt}$ auf $\qty{100}{\watt}$ sind $\frac{\qty{100}{\watt}}{\qty{10}{\watt}} = 10$-fache Leistung
-* $\num{10}$-fache Leistung entspricht $\qty{10}{\dB}$
-* von S8 auf S9 sind $\qty{6}{\dB}$
-* die restlichen $\qty{4}{\dB}$ kommen als $\qty{+4}{\dB}$ oben drauf
+* De $\qty{10}{\watt}$ à $\qty{100}{\watt}$, la puissance est multipliée par 10
+* Une puissance multipliée par 10 correspond à $\qty{10}{\dB}$
+* De S8 à S9, il y a $\qty{6}{\dB}$
+* Les $\qty{4}{\dB}$ restants s'ajoutent en $\qty{+4}{\dB}$
 
 ---
 [question:AA114]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* von S9$\qty{+20}{\dB}$ auf S8 sind $\qty{26}{\dB}$
+* De S9$\qty{+20}{\dB}$ à S8, cela représente $\qty{26}{\dB}$
 
 ---
-### Spannung am Eingang
+### Tension à l'entrée
 
-* Kurzwelle bis $\qty{30}{\mega\hertz}$: S9 $\rightarrow\qty{50}{\micro\volt}$ an $\qty{50}{\ohm}$
-* VHF bei $\qty{144}{\mega\hertz}$: S9 $\rightarrow\qty{5}{\micro\volt}$ an $\qty{50}{\ohm}$
+* HF jusqu'à $\qty{30}{\mega\hertz}$ : S9 $\rightarrow\qty{50}{\micro\volt}$ sur $\qty{50}{\ohm}$
+* VHF à $\qty{144}{\mega\hertz}$ : S9 $\rightarrow\qty{5}{\micro\volt}$ sur $\qty{50}{\ohm}$
 
 ---
 [question:AF105]
 ---
-#### Lösungsweg
+#### Méthode de résolution
 
-* von S9 auf S8 sind $\qty{6}{\dB}$
-* Das ist die halbe Spannung
+* De S9 à S8, il y a $\qty{6}{\dB}$
+* Cela correspond à une tension divisée par deux
 * $\frac{\qty{50}{\micro\volt}}{2} = \qty{25}{\micro\volt}$
-

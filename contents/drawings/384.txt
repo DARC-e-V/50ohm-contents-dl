@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Ein Schaltplan mit drei rechteckigen Widerständen, von denen zwei mit "200 Ω" und einer mit "100 Ω" beschriftet sind. Die Schaltung zeigt eine parallele Verbindung mit einem weiteren Widerstand, der mit einem Pfeil und dem Buchstaben "R" gekennzeichnet ist.
+Un <i>schéma électrique</i> avec trois <i>résistances</i> rectangulaires, dont deux sont étiquetées « 200 Ω » et une « 100 Ω ». Le circuit montre une connexion en parallèle avec une autre <i>résistance</i>, marquée par une flèche et la lettre « R ».

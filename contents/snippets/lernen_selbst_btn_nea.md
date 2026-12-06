@@ -1,1 +1,1 @@
-Kurs Klasse A (mit N und E)
+Cours Classe A (avec N et E)

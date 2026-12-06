@@ -1,93 +1,48 @@
-In einem Empfänger, an dessen Eingang zwei starke HF-Signale anliegen, können Störungen durch Intermodulation oder Kreuzmodulation verursacht werden.
-Bei Intermodulation äußert sich dieser Effekt so, dass durch nichtlineares Verhalten der Empfängerstufe (Betrieb im nichtlinearen Grenzbereich), ähnlich wie in einem Mischer, zusätzliche unerwünschte Frequenzen erzeugt werden. Diese können erwünschte Empfangssignale überlagern und stören.
-Bei Kreuzmodulation äußert sich dieser Effekt so, dass das gewünschte Empfangssignal durch die Modulation eines starken frequenzmäßig benachbarten AM-Signals beeinflusst wird. Hierdurch wird die Modulation des benachbarten Senders im Empfangssignal hörbar und stört dieses.
+Dans un récepteur dont l'entrée reçoit deux signaux HF forts, des perturbations peuvent être causées par de l'intermodulation ou de la modulation croisée.
+En cas d'intermodulation, cet effet se manifeste par la génération de fréquences supplémentaires indésirables, similaires à celles produites dans un mélangeur, en raison du comportement non linéaire de l'étage du récepteur (fonctionnement en limite non linéaire). Ces fréquences peuvent se superposer aux signaux utiles reçus et les perturber.
+En cas de modulation croisée, cet effet se manifeste par l'influence du signal AM fort et proche en fréquence sur le signal utile souhaité. La modulation du signal adjacent devient alors audible dans le signal reçu et le perturbe.
 
 [question:AF217]
 [question:AF219]
 [question:AF222]
 [question:AF218]
 
-Um ein starkes unerwünschtes Signal bereits vor dem Empfängereingang zu unterdrücken kann beispielsweise ein Saugkreis, welcher auf die exakte Frequenz des störenden Signals abgestimmt wird vor dem Empfängereingang für Abhilfe sorgen.
+Pour supprimer un signal indésirable fort avant l'entrée du récepteur, on peut par exemple placer un circuit bouchon accordé sur la fréquence exacte du signal perturbateur devant l'entrée du récepteur.
 
 [question:AF223]
 
-Die Großsignalfestigkeit eines Empfängers kann durch den sog. Intercept Point dritter Ordnung (IP3) beschrieben werden. Er ist ein Maß für den Punkt an dem unerwünschte Mischprodukte 3. Ordnung den Amplitudenwert des Eingangssignales erreichen. Je höher der IP3 eines Empfängers ist, desto größere Signale kann dieser noch störungsfrei verarbeiten.
+La robustesse aux signaux forts d'un récepteur peut être décrite par le point d'interception d'ordre 3 (IP3). Il s'agit d'une mesure du point où les produits de mélange indésirables d'ordre 3 atteignent l'amplitude du signal d'entrée. Plus l'IP3 d'un récepteur est élevé, plus celui-ci peut traiter de grands signaux sans perturbation.
 
 <indepth>
-Wir betrachten in dieser Vertiefung den IP3 als Kenngröße für die Großsignalfestigkeit eines Empfängers. Allgemein entstehen Mischprodukte durch Nichtlinearitäten in Verstärkern, Mischern oder anderen Empfängerstufen. Bei zwei Eingangssignalen $f_1$ und $f_2$ können Intermodulationsprodukte der Form
+Dans cette section approfondie, nous considérons l'IP3 comme un paramètre de la robustesse aux signaux forts d'un récepteur. En général, les produits de mélange proviennent de non-linéarités dans les amplificateurs, mélangeurs ou autres étages du récepteur. Pour deux signaux d'entrée $f_1$ et $f_2$, des produits d'intermodulation de la forme
 
-$f_\text{mix} = \left| m \cdot f_1 \pm n \cdot f_2 \right|$
+$f_{\text{mélange}} = \left| m \cdot f_1 \pm n \cdot f_2 \right|$
 
-entstehen, wobei $m,n \in \mathbb{N}_0$ gilt und nicht beide Koeffizienten gleichzeitig null sein dürfen. Die Ordnung eines solchen Mischprodukts ergibt sich aus der Summe der Koeffizienten:
+peuvent apparaître, où $m,n \in \mathbb{N}_0$ et les deux coefficients ne peuvent pas être nuls simultanément. L'ordre d'un tel produit de mélange est donné par la somme des coefficients :
 
-$\text{Ordnung} = m+n$
+$\text{Ordre} = m+n$
 
-Besonders kritisch sind die Intermodulationsprodukte 3. Ordnung, da sie häufig wieder in der Nähe der ursprünglichen Eingangssignale liegen. Dadurch können sie in den gewünschten Empfangsbereich fallen und sind dann durch nachfolgende Filter nur schwer oder gar nicht mehr zu entfernen.
+Les produits d'intermodulation d'ordre 3 sont particulièrement critiques, car ils se situent souvent à proximité des signaux d'entrée initiaux. Ils peuvent ainsi tomber dans la bande de réception souhaitée et être difficiles, voire impossibles, à éliminer par les filtres suivants.
 
-In der folgenden Abbildung [ref:a_intermodulation] ist die Intermodulation zweier Signale $f_1$ und $f_2$ dargestellt. Die Intermodulationsprodukte 3. Ordnung sind dabei besonders hervorgehoben:
+Dans l'illustration suivante [ref:a_intermodulation], l'intermodulation de deux signaux $f_1$ et $f_2$ est représentée. Les produits d'intermodulation d'ordre 3 sont particulièrement mis en évidence :
 
-[picture:1095:a_intermodulation:Intermodulation von zwei Signalen $f_1$ und $f_2$]
+[picture:1095:a_intermodulation:Intermodulation de deux signaux $f_1$ et $f_2$]
 
-Wichtig ist: Diese Intermodulationsprodukte werden nicht von außen empfangen, sondern entstehen erst im Empfänger durch nichtlineares Verhalten. Mit einem Zweitontest kann man die Linearität eines Empfängers untersuchen. Dazu werden zwei definierte Eingangssignale eingespeist. Erscheinen neben diesen beiden Grundsignalen zusätzlich Intermodulationsprodukte 3. Ordnung im Spektrum, zum Beispiel im Wasserfalldiagramm, ist dies ein Hinweis auf nichtlineares Verhalten.
+Il est important de noter que ces produits d'intermodulation ne sont pas reçus de l'extérieur, mais se forment dans le récepteur en raison d'un comportement non linéaire. Un test à deux tons permet d'étudier la linéarité d'un récepteur. Pour cela, deux signaux d'entrée définis sont injectés. Si des produits d'intermodulation d'ordre 3 apparaissent en plus de ces deux signaux de base dans le spectre, par exemple dans un diagramme en cascade, cela indique un comportement non linéaire.
 
-Die Abbildung [ref:a_zweitontest] zeigt einen Zweitontest mit einem Powersweep, bei dem die Intermodulationsprodukte 3. Ordnung deutlich sichtbar werden.
+L'illustration [ref:a_zweitontest] montre un test à deux tons avec un balayage de puissance, où les produits d'intermodulation d'ordre 3 deviennent clairement visibles.
 
-[picture:1096:a_zweitontest:Zweitontest mit Powersweep]
+[picture:1096:a_zweitontest:Test à deux tons avec balayage de puissance]
 
-Trägt man die Ausgangsleistung über der Eingangsleistung auf, steigen die Grundsignale im linearen Bereich mit einer Steigung von $1{:}1$. Die Intermodulationsprodukte 3. Ordnung steigen dagegen mit einer Steigung von $3{:}1$. Verlängert man die linearen Bereiche dieser beiden Kurven, ergibt sich ein theoretischer Schnittpunkt. Dieser Punkt wird IP3, also Intercept Point 3. Ordnung, genannt.
+Si l'on trace la puissance de sortie en fonction de la puissance d'entrée, les signaux de base augmentent dans la zone linéaire avec une pente de $1{:}1$. Les produits d'intermodulation d'ordre 3 augmentent quant à eux avec une pente de $3{:}1$. En prolongeant les zones linéaires de ces deux courbes, on obtient un point d'intersection théorique. Ce point est appelé IP3, c'est-à-dire point d'interception d'ordre 3.
 
-Der IP3 beschreibt somit den extrapolierten Punkt, an dem die Intermodulationsprodukte 3. Ordnung rechnerisch die gleiche Ausgangsleistung wie die Grundsignale erreichen würden. In der Praxis wird dieser Punkt meist nicht erreicht, da der Empfänger vorher in Kompression oder Sättigung gerät.
+L'IP3 décrit ainsi le point extrapolé où les produits d'intermodulation d'ordre 3 atteindraient théoriquement la même puissance de sortie que les signaux de base. En pratique, ce point n'est généralement pas atteint, car le récepteur entre en compression ou en saturation avant.
 
-Je höher der IP3 eines Empfängers ist, desto besser ist seine Großsignalfestigkeit. Ein hoher IP3 bedeutet, dass auch starke Nachbarsignale verarbeitet werden können, ohne dass störende Intermodulationsprodukte im gewünschten Empfangsbereich entstehen.
+Plus l'IP3 d'un récepteur est élevé, meilleure est sa robustesse aux signaux forts. Un IP3 élevé signifie que même des signaux adjacents puissants peuvent être traités sans que des produits d'intermodulation indésirables n'apparaissent dans la bande de réception souhaitée.
 </indepth>
-
-<indepth>
-
-**Berechnungsbeispiel**
-
-Wenn die Signale $f_1$ und $f_2$ durch eine Nichtlinearität gemischt werden, entstehen durch mathematische Kombinationen (Summen und Differenzen der Vielfachen der Ursprungsfrequenzen nach der obigen Formel $n \cdot f_1 \pm m \cdot f_2$) neue Frequenzprodukte:
-
-*Interpretation der allgemeinen Formel*
-
-- **2. Ordnung:** Produkte wie $f_1 + f_2$, $f_2 - f_1$, $2f_1$ oder $2f_2$ (diese liegen meist weit entfernt von den Grundsignalen und lassen sich leicht herausfiltern).
-
-- **3. Ordnung (IM3):** Produkte wie $2f_1 - f_2$ und $2f_2 - f_1$. Sie liegen sehr nah an den Originalfrequenzen, können kaum herausgefiltert werden und sind die Hauptursache für Störungen in Funk- und Kommunikationssystemen.
-
-- **Höhere Ordnungen:** 5. Ordnung usw. (verlieren typischerweise schnell an Leistung).
-
-**Zahlenbeispiel zu IM3**
-  
-Welche Sendefrequenzen würden ein Intermodulationsproduktsignal in einem auf 146,7 MHz abgestimmten Empfänger verursachen, wenn eine nahegelegene Station ("Störsender") auf 146,52 MHz sendet?
-
-**Lösungsweg:**
-Gesucht sind die beiden Frequenzen, die zusammen mit der Störsenderfrequenz ein Mischprodukt 3. Ordnung ergeben, welches auf die Empfangsfrequenz trifft.
-
-1. Kombination
-$f_{\mathrm{IM3}} = 2f_1 - f_2$
-
-$146{,}700=2\cdot146{,}520-f_2$
-$f_2=146{,}340\mathrm{MHz}$
-
-2. Kombination
-$f_{\mathrm{IM3}} = 2f_2 - f_1$
-
-$146{,}700=2f_2-146{,}520$
-$f_2=146{,}610\mathrm{MHz}$
-
-Das entstandene, unerwünschte Intermodulationsprodukt muss auf die Empfangsfrequenz fallen,
-sonst würde es ja nicht stören. Oder anders gesagt: Welche (zwei) Frequenzen ergeben zusammen mit dem Störsendersignal ein Intermodulationsprodukt 3. Ordnung, welches genau auf die Empfangsfrequenz zu liegen kommt.
-</indepth>
-
-<unit>
-Abkürzungen
-  
-- IM3 bezeichnet Intermodulationsprodukte 3. Ordnung
-
-- IP3 bezeichnet den Interceptpunkt, wenn man die Kurve in der Abbildung [ref:a_zweitontest] extrapoliert. Der IP3 ist ein Maß für die Großsignalfestigkeit eine Empfängers.
-</unit>
 
 [question:AF221]
 
-Um das Entstehen von unerwünschten Mischprodukten im Empfängereingang durch starke Signale zu verringern kann ein schaltbares Dämpfungsglied (Attenuator) am Empfängereingang vorgeschaltet werden. Hierdurch werden Intermodulationsprodukte sowie Kreuzmodulation im Empfänger verringert. Das Nutzsignal wird hierbei nur um den Faktor des Dämpfungsgliedes reduziert - störende Mischprodukte werden jedoch aufgrund der mathematischen Gegebenheiten beim Mischprozess um den Faktor $\num{3}$ (3. Ordnung) in $\unit{\dB}$ abgeschwächt. Beispielsweise reduziert ein $\qty{10}{\dB}$ Dämpfungsglied das Nutzsignal nur um $\qty{10}{\dB}$ während unerwünschte Mischprodukte bereits um $\qty{30}{\dB}$ gedämpft werden.
+Pour réduire l'apparition de produits de mélange indésirables à l'entrée du récepteur en raison de signaux puissants, on peut placer un atténuateur commutable devant l'entrée du récepteur. Cela réduit les produits d'intermodulation ainsi que la modulation croisée dans le récepteur. Le signal utile n'est atténué que du facteur de l'atténuateur, tandis que les produits de mélange indésirables sont atténués d'un facteur de $\num{3}$ (ordre 3) en dB en raison des propriétés mathématiques du processus de mélange. Par exemple, un atténuateur de $\qty{10}{\dB}$ réduit le signal utile de seulement $\qty{10}{\dB}$, tandis que les produits de mélange indésirables sont déjà atténués de $\qty{30}{\dB}$.
 
 [question:AF220]

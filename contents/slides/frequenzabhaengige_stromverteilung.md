@@ -1,11 +1,11 @@
-## Wellenlänge und Frequenz bestimmen
+## Déterminer la longueur d’onde et la fréquence
 
 <left>
-[picture:34:a_dipol_stromverteilung:Stromverteilung auf einem Dipol]
+[picture:34:a_dipol_stromverteilung:Répartition du courant sur un dipôle]
 </left>
 <right>
-* Bestimme die Wellenlänge der dargestellten Stromverteilungen.
-* Rechne die Wellenlänge in die entsprechende Frequenz um.
+* Déterminez la longueur d’onde des répartitions de courant représentées.
+* Convertissez la longueur d’onde en fréquence correspondante.
 </right>
 
 ---
@@ -22,4 +22,3 @@
 ---
 
 [question:AG203]
-

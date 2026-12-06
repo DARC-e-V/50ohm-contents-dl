@@ -1,11 +1,11 @@
-Im Abschnitt [sec:ueberlagerungsempfaenger_einfachsuper_1] haben wir bereits den Überlagerungsempfänger kennengelernt, der mit der Zwischenfrequenz (ZF) arbeitet, wie in Abbildung [ref:a_single_super] dargestellt.
+Dans la section [sec:ueberlagerungsempfaenger_einfachsuper_1], nous avons déjà fait connaissance avec le récepteur superhétérodyne, qui fonctionne avec la fréquence intermédiaire (FI), comme illustré dans la figure [ref:a_single_super].
 
-Unter der *Nahselektion oder auch Trennschärfe* eines Empfängers versteht man dessen Fähigkeit, das gewünschte Empfangssignal möglichst gut von frequenzmäßig benachbarten, unerwünschten Signalen trennen zu können.
+Par *sélectivité rapprochée ou aussi sélectivité* d'un récepteur, on entend sa capacité à séparer le signal reçu souhaité le mieux possible des signaux indésirables voisins en fréquence.
 
-Der ZF-Filter und dessen Filtercharakteristik bestimmen beim Überlagerungsempfänger maßgeblich die Nahselektionsfähigkeit des gesamten Empfangszweiges und legen dessen Qualität fest.
+Le filtre FI et sa caractéristique de filtrage déterminent de manière décisive la capacité de sélectivité rapprochée de toute la branche de réception dans le récepteur superhétérodyne et définissent sa qualité.
 
 <margin>
-[picture:913:a_single_super:Filter eines Einfachsupers]
+[picture:913:a_single_super:Filtre d'un superhétérodyne simple]
 </margin>
 
 [question:AF115]

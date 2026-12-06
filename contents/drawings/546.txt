@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Horizontale Linie, die in der Mitte aufgetrennt ist; an den Trennstellen befinden sich zwei Kontaktpunkte; eine Linie führt von dem linken Punkt schräg nach oben rechts bis oberhalb des rechten Punktes, ohne diesen zu berühren.
+1) Description succincte : ligne horizontale interrompue au centre ; aux points de rupture se trouvent deux contacts ; une ligne part du contact de gauche en diagonale vers le haut à droite, au-dessus du contact de droite, sans le toucher.
 
-2) Ausführliche Beschreibung: Das Schaltzeichen besteht aus einer  horizontalen Linie, die in der Mitte aufgetrennt ist. An den Trennstellen befinden sich zwei Kontaktpunkte. Vom linken Punkt führt eine Linie schräg nach oben rechts bis oberhalb des rechten Punktes, ohne diesen zu berühren. Es gibt keine Beschriftungen oder weiteren Bauteile.
+2) Description détaillée : Le symbole de circuit est composé d’une ligne horizontale interrompue au centre. Aux points de rupture se trouvent deux contacts. Du contact de gauche part une ligne en diagonale vers le haut à droite, au-dessus du contact de droite, sans le toucher. Il n’y a ni étiquette ni autre composant.

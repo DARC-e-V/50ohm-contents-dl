@@ -1,9 +1,9 @@
-### Amateurfunkdienst
+### service d'amateur
 
-* Funkdienste sind in den Radio Regulations (RR) der ITU international definiert
-  * Beispiele: Seefunk, Rundfunk, Amateurfunk
-* Funkanwendungen mit Allgemeinzuteilung können auch international geregelt sein, sind aber kein Funkdienst nach den RR
-  * Beispiele: CB-Funk, WLAN
+* Les services de radiocommunication sont définis internationalement dans le règlement des radiocommunications (RR) de l'UIT
+  * Exemples : radiocommunication maritime, radiodiffusion, radioamateurisme
+* Les applications radio bénéficiant d'une attribution générale peuvent également être réglementées au niveau international, mais ne constituent pas un service de radiocommunication selon le RR
+  * Exemples : CB, Wi-Fi
 
 ---
 
@@ -11,12 +11,12 @@
 
 ---
 
-Da der Amateurfunk laut RR ein offizieller Funkdienst ist, beinhaltet er sinn- und verantwortungsvolle Aufgaben:
+Comme le radioamateurisme est, selon le RR, un service de radiocommunication officiel, il implique des missions sensées et responsables :
 
-* Zur eigenen Ausbildung
-* Technische Studien
-* Funkverkehr der Funkamateure untereinander $\rightarrow$ Völkerverständigung
-* Amateurfunkdienst über Satelliten unterscheidet sich beim Zweck nicht davon
+* Pour sa propre formation
+* Études techniques
+* Trafic radio entre radioamateurs $\rightarrow$ compréhension internationale
+* Le service d'amateur par satellite ne diffère pas quant à son objectif
 
 ---
 
@@ -28,13 +28,13 @@ Da der Amateurfunk laut RR ein offizieller Funkdienst ist, beinhaltet er sinn- u
 
 ---
 
-Das Amateurfunkgesetz beschreibt es im Kern genauso:
+La loi sur le radioamateurisme le décrit globalement de la même manière :
 
-* Experimentellen und technisch-wissenschaftlichen Studien
-* Eigene Weiterbildung
-* Den Aspekt der Völkerverständigung
-* Die Unterstützung von Hilfsaktionen in Not- und Katastrophenfällen
-* Benutzung von Weltraumfunkstellen
+* Études expérimentales et techniques ou scientifiques
+* Formation personnelle continue
+* L'aspect de la compréhension internationale
+* Le soutien aux actions de secours en cas de sinistres ou de catastrophes
+* L'utilisation de stations spatiales radio
 
 ---
 

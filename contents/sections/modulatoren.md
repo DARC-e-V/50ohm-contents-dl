@@ -1,78 +1,82 @@
-%ARK issue #54**
+**LES APPLETS NE FONCTIONNENT PAS**
 
-Dioden haben wir bereits in verschiedenen Schaltungen kennengelernt. Nun betrachten wir, wie ihre nichtlineare Kennlinie genutzt werden kann, um ein hochfrequentes Trägersignal mit einem niederfrequenten Nutzsignal zu modulieren.
+**applet_am_modulator et applet_dsp**
 
-Werden ein HF-Signal und ein NF-Signal gemeinsam, wie in Abbildung [ref:a_am_modulator] gezeigt, einer Diode zugeführt, beeinflusst die NF-Spannung die Leitfähigkeit der Diode. Dadurch wird das HF-Signal abhängig vom momentanen Wert der NF unterschiedlich stark übertragen. Seine Amplitude verändert sich somit im Takt des NF-Signals.
+**Il manque dans notre générateur dans /assets le circuitjs/..    issue #54**
 
-Am Ausgang entstehen dadurch neben dem ursprünglichen HF-Träger zwei Seitenbänder oberhalb und unterhalb der Trägerfrequenz. Ein auf die Trägerfrequenz abgestimmter Schwingkreis unterdrückt unerwünschte weitere Frequenzanteile. Am Ausgang erhält man damit ein amplitudenmoduliertes Signal (AM).
+Nous avons déjà rencontré les diodes dans divers circuits. Nous allons maintenant examiner comment leur caractéristique non linéaire peut être utilisée pour moduler un signal haute fréquence porteuse avec un signal utile basse fréquence.
+
+Lorsqu'un signal HF et un signal BF sont appliqués simultanément à une diode, comme illustré dans la figure [ref:a_am_modulator], la tension BF influence la conductivité de la diode. Ainsi, le signal HF est transmis plus ou moins fortement en fonction de la valeur instantanée de la BF. Son amplitude varie donc au rythme du signal BF.
+
+À la sortie, cela génère, outre la porteuse HF d'origine, deux bandes latérales au-dessus et en dessous de la fréquence porteuse. Un circuit oscillant accordé sur la fréquence porteuse supprime les composantes de fréquence indésirables supplémentaires. On obtient ainsi à la sortie un signal modulé en amplitude (AM).
 
 <margin>
-[picture:772:a_am_modulator:Simpler AM-Modulator mit Diode und Schwingkreis]
+[picture:772:a_am_modulator:Modulateur AM simple avec diode et circuit oscillant]
 </margin>
 
 <webonly>
-Die folgende Simulation zeigt die Funktionsweise des AM-Modulators, die Werte wurden so gewählt, dass die HF und NF gut zu erkennen sind. Die NF liegt bei $\qty{500}{\hertz}$, die HF bei $\qty{10}{\kilo\hertz}$. Die Amplitude des HF-Signals wird im Takt der NF verändert. Der Schwingkreis ist auf die Trägerfrequenz abgestimmt und unterdrückt unerwünschte Frequenzanteile. Wenn man den Schwingkreis entfernt, sieht man eine Vielzahl von Mischprodukten. Auch kann man mal die NF-Frequenz auf $\qty{1}{\kilo\hertz}$ umstellen, um zu sehen, wie sich die Seitenbänder verschieben.
+La simulation suivante montre le fonctionnement du modulateur AM ; les valeurs ont été choisies pour que la HF et la BF soient bien visibles. La BF est à $\qty{500}{\hertz}$, la HF à $\qty{10}{\kilo\hertz}$. L'amplitude du signal HF varie au rythme de la BF. Le circuit oscillant est accordé sur la fréquence porteuse et supprime les composantes de fréquence indésirables. Si l'on retire le circuit oscillant, on voit une multitude de produits de mélange. On peut également régler la fréquence BF sur $\qty{1}{\kilo\hertz}$ pour voir comment les bandes latérales se déplacent.
 
 [include:applet_am_modulator]
 
 </webonly>
 
 <indepth>
-Ein AM-Signal lässt sich auch mathematisch beschreiben. Dazu betrachten wir zunächst ein normiertes sinusförmiges NF-Signal
+Un signal AM peut également être décrit mathématiquement. Pour cela, considérons d'abord un signal BF sinusoïdal normalisé
 
 $m(t)=\cos(\omega t)$
 
-mit der Kreisfrequenz $\omega=2\pi f_\mathrm{m}$. Mit seiner Amplitude $\hat U_\mathrm{m}$ und einem zusätzlichen Gleichanteil $U_\mathrm{G}$ ergibt sich
+avec la pulsation $\omega=2\pi f_\mathrm{m}$. Avec son amplitude $\hat U_\mathrm{m}$ et une composante continue supplémentaire $U_\mathrm{G}$, on obtient
 
 $U_\mathrm{m}(t)=U_\mathrm{G}+\hat U_\mathrm{m}\cdot\cos(\omega t)$
 
-Dieses Signal wird nun mit dem hochfrequenten Trägersignal
+Ce signal est ensuite multiplié par le signal haute fréquence porteuse
 
 $U_\mathrm{T}(t)=\cos(\Omega t)$
 
-mit $\Omega=2\pi f_\mathrm{T}$ multipliziert. Für das AM-Signal folgt damit:
+avec $\Omega=2\pi f_\mathrm{T}$. Le signal AM est donc :
 
 $U_\mathrm{AM}(t)=\left(U_\mathrm{G}+\hat U_\mathrm{m}\cdot\cos(\omega t)\right)\cdot\cos(\Omega t)$
 
-Ausmultipliziert ergibt sich:
+En développant, on obtient :
 
 $U_\mathrm{AM}(t)=U_\mathrm{G}\cdot\cos(\Omega t)+\hat U_\mathrm{m}\cdot\cos(\omega t)\cdot\cos(\Omega t)$
 
-Mit der Beziehung
+En utilisant la relation
 
 $\cos(a)\cdot\cos(b)=\frac{1}{2}\left(\cos(a+b)+\cos(a-b)\right)$
 
-kann der zweite Term weiter zerlegt werden:
+le second terme peut être décomposé davantage :
 
 $U_\mathrm{AM}(t)=U_\mathrm{G}\cdot\cos(\Omega t)+\frac{\hat U_\mathrm{m}}{2}\left(\cos((\Omega+\omega)t)+\cos((\Omega-\omega)t)\right)$
 
-Damit erkennt man unmittelbar die drei Bestandteile eines AM-Signals: Der erste Term beschreibt den *Träger* bei der Frequenz $\Omega$. Die beiden anderen Terme bilden das *obere und untere Seitenband* bei den Frequenzen $\Omega+\omega$ und $\Omega-\omega$.
+On reconnaît ainsi immédiatement les trois composantes d'un signal AM : Le premier terme décrit la *porteuse* à la fréquence $\Omega$. Les deux autres termes forment la *bande latérale supérieure et inférieure* aux fréquences $\Omega+\omega$ et $\Omega-\omega$.
 
-Der Gleichanteil $U_\mathrm{G}$ ist dabei dafür verantwortlich, dass der Träger erhalten bleibt. Selbst wenn das Nutzsignal momentan null ist, wird weiterhin ein Trägersignal erzeugt.
+La composante continue $U_\mathrm{G}$ est responsable du maintien de la porteuse. Même lorsque le signal utile est momentanément nul, un signal porteuse continue d'être généré.
 
-[picture:1127:a_am_modulation:Spektrum eines AM-Signals mit Träger und zwei Seitenbändern]
+[picture:1127:a_am_modulation:Spectre d'un signal AM avec porteuse et deux bandes latérales]
 
 </indepth>
 
-Dieses Prinzip wird in der folgenden Frage deutlich: Eine Diode wird mit einem NF-Signal und einem HF-Signal gleichzeitig beaufschlagt und das Ausgangs-Signal wird mit einem LC-Schwingkreis ausgefiltert.
+Ce principe est illustré dans la question suivante : Une diode est excitée simultanément par un signal BF et un signal HF, et le signal de sortie est filtré par un circuit oscillant LC.
 
 [question:AD507]
 
 ---
 
-Mit vier Dioden in einer Ringanordnung lässt sich ein Modulator so aufbauen, dass der Träger am Ausgang unterdrückt wird. Eine solche Schaltung haben wir bereits im Kapitel „Mischer II“ als *Balancemischer* kennengelernt. Dort wurde sie verwendet, um ein HF-Signal auf eine Zwischenfrequenz umzusetzen. Im Sender nutzen wir dasselbe Grundprinzip nun zur Erzeugung eines modulierten Signals.
+Avec quatre diodes disposées en anneau, on peut construire un modulateur de manière à supprimer la porteuse en sortie. Nous avons déjà rencontré un tel circuit dans le chapitre « Mélangeur II » en tant que *mélangeur équilibré*. Il était utilisé pour transposer un signal HF sur une fréquence intermédiaire. Dans l'émetteur, nous utilisons maintenant le même principe de base pour générer un signal modulé.
 
 <margin>
-[picture:759:a_balancemodulator:Balancemodulator mit Diodenring]
+[picture:759:a_balancemodulator:Modulateur équilibré avec anneau de diodes]
 </margin>
 
-Man erkennt einen Balancemischer beziehungsweise Balancemodulator typischerweise an dem Diodenring, wie er in Abbildung [ref:a_balancemodulator] dargestellt ist. Der Diodenring wird vom Oszillatorsignal $f_\mathrm{OSZ}$ angesteuert. Je nach Polarität des Oszillatorsignals leitet jeweils eines der beiden gegenüberliegenden Diodenpaare.
+On reconnaît typiquement un mélangeur équilibré ou modulateur équilibré à l'anneau de diodes, comme représenté dans la figure [ref:a_balancemodulator]. L'anneau de diodes est commandé par le signal de l'oscillateur $f_\mathrm{OSZ}$. Selon la polarité du signal de l'oscillateur, l'une des deux paires de diodes opposées conduit.
 
-Dadurch wird das NF-Signal abwechselnd mit gleicher oder umgekehrter Polarität zum Ausgang übertragen. Vereinfacht betrachtet wird das NF-Signal also mit dem Oszillatorsignal multipliziert.
+Ainsi, le signal BF est transmis alternativement à la sortie avec la même polarité ou une polarité inversée. En simplifiant, le signal BF est donc multiplié par le signal de l'oscillateur.
 
-Der entscheidende Vorteil der symmetrischen Schaltung ist die *Trägerunterdrückung*: Die Anteile des Oszillatorsignals heben sich am Ausgang idealerweise gegenseitig auf. Ohne NF-Signal entsteht deshalb kein Ausgangssignal. Wird ein NF-Signal angelegt, entstehen dagegen das obere und das untere Seitenband, während der Träger unterdrückt bleibt.
+L'avantage décisif du circuit symétrique est la *suppression de la porteuse* : Les composantes du signal de l'oscillateur s'annulent idéalement mutuellement en sortie. Sans signal BF, aucun signal de sortie n'est donc généré. En revanche, lorsqu'un signal BF est appliqué, les bandes latérales supérieure et inférieure sont générées, tandis que la porteuse reste supprimée.
 
-Das Ausgangssignal wird als *Doppelseitenband-Signal mit unterdrücktem Träger* (DSB) bezeichnet.
+Le signal de sortie est appelé *signal à bandes latérales doubles avec porteuse supprimée* (DSB).
 
 [question:AE206]
 [question:AF302]
@@ -80,37 +84,37 @@ Das Ausgangssignal wird als *Doppelseitenband-Signal mit unterdrücktem Träger*
 [question:AD510]
 
 <indepth>
-Die Trägerunterdrückung eines Balancemodulators lässt sich vereinfacht mit zwei symmetrischen Zweigen beschreiben:
+La suppression de la porteuse d'un modulateur équilibré peut être décrite de manière simplifiée avec deux branches symétriques :
 
 $u_1(t)=\left(U_G+\hat U_\mathrm{m}\cos(\omega t)\right)\cos(\Omega t)$
 
 $u_2(t)=\left(U_G-\hat U_\mathrm{m}\cos(\omega t)\right)\cos(\Omega t)$
 
-Am Ausgang werden beide Signale voneinander abgezogen:
+En sortie, les deux signaux sont soustraits l'un de l'autre :
 
 $u_\mathrm{out}(t)=u_1(t)-u_2(t)$
 
-Damit ergibt sich:
+On obtient ainsi :
 
 $u_\mathrm{out}(t)=U_G\cos(\Omega t)+\hat U_\mathrm{m}\cos(\omega t)\cos(\Omega t)-U_G\cos(\Omega t)+\hat U_\mathrm{m}\cos(\omega t)\cos(\Omega t)$
 
-Die beiden Trägeranteile $U_G\cos(\Omega t)$ heben sich auf. Übrig bleibt:
+Les deux composantes de la porteuse $U_G\cos(\Omega t)$ s'annulent. Il reste :
 
 $u_\mathrm{out}(t)=2\hat U_\mathrm{m}\cos(\omega t)\cos(\Omega t)$
 
-Mit $\cos(a)\cos(b)=\frac{1}{2}\left(\cos(a+b)+\cos(a-b)\right)$ folgt:
+Avec $\cos(a)\cos(b)=\frac{1}{2}\left(\cos(a+b)+\cos(a-b)\right)$, on obtient :
 
 $u_\mathrm{out}(t)=\hat U_\mathrm{m}\left(\cos((\Omega+\omega)t)+\cos((\Omega-\omega)t)\right)$
 
-Das Ausgangssignal enthält damit nur noch das obere und das untere Seitenband. Der Träger bei $\Omega$ ist unterdrückt.
+Le signal de sortie ne contient donc plus que la bande latérale supérieure et la bande latérale inférieure. La porteuse à $\Omega$ est supprimée.
 </indepth>
 
 ---
 
-Damit sich das Oszillatorsignal am Ausgang möglichst vollständig aufhebt, muss die Schaltung symmetrisch, also *ausbalanciert*, sein. Bereits kleine Unterschiede in Amplitude oder Phase zwischen den beiden Signalwegen führen dazu, dass ein Rest des Trägers am Ausgang verbleibt. Die Amplitudensymmetrie kann beispielsweise mit einem Potentiometer abgeglichen werden. Für den Phasenabgleich wird in manchen Schaltungen zusätzlich ein Trimmkondensator verwendet. Ziel des Abgleichs ist eine möglichst hohe Trägerunterdrückung, während die beiden Modulationsseitenbänder erhalten bleiben.
+Pour que le signal de l'oscillateur s'annule le plus complètement possible en sortie, le circuit doit être symétrique, c'est-à-dire *équilibré*. De petites différences d'amplitude ou de phase entre les deux voies de signal suffisent à laisser un résidu de la porteuse en sortie. La symétrie d'amplitude peut par exemple être ajustée avec un potentiomètre. Pour l'équilibrage de phase, un condensateur ajustable est parfois utilisé dans certains circuits. L'objectif de l'équilibrage est d'obtenir une suppression de la porteuse la plus élevée possible, tout en conservant les deux bandes latérales de modulation.
 
 <webonly>
-Das folgende Applet zeigt den Trägerabgleich. Wenn der Regler auf der rechten Seite verschoben wird, zeigt sich der Träger plötzlich im Spektrum. 
+L'applet suivante montre l'équilibrage de la porteuse. Lorsque le curseur sur le côté droit est déplacé, la porteuse apparaît soudainement dans le spectre.
 
 [include:applet_dsp]
 </webonly>
@@ -119,10 +123,10 @@ Das folgende Applet zeigt den Trägerabgleich. Wenn der Regler auf der rechten S
 
 ---
 
-Der Balancemodulator bildet die erste Stufe eines SSB-Modulators und erzeugt ein DSB-Signal. Hinter dem Balancemodulator folgt als zweite Stufe ein schmalbandiges Bandpassfilter, wie in Abbildung [ref:a_ssb_modulation]. Es lässt nur eines der beiden Seitenbänder passieren und unterdrückt das jeweils andere. Am Ausgang entsteht dadurch ein Einseitenband-Signal (SSB).
+Le modulateur équilibré constitue le premier étage d'un modulateur BLU et génère un signal DSB. Derrière le modulateur équilibré, un filtre passe-bande étroit suit comme deuxième étage, comme dans la figure [ref:a_ssb_modulation]. Il ne laisse passer qu'une des deux bandes latérales et supprime l'autre. En sortie, un signal à bande latérale unique (BLU) est ainsi généré.
 
 <margin>
-[picture:500:a_ssb_modulation:Blockschaltbild zur Modulation von SSB mit der Filtermethode]
+[picture:500:a_ssb_modulation:Schéma bloc pour la modulation BLU avec la méthode par filtrage]
 </margin>
 
 [question:AF306]
@@ -132,22 +136,22 @@ Der Balancemodulator bildet die erste Stufe eines SSB-Modulators und erzeugt ein
 
 ---
 
-Eine gute Implementierung für ein Funkgerät, das sowohl USB als auch LSB erzeugen soll, besteht darin, das Bandpassfilter fest auf einen bestimmten Frequenzbereich auszulegen. Ob das obere oder das untere Seitenband ausgefiltert wird, wird nicht durch eine Änderung des Filters bestimmt, sondern durch die Frequenz des Oszillators im Balancemodulator. Dazu stehen zwei unterschiedliche Quarzoszillatoren zur Verfügung.
+Une bonne implémentation pour un appareil radio devant générer à la fois USB et LSB consiste à concevoir le filtre passe-bande pour une bande de fréquences spécifique. Le fait que la bande latérale supérieure ou inférieure soit filtrée n'est pas déterminé par un changement du filtre, mais par la fréquence de l'oscillateur dans le modulateur équilibré. Pour cela, deux oscillateurs à quartz différents sont disponibles.
 
-Wird beispielsweise für USB die Oszillatorfrequenz $\qty{8998,5}{\kilo\hertz}$ gewählt, entstehen durch die Modulation zwei Seitenbänder. Das obere Seitenband wird dabei genau in den Durchlassbereich konstanten Filters verschoben, während das untere Seitenband außerhalb des Durchlassbereichs liegt und unterdrückt wird.
+Par exemple, si la fréquence de l'oscillateur $\qty{8998,5}{\kilo\hertz}$ est choisie pour USB, la modulation génère deux bandes latérales. La bande latérale supérieure est alors exactement décalée dans la bande passante du filtre constant, tandis que la bande latérale inférieure se trouve en dehors de la bande passante et est supprimée.
 
-Für LSB wird auf die andere Quarzfrequenz von $\qty{9001,5}{\kilo\hertz}$ umgeschaltet. Dadurch verschiebt sich das gesamte DSB-Spektrum so, dass nun das untere Seitenband in den Durchlassbereich desselben Filters fällt und das obere Seitenband unterdrückt wird.
+Pour LSB, on commute sur l'autre fréquence quartz de $\qty{9001,5}{\kilo\hertz}$. Ainsi, le spectre DSB entier se décale de sorte que c'est maintenant la bande latérale inférieure qui se trouve dans la bande passante du même filtre, et la bande latérale supérieure est supprimée.
 
-Der entscheidende Trick besteht also darin, das Filter unverändert zu lassen und stattdessen durch unterschiedliche Oszillatorfrequenzen die Lage des DSB-Signals zu verschieben. Ähnlich wie bei der Zwischenfrequenz eines Empfängers kann dadurch ein fest abgestimmtes, hochwertiges Filter für unterschiedliche Frequenzlagen genutzt werden.
+L'astuce décisive consiste donc à laisser le filtre inchangé et à décaler la position du signal DSB par des fréquences d'oscillateur différentes. Similairement à la fréquence intermédiaire d'un récepteur, cela permet d'utiliser un filtre de haute qualité, fixe et accordé, pour différentes positions de fréquence.
 
 [question:AF307]
 
 <margin>
 <latexonly>
-[picture:831:a_ssb_modulation_lsb:Frequenzen mit der Filtermethode bei LSB]
-[picture:940:a_ssb_modulation_lsb:Spektrum mit der Filtermethode bei LSB]
-[picture:832:a_ssb_modulation_usb:Frequenzen mit der Filtermethode bei USB]
-[picture:941:a_ssb_modulation_usb:Spektrum mit der Filtermethode bei USB]
+[picture:831:a_ssb_modulation_lsb:Fréquences avec la méthode par filtrage pour LSB]
+[picture:940:a_ssb_modulation_lsb:Spectre avec la méthode par filtrage pour LSB]
+[picture:832:a_ssb_modulation_usb:Fréquences avec la méthode par filtrage pour USB]
+[picture:941:a_ssb_modulation_usb:Spectre avec la méthode par filtrage pour USB]
 </latexonly>
 <webonly>
 [include:applet_dsp_filter]
@@ -156,14 +160,14 @@ Der entscheidende Trick besteht also darin, das Filter unverändert zu lassen un
 
 ---
 
-Für die Erzeugung eines frequenzmodulierten Signals (FM) kann eine *Kapazitätsdiode* verwendet werden. Sie ist in Schaltplänen an dem kleinen Kondensatorsymbol neben der Diode zu erkennen, wie in Abbildung [ref:a_fm_modulator].
+Pour la génération d'un signal modulé en fréquence (FM), une *diode à capacité variable* peut être utilisée. Elle est reconnaissable dans les schémas électriques par le petit symbole de condensateur à côté de la diode, comme dans la figure [ref:a_fm_modulator].
 
-Eine Kapazitätsdiode wird in Sperrrichtung betrieben. Ihre Kapazität hängt dabei von der anliegenden Sperrspannung ab. Wird sie als Teil des frequenzbestimmenden Schwingkreises eines Oszillators eingesetzt, verändert eine Änderung dieser Spannung die Resonanzfrequenz des Schwingkreises und damit die Frequenz des Oszillators.
+Une diode à capacité variable est utilisée en polarisation inverse. Sa capacité dépend alors de la tension inverse appliquée. Lorsqu'elle est utilisée comme partie du circuit oscillant déterminant la fréquence d'un oscillateur, une variation de cette tension modifie la fréquence de résonance du circuit oscillant et donc la fréquence de l'oscillateur.
 
-Zur Frequenzmodulation wird der Gleichspannung an der Kapazitätsdiode das NF-Signal überlagert. Dadurch ändert sich ihre Kapazität im Takt des NF-Signals und die Oszillatorfrequenz wird entsprechend nach oben und unten verschoben. Auf diese Weise entsteht ein frequenzmoduliertes Signal.
+Pour la modulation de fréquence, le signal BF est superposé à la tension continue de la diode à capacité variable. Ainsi, sa capacité varie au rythme du signal BF et la fréquence de l'oscillateur est décalée vers le haut et vers le bas en conséquence. De cette manière, un signal modulé en fréquence est généré.
 
 <margin>
-[picture:155:a_fm_modulator:FM-Modulator mit Kapazitäts-Diode]
+[picture:155:a_fm_modulator:Modulateur FM avec diode à capacité variable]
 </margin>
 
 [question:AD508]
@@ -171,11 +175,11 @@ Zur Frequenzmodulation wird der Gleichspannung an der Kapazitätsdiode das NF-Si
 
 ---
 
-Mit großen NF-Spannungen kann man leicht viel größere Frequenzänderungen des Oszillators bewirken (FM-„Hub“) als zulässig. Daher ist eine „Hub“-Begrenzung durch eine Einstellung und Begrenzung der NF-Amplitude notwendig. Antiparallel geschaltete Dioden begrenzen die Spannung auf etwa die Dioden-Knickspannung. Ein Beispiel zeigen die Abbildungen [ref:a_fm_modulator_hub1] und [ref:a_fm_modulator_hub2].
+Avec de grandes tensions BF, on peut facilement provoquer des variations de fréquence de l'oscillateur beaucoup plus importantes («excursion FM») que ce qui est autorisé. Par conséquent, une limitation de « l'excursion » par un réglage et une limitation de l'amplitude BF est nécessaire. Des diodes montées en antiparallèle limitent la tension à environ la tension de seuil des diodes. Les figures [ref:a_fm_modulator_hub1] et [ref:a_fm_modulator_hub2] en montrent un exemple.
 
 <margin>
-[picture:44:a_fm_modulator_hub1:Schaltung zur Hub-Begrenzung]
-[picture:828:a_fm_modulator_hub2:Begrenzung des Signals]
+[picture:44:a_fm_modulator_hub1:Circuit de limitation d'excursion]
+[picture:828:a_fm_modulator_hub2:Limitation du signal]
 </margin>
 
 [question:AD509]

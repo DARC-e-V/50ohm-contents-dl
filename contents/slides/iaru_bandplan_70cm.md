@@ -1,7 +1,7 @@
-[photo:103:n_iaru_bandplan_70cm:IARU-Bandplan $\qty{70}{\centi\meter}$]
+[photo:103:n_iaru_bandplan_70cm:Plan de bande IARU $\qty{70}{\centi\meter}$]
 
 <note>
-* Die Fragen dazu lassen sich gleichartig beantworten
+* Les questions correspondantes peuvent être répondues de manière similaire
 </note>
 ---
 

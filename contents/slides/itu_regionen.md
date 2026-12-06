@@ -1,22 +1,22 @@
 <left>
-[picture:658:n_itu_regionen_karte:Kartendarstellung der ITU-Regionen]
+[picture:658:n_itu_regionen_karte:Représentation cartographique des régions de l’UIT]
 </left>
 <right>
-* Weltweite Koordinierung von Funkfrequenzen getrennt nach 3 Regionen
-* Durch ITU geregelt
-* Nötig, um unterschiedliche Zuweisungen von Frequenzbereichen zu Funkdiensten vorzunehmen
+* Coordination mondiale des fréquences radio, réparties en 3 régions
+* Régie par l’UIT
+* Nécessaire pour attribuer différemment les bandes de fréquences aux services radio
 </right>
 <note>
-* Antarktis ist besonders auf drei Regionen aufgeteilt
+* L’Antarctique est particulièrement divisé en trois régions
 </note>
 
 ---
 
-| l: ITU-Region | X: Kontinente und Länder |
-| 1 | Afrika, Europa, Russland, Mongolei und Naher Osten |
-| 2 | Nord- und Süd-Amerika und Grönland |
-| 3 | Süd- und Ost-Asien sowie Australien und Ozeanien |
-[table:n_itu_regionen:ITU-Regionen und die zugehörigen Kontinente und Länder]
+| l: Région UIT | X: Continents et pays |
+| 1 | Afrique, Europe, Russie, Mongolie et Moyen-Orient |
+| 2 | Amérique du Nord et du Sud ainsi que le Groenland |
+| 3 | Asie du Sud et de l’Est ainsi qu’Australie et Océanie |
+[table:n_itu_regionen:Régions de l’UIT et continents/pays associés]
 
 ---
 [question:VA402]

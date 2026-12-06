@@ -1,8 +1,8 @@
-### Nahselektion oder Trennschärfe
+### Sélectivité rapprochée ou sélectivité
 
-* Fähigkeit des Empfängers, das gewünschte Empfangssignal möglichst gut von benachbarten Signalen trennen zu können
-* Wird maßgeblich durch die ZF-Filter bestimmt
-* Legt die Qualität des gesamten Empfangszweiges fest
+* Capacité du récepteur à séparer au mieux le signal reçu souhaité des signaux adjacents
+* Déterminée principalement par les filtres FI
+* Définit la qualité de l'ensemble de la chaîne de réception
 
 ---
 [question:AF115]

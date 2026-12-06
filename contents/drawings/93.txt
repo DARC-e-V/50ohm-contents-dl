@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n’a pas encore été vérifié.
 
-Diagramm eines Blockschaltplans mit einer Antenne links, gefolgt von einem Kasten mit "HF" beschriftet. Rechts davon sind mehrere hintereinandergeschaltete Blöcke mit Verbindungen und Beschriftungen: "3–30 MHz", "50 MHz", "1. ZF", "9 MHz", "2. ZF" und "455 kHz". Es gibt Pfeile, die die Signalflussrichtung anzeigen. Zusätzliche Kästen beschriftet mit "VFO", "G 41 MHz" und "G 9,455 MHz" sind mit einigen Blöcken verbunden.
+Diagramme d’un schéma fonctionnel avec une antenne à gauche, suivie d’un bloc étiqueté « HF ». À droite, plusieurs blocs connectés en série avec des légendes et des connexions : « 3–30 MHz », « 50 MHz », « 1ère FI », « 9 MHz », « 2ème FI » et « 455 kHz ». Des flèches indiquent le sens du flux du signal. Des blocs supplémentaires étiquetés « VFO », « G 41 MHz » et « G 9,455 MHz » sont connectés à certains blocs.

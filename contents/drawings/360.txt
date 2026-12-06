@@ -1,3 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Schaltplan mit einer Spannungsquelle, zwei Widerständen, einem Transistor und mehreren Kondensatoren. Der Transistor hat einen Pfeil am Emitter, der nach unten zeigt. Die Beschriftungen enthalten "R1", "RC", "IB", "IC" und "0,6 V". Verbindungen sind durch Linien dargestellt, die an den genannten Bauteilen angeschlossen sind.
+Schéma électrique avec une source de tension, deux résistances, un transistor et plusieurs condensateurs. Le transistor possède une flèche à l’émetteur pointant vers le bas. Les étiquettes incluent « R1 », « RC », « IB », « IC » et « 0,6 V ». Les connexions sont représentées par des lignes reliées aux composants mentionnés.

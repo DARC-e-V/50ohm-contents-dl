@@ -1,44 +1,44 @@
 <left>
-[picture:867:a_langer_kurzer_weg:Langer und kurzer Weg auf einer Kugel]
-Eine geradlinige Verbindung zwischen zwei Orten auf einer Kugel verläuft immer entlang des Großkreises
+[picture:867:a_langer_kurzer_weg:Trajet long et court sur une sphère]
+Une connexion en ligne droite entre deux positions sur une sphère suit toujours un grand cercle
 </left>
 <right>
-* Bei einer Richtantenne ist der Drehwinkel der Hauptstrahlrichtung entscheidend für das zu erreichende Funkziel
-* Ein anderer Ort kann somit über zwei Drehrichtungen erreicht werden
-* Die Strecke ist dabei unterschiedlich lang
+* Pour une antenne directionnelle, l'angle de rotation de la direction principale du faisceau est déterminant pour la cible radio à atteindre
+* Une autre position peut ainsi être atteinte par deux directions de rotation
+* La distance est alors différente
 </right>
 
 ---
 
 <left>
-* Der Drehwinkel unterscheidet sich dabei um $\qty{180}{\degree}$
-* Beispiel: von Berlin nach Sydney/Australien ist der kurze Weg bei $\qty{75}{\degree}$, der lange Weg bei $\qty{255}{\degree}$
+* L'angle de rotation diffère alors de $\qty{180}{\degree}$
+* Exemple : de Berlin vers Sydney (Australie), le trajet court est à $\qty{75}{\degree}$, le trajet long à $\qty{255}{\degree}$
 </left>
 <right>
-[picture:1000:a_beam_karte:Beamkarte mit Berlin als Standort der Amateurfunkstation]
+[picture:1000:a_beam_karte:Carte de faisceau avec Berlin comme position de la station radioamateur]
 </right>
 
 ---
 
 <left>
-* Beam-Karten können bei anderen Startpunkten anders aussehen
-* Beispiel: Sicht aus Sydney/Australien
+* Les cartes de faisceau peuvent avoir un aspect différent selon le point de départ
+* Exemple : vue depuis Sydney (Australie)
 </left>
 <right>
-[picture:1001:a_beam_karte_sydney:Beamkarte mit Sydney als Standort der Amateurfunkstation]
+[picture:1001:a_beam_karte_sydney:Carte de faisceau avec Sydney comme position de la station radioamateur]
 </right>
 
 ---
 [question:AH216]
 ---
-### Rechnung
+### Calcul
 
-Für den langen Weg
-* Bei Drehwinkel zwischen $\qty{0}{\degree}$ und $\qty{180}{\degree}$: Drehwinkel + $\qty{180}{\degree}$
-* Bei Drehwinkel zwischen $\qty{180}{\degree}$ und $\qty{360}{\degree}$: Drehwinkel - $\qty{180}{\degree}$
+Pour le trajet long
+* Si l'angle de rotation est compris entre $\qty{0}{\degree}$ et $\qty{180}{\degree}$ : angle de rotation + $\qty{180}{\degree}$
+* Si l'angle de rotation est compris entre $\qty{180}{\degree}$ et $\qty{360}{\degree}$ : angle de rotation - $\qty{180}{\degree}$
 
 <note>
-Edge Cases für Besserwisser: $\qty{0}{\degree}$, $\qty{180}{\degree}$ und $\qty{360}{\degree}$ können mit beiden Formeln berechnet werden
+Cas particuliers pour les puristes : $\qty{0}{\degree}$, $\qty{180}{\degree}$ et $\qty{360}{\degree}$ peuvent être calculés avec les deux formules
 </note>
 
 ---

@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-Vier Transistoren mit variierenden Formen und Größen sind abgebildet. Links oben ist ein Kreis mit einem 'T' und einem Schaltzeichen. Rechts daneben befindet sich der Text: "BCW61C 32V / 100 mA". Rechts oben ist ein kleiner Transistor mit drei Beinen, beschriftet mit "BC337-16 45V / 800 mA". Darunter befindet sich ein größerer Transistor, beschriftet mit "BD675 45V / 4A". Rechts unten ist ein weiterer Transistor mit der Aufschrift "BD249A 60V / 25A". Eine Maßangabe von "1 cm" ist in der Mitte links dargestellt.
+Quatre transistors de formes et tailles variées sont représentés. En haut à gauche se trouve un cercle avec un « T » et un symbole de circuit. À côté, à droite, se trouve le texte : « BCW61C 32V / 100 mA ». En haut à droite se trouve un petit transistor à trois pattes, étiqueté « BC337-16 45V / 800 mA ». En dessous se trouve un transistor plus grand, étiqueté « BD675 45V / 4A ». En bas à droite se trouve un autre transistor avec l'inscription « BD249A 60V / 25A ». Une indication de mesure de « 1 cm » est affichée au centre à gauche.

@@ -1,70 +1,68 @@
-%ARK: Grundhelvetisierung überprüft, Fragen abgeglichen
+## Exploitation à distance de stations radio
 
-## Remote-Betrieb von Funkstationen
-
-* Besteht aus mehreren Funktionsblöcken  
-* Moderne Geräte integrieren teilweise mehrere Blöcke  
-* Trennung zwischen Operator und Remote-Standort  
+* Composée de plusieurs blocs fonctionnels
+* Les appareils modernes intègrent parfois plusieurs blocs
+* Séparation entre l’opérateur et le site à distance
 
 ---
 
-### Blockschaltbild einer Remote-Station
+### Schéma bloc d’une station à distance
 
 <left>
-[picture:501:a_remotebetrieb:Blockschaltbild Remote Betrieb]
+[picture:501:a_remotebetrieb:Schéma bloc exploitation à distance]
 </left>
 <right>
-* Logische Darstellung der Funktionsblöcke  
-* Steuerung, Netzwerkverbindung, Remote-Interface  
-* Transceiver und angeschlossene Geräte  
+* Représentation logique des blocs fonctionnels
+* Commande, connexion réseau, interface à distance
+* Émetteur-récepteur et appareils connectés
 </right>
 
 ---
 
-#### Computer und Bedienteil des Operators (Block 1)
+#### Ordinateur et unité de commande de l’opérateur (Bloc 1)
 
 <left>
-[picture:501:a_remotebetrieb:Blockschaltbild Remote Betrieb]
+[picture:501:a_remotebetrieb:Schéma bloc exploitation à distance]
 </left>
 <right>
-* Wandelt Audio- und Steuersignale in Netzwerkpakete  
-* Empfangene Signale werden hör- und sichtbar gemacht  
+* Convertit les signaux audio et de commande en paquets réseau
+* Les signaux reçus sont rendus audibles et visibles
 </right>
 
 ---
 
-#### Netzwerk
+#### Réseau
 
 <left>
-[picture:501:a_remotebetrieb:Blockschaltbild Remote Betrieb]
+[picture:501:a_remotebetrieb:Schéma bloc exploitation à distance]
 </left>
 <right>
-* Verbindet Operator mit Remote-Standort  
-* Nutzung des Internets möglich  
+* Connecte l’opérateur au site à distance
+* Utilisation d’Internet possible
 </right>
 
 ---
 
-#### Remote-Interface am Remote-Standort (Block 2)
+#### Interface à distance sur le site à distance (Bloc 2)
 
 <left>
-[picture:501:a_remotebetrieb:Blockschaltbild Remote Betrieb]
+[picture:501:a_remotebetrieb:Schéma bloc exploitation à distance]
 </left>
 <right>
-* Setzt Netzwerkpakete in Steuer- und Audiosignale um  
-* Überträgt empfangene Audiosignale zum Operator zurück  
+* Convertit les paquets réseau en signaux de commande et audio
+* Transmet les signaux audio reçus vers l’opérateur
 </right>
 
 ---
 
-#### Transceiver/Verstärker/Tuner/Antennenrotor (Block 3)
+#### Émetteur-récepteur/amplificateur/tuner/rotor d’antenne (Bloc 3)
 
 <left>
-[picture:501:a_remotebetrieb:Blockschaltbild Remote Betrieb]
+[picture:501:a_remotebetrieb:Schéma bloc exploitation à distance]
 </left>
 <right>
-* Werden über das Remote-Interface gesteuert  
-* Rückmeldung der Steuerbefehle erfolgt über das Netzwerk  
+* Commandés via l’interface à distance
+* La confirmation des commandes de contrôle est transmise via le réseau
 </right>
 
 ---
@@ -72,44 +70,39 @@
 [question:AF701]
 
 ---
-
 [question:AF702]
 
 ---
-
 [question:AF704]
 
 ---
-
 [question:AF703]
 
 ---
-
 [question:AF705]
 
 ---
 
-### Verzögerungen im Remote-Betrieb
+### Délais dans l’exploitation à distance
 
-* Netzwerk- und Verarbeitungszeiten führen zu Latenzen  
-* Codierung und Decodierung von Audiosignalen verursachen Verzögerungen  
-* Muss beim Funkbetrieb berücksichtigt werden  
+* Les temps de traitement et de réseau entraînent des latences
+* Le codage et le décodage des signaux audio provoquent des retards
+* Doit être pris en compte lors des communications radio
 
 ---
 
 [question:AF709]
 
 ---
-
 [question:AF710]
 
 ---
 
-### Watchdog zur Überwachung der Remote-Station
+### Watchdog pour la surveillance de la station à distance
 
-* Verhindert unkontrollierten Zustand bei Verbindungsabbruch  
-* Regelmäßiger Austausch von Datenpaketen zwischen Station und Operator  
-* Bei fehlender Rückantwort wechselt der Transceiver in sicheren Zustand  
+* Empêche un état incontrôlé en cas de rupture de connexion
+* Échange régulier de paquets de données entre la station et l’opérateur
+* En l’absence de réponse, l’émetteur-récepteur passe en état sûr
 
 ---
 
@@ -117,11 +110,11 @@
 
 ---
 
-### Fernabschaltung der Stromversorgung
+### Arrêt à distance de l’alimentation électrique
 
-* Transceiver kann in einen undefinierten Zustand geraten  
-* Versorgungsspannung sollte aus der Ferne abschaltbar sein  
-* Lösung: IP-Steckdose zur Steuerung über das Netzwerk  
+* L’émetteur-récepteur peut se retrouver dans un état indéfini
+* La tension d’alimentation doit pouvoir être coupée à distance
+* Solution : prise intelligente IP pour le contrôle via le réseau
 
 ---
 
@@ -129,10 +122,10 @@
 
 ---
 
-### Störungen durch den Transceiver
+### Perturbations causées par l’émetteur-récepteur
 
-* Remote-Station kann durch eigene Signale gestört werden  
-* Entsprechende Maßnahmen zur Entstörung erforderlich  
+* La station à distance peut être perturbée par ses propres signaux
+* Des mesures de déparasitage appropriées sont nécessaires
 
 ---
 

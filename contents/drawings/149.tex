@@ -28,8 +28,8 @@
         to [short] ++(1,0) coordinate(u7)
         to [european resistor] (o7);
 
-    \draw (myR.north) node[anchor=south]{ZF=\qty{10,7}{\mega\hertz}};
-    \draw (o8) node[anchor=south]{NF};
+    \draw (myR.north) node[anchor=south]{FI=\qty{10,7}{\mega\hertz}};
+    \draw (o8) node[anchor=south]{BF};
 
     \draw(o3)
         to [vL, name={myL}, invert, tunable end arrow={Bar}] (u3);
@@ -48,5 +48,5 @@
         to [short, name={h4}] (h3-|o2)
         -- (o2);
 
-    \draw[gray] (h4.center) node[anchor=north]{$f_\mathrm{res}\neq \mathrm{ZF}$};
+    \draw[gray] (h4.center) node[anchor=north]{$f_\mathrm{res}\neq \mathrm{FI}$};
 \end{circuitikz}

@@ -1,89 +1,89 @@
-## Gegentaktsignal und Mantelwellen
+## Signal différentiel et courants de gaine
 
-* Idealerweise fließen im Innen- und Außenleiter eines Koaxialkabels gleich große, entgegengesetzte Ströme
-* Deren Summe ist Null – reines Gegentaktsignal
-* Reines Gegentaktsignal verhindert das Auftreten von Mantelwellen
+* Idéalement, des courants de même amplitude mais de sens opposés circulent dans le conducteur intérieur et le conducteur extérieur d’un câble coaxial
+* Leur somme est nulle – signal purement différentiel
+* Un signal purement différentiel empêche l’apparition de courants de gaine
 
 ---
-### Gleichtaktsignal und Mantelstrom
+### Signal en mode commun et courant de gaine
 
-* Ist die Stromsumme ungleich Null, entsteht ein Gleichtaktsignal
-* Gleichtaktanteil fließt auf der Außenseite des Außenleiters als Mantelstrom
-* Mantelstrom erzeugt eine Mantelwelle um das Kabel
+* Si la somme des courants n’est pas nulle, un signal en mode commun apparaît
+* La composante en mode commun circule sur la face externe du conducteur extérieur sous forme de courant de gaine
+* Le courant de gaine génère une onde de gaine autour du câble
 
 ---
 [question:AG425]
 
 ---
-### Stromkompensierte Drossel
+### Self de mode commun
 
-* Koaxialkabel, um einen Ferritkern gewickelt, unterdrückt Mantelwellen
-* Diese Bauform wird als stromkompensierte Drossel bezeichnet
+* Un câble coaxial enroulé autour d’un noyau ferrite supprime les ondes de gaine
+* Cette configuration est appelée self de mode commun
 
 ---
 [question:AG426]
 
 ---
-## HF-Trenntrafo zur Mantelwellensperre
+## Transformateur HF pour le blocage des ondes de gaine
 
-* Alternative: HF-Trenntrafo, bei dem Primär- und Sekundärwicklung nicht verbunden sind
-* Strom, der in einen Pol hineinfließt, fließt nahezu gleich groß aus dem anderen – Gleichtaktanteil entfällt
+* Alternative : transformateur HF dont les enroulements primaire et secondaire ne sont pas connectés
+* Le courant entrant dans un pôle ressort presque intégralement de l’autre pôle – la composante en mode commun est éliminée
 
 <note>
-Zwischen den Spulenwindungen bildet sich Kapazität, die den Gleichtaktanteil nicht vollständig unterdrückt
+Entre les spires de la bobine, une capacité parasite se forme, qui ne supprime pas totalement la composante en mode commun
 </note>
 
 ---
 [question:AJ115]
 
 ---
-### HF-Spannungen und Mantelwellen
+### Tensions HF et ondes de gaine
 
-* Fehlen HF-Gleichtaktsignale: Außenleiter zeigt keine hochfrequente Spannung gegenüber Erde
-* Bei Gegentaktsignalen bildet sich das elektrische Feld ausschließlich zwischen Innen- und Außenleiter
-* Außenwirkung: Die Ströme heben sich auf – keine Mantelwellen
-* Mantelwellen hängen direkt mit HF-Spannungen am Außenleiter zusammen
-
----
-## Symmetrische Antennen und Außenleiterspannung
-
-* Bei symmetrischer Antenne weist jeder Dipolschenkel eine Spannung gegenüber Erde auf
-* Verbindung der Antennenschenkel mit den Leitern des Koaxialkabels führt zu einer HF-Spannung am Außenleiter
+* En l’absence de signaux HF en mode commun : le conducteur extérieur ne présente pas de tension haute fréquence par rapport à la terre
+* Avec des signaux différentiels, le champ électrique se forme exclusivement entre le conducteur intérieur et le conducteur extérieur
+* Effet externe : les courants s’annulent – pas d’ondes de gaine
+* Les ondes de gaine sont directement liées aux tensions HF sur le conducteur extérieur
 
 ---
-### Einfluss der Erdung bei Antennen
+## Antennes symétriques et tension sur le conducteur extérieur
 
-* Gut geerdete Antennen (z. B. Groundplane mit abgestimmten oder vergrabenen Radialen) haben nahezu $\qty{0}{\volt}$ am Speisepunkt
-* Schlecht geerdete Groundplane-Antennen können anfällig für Mantelwellen sein
+* Pour une antenne symétrique, chaque branche du dipôle présente une tension par rapport à la terre
+* Le raccordement des branches de l’antenne aux conducteurs du câble coaxial entraîne une tension HF sur le conducteur extérieur
 
 ---
-## Kontaktlose Einkopplung in den Koax-Schirm
+### Influence de la mise à la terre des antennes
 
-* Mantelwellen können durch kontaktlose Einkopplung entstehen
-* Führt man ein Speisekabel parallel zu einem Dipolschenkel, koppelt das Nahfeld der Antenne in den Koax-Schirm ein
+* Les antennes bien mises à la terre (par exemple, une groundplane avec des radiales accordées ou enterrées) présentent une tension quasi nulle de $\qty{0}{\volt}$ au point d’alimentation
+* Les groundplanes mal mises à la terre peuvent être sensibles aux ondes de gaine
+
+---
+## Couplage sans contact dans le blindage coaxial
+
+* Les ondes de gaine peuvent apparaître par couplage sans contact
+* Si l’on fait passer un câble d’alimentation parallèlement à une branche de dipôle, le champ proche de l’antenne se couple dans le blindage coaxial
 
 ---
 [question:AG427]
 
 ---
-### Spannungsbalun / Spartransformator
+### Balun de tension / autotransformateur
 
 <left>
-[picture:447:a_mantelwellen_spannungsbalun:Aufbau eines Spannungbaluns]
+[picture:447:a_mantelwellen_spannungsbalun:Structure d’un balun de tension]
 </left>
 <right>
-* Bei vollständig symmetrischen Antennen kann ein Spannungsbalun die Ströme im Koaxialkabel symmetrieren
-* Typischer Spartransformator: Koaxialkabel in der Mitte und am Ende einer Spule angeschlossen, Antenne an beide Enden der Spule
+* Pour des antennes parfaitement symétriques, un balun de tension peut symétriser les courants dans le câble coaxial
+* Autotransformateur typique : le câble coaxial est connecté au milieu et à l’extrémité d’une bobine, l’antenne aux deux extrémités de la bobine
 </right>
 
 ---
 
 <left>
-[picture:447:a_mantelwellen_spannungsbalun:Aufbau eines Spannungbaluns]
+[picture:447:a_mantelwellen_spannungsbalun:Structure d’un balun de tension]
 </left>
 <right>
-* Verdopplung der Spannung ($ü = 2$) und Halbierung des Stroms führen zu einer 1:4 Impedanztransformation
-* An ein $\qty{50}{\ohm}$ Koaxialkabel wird idealerweise eine Antenne mit ca. $\qty{200}{\ohm}$ angeschlossen
+* Le doublement de la tension ($r = 2$) et l’abaissement du courant par deux entraînent une adaptation d’impédance de 1:4
+* Un câble coaxial de $\qty{50}{\ohm}$ est idéalement connecté à une antenne d’environ $\qty{200}{\ohm}$
 </right>
 
 ---
@@ -93,13 +93,12 @@ Zwischen den Spulenwindungen bildet sich Kapazität, die den Gleichtaktanteil ni
 [question:AG422]
 
 ---
-## Einschränkungen der Mantelwellensperre
+## Limites du blocage des ondes de gaine
 
-
-* Spannungsbalun funktioniert nur, wenn die angeschlossene Antenne tatsächlich symmetrisch ist
-* Asymmetrische Belastung kann Mantelwellen begünstigen
-* Kontaktlose Einkopplung über die elektromagnetischen Nahfelder bleibt möglich
-* Eine zusätzliche Mantelwellensperre mit räumlichem Abstand kann unterstützend wirken
+* Le balun de tension ne fonctionne que si l’antenne connectée est effectivement symétrique
+* Une charge asymétrique peut favoriser les ondes de gaine
+* Le couplage sans contact via les champs proches électromagnétiques reste possible
+* Une self de mode commun supplémentaire, placée à distance, peut apporter un soutien
 
 ---
 [question:AG428]

@@ -1,26 +1,26 @@
 <left>
-* Richtige Auswahl der zu messenden Größe mit dem Schalter wählen
-* Richtige Skala anhand des Messbereichs wählen
-* Ggf. muss um einen Faktor 10 oder 100 multipliziert oder dividiert werden
-* Vorteil: Es ist intuitiv und man sieht kontinuierliche Änderungen
+* Sélectionner correctement la grandeur à mesurer avec l’interrupteur
+* Choisir la bonne échelle en fonction de la plage de mesure
+* Le cas échéant, multiplier ou diviser par un facteur 10 ou 100
+* Avantage : c’est intuitif et on voit les variations en continu
 </left>
 <right>
-[photo:197:e_zeigerinstrument:Zeigerinstrument mit mehreren Skalen]
+[photo:197:e_zeigerinstrument:Instrument à aiguille avec plusieurs échelles]
 </right>
 
 ---
 
-## Parallaxenfehler
+## Erreur de parallaxe
 <left>
-* Parallaxenfehler vermeiden, indem gerade drauf geschaut wird
-* Viele Zeigerinstrumente haben einen Spiegel hinter dem Zeiger
-* Wenn der Zeiger sich im Spiegelbild überdeckt, wird gerade drauf geschaut
+* Éviter l’erreur de parallaxe en regardant droit devant soi
+* De nombreux instruments à aiguille disposent d’un miroir derrière l’aiguille
+* Si l’aiguille se superpose à son reflet dans le miroir, on regarde droit devant soi
 </left>
 <right>
-[photo:196:e_parallaxenfehler:Zeigerinstrument mit Spiegel und Parallaxenfehler beim Ablesen]
+[photo:196:e_parallaxenfehler:Instrument à aiguille avec miroir et erreur de parallaxe lors de la lecture]
 </right>
 <note>
-* Parallaxe ist, wenn an einem Objekt vorbei geschaut wird
+* La parallaxe est le fait de regarder un objet de côté
 </note>
 
 ---

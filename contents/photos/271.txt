@@ -1,12 +1,12 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Ce texte alternatif n'a pas encore été vérifié.
 
-1) Kurzbeschreibung: Ein dunkelgrauer, ringförmiger Ferritkern liegt zentriert auf hellem Hintergrund, darunter steht ein mehrzeiliger schwarzer Text mit Typ- und Maßangaben.
+1) Description courte : Un tore en ferrite gris foncé, de forme annulaire, est centré sur un fond clair, avec un texte en noir sur plusieurs lignes indiquant le type et les dimensions en dessous.
 
-2) Detaillierte Beschreibung: In der Bildmitte befindet sich ein kleiner, matt dunkelgrauer Toroid (Ringkern) mit rundem Querschnitt; er wirft einen leichten Schatten auf den hellen, leicht strukturierten Untergrund. Unterhalb des Rings ist in schwarzer Schrift folgender Text zu sehen:
-- „Ferritkern Typ: FT 50 – 77“
-- „Hersteller: Fair-Rite“
-- „Außendurchmesser: 12,7 mm“
-- „Innendurchmesser: 7,14 mm“
-- „Kernmaterial: 77 (Mangan-Zink)“
-- „AL = 1180 nH“
-- „Für Breitbandtransformatoren von 0,5 MHz bis 50 MHz“
+2) Description détaillée : Au centre de l'image se trouve un petit tore mat gris foncé (noyau toroïdal) à section ronde ; il projette une légère ombre sur le fond clair légèrement texturé. Sous le tore, le texte suivant est visible en noir :
+- « Tore en ferrite Type : FT 50 – 77 »
+- « Fabricant : Fair-Rite »
+- « Diamètre extérieur : 12,7 mm »
+- « Diamètre intérieur : 7,14 mm »
+- « Matériau du noyau : 77 (manganèse-zinc) »
+- « AL = 1180 nH »
+- « Pour transformateurs à large bande de 0,5 MHz à 50 MHz »
