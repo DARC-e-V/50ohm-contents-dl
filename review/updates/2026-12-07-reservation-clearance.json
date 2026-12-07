@@ -21,5 +21,11 @@
     }
   },
   "git_history_or_databases_reset": false,
-  "new_german_snapshot_applied": false
+  "new_german_snapshot_applied": false,
+  "french_review_access_confirmation": {
+    "source": "ISQ explicit statement",
+    "reviewers_have_repository_rights": false,
+    "editorial_work_performed": false,
+    "reviewer_coordination_required_for_this_initial_refresh": false
+  }
 }
