@@ -2,7 +2,7 @@
 <left>
 * Amplitude constante
 * Fréquence variable
-* Peu sensible aux perturbations d'amplitude (ex. : véhicules, éclairs)
+* Relativement insensible aux perturbations d’amplitude (p. ex. véhicule à moteur, éclairs)
 </left>
 <right>
 [picture:301:e_fm:Modulation de fréquence]
@@ -18,11 +18,11 @@
 
 ## Excursion de fréquence porteuse
 <left>
-* L'information audio est transmise par une *déviation de la fréquence porteuse* (excursion de fréquence)
-* Signal BF fort → excursion plus grande → bande passante plus large
+* L’information de volume est transmise en FM par l’*excursion de fréquence porteuse* (excursion de fréquence porteuse)
+* Signal BF fort $\rightarrow$ excursion plus grande $\rightarrow$ bande passante plus élevée
 </left>
 <right>
-[picture:827:e_frequenzmodulation_frequenzhub:Déviation de la porteuse en modulation de fréquence]
+[picture:827:e_frequenzmodulation_frequenzhub:Excursion de la porteuse en modulation de fréquence]
 </right>
 
 ---
@@ -33,8 +33,8 @@
 
 ## Modulation
 * Pour limiter la bande passante, le signal du microphone est limité en amplitude
-* Ce signal est ensuite modulé sur la porteuse via la FM
-* L'excursion de fréquence peut être fixe ou réglable à l'aide d'un régulateur d'excursion
+* Ce signal module la porteuse par FM
+* L’excursion de fréquence porteuse peut être fixe ou réglable à l’aide d’une commande d’excursion
 
 ---
 [question:EE305]

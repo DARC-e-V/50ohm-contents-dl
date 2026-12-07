@@ -1,21 +1,21 @@
-## Union internationale des radioamateurs (IARU)
+## International Amateur Radio Union
 
-* Regroupement d'associations nationales de radioamateurisme
-* *Coexistence mondiale organisée des différents modes de fonctionnement sur les bandes du service d'amateur*
+* Regroupement d'associations nationales de radioamateurs
+* *Cohabitation mondiale ordonnée des différents modes de fonctionnement dans les bandes radioamateur*
 * Publient un plan de bandes IARU
-* Les radioamateurs sont invités à le respecter
+* Les radioamateurs doivent le respecter
 
 <note>
-* Auto-régulation du radioamateurisme
-* Le DARC e. V. est la seule association allemande membre de l'IARU
-* Il est possible de devenir membre du DARC e. V.
+* Autorégulation du radioamateurisme
+* L'USKA représente les radioamateurs suisses au sein de l'IARU
+* On peut devenir membre de l'USKA : https://uska.ch/de/uska-beitreten/
 </note>
 
 ---
 [question:BC201]
 ---
-* Les plans de bandes traitent également des plages de fréquences pour les différents modes de transmission
-* Pour la télégraphie Morse (CW), la plage recommandée se situe au début de la bande
+* Les plans de bandes traitent également des bandes de fréquences pour différents types de transmission
+* Pour la télégraphie Morse (CW), la zone recommandée est au début de la bande
 
 ---
 [question:BC204]

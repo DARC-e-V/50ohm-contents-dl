@@ -1,6 +1,8 @@
-## Modulation polaire : idée de base
+%ARK: Grundhelvetisierung kontrolliert. Der Begriff Klasse E passt hier.
 
-- Les signaux $I(t)$ et $Q(t)$ sont convertis en amplitude $A(t)$ et phase $\varphi(t)$.
+## Modulation polaire : principe de base
+
+- $I(t)$ et $Q(t)$ sont convertis en amplitude $A(t)$ et phase $\varphi(t)$.
 - La phase module une porteuse HF à enveloppe constante.
 - L’amplitude est appliquée séparément via l’alimentation de l’étage final.
 
@@ -10,14 +12,14 @@
 
 ## Pourquoi est-ce utile ?
 
-- Le signal HF dans la voie de phase présente une amplitude constante.
-- Il n’est donc pas nécessaire d’utiliser un étage final linéaire.
-- On peut employer des étages finals efficaces, par exemple de classe E avec un rendement $\eta \approx \qtyrange{80}{90}{\percent}$.
+- Le signal HF dans la voie de phase a une amplitude constante.
+- Ainsi, aucun étage final linéaire n’est nécessaire.
+- Des étages finals à commutation efficaces peuvent être utilisés, par exemple de classe E avec $\eta \approx \qtyrange{80}{90}{\percent}$.
 
 ---
 
-## Avantages dans un appareil radio
+## Avantage dans l’appareil radio
 
-- Une puissance dissipée réduite signifie moins de chaleur et une consommation d’énergie moindre.
-- Le refroidissement et les dissipateurs thermiques peuvent être plus compacts, ce qui permet d’alléger l’appareil.
-- Particulièrement attrayant pour les appareils QRP, mais de plus en plus utilisé dans les émetteurs-récepteurs commerciaux.
+- Moins de puissance dissipée signifie moins de chaleur et moins de consommation de courant.
+- Le refroidissement et les dissipateurs thermiques peuvent être plus petits, ce qui réduit le poids.
+- Particulièrement intéressant pour les appareils QRP, mais de plus en plus aussi pour les émetteurs-récepteurs commerciaux.

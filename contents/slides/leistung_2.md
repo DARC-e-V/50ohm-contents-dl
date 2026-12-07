@@ -1,20 +1,23 @@
-## Calcul de la puissance
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Frage EB514 eingefügt
+%ARK: Alle Fragen der Webseite sind jetzt enthalten, aber immer noch in unterschiedlicher Reihenfolge
+
+## Calcul de puissance
 
 Nous connaissons déjà
 
 $P = U\cdot I = \dfrac{U^2}{R} = I^2\cdot R$
 
 <left>
-Résolu pour U :
+Exprimé en fonction de U :
 $U = \dfrac{P}{I} = \sqrt{P \cdot R}$
 </left>
 <right>
-Résolu pour I :
+Exprimé en fonction de I :
 $I = \dfrac{P}{U} = \sqrt{\dfrac{P}{R}}$
 </right>
 
 <note>
-* Toutes les formules sont disponibles dans le recueil de formules
+* Toutes les formules sont dans le recueil de formules
 </note>
 
 ---
@@ -45,6 +48,12 @@ $I = \dfrac{P}{U} = \sqrt{\dfrac{P}{R}}$
 ---
 [question:EB513]
 <note>
-* Pas de calcul de puissance, mais seulement la loi d'Ohm
-* La question ne trouvait cependant sa place nulle part ailleurs dans la classe E
+* Pas un calcul de puissance, mais seulement la loi d'Ohm
+* La question ne trouvait cependant pas sa place ailleurs dans le cours HB3
 </note>
+
+---
+[question:EB514]
+
+
+

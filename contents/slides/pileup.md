@@ -1,19 +1,21 @@
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+
 ### Pile-Up
 
-* Lorsqu'une station particulière ou rare est appelée, cette information se propage souvent rapidement sur Internet
-* De nombreux radioamateurs tentent alors de répondre simultanément à cet appel → *Pile-Up*
-* Le terme Pile-Up vient du verbe anglais « to pile up », qui signifie « s'entasser ».
-* Ce qui s'entasse ici, ce sont les radioamateurs de plus en plus nombreux qui poursuivent le même objectif : établir une communication avec la station convoitée.
+* Lorsqu'une station spéciale ou rare est appelée, cela se propage souvent rapidement sur Internet
+* De nombreux radioamateurs essaient alors de répondre simultanément aux appels de cette station $\rightarrow$ *Pile-Up*
+* Le terme Pile-Up vient du verbe anglais « to pile up », qui signifie « s'empiler ».
+* Ce qui s'empile ici, ce sont les radioamateurs de plus en plus nombreux qui poursuivent tous le même objectif : établir une liaison avec la station convoitée.
 
 <note>
-Les informations sur les stations rares sont diffusées sur Internet via des *clusters DX*. On y trouve les indicatifs, les fréquences et d'autres informations.
+Les informations sur les stations rares sont diffusées sur Internet via des *DX-Cluster*. On y trouve l'indicatif d’appel, la fréquence et d'autres informations.
 </note>
 
 ---
 
-### Techniques dans un Pile-Up
+### Techniques en Pile-Up
 
-Plus il y a de stations qui répondent simultanément, plus il est difficile de distinguer les indicatifs individuels.
+Plus il y a de stations qui répondent simultanément, plus il devient difficile de comprendre les indicatifs individuels
 
 ---
 
@@ -21,28 +23,28 @@ Plus il y a de stations qui répondent simultanément, plus il est difficile de 
 
 * L'appel CQ est limité à certains chiffres de l'indicatif, par exemple « *only number* 5 »
 * Les chiffres sont généralement appelés dans l'ordre
-* En moyenne, seulement un dixième des radioamateurs intéressés répondent simultanément
+* En moyenne, seul un dixième des radioamateurs intéressés répond alors simultanément
 
 ---
 
 ### Appel par pays ou continents
 
-* L'appel est restreint à certains pays ou continents, par exemple « Asia only »
-* Seules les stations de la zone mentionnée doivent répondre
+* L'appel est effectué par pays ou continents, par exemple « Asia only »
+* Seules les stations de la zone mentionnée doivent alors répondre
 
 ---
 
 ### Fonctionnement en liste
 
 * Le *fonctionnement en liste* est rarement utilisé
-* Une autre station recueille les demandes de contact et établit une liste qui sera traitée par la station convoitée
+* Une autre station recueille les demandes de contact et établit une liste, qui est traitée par la station convoitée
 
 ---
 
 ### Trafic en split
 
-* La réponse se fait sur une fréquence différente de celle de l'appel
-* Plus d'informations dans la section suivante
+* La réponse se fait sur une fréquence différente de celle utilisée pour l'appel
+* Plus de détails dans la section suivante
 
 ---
 [question:BE305]
@@ -50,5 +52,3 @@ Plus il y a de stations qui répondent simultanément, plus il est difficile de 
 ---
 [question:BE306]
 
----
-[question:BE307]

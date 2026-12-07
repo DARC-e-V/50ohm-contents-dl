@@ -1,33 +1,33 @@
-%YPA : Quels indicatifs d’appel devons-nous utiliser pour l’exemple de QSO ?
-%YPA : Faut-il dire "appel" ou "invitation à répondre" ?
+%YPA: Quels indicatifs d’appel voulons-nous utiliser pour l’exemple de QSO ?
+%YPA: est-ce qu’on dit appel ? Pas appel général ?
 
-Les liaisons radio [index:Funkverbindung] se déroulent généralement en alternance sur une même fréquence. Autrement dit, une station émet tandis que l’autre écoute. Si les deux stations émettent simultanément, aucune des deux n’entend l’autre. Il est donc essentiel d’établir un certain ordre dans le déroulement d’une liaison radio, appelé gestion de trafic [index:Betriebsabwicklung].
+Les liaisons radio [index:Funkverbindung] ont généralement lieu de manière alternée sur une fréquence. C’est-à-dire qu’une station émet pendant que l’autre écoute. Si les deux émettent en même temps, aucune n’entend. Il est donc important qu’un certain ordre règne lors du déroulement d’une liaison radio, appelé procédure opérationnelle [index:Betriebsabwicklung].
 
-Pour de nombreux services radio, la gestion de trafic est strictement réglementée, par exemple dans l’aviation, la police, les pompiers ou les services de secours. En radioamateurisme, il n’existe pas d’obligations légales en matière de gestion de trafic. Il suffit de mentionner correctement son indicatif d’appel. Cependant, il est judicieux de suivre les pratiques courantes et de connaître les abréviations usuelles. C’est pourquoi il existe une partie spécifique de l’examen intitulée « Connaissances opérationnelles ».
+Dans de nombreux services de radiocommunication, la procédure opérationnelle est très précisément prescrite, par exemple dans la radiotéléphonie aéronautique, pour la police, les pompiers ou les services de secours. En radioamateurisme, il n’y a pas de prescriptions obligatoires pour la procédure opérationnelle. Seul l’indicatif d’appel doit être annoncé correctement. Mais en radioamateurisme aussi, il est logique de se conformer à la procédure opérationnelle habituelle et de connaître les abréviations courantes. C’est pourquoi il existe également une partie d’examen distincte « Connaissances opérationnelles ».
 
-Tous les radioamateurs partagent les fréquences disponibles. Le principe est le suivant : premier arrivé, premier servi. Avant d’initier une liaison radio, il est donc conseillé d’écouter pendant un certain temps pour vérifier que la fréquence n’est pas déjà utilisée par une autre station. Pour être tout à fait certain, il est recommandé de demander deux ou trois fois si la fréquence est libre.
+Tous les radioamateurs utilisent en commun les fréquences disponibles. Le principe ici est : premier arrivé, premier servi. Par conséquent, avant de commencer une liaison radio, il faut d’abord écouter un moment pour vérifier que la fréquence n’est pas déjà utilisée par une autre station. Pour en être tout à fait sûr, il faut ensuite demander deux ou trois fois brièvement si la fréquence est libre.
 
 <qso>
-Cette fréquence est-elle libre ? Ici HB9RW.
+Cette fréquence est-elle libre ? HB9RW
 > *(pas de réponse)*
-Cette fréquence est-elle libre ? Ici HB9RW.
+Cette fréquence est-elle libre ? HB9RW
 > *(pas de réponse)*
-CQ CQ, ici HB9RW avec un appel général, ici HB9RW à l’écoute.
-> Ici HB9RW, ici HB9CN à vous.
+CQ CQ ici HB9RW avec un appel général, ici HB9RW et j’écoute.
+> HB9RW ici HB9CN à vous
 </qso>
 
-Si aucune réponse n’est reçue, on peut considérer que la fréquence est libre. Il est alors possible de lancer une liaison radio. Comme au téléphone, cela s’appelle un appel [index:Anruf]. Il existe deux types d’appels : l’appel général et l’appel ciblé.
+Si aucune réponse ne suit, on peut supposer que la fréquence n’est pas occupée. On peut alors commencer soi-même une liaison radio. Comme au téléphone, cela s’appelle un appel [index:Anruf]. Fondamentalement, il y a deux possibilités, l’appel général et l’appel spécifique :
 
-* Avec un *appel général* [index:Anruf:Allgemein], on invite *toutes* les stations pouvant nous entendre à répondre. L’abréviation internationale pour l’appel général est CQ. Prononcée en anglais (environ « si-kju »), cela ressemble à « seek you » (environ « sik-ju »), soit « je vous cherche ». Dans le trafic radio germanophone, on utilise aussi l’expression « appel général ».
-* Avec un *appel ciblé* [index:Anruf:Gezielt], on souhaite obtenir la réponse *d’une station en particulier*.
+* Avec un appel *général* [index:Anruf:Allgemein], on invite *toutes* les stations qui peuvent nous entendre à répondre. L’abréviation opérationnelle internationale pour l’appel général est CQ. Prononcé en anglais (environ « si-kju »), cela sonne comme « seek you » (environ « sik-ju »), c’est-à-dire « je vous cherche ». Dans les communications radio en langue allemande, la formule « Appel général » est également utilisée à la place de CQ.
+* Avec un appel *spécifique* [index:Anruf:Gezielt], on souhaite la réponse *d’une station particulière*.
 
 ---
 
-La réponse à un appel, qu’il soit général ou ciblé, se fait de la même manière : on commence par mentionner l’indicatif d’appel de la station appelante, puis son propre indicatif.
+La réponse se fait de la même manière pour les appels généraux et spécifiques. On annonce d’abord l’indicatif d’appel de la station qui appelle, puis son propre indicatif.
 
 <qso>
-HB9RW de HB9CN, à vous.
-> Ici HB9CN.
+HB9CN de HB9RW à vous
+> HB9RW ici HB9CN
 </qso>
 
 [question:BB102]
@@ -37,25 +37,25 @@ HB9RW de HB9CN, à vous.
 
 ---
 
-Il peut arriver qu’on ne capte pas entièrement un appel, mais qu’on entende des parties de son propre indicatif et qu’on ne soit pas certain d’être concerné. Dans ce cas, il est préférable de demander confirmation.
+Il peut arriver que l’on ne capte pas complètement un appel, mais que l’on entende des parties de son propre indicatif et que l’on ne soit pas sûr d’être concerné. Dans un tel cas, il faut simplement demander si l’on est concerné.
 
 <qso>
-H*(krschkrsch)*RW de HB9CN, à vous.
-> Ici HB9RW, est-ce que j’étais appelé ?
+H*(krschkrsch)*RW de HB9CN, à vous
+> Ici HB9RW, est-ce que j’ai été appelé ?
 </qso>
 
 [question:BE103]
 
 ---
 
-Après une liaison radio (souvent appelée QSO), la fréquence revient toujours à la station qui a initié l’appel. La fréquence *appartient* en quelque sorte à l’appelant, qu’il ait effectué un appel général ou ciblé.
+Après une liaison radio (souvent appelée QSO), la fréquence est toujours laissée à la station qui a lancé l’appel. La fréquence *appartient* en quelque sorte à l’appelant. Indépendamment du fait qu’il ait fait un appel général ou spécifique.
 
 <indepth>
-*QSO* est une abréviation issue de la télégraphie Morse et signifiant « j’ai un contact direct avec la station X ». Par extension, les radioamateurs utilisent souvent le terme QSO pour désigner une liaison radio réussie.
+*QSO* est une abréviation qui vient à l’origine de la télégraphie Morse et signifie « j’ai un contact direct avec la station X ». Sur cette base, les radioamateurs parlent souvent d’un QSO lorsqu’ils désignent une liaison radio réussie.
 </indepth>
 
 ---
 [question:BE108]
 <indepth>
-Il est possible qu’une autre station intervienne pendant le QSO pour parler à l’une des parties. Même dans ce cas, la fréquence doit être libérée pour la station qui a initié l’appel. Cependant, avant cela, on peut convenir avec l’intervenant d’un changement de fréquence.
+Il est possible qu’une autre station ait appelé pendant le QSO et souhaite parler avec vous. Dans ce cas aussi, la fréquence doit être libérée pour la station qui a appelé à l’origine. Mais avant cela, on peut brièvement convenir avec « l’intervenant » d’une autre fréquence.
 </indepth>

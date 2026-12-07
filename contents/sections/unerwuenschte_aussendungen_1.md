@@ -1,15 +1,14 @@
-Comme nous l'avons déjà appris pour l'émetteur, aussi bien les mélangeurs que les amplificateurs génèrent des composantes de fréquence indésirables. Si ces composantes de fréquence indésirables parviennent à l'antenne, elles sont rayonnées par celle-ci. On parle alors d'*émissions non désirées*.
+Comme nous l’avons déjà appris avec l’émetteur, le mélangeur et l’amplificateur génèrent tous deux des composantes de fréquence indésirables. Si de telles composantes de fréquence indésirables atteignent l’antenne, elles sont rayonnées par celle-ci. On parle alors *d’émissions indésirables*.
 
-Les fréquences de ces émissions non désirées se situent souvent en dehors des bandes de fréquences du radioamateurisme. Elles peuvent par exemple se trouver dans des bandes de fréquences du service d'aéronautique ou de la radiodiffusion commerciale.
+Les fréquences de ces émissions indésirables se situent souvent en dehors des bandes radioamateur. Elles peuvent par exemple se trouver dans des bandes de fréquences de la radio aéronautique ou de la radiodiffusion commerciale.
 
-Pour ne pas perturber d'autres services de radiocommunication ni nos voisins lors de la réception radio, un émetteur doit toujours être utilisé de manière à ne pas produire d'émissions non désirées. Cela peut par exemple être réalisé au moyen d'un filtre passe-bande qui ne laisse passer que la bande de fréquences souhaitée, tout en bloquant toutes les fréquences au-dessus et en dessous.
+Afin de ne perturber ni les autres services de radiocommunication ni nos voisins lors de la réception radio, un émetteur doit toujours être exploité de manière à ne pas provoquer d’émissions indésirables. Cela peut être réalisé par exemple par un filtre passe-bande, qui ne laisse passer que la bande de fréquences souhaitée, tout en bloquant toutes les fréquences au-dessus et en dessous.
 
-Comme les filtres réellement disponibles ne sont pas parfaits, les émissions non désirées ne peuvent pas être totalement évitées. En pratique, les émissions non désirées doivent donc être réduites au *minimum possible*.
-
+Comme les filtres réellement disponibles ne sont pas parfaits, les émissions indésirables ne peuvent pas être complètement évitées avec eux. En pratique, les émissions indésirables doivent donc être limitées au *minimum possible*.
 
 <indepth>
-% TODO: À adapter selon l'édition
-Même si la loi sur le radioamateurisme exige seulement en termes généraux que les émissions non désirées soient réduites au minimum possible, d'autres réglementations légales définissent des valeurs limites concrètes. Celles-ci sont abordées dans le cours de classe A.
+% TODO : Rendre spécifique à l’édition
+Même si les règlements de radioamateurisme exigent seulement de manière générale que les émissions indésirables soient limitées au minimum possible, il existe des normes qui mentionnent des valeurs limites concrètes. Celles-ci sont traitées dans la section [sec:unerwuenschte_aussendungen_3].
 </indepth>
 
 [question:NJ201]

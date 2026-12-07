@@ -1,70 +1,73 @@
-<left>
-* La classe N est limitée en puissance rayonnée (ERP ou EIRP) à l’antenne
-</left>
-<right>
-* Les classes E et A sont généralement limitées par leur *puissance de sortie* (puissance crête de l’enveloppe, PEP)
-</right>
-<fragment>
-* De nombreux émetteurs affichent la puissance de sortie actuelle sur leur indicateur de puissance.
-</fragment>
+%ARK: Grundhelvetisierung durchgeführt, photo auf deutsche Frequenzen auskommentiert, zahlreiche Fragen auskommentiert
+%ARK: Fragenauswahl noch zu bearbeiten durch Katalog-Team
+
+La puissance de sortie de l'émetteur maximale autorisée (PEP) est limitée :
+
+* Licence d'émission HB3 : 100 watts
+
+* Licence d'émission HB9 : 1000 watts
+  
+* Sur certaines bandes de fréquences, il existe pour les deux classes de licence *des restrictions supplémentaires* à respecter.
+* De nombreux appareils radio affichent la puissance de sortie de l'émetteur actuelle sur le Power-Meter.
+
 <note>
-Terme allemand pour PEP : puissance de crête de l’enveloppe – la valeur maximale mesurée de la puissance moyenne de chaque période de l’onde haute fréquence
+Terme pour PEP : puissance de crête de l'enveloppe - la valeur mesurée la plus élevée de la puissance moyenne de chaque période de l'oscillation haute fréquence
 </note>
 
 ---
 [question:NF102]
 
 ---
-## Puissance de sortie autorisée de l’émetteur
+## Puissance de sortie de l'émetteur autorisée
 
-* Dans [l’annexe 1 de l’ARCE](https://50ohm.de/a1)
-* Varie selon la classe et la bande de fréquences
-* Aucune entrée dans une colonne → cette classe ne peut pas utiliser cette bande de fréquences
+* Dans [Bandes de fréquences et limites de puissance](https://www.bakom.admin.ch/dam/de/sd-web/oW59XCrgOEpK/20251028_Hilfstabellen%20en.pdf), on trouve les puissances de sortie de l'émetteur autorisées selon la licence et la bande de fréquences
+* Il faut également noter les différences concernant la PIRE et la PAR, ainsi que les notes de bas de page
 
 <note>
-* Nous vous recommandons de répondre aux 10 questions suivantes en vous aidant de l’annexe 1 pour vous entraîner à lire les bonnes valeurs.
+* Nous recommandons de répondre aux questions suivantes en utilisant les tableaux « Bandes de fréquences et limites de puissance » afin de s'exercer à lire les valeurs correctes.
 </note>
 
 ---
-[photo:145:ausgangsleistung:Extrait de l’annexe 1 de l’ordonnance sur la radio amateur]
+
+%[photo:145:ausgangsleistung:Extrait de l'annexe 1 de l'Ordonnance sur les radiocommunications d'amateur]
 
 ---
-[question:VD727]
+%[question:VD727]
 
 ---
-[question:VD729]
+%[question:VD729]
 
 ---
-[question:VD728]
+%[question:VD728]
 
 ---
-[question:VD730]
+%[question:VD730]
 
 ---
-[question:VD731]
+%[question:VD731]
 
 ---
-[question:VD732]
+%[question:VD732]
 
 ---
-[question:VD733]
+%[question:VD733]
 
 ---
-[question:VD734]
+%[question:VD734]
 
 ---
-[question:VD736]
+%[question:VD736]
 
 ---
-[question:VD737]
+%[question:VD737]
 
 ---
 
-* Pour la bande de fréquences $\qtyrange{1240}{1300}{\mega\hertz}$, des règles supplémentaires s’appliquent
-* Elles ne figurent pas directement dans le tableau
-* Dans la colonne de droite « Conditions d’utilisation supplémentaires selon B », des chiffres indiquent des précisions complémentaires
-* Elles sont listées sous le tableau
-* Pour la question suivante, il faut tenir compte du point 11
+* Pour la bande de fréquences de $\qtyrange{1240}{1300}{\mega\hertz}$, des réglementations supplémentaires s'appliquent
+%* ne figurent pas directement dans le tableau
+%* Dans la colonne de droite « Conditions d'utilisation supplémentaires selon B », des chiffres indiquent des informations complémentaires
+%* Se trouvent sous le tableau
+%* Pour la question suivante, il faut tenir compte du point 11
 
 ---
-[question:VD735]
+%[question:VD735]

@@ -1,0 +1,31 @@
+{
+  "captured_at": "2026-12-07T18:10:50.697284+00:00",
+  "operator_confirmation": "ISQ confirmed that the reservations were tests, no editorial review work was performed, and all reservations were released.",
+  "database_access": "read_only",
+  "languages": {
+    "fr": {
+      "section_count": 380,
+      "assigned_count": 0,
+      "nonblank_stage_count": 0,
+      "audit_counts": {
+        "audit_log": 28
+      }
+    },
+    "it": {
+      "section_count": 380,
+      "assigned_count": 0,
+      "nonblank_stage_count": 0,
+      "audit_counts": {
+        "audit_log": 0
+      }
+    }
+  },
+  "git_history_or_databases_reset": false,
+  "new_german_snapshot_applied": false,
+  "french_review_access_confirmation": {
+    "source": "ISQ explicit statement",
+    "reviewers_have_repository_rights": false,
+    "editorial_work_performed": false,
+    "reviewer_coordination_required_for_this_initial_refresh": false
+  }
+}

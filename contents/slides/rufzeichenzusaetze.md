@@ -1,102 +1,100 @@
-Lorsqu’on émet depuis un lieu différent de celui indiqué sur l’autorisation de licence comme étant le site principal, un suffixe d’indicatif peut être utilisé.
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen und sinnvoll gruppiert
+
+Lors d'une émission radio depuis un site autre que le site d'attache indiqué sur le certificat d'autorisation, un suffixe d'indicatif peut être utilisé.
 <note>
-L’indication est facultative, mais elle peut être utile pour la station correspondante en cas de rupture de la liaison.
+Cette indication est facultative. Elle peut toutefois intéresser la station correspondante en cas d'interruption de la liaison.
 </note>
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 | l: Suffixe | l: Prononciation | l: Signification |
-| am | aéro mobile | À bord d’un aéronef en vol |
-| mm | maritime mobile | À bord d’un navire en mer |
-| m | mobile | Depuis un véhicule terrestre ou un navire sur des eaux intérieures |
-| p | portable | En déplacement à pied ou station temporaire |
-| R | Remote | Exploitation à distance |
-| T | Trainee | trafic radio de formation |
-[table:n_rufzeichenzusaetze:Suffixes d’indicatif possibles]
+| am | aéronautique mobile | À bord d'un aéronef en vol |
+| mm | maritime mobile | À bord d'un navire en mer |
+| m | mobile | Depuis un véhicule terrestre ou un navire sur les eaux intérieures |
+| p | portable | En déplacement à pied ou temporairement fixe |
+[table:n_rufzeichenzusaetze:Suffixes d'indicatif possibles]
 
 <note>
 Seuls ces suffixes sont autorisés. Aucun autre.
 </note>
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 * Écrit avec « / »
-* Prononcé directement après l’indicatif ou avec « Stroke »
+* Prononcé directement après l'indicatif ou avec « Stroke »
 
 <fragment>
 | l: Écriture | X: Prononciation |
-| DL1FLO/m | Delta Lima Un Foxtrott Lima Oscar (Stroke) Mobile |
-| DM4EAX/p | Delta Mike Quatre Echo Alpha X-Ray (Stroke) Portable |
-| DL1ASN/mm | Delta Lima Un Alpha Sierra November (Stroke) Maritime Mobile |
-| DG2RON/am | Delta Golf Deux Romeo Oscar November (Stroke) Aéro Mobile |
-[table:n_rufzeichenzusaetze_sprechweise:Prononciation des suffixes d’indicatif, « Stroke » est optionnel et peut être omis]
+| HB9FRV/m | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Mobile |
+| HB9EVT/p | Hotel Bravo Neun Echo Victor Tango (Stroke) Portable |
+| HB9HQ/mm | Hotel Bravo Neun Hotel Quebec (Stroke) Maritime Mobile |
+| HB9XYZ/am| Hotel Bravo Neun X-Ray Yankee Zulu (Stroke) Aéronautique Mobile |
+[table:n_rufzeichenzusaetze_sprechweise:Prononciation des suffixes d'indicatif, « Stroke » est facultatif et peut être omis]
 
 </fragment>
 
 ---
+[question:VO020]
 
-## Aéro Mobile
-* À bord d’un aéronef (avion, montgolfière, zeppelin, etc.)
+---
+## Aéronautique Mobile
+* À bord d'un aéronef (avion, montgolfière, zeppelin, etc.)
 * Doit être entièrement en vol
-* Aucune liaison avec le sol
-* L’exploitation doit être autorisée par le pilote de l’aéronef, mais pas par l’Agence fédérale des réseaux (BNetzA)
+* Aucune connexion au sol
+* L'exploitation doit être autorisée par le commandant de bord, mais ne nécessite pas d'approbation de l'OFCOM
 
+---
+[question:VO022]
 ---
 [question:BD201]
 ---
 [question:BD202]
 ---
-[question:VE705]
+[question:VN001]
+---
+[question:VN002]
+---
+[question:VN003]
+---
+[question:VO031]
 ---
 
 ## Maritime Mobile
-* À bord d’un navire (bateau à moteur, voilier, etc.)
-* Hors de la zone des 12 milles marins
-* Sur les fleuves, lacs ou eaux intérieures similaires, « /m » (mobile) peut être utilisé
-* L’exploitation doit être autorisée par le capitaine du navire, mais pas par l’Agence fédérale des réseaux (BNetzA)
+* À bord d'un navire (bateau à moteur, voilier, etc.)
+* En dehors de la zone des 12 milles
+* Sur les rivières, lacs ou autres eaux intérieures, « /m » (mobile) peut être utilisé
+* L'exploitation doit être autorisée par le capitaine du navire, mais ne nécessite pas d'approbation de l'OFCOM
 
+---
+[question:VO021]
 ---
 [question:BD205]
 ---
-[question:VE706]
----
-[question:VD115]
+[question:VO032]
 ---
 
 ## Mobile
 * Dans un véhicule terrestre comme une voiture ou un train
-* Ou à bord d’un navire sur des eaux intérieures
+* Ou à bord d'un navire sur les eaux intérieures
 
 ---
 [question:BD203]
 ---
 [question:BD204]
 ---
+[question:VO023]
+---
+[question:VO024]
+---
+[question:VO030]
+---
+[question:VO033]
+---
 
 ## Portable
-* Station temporairement installée à un endroit non inscrit sur l’autorisation de licence
+* Station temporairement installée sur un site non inscrit sur le certificat d'attribution
 * Par exemple, en pleine nature
-* Également en déplacement (à pied) avec un appareil radio portable
+* Également en mouvement (à pied) avec un appareil radio portable
 
 ---
 [question:BD206]
 ---
 [question:BD207]
----
-
-## Remote
-* Exploitation depuis une station à distance
-* Suffixe « /R » ou « /Remote » optionnel
-
----
-[question:BD208]
----
-
-## Trainee (trafic radio de formation)
-* En trafic radio de formation, le suffixe « /T » ou « /Trainee » est obligatoire
-* Tous les autres suffixes sont facultatifs et peuvent être omis
-
----
-[question:BD209]
----
-[question:VD306]
----
-[question:BD210]

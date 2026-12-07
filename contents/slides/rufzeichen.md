@@ -1,30 +1,34 @@
-## Indicatifs d’appel
+## Indicatif d’appel
 
 <left>
-[photo:167:rufzeichen_flugzeug:Avion avec l’indicatif d’appel DEBPF]
+[photo:1006:rufzeichen_flugzeug:Avion avec l’indicatif d’appel HB-PBW]
 </left>
 <right>
 * Les stations radio utilisent des indicatifs d’appel pour s’identifier
 * Séquence de lettres et de chiffres
-* Chaque avion ou navire équipé de radio possède un indicatif d’appel
+* Chaque avion et navire équipé de radio possède un indicatif d’appel
 </right>
 <note>
-Montrer l’indicatif d’appel DEBPF sur l’image
+Montrer l’indicatif d’appel HB-PBW sur l’image
 </note>
 
 ---
 
-### Indicatifs d’appel de radioamateur
+### Indicatif d’appel de radioamateur
 
-* Un indicatif personnel est attribué
-* Unique à l’échelle mondiale
-* Doit être mentionné au début et à la fin de chaque communication
-* Et toutes les 10 minutes lors de communications prolongées
+* Indicatif d’appel personnel attribué
+* Unique dans le monde entier
+* Doit être annoncé au début de chaque liaison
+* Et toutes les 10 minutes lors de liaisons plus longues
+
+<note>
+OOUS Art. 2, al. 1. Au Liechtenstein, en Allemagne et en Autriche, également à la fin de la liaison.
+</note>
 
 ---
 
-[question:VD207]
+[question:VO003]
 
 ---
 
-[question:VD205]
+[question:VO002]

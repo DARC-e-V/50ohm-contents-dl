@@ -1,0 +1,90 @@
+{
+  "language": "fr",
+  "review_base_commit": "1c24f967a7f91a63ba39931a11c81618d6736e20",
+  "canonical_commit": "265628b5a7420cdb74755bd58b30588f714e5e8e",
+  "question_tag": "Revision_3.0.10",
+  "three_way_counts": {
+    "unchanged": 4070,
+    "canonical_change": 240
+  },
+  "source_workflow_snapshot_at": "2026-12-07T17:51:43.551084+00:00",
+  "existing_target_active_sections": [
+    "amplitude_periode",
+    "formeln_umstellen",
+    "frequenz",
+    "frequenzzuteilung",
+    "funkwellen",
+    "primaerer_sekundaerer_funkdienst",
+    "sinusschwingung",
+    "wasserfall",
+    "wellenlaenge",
+    "wellenlaenge_2",
+    "zehnerpotenzen"
+  ],
+  "active_sections_with_proposed_content_changes": [
+    "formeln_umstellen",
+    "frequenz",
+    "frequenzzuteilung",
+    "funkwellen",
+    "wasserfall",
+    "wellenlaenge",
+    "wellenlaenge_2"
+  ],
+  "existing_target_audit_count": {
+    "audit_log": 13
+  },
+  "section_gate_changes": [
+    {
+      "id": "frequenzspektrum",
+      "before": "Gesperrt",
+      "after": "Freigegeben",
+      "german_stage": "1F"
+    },
+    {
+      "id": "amateurfunkbaender",
+      "before": "Gesperrt",
+      "after": "Freigegeben",
+      "german_stage": "1F"
+    },
+    {
+      "id": "dx",
+      "before": "Gesperrt",
+      "after": "Freigegeben",
+      "german_stage": "1F"
+    },
+    {
+      "id": "spitze_effektiv_wert",
+      "before": "Freigegeben",
+      "after": "Gesperrt",
+      "german_stage": "1A"
+    },
+    {
+      "id": "transistor_1",
+      "before": "Freigegeben",
+      "after": "Gesperrt",
+      "german_stage": "1A"
+    },
+    {
+      "id": "batterien_und_akkus",
+      "before": "Freigegeben",
+      "after": "Gesperrt",
+      "german_stage": "1A"
+    },
+    {
+      "id": "unerwuenschte_aussendungen_1",
+      "before": "Freigegeben",
+      "after": "Gesperrt",
+      "german_stage": "1A"
+    }
+  ],
+  "protected_hashes": {
+    "review/initial-export.json": "ab4f56cf495a192e615a3490c121c391197931d0bb3d1db51d85385f7a193e84",
+    "review/build-config.json": "06d7460db08897f321c05cfba088d68adccaf3f624b54ec1ecf18d470c3775c8",
+    ".github/workflows/review-build.yml": "81a1307f639d72d84b2779ac65f7c3a43dd02fdb1228ab335ea27bb9fdbd29a7"
+  },
+  "canonical_scope": "German source f125dc928 and human-validated FR/IT translations; later German commits excluded.",
+  "databases_modified": false,
+  "deployment_triggered": false,
+  "merge_policy": "Preserve reviewer work; recheck remote tip and active sections before merge; no force push or database initialization.",
+  "pure_export_baseline_commit": "b3dbcbe7e1d80a778654529c20fede26e4c150be"
+}

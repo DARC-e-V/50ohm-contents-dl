@@ -1,21 +1,20 @@
-### Adresse et modification
+%ARK: Grundhelvetisierung duchgeführt
 
-* Tout changement de nom ou d’adresse doit être signalé sans délai à l’Agence fédérale des réseaux (BNetzA) *après* la modification
-* Ainsi, l’Agence fédérale des réseaux peut toujours vous joindre par courrier
+### Adresse et changement d'adresse
+
+* Les changements de nom ou d'adresse doivent être communiqués à l'OFCOM immédiatement *après* le changement
+* Ainsi, l'OFCOM peut vous joindre à tout moment par courrier
 
 ---
 [question:VD113]
 
 ---
 
-* Si l’on n’est pas sûr du nom d’un partenaire radio allemand, on peut rechercher son indicatif d’appel sur le site Internet de l’Agence fédérale des réseaux
-* Le site affiche les indicatifs d’appel, les noms et, si aucune objection n’a été formulée, les adresses
-* Les mêmes informations figurent également dans la liste des indicatifs d’appel téléchargeable au format PDF
-
---- data-background-iframe=« https://ans.bundesnetzagentur.de/Amateurfunk/Rufzeichen.aspx » data-background-interactive
+* Si l'on n'est pas sûr du nom d'un correspondant radio, on peut rechercher l'indicatif d’appel sur le site internet QRZ.COM
+* On y trouve l'indicatif d’appel, le nom et, sauf opposition, l'adresse
 
 <note>
-Intégration du site web pour la recherche d’indicatifs d’appel
+Intégration du site web de recherche d'indicatif
 </note>
 
 ---

@@ -1,83 +1,65 @@
+%ARK: Grundhelvetisierung et questions vérifiées effectuées 
 
---- style=« font-size: smaller; »
-
-## Lors de l’émission
+--- style="font-size: smaller;"
+## Lors de l'émission
 
 <left>
-Ondes radio émises par
-* antennes
+Ondes radio de
+* Antennes
 * émetteurs-récepteurs
-* câbles d’alimentation
+* Câbles d'alimentation
 </left>
 <right>
-Oscillations électriques transmises à d’autres lignes
-* bruits dans les haut-parleurs
-* coupures Internet (par ex. Wi-Fi)
-* perturbations de la réception radio ou télévision
-* dysfonctionnements dans la régulation du chauffage
+Les oscillations électriques pénètrent dans d'autres conducteurs
+* Bruits provenant des haut-parleurs
+* Interruption d'Internet (par ex. WLAN)
+* Difficultés de réception radio ou télévision
+* Erreurs dans la régulation du chauffage
 </right>
 
-
+---
+[question:VS001]
 
 ---
-
-## Lors de l’émission
-
-* Respect des *exigences de protection pour garantir la compatibilité électromagnétique* au sens de la *loi sur la compatibilité électromagnétique des équipements (LCEM)*
-* Aucun appareil ne doit générer d’interférences telles que d’autres appareils ne puissent plus fonctionner
-
+[question:VS002]
 
 ---
+[question:VS003]
 
-[question:VC118]
+----
 
+## Lors de l'émission
 
+* *Ordonnance sur la compatibilité électromagnétique* [OCEM](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
+* Aucun appareil ne doit générer des perturbations si fortes que d'autres appareils ne fonctionnent plus
 
 ---
 
 ## Lors de la réception
 
 * Les appareils et installations doivent présenter une certaine immunité aux perturbations
-* Le radioamateur peut déterminer lui-même l’immunité de ses propres appareils et installations
-* L’écart par rapport à la LCEM est une prérogative
-
-
----
-
-[question:VC120]
-
+* Le radioamateur peut déterminer lui-même l'immunité aux perturbations de ses propres appareils et installations
+* L'écart par rapport à l'OCEM est un privilège
 
 ---
-
-[question:VC119]
-
-
----
-
 ## Mesures
 
-Pour respecter la compatibilité électromagnétique (CEM) prescrite :
+Pour respecter la compatibilité électromagnétique (CEM) prescrite
 
 * Blindage
 * Mise à la terre
 
-de tous les appareils et composants parcourus par des oscillations haute fréquence.
+de tous les appareils et parties d'appareils avec des oscillations haute fréquence.
 
 <fragment>
 Protection contre les perturbations dans les deux sens
 </fragment>
 
-
 ---
-
 [question:NK101]
 
-
 ---
-
 [question:NJ101]
 
-
 ---
-
 [question:NK102]

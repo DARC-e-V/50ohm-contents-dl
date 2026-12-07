@@ -1,12 +1,15 @@
+%ARK: Grundhelvetisierung nicht möglich, da kein Äquivalent in HB. -> Streichen
+Non pertinent pour HB
+
 <left>
-* Une attestation de site remplace l’affichage et peut être demandée *à titre onéreux* auprès de l’Agence fédérale des réseaux (BNetzA)
+* Un certificat de site remplace la déclaration et peut être délivré *sur demande moyennant paiement* par la BNetzA
 * Le radioamateur doit fournir tous les documents et informations nécessaires au calcul
 </left>
 <right>
 <fragment>
 * Plan de situation
 * Plan de construction avec l’emplacement de montage des antennes
-* Informations sur le comportement de rayonnement de toutes les antennes
+* Informations sur les caractéristiques de rayonnement de toutes les antennes
 </fragment>
 </right>
 
@@ -15,9 +18,9 @@
 
 ---
 
-## Attestation de site obligatoire
+## Certificat de site obligatoire
 
-* Sur le site de l’installation radioamateur se trouve déjà une installation radio fixe nécessitant une attestation de site
+* Sur le site de la station radioamateur se trouve déjà une installation radio fixe nécessitant un certificat de site
 * Par exemple, des installations commerciales comme la téléphonie mobile
 
 ---

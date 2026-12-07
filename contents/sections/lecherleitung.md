@@ -1,41 +1,42 @@
-Une *ligne de Lecher*, dite aussi ligne de mesure, est composée de deux conducteurs parallèles sur lesquels, par superposition d’une onde incidente et d’une onde réfléchie, s’établissent des ondes stationnaires HF. Elle peut être terminée soit en circuit ouvert (cf. figure [ref:a_lecherleitung_offen]), soit en court-circuit (cf. figure [ref:a_lecherleitung_kurzgeschlossen]). Dans les deux cas, il se forme des distributions caractéristiques de courant et de tension, qui peuvent par exemple servir à déterminer la longueur d’onde λ.
+Une *ligne de Lecher* est constituée de deux conducteurs parallèles sur lesquels, par la superposition d’une onde aller et d’une onde réfléchie, se forment des ondes HF stationnaires. Elle peut être soit ouverte à son extrémité (voir la figure [ref:a_lecherleitung_offen]), soit court-circuitée (voir la figure [ref:a_lecherleitung_kurzgeschlossen]). Dans les deux cas, des distributions caractéristiques de courant et de tension apparaissent, qui peuvent par exemple être utilisées pour déterminer la longueur d’onde.
 
 <margin>
 [picture:1112:a_lecherleitung_offen:Ligne de Lecher avec extrémité ouverte]
 </margin>
 
-Dans le cas d’une ligne de Lecher terminée en *circuit ouvert*, aucun courant ne peut circuler à l’extrémité de la ligne. On y observe donc un minimum de courant et simultanément un maximum de tension. D’après la loi d’Ohm
+Pour une ligne de Lecher *ouverte* à son extrémité, aucun courant ne peut circuler à l’extrémité de la ligne. On y trouve donc un minimum de courant et simultanément un maximum de tension. D’après la loi d’Ohm
 
 $R=\frac{U}{I}$
 
-il s’ensuit qu’à cet endroit, le rapport tension/courant devient idéalement infini, soit $R=\infty$. Le courant et la tension sont décalés spatialement l’un par rapport à l’autre de $\frac{\lambda}{4}$ le long de la ligne. À une distance de $\frac{\lambda}{4}$ de l’extrémité ouverte de la ligne, on trouve donc un maximum de courant et simultanément un minimum de tension. Comme la tension y tend idéalement vers zéro, la loi d’Ohm donne alors $R=0$. Après chaque intervalle supplémentaire de $\frac{\lambda}{4}$, les maxima de courant et de tension alternent. Après une distance de $\frac{\lambda}{2}$, la distribution du courant et de la tension est identique à celle représentée dans la figure [ref:a_lecherleitung_offen].
+il s’ensuit que le rapport tension/courant à cet endroit devient idéalisé infiniment grand, donc $R=\infty$. Le courant et la tension sont spatialement décalés l’un par rapport à l’autre de $\frac{\lambda}{4}$ le long de la ligne. À une distance de $\frac{\lambda}{4}$ de l’extrémité ouverte de la ligne se trouve donc un maximum de courant et simultanément un minimum de tension. Comme la tension y tend idéalisée vers zéro, on obtient selon la loi d’Ohm $R=0$. Après chaque nouveau $\frac{\lambda}{4}$, maximum de courant et maximum de tension alternent. Après une distance de $\frac{\lambda}{2}$, la même distribution de courant et de tension se retrouve, comme représenté sur la figure [ref:a_lecherleitung_offen].
 
 ---
 
-Dans le cas d’une ligne de Lecher terminée par un *court-circuit*, les deux conducteurs ne peuvent présenter de différence de tension à l’extrémité de la ligne. On a donc $U=0$ à cet endroit. Il s’y trouve un minimum de tension et simultanément un maximum de courant. Avec $R=\frac{U}{I}$, on obtient idéalement $R=0$. À une distance de $\frac{\lambda}{4}$ du court-circuit, on trouve en revanche un maximum de tension et simultanément un minimum de courant. Comme le courant y tend idéalement vers zéro, le rapport $\frac{U}{I}$ devient très grand et l’on a idéalement $R=\infty$. Ici aussi, les maxima de courant et de tension alternent tous les $\frac{\lambda}{4}$. Après une distance de $\frac{\lambda}{2}$, la distribution du courant et de la tension est identique à celle représentée dans la figure [ref:a_lecherleitung_kurzgeschlossen].
+Pour une ligne de Lecher *court-circuitée* à son extrémité, les deux conducteurs ne peuvent pas avoir de tension différente à l’extrémité de la ligne. On a donc $U=0$. Il s’y trouve un minimum de tension et simultanément un maximum de courant. Avec $R=\frac{U}{I}$, on obtient idéalisé $R=0$. En revanche, à une distance de $\frac{\lambda}{4}$ du court-circuit se trouve un maximum de tension et simultanément un minimum de courant. Comme le courant y tend idéalisé vers zéro, le rapport $\frac{U}{I}$ devient très grand et on a idéalisé $R=\infty$. Même pour la ligne de Lecher court-circuitée, les maxima de courant et de tension alternent après chaque $\frac{\lambda}{4}$. Après une distance de $\frac{\lambda}{2}$, la même distribution de courant et de tension se retrouve, comme représenté sur la figure [ref:a_lecherleitung_kurzgeschlossen].
+
 
 <margin>
-[picture:1111:a_lecherleitung_kurzgeschlossen:Ligne de Lecher avec extrémité en court-circuit]
+[picture:1111:a_lecherleitung_kurzgeschlossen:Ligne de Lecher avec extrémité court-circuitée]
 </margin>
 
-La fréquence qui s’établit en résonance sur une ligne de Lecher dépend principalement de sa longueur. Si la longueur de la ligne change, la fréquence de résonance change également.
+La fréquence qui se forme comme fréquence de résonance sur une ligne de Lecher dépend essentiellement de sa longueur. Si la longueur de la ligne change, la fréquence de résonance change également.
 
 [question:AG320]
 
-Pour une longueur de ligne de $\frac{\lambda}{2}$, la distribution du courant et de la tension se répète intégralement. Une impédance de charge placée à l’extrémité de la ligne apparaît donc à l’entrée de la ligne avec la même valeur.
+Pour une longueur de ligne de $\frac{\lambda}{2}$, la distribution de courant et de tension se répète intégralement. Une impédance de charge à l’extrémité de la ligne apparaît donc à l’entrée de la ligne avec la même valeur.
 
-Un cas particulier important se produit lorsque la ligne de Lecher possède, à la fréquence considérée, une longueur électrique exactement égale à $\frac{\lambda}{4}$. Comme nous l’avons vu dans les distributions de courant et de tension, un maximum de courant et un maximum de tension s’échangent sur une distance de $\frac{\lambda}{4}$. Cela permet de transformer une impédance élevée en une impédance faible et vice versa.
+Un cas particulier particulièrement important se présente lorsque la ligne de Lecher possède, à la fréquence considérée, une longueur électrique exactement égale à $\frac{\lambda}{4}$. Comme nous l’avons vu sur les distributions de courant et de tension, sur une distance de $\frac{\lambda}{4}$, un maximum de courant et un maximum de tension s’échangent. De ce fait, une impédance élevée est transformée en une impédance faible et inversement.
 
-Dans le cas d’une ligne de $\frac{\lambda}{4}$ terminée en *circuit ouvert*, l’impédance à l’extrémité de la ligne est idéalement infinie. Après une distance de $\frac{\lambda}{4}$, on trouve à l’entrée de la ligne un minimum de tension et un maximum de courant. L’impédance d’entrée est donc quasi nulle ($Z_\mathrm{in} \approx \qty{0}{\ohm}$). Une extrémité de ligne ouverte est donc transformée approximativement en un court-circuit par une ligne de $\frac{\lambda}{4}$.
+Pour une ligne de $\frac{\lambda}{4}$ *ouverte* à son extrémité, l’impédance à l’extrémité de la ligne est idéalisée infiniment grande. Après une distance de $\frac{\lambda}{4}$, on trouve en revanche à l’entrée de la ligne un minimum de tension et un maximum de courant. L’impédance d’entrée est donc quasiment nulle ($Z_\mathrm{in} \approx \qty{0}{\ohm}$). Une extrémité ouverte est ainsi transformée approximativement en un court-circuit par une ligne de longueur $\frac{\lambda}{4}$.
 
 ---
 
 [question:AG411]
 
-Inversement, une ligne terminée par un *court-circuit* possède à son extrémité une impédance de $\qty{0}{\ohm}$. Après une distance de $\frac{\lambda}{4}$, on trouve à l’entrée de la ligne un maximum de tension et un minimum de courant. L’impédance d’entrée y devient donc très grande ($Z_\mathrm{in} \rightarrow \infty$). Un court-circuit à l’extrémité de la ligne est ainsi transformé approximativement en un circuit ouvert par une ligne de $\frac{\lambda}{4}$.
+Inversement, une ligne *court-circuitée* à son extrémité possède à l’extrémité de la ligne l’impédance $\qty{0}{\ohm}$. Après une distance de $\frac{\lambda}{4}$, on trouve à l’entrée de la ligne un maximum de tension et un minimum de courant. L’impédance d’entrée y devient donc très grande ($Z_\mathrm{in} \rightarrow \infty$). Un court-circuit à l’extrémité de la ligne est ainsi transformé approximativement en un circuit ouvert par une ligne de longueur $\frac{\lambda}{4}$.
 
 <indepth>
-Le comportement d’une ligne de $\frac{\lambda}{4}$ peut aussi être comparé à celui de circuits résonants. Une ligne de $\frac{\lambda}{4}$ ouverte possède à son entrée une impédance très faible et se comporte alors de manière similaire à un *circuit résonant série en résonance*. Une ligne de $\frac{\lambda}{4}$ en court-circuit possède en revanche à son entrée une impédance très élevée et se comporte de manière similaire à un *circuit résonant parallèle en résonance*.
+Le comportement d’une ligne de $\frac{\lambda}{4}$ peut aussi être comparé à celui de circuits oscillants. Une ligne de $\frac{\lambda}{4}$ ouverte possède à l’entrée une impédance très faible et se comporte là de manière similaire à un *circuit oscillant série en résonance*. Une ligne de $\frac{\lambda}{4}$ court-circuitée possède en revanche à l’entrée une impédance très grande et se comporte de manière similaire à un *circuit oscillant parallèle en résonance*.
 </indepth>
 
-Dans la section suivante, nous examinerons comment réaliser des transformations d’impédance ciblées à l’aide de lignes de $\frac{\lambda}{4}$.
+Dans la section suivante [sec:impedanztransformation], nous verrons comment réaliser des transformations d’impédance de manière ciblée à l’aide de lignes de $\frac{\lambda}{4}$.

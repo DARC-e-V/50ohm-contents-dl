@@ -1,6 +1,7 @@
-Les plans de bande divisent une bande en segments de fréquences individuels. Pour chaque bande de fréquences (colonne 1), les modes de transmission préférés (colonnes 3 et 4) sont indiqués.
+Les plans de bande divisent une bande en segments de fréquences individuels. Pour chaque bande de fréquences (colonne « Frequency Segment »), les modes de transmission et les utilisations préférés (colonne « Preferred Mode and Usage ») sont indiqués.
 
-%YPA: Un autre plan de bande sous forme d'image ? Sans numérotation dans le titre. Plus clair (représentation plus cohérente) ?
+%YPA: Autre plan de bande comme image ? Sans numérotation dans le titre. Plus clair (représentation plus cohérente) ?
+%ARK: C'est une image d'un plan de bande allemand, mais déjà valable pour HB dans la région IARU R1.
 <margin>
 [photo:102:n_iaru_bandplan_2m:Plan de bande IARU $\qty{2}{\meter}$]
 </margin>
@@ -8,38 +9,25 @@ Les plans de bande divisent une bande en segments de fréquences individuels. Po
 [photo:103:n_iaru_bandplan_70cm:Plan de bande IARU $\qty{70}{\centi\meter}$]
 </margin>
 
-Pour trouver rapidement un partenaire radio, on peut lancer un appel CQ sur la « fréquence d'appel » [index:Anruffrequenz] d'une bande. Ces fréquences sont marquées dans le plan de bande IARU comme *calling*. On distingue deux modes de transmission :
+Pour trouver rapidement un correspondant radio, on peut lancer un appel CQ sur la « fréquence d'appel » [index:Anruffrequenz] d'une bande. Celles-ci sont marquées comme *calling* dans le plan de bande IARU. On distingue deux modes de transmission :
 * Radiotéléphonie FM (« FM calling »)
 * Téléphonie numérique (« digital voice calling »)
 
-La radiotéléphonie FM est un mode de transmission analogique. La téléphonie numérique regroupe tous les modes de transmission numériques pour la radiotéléphonie. Les différences techniques entre les modes analogique et numérique, ainsi qu'entre les différents modes de transmission, seront abordées plus en détail au cours de cette formation.
+La radiotéléphonie FM est un mode de transmission analogique. La téléphonie numérique regroupe tous les modes de transmission numériques pour la radiotéléphonie. La différence technique entre analogique et digital ainsi qu'entre les différents modes de transmission sera abordée plus loin dans le cours.
 
-Les fréquences d'appel doivent en principe être réservées aux appels. Dès qu'une communication est établie après un appel, il est recommandé de se déplacer sur une autre fréquence et de poursuivre l'échange radio à cet endroit. Il est conseillé de choisir une fréquence dans la zone dédiée à la radiotéléphonie FM et à la téléphonie numérique, marquée dans le plan de bande comme « FM/Voix numérique ».
+Les fréquences d'appel doivent en principe être réservées aux appels, c'est-à-dire qu'une fois qu'une connexion est établie après un appel, on devrait se mettre d'accord sur une autre fréquence et poursuivre la communication radio là-bas. Une fréquence de la zone pour radiotéléphonie FM et téléphonie numérique, marquée comme « FM/Digital Voice » dans le plan de bande, est appropriée pour cela.
 
-Les fréquences d'appel pour la radiotéléphonie FM classique se situent sur la bande $\qty{2}{\meter}$ à $\qty{145,000}{\mega\hertz}$ et sur la bande $\qty{70}{\centi\meter}$ à $\qty{433,500}{\mega\hertz}$.
+Les fréquences d'appel pour la radiotéléphonie FM classique se situent sur la bande des $\qty{2}{\meter}$ à $\qty{145,500}{\mega\hertz}$ et sur la bande des $\qty{70}{\centi\meter}$ à $\qty{433,500}{\mega\hertz}$.
 
 <tip>
-Une fois qu'une autre station a répondu à un appel CQ, il est recommandé de changer de fréquence pour libérer la « fréquence d'appel ».
+Après qu'une autre station a répondu à un appel CQ, il faut changer de fréquence et libérer la « fréquence d'appel ».
 </tip>
 
-Pour un autre mode de transmission, la téléphonie BLU analogique, la procédure est légèrement différente. Aucune fréquence d'appel n'est prévue, mais plutôt un所谓 « centre d'activité » [index:Aktivitätszentrum]. Cela indique non seulement que la fréquence n'est pas réservée aux appels, mais aussi que les appels peuvent avoir lieu dans son voisinage. La zone entière marquée « BLU » peut être utilisée à cet effet. Les centres d'activité sont indiqués dans le plan de bande comme *center of activity*.
+Pour un autre mode de transmission, la téléphonie BLU analogique, la réglementation est un peu différente. Aucune fréquence d'appel n'est prévue ici, mais un « centre d'activité » [index:Aktivitätszentrum]. Cela indique d'une part que la fréquence ne doit pas être réservée pour les appels, et d'autre part que les appels doivent également avoir lieu autour de cette fréquence. Pour cela, toute la zone marquée « SSB » peut être utilisée. Les centres d'activité sont marqués comme *center of activity* dans le plan de bande.
 
-De nombreuses applications spéciales disposent de bandes de fréquences réservées. Ces bandes doivent être utilisées de préférence pour les applications prévues. Par exemple, il est déconseillé de les utiliser pour une communication téléphonique directe avec un radioamateur à proximité. Les applications courantes incluent :
-* Liaisons montante et descendante des satellites (« satellite uplink », « satellite downlink »)
+Pour une multitude d'applications spéciales, des bandes de fréquences propres sont réservées. Ces bandes de fréquences doivent être utilisées de préférence pour les applications respectives prévues. Il faut par exemple éviter de les utiliser pour une liaison directe en téléphonie avec un radioamateur proche. Les applications fréquentes sont :
+* Liaisons montantes et descendantes par satellite (« satellite uplink », « satellite downlink »)
 * Balises (« beacons »)
-* Relais radio, entrée et sortie (« repeater input », « repeater output »)
-* Communications spatiales (« space communication »)
+* Stations relais, entrée et sortie (« repeater input », « repeater output »)
+* Communication spatiale (« space communication »)
 * Télégraphie Morse (« CW »)
-
-
-
-[question:BC211]
-[question:BC210]
-[question:BC209]
-[question:BC205]
-[question:BC207]
-[question:BC214]
-[question:BC215]
-[question:BC218]
-[question:BC217]
-[question:BC213]

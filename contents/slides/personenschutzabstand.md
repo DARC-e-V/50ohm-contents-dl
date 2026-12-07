@@ -1,71 +1,57 @@
+%ARK: Helvétisation de base effectuée, questions vérifiées
+
 ## Champs électromagnétiques
 
-* Les ondes radio sont composées de champs électriques et magnétiques qui se propagent
-* Désignées globalement comme *champs électromagnétiques*
-* Risque de champs de forte intensité à proximité des antennes !
-* Peuvent avoir des effets nocifs sur les personnes présentes dans ces champs
+* Les ondes radio sont constituées de champs électriques et magnétiques qui se propagent
+* Désignés collectivement comme *champs électromagnétiques*
+* Des intensités de champ potentiellement élevées près de l'antenne !
+* Peuvent avoir un effet nocif sur les personnes qui s'y trouvent
 
 ---
 
-* En particulier, les champs générés à des puissances d'émission plus élevées peuvent endommager le corps humain
-* Peuvent également perturber des dispositifs médicaux actifs, par exemple un stimulateur cardiaque ou une pompe à insuline
-* Aucune menace pour les personnes ne doit provenir des installations de radioamateur
-* *Tout radioamateur* doit connaître les règles de *protection des personnes dans les champs électromagnétiques*
+* Les champs générés notamment à des puissances d'émission plus élevées peuvent endommager le corps humain
+* Peuvent aussi perturber les dispositifs médicaux actifs, par exemple les stimulateurs cardiaques ou les pompes à insuline
+* Il ne doit y avoir aucun danger pour les personnes provenant des installations de radioamateur
+* *Chaque radioamateur* doit connaître la *protection des personnes dans les champs électromagnétiques*
 
 ---
 [question:NK201]
 
 ---
-## CEM environnementale
+## ORNI : Ordonnance sur la protection contre le rayonnement non ionisant
 
-L'exploitant de l'installation radioamateur fixe est responsable de la garantie de la « compatibilité électromagnétique dans l'environnement » (CEM environnementale).
+L'exploitant d'une installation de radioamateur est responsable de la garantie de la protection contre le rayonnement non ionisant.
 
 <note>
 * Les valeurs limites doivent être respectées
-* Les valeurs limites seront présentées juste après
+* Où se trouvent les valeurs limites, cela vient juste après
 </note>
 
 ---
-[question:VE501]
+## ORNI : Ordonnance sur la protection contre le rayonnement non ionisant
+
+Les valeurs limites se trouvent dans l'
+
+* [Ordonnance sur la protection contre le rayonnement non ionisant](https://www.fedlex.admin.ch/eli/cc/2000/38/de)
+
+et des aides à la mise en œuvre se trouvent dans les documents de l'USKA pour ses membres
+
+* [Calcul des émissions (ORNI)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) dans la fiche de données de site RNI et le calcul des émissions pour les installations de radioamateur
+
+--- style="font-size: smaller;"
+## Procédure de vérification selon l'ORNI
+
+* *Les radioamateurs assurent et documentent de manière autonome avant la mise en service de leur installation radio qu'il n'y a aucun danger pour les personnes*
+* Les radioamateurs sont la seule catégorie à bénéficier du privilège de réaliser cette procédure de manière autonome
 
 ---
-
-[question:VE502]
-
----
-## BImSchV et BEMFV
-
-Les valeurs limites se trouvent dans
-
-* le « 26e règlement d'application de la loi fédérale sur la protection contre les immissions » (26. BImSchV)
-
-et dans
-
-* le « règlement sur la procédure de vérification pour la limitation des champs électromagnétiques » (BEMFV)
+[question:VT006]
 
 ---
-[question:VE505]
-
---- style=« font-size: smaller; »
-## Procédure de vérification selon la BEMFV
-
-* La BEMFV décrit la procédure de vérification pour la limitation des champs électromagnétiques
-* *Le radioamateur doit, avant la mise en service, garantir et documenter de manière autonome qu'aucune menace pour les personnes n'existe*
-* Les radioamateurs bénéficient, en tant que seul groupe, du privilège d'effectuer cette procédure de manière autonome
-* Tous les autres exploitants d'installations radio doivent faire appel à la BNetzA, moyennant des frais.
+[question:VT003]
 
 ---
-[question:VE503]
-
----
-[question:VE504]
-
----
-[question:VE511]
-
----
-
 * Il s'agit de la protection des personnes !
-* Par conséquent : la procédure de vérification est une partie importante de l'examen pour le certificat d'opérateur radioamateur
-* La procédure de vérification sera traitée plus en détail dans les sections suivantes
-* Elle n'est nécessaire qu'en cas de dépassement d'une certaine valeur de la puissance rayonnée de l'antenne
+* C'est pourquoi : la procédure de vérification est une partie importante de l'examen de radioamateur
+* La procédure de vérification est traitée plus en détail dans les sections suivantes
+* Mais elle n'est nécessaire qu'en cas de dépassement d'une certaine valeur de la puissance rayonnée (6 watts ERP) de l'antenne

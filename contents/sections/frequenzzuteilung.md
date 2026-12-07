@@ -1,12 +1,12 @@
-%YPA à EXR : Ligne 3 = copié-collé de "Principes de la gestion des fréquences". Ligne 6 helvétisée, mais non vérifiée pour exactitude. Domaine EXR.
+%YPA an EXR: Zeile 3 = c&p aus "Prinzipien der Frequenzverwaltung". Zeile 6 helvetisiert, aber nicht auf Korrektheit kontrolliert. Fachgebiet EXR.
 
-Les fréquences radio étant une ressource limitée, leur utilisation efficace est indispensable au fonctionnement des sociétés de communication modernes. La loi sur les télécommunications (LTC) confie donc un mandat direct à l'organe chargé de la gestion des fréquences (OFCOM) de prendre les mesures appropriées pour garantir une utilisation efficace et sans interférence (art. 25, al. 1 LTC).
+Les fréquences radio étant une ressource limitée, leur utilisation efficace est indispensable au fonctionnement des sociétés de communication modernes. La loi sur les télécommunications (LTC) contient donc un mandat direct pour l'organe chargé de la gestion des fréquences (l'OFCOM) de prendre les mesures appropriées pour garantir une utilisation efficace et sans interférences (art. 25, al. 1 LTC).
 
 ---
-La loi sur les télécommunications [index:Fernmeldegesetz] (LTC) consacre le principe selon lequel toute utilisation d'une fréquence nécessite une *attribution de fréquence* [index:Frequenzzuteilung] préalable. Il peut s'agir d'une attribution individuelle ou d'une attribution générale. Une attribution individuelle [index:Frequenzzuteilung:Einzelzuteilung] existe, par exemple, lorsque des fréquences sont attribuées à une entreprise pour la radio opérationnelle. Une attribution générale [index:Frequenzzuteilung:Allgemeinzuteilung] peut, en revanche, être accordée au public ou à un groupe spécifique de personnes, par exemple aux radioamateurs. Les attributions sont documentées dans le « Plan national d'attribution des fréquences » (NaFZ) de l'OFCOM.
+La loi sur les télécommunications [index:Fernmeldegesetz] (LTC) consacre le principe selon lequel toute utilisation d'une fréquence nécessite une *attribution de fréquence* [index:Frequenzzuteilung] préalable. Il peut s'agir d'une attribution individuelle ou d'une attribution générale. Une attribution individuelle [index:Frequenzzuteilung:Einzelzuteilung] a lieu, par exemple, lorsque des fréquences sont attribuées à une entreprise pour un service radio professionnel. Une attribution générale [index:Frequenzzuteilung:Allgemeinzuteilung], en revanche, peut être accordée au grand public ou à un groupe spécifique de personnes, par exemple aux radioamateurs. Les attributions sont documentées dans le « Plan national d'attribution des fréquences » (PNAF) de l'OFCOM.
 
 <indepth>
-[« Plan national d'attribution des fréquences » (NaFZ)](https://www.bakom.admin.ch/dam/de/sd-web/Y3GtudExOtP2/Swiss_National_Frequency_Allocation_Plan_2026.pdf)
+[« Plan national d'attribution des fréquences » (PNAF)](https://www.bakom.admin.ch/dam/de/sd-web/Y3GtudExOtP2/Swiss_National_Frequency_Allocation_Plan_2026.pdf)
 </indepth>
 ---
 <law>
@@ -22,20 +22,20 @@ Même si les bandes de fréquences sont convenues au niveau international, seule
 ---
 
 <margin>
-[photo:1005:Legende_zu_Verweiszeichen:Légende des signes de référence]
+[photo:1005:Legende_zu_Verweiszeichen:Légende des signes de renvoi]
 </margin>
 
-L'annexe 4 se compose de deux tableaux. Un tableau s'applique à la licence de radioamateur (HB9), l'autre tableau s'applique à la licence de radioamateur NOVICE (HB3). Pour les deux listes, il existe une légende qui explique les signes de référence en exposant utilisés dans le tableau et qui indiquent les conditions d'utilisation spéciales.
+L'annexe 4 se compose de deux tableaux. Un tableau s'applique à la licence de radioamateur (HB9), l'autre tableau s'applique à la licence de radioamateur NOVICE (HB3). Pour les deux listes, il existe une légende qui explique les signes de renvoi en exposant utilisés dans le tableau, qui indiquent les conditions d'utilisation particulières.
 %Éventuellement une image de la légende dans la marge ?
 
-Car outre les bandes de fréquences, l'annexe 4 contient également des conditions d'utilisation détaillées [index:Frequenzzuteilung:Nutzungsbestimmungen], notamment la puissance maximale avec laquelle on peut émettre, que chaque radioamateur doit également respecter.
+En effet, outre les bandes de fréquences, l'annexe 4 contient également des conditions d'utilisation détaillées [index:Frequenzzuteilung:Nutzungsbestimmungen], notamment la puissance maximale autorisée pour l'émission, que chaque radioamateur doit également respecter.
 
-De plus, certaines fréquences sont soumises à des conditions d'utilisation *spéciales*. Ainsi, il existe des fréquences sur lesquelles d'autres utilisateurs ont la priorité, c'est-à-dire que le radioamateurisme n'a que des droits d'utilisation *secondaires* et doit donc veiller à ne pas interférer avec le service *primaire*. Plus d'informations à ce sujet plus loin dans la section [sec:primaerer_sekundaerer_funkdienst].
+De plus, certaines fréquences sont soumises à des conditions d'utilisation *spéciales*. Ainsi, il existe des fréquences sur lesquelles d'autres utilisateurs ont la priorité, c'est-à-dire que le service d'amateur n'a que des droits d'utilisation *secondaires* et doit donc veiller à ne pas perturber le service *primaire*. Plus d'informations à ce sujet plus loin dans la section [sec:primaerer_sekundaerer_funkdienst].
 
 [question:VN008]
 
 ---
-Pour certaines fréquences, une déclaration à l'OFCOM est même nécessaire avant utilisation. Elle doit être transmise électroniquement via le système défini par l'OFCOM.
+Pour certaines fréquences, une déclaration à l'OFCOM est même nécessaire avant utilisation. Elle doit être transmise électroniquement via le système déterminé par l'OFCOM.
 [question:VN009]
 <law>
 Accès direct au système de déclaration pour [l'utilisation spéciale de fréquences](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
@@ -43,21 +43,21 @@ Accès direct au système de déclaration pour [l'utilisation spéciale de fréq
 
 ---
 <law>
-Accès direct à la [table d'aide](https://www.bakom.admin.ch/de/amateurfunk-pruefungen#Zugelassene-Hilfsmittel-f%C3%BCr-die-Amateurfunkpr%C3%BCfungen) telle qu'elle est émise à l'examen.
+Accès direct à la [table d'aide](https://www.bakom.admin.ch/de/amateurfunk-pruefungen#Zugelassene-Hilfsmittel-f%C3%BCr-die-Amateurfunkpr%C3%BCfungen) telle qu'elle est distribuée lors de l'examen.
 
-Parce que l'article 6 de l'OOUS définit qui peut utiliser ces fréquences et y fait référence à la liste de l'annexe 4, la liste porte également le « titre » Art. 6 OOUS, bien qu'il s'agisse strictement parlant de l'annexe 4 de l'OOUS.
+Parce que l'article 6 de l'OOUS définit qui peut utiliser ces fréquences et renvoie à la liste de l'annexe 4, la liste porte également le « titre » Art. 6 OOUS, bien qu'il s'agisse à strictement parler de l'annexe 4 de l'OOUS.
 </law>
 
 <margin>
 [photo:1004:hb9_frequenzen:Extrait de la table d'aide]
 </margin>
 
-L'OFCOM désigne également l'« annexe 4 » comme « table d'aide ». Ceci parce que ce tableau est distribué à l'examen et peut être utilisé pour répondre aux questions. On n'a donc pas besoin de connaître par cœur les conditions d'utilisation exactes, mais seulement de pouvoir interpréter correctement le tableau. Avec la « table d'aide », les questions suivantes peuvent être répondues.
+L'OFCOM désigne également l'« annexe 4 » comme « table d'aide ». En effet, ce tableau est distribué lors de l'examen et peut être utilisé pour répondre aux questions. Il n'est donc pas nécessaire de connaître par cœur les conditions d'utilisation exactes, mais seulement de savoir interpréter correctement le tableau. Les questions suivantes peuvent être résolues à l'aide de la « table d'aide ».
 
-% La phrase suivante doit être présente au plus tard avec les futures conditions ici : Il est à noter qu'il ne s'agit que de questions types, afin de donner une idée de ce à quoi de telles questions pourraient ressembler. À l'examen, des questions sur d'autres fréquences ou conditions d'utilisation peuvent également être posées.
+% La phrase suivante doit figurer ici au plus tard avec les futures conditions : Il est à noter qu'il ne s'agit que de questions types, afin de donner une idée de ce à quoi de telles questions pourraient ressembler. Lors de l'examen, des questions sur d'autres fréquences ou conditions d'utilisation peuvent également être posées.
 % Alternative : Placer la phrase dès aujourd'hui, mais n'avoir ici et dans le catalogue que 3-4 questions.
 
-% Les questions de ce type (DL-VD727-737) sont dans DL en 14.7. Décision EXR/YPA, que c'est plus sensé et cohérent ici.
+% Les questions de ce type (DL-VD727-737) sont dans DL en 14.7. Décision EXR/YPA, que c'est plus pertinent et cohérent ici
 [question:VO004]
 [question:VO005]
 [question:VO006]
