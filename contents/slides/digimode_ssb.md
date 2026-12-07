@@ -1,26 +1,28 @@
+%ARK: Grundhelvetisierung durchgeführt 
+
 ## Bande passante des modes numériques
 
-* Contrairement à la voix, de nombreux modes numériques nécessitent une bande passante plus étroite
+* Contrairement à la parole, de nombreux modes numériques nécessitent moins de bande passante
 * Par exemple, BPSK31 avec $\qty{31,25}{\hertz}$ ou FT8 avec $\qty{50}{\hertz}$
-* Les tonalités générées sont modulées en SSB
-* La bande passante du signal émis reste alors identique
+* Les tons générés sont modulés en BLU
+* La bande passante du signal émis reste ainsi la même
 
 ---
 [question:EE403]
 ---
 [question:EE402]
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 
 ## Réception des modes numériques
 
 <left>
-* Lors de la réception en SSB, plusieurs modes numériques à bande étroite peuvent être reçus dans la bande passante habituelle de $\qty{2,4}{\kilo\hertz}$
+* Lors de la réception en BLU, plusieurs modes numériques à bande étroite peuvent être reçus dans la bande passante habituelle de $\qty{2,4}{\kilo\hertz}$
 * FT8 : $\frac{\qty{2400}{\hertz}}{\qty{50}{\hertz}}$ = max. $\num{48}$ signaux
 * BPSK31 : $\frac{\qty{2400}{\hertz}}{\qty{31,25}{\hertz}}$ = max. $\num{76}$ signaux
 * Sur l'ordinateur, le signal du mode numérique souhaité est ensuite sélectionné
 </left>
 <right>
-[picture:718:e_digimode_ssb_ft8_wasserfall:Diagramme en cascade de la réception de plusieurs signaux de modes numériques dans la bande passante SSB de $\qty{2,4}{\kilo\hertz}$. Chaque colonne représente la transmission d'un signal différent]
+[picture:718:e_digimode_ssb_ft8_wasserfall:Diagramme en cascade de la réception de plusieurs signaux de modes numériques dans la largeur de bande SSB de $\qty{2,4}{\kilo\hertz}$. Chaque colonne est la transmission d'un signal différent]
 </right>
 
 ---
@@ -30,20 +32,20 @@
 ## SSTV
 
 <left>
-* *Slow-Scan Television* est la transmission d'images fixes au moyen de modes numériques
-* Transmission ligne par ligne d'images
+* La *Slow-Scan Television* est la transmission d'images fixes par modes numériques
+* Transmission d'images ligne par ligne
 * Différentes méthodes avec différentes résolutions et vitesses de transmission
-* Bande passante inférieure à $\qty{3}{\kilo\hertz}$ et utilisable dans les bandes HF
+* Bande passante inférieure à $\qty{3}{\kilo\hertz}$ et utilisable dans les bandes des ondes courtes
 </left>
 <right>
-[photo:84:e_digimode_ssb_sstv:Confirmation d'une liaison SSTV avec F1BIB de ON1GA avec le RST 575 et en plus l'image reçue initialement]
+[photo:84:e_digimode_ssb_sstv:Confirmation d'une connexion SSTV de F1BIB par ON1GA avec le RST 575 et en plus l'image initialement reçue]
 </right>
 
 ---
 ## ATV
-* *Amateur Television* est la transmission d'images animées
+* La *Amateur Television* est la transmission d'images animées
 * Nécessite plusieurs MHz de bande passante ($\qty{6}{\mega\hertz}$ et plus)
-* C'est pourquoi elle n'est utilisable qu'à partir de la bande $\qty{70}{\centi\meter}$ et au-dessus
+* C'est pourquoi elle n'est utilisable qu'à partir de la bande des $\qty{70}{\centi\meter}$ et au-dessus
 
 ---
 [question:EE415]

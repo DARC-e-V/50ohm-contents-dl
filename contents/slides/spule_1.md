@@ -1,9 +1,11 @@
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Reihenfolge beibehalten 
+
 ## Inductance
 
 <left>
 * Tout conducteur parcouru par un courant possède une inductance
 * Un champ magnétique se forme autour d’un conducteur parcouru par un courant
-* Un courant est induit dans un conducteur lorsqu’il est déplacé dans un champ magnétique
+* Un courant apparaît dans un conducteur lorsqu’il est déplacé dans un champ magnétique
 </left>
 <right>
 [picture:833:e_spule_magnetfeld_um_leiter:Champ magnétique autour d’un conducteur parcouru par un courant]
@@ -12,7 +14,7 @@
 ---
 [question:EC304]
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 ## Bobine et inductance
 
 * Une bobine optimise l’inductance d’un conducteur
@@ -20,34 +22,34 @@
 
 $L = \dfrac{N\cdot \Phi}{I}$
 
-* avec $N$ nombre de spires et $\Phi$ le flux magnétique
-* Unité : $\unit{\volt\second\per\ampere}$ ou henry $\unit{\henry}$
+* avec $N$ le nombre de spires et $\Phi$ le flux magnétique
+* Unité : $\unit{\volt\second\per\ampere}$ soit le henry $\unit{\henry}$
 * L’inductance est le flux magnétique par ampère
 
 <note>
-* Henry, d’après Joseph Henry (1797 – 1878)
+* Henry d’après Joseph Henry (1797 - 1878)
 </note>
 
---- style=« font-size: smaller; »
-## Inductance selon la conception
+--- style="font-size: smaller;"
+## Inductance par construction
 
 <left>
-* L’inductance d’une bobine toroïdale peut être obtenue par sa conception
+* L’inductance d’une bobine toroïdale peut être déterminée par sa construction
 
 $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 
-* $\rightarrow$ L’inductance est plus grande si la section transversale est plus grande, si le noyau est différent ou si la longueur est plus petite
-* $\rightarrow$ L’inductance est bien plus grande si le nombre de spires est plus élevé
+* $\rightarrow$ L’inductance est plus grande avec une section plus grande, un noyau différent ou une longueur plus petite
+* $\rightarrow$ L’inductance est beaucoup plus grande avec un nombre de spires plus élevé
 </left>
 <right>
 * $\mu_0 = \qty{1,2566e-6}{\henry\per\meter}$ : perméabilité du vide
 * $\mu_r$ : perméabilité relative, dépend du noyau de la bobine (air $\approx 1$)
 * $N$ : nombre de spires
-* $A_S$ : aire de la section transversale de la bobine
+* $A_S$ : section transversale de la bobine
 * $l$ : longueur de la bobine ou longueur moyenne des lignes de champ
 </right>
 <note>
-* Seule la compréhension est importante, le calcul relève du niveau classe A
+* Seule la compréhension est importante, le calcul est matière pour HB9
 </note>
 
 ---
@@ -64,7 +66,7 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 [question:EB204]
 ---
 
-### Passage du courant à travers une bobine
+### Circulation du courant à travers une bobine
 
 <left>
 * Le courant met plus de temps à traverser la bobine
@@ -72,7 +74,7 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 * Plus tard, la lampe$_2$ s’allume
 </left>
 <right>
-[picture:541:e_stromkreis_mit_spule:Circuit électrique avec bobine]
+[picture:541:e_stromkreis_mit_spule:Circuit avec bobine]
 </right>
 <note>
 * Avec les inductances, les courants sont retardés
@@ -83,11 +85,11 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 
 ---
 
-## Courbe de mise sous tension d’une bobine
+## Courbe d’enclenchement d’une bobine
 
 <left>
 * Une bobine est connectée à une tension continue
-* La tension chute rapidement et tend vers 0 avec le temps
+* La tension diminue fortement et tend vers 0 au fil du temps
 </left>
 <right>
 [picture:186:e_einschaltkurve_spule:Évolution temporelle d’une tension continue aux bornes d’une bobine]
@@ -95,13 +97,13 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 
 ---
 [question:EC301]
----
+--- 
 
 ## Bobine en courant alternatif
 
-* Dans un circuit en courant continu, une bobine se comporte d’abord comme une résistance infinie, puis, après la phase de mise sous tension, comme la résistance du conducteur lui-même
+* Dans un circuit à courant continu, une bobine se comporte d’abord comme une résistance infiniment grande, puis après le processus d’enclenchement, elle devient aussi grande que la résistance du conducteur
 * En courant alternatif, le champ magnétique dans la bobine est constamment inversé
-* Cela génère une tension d’auto-induction opposée qui perturbe le circuit
+* Cela génère une tension d’auto-induction, qui est opposée et gênante
 * Plus la fréquence est élevée, plus l’impédance de la bobine est grande
 
 ---

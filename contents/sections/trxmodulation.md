@@ -1,33 +1,26 @@
-Sur de nombreux postes radio, il existe un interrupteur permettant de sélectionner le type de modulation à utiliser. Celui-ci est généralement étiqueté « Mode » et permet de choisir, par exemple, entre CW, AM, FM et BL. Les postes radio ne supportant qu’un seul type de modulation n’ont bien sûr pas un tel interrupteur.
+Sur de nombreux appareils radio, il y a un interrupteur pour sélectionner le type de modulation à utiliser. Il est généralement étiqueté « Mode » et permet par exemple de choisir entre CW, AM, FM et SSB. Les appareils radio qui ne prennent en charge qu'un seul type de modulation n'ont bien sûr pas un tel interrupteur.
 
 <webmargin>
-| l: Abréviation | X: Mode |
+| l: Abkürzung | X: Mode |
 | CW | Télégraphie |
 | AM | modulation d'amplitude |
 | FM | modulation de fréquence |
-| LSB | BL bande latérale inférieure (« lower sideband ») |
-| USB | BL bande latérale supérieure (« upper sideband ») |
-[table:n_sendearten:Types de modulation couramment utilisés]
+| LSB | SSB bande latérale inférieure (« lower sideband »)|
+| USB | SSB bande latérale supérieure (« upper sideband ») |
+[table:n_sendearten:Types de modulation fréquemment utilisés]
 </webmargin>
 
-Avec la connaissance que BL, FM et AM sont des types de modulation, la question suivante peut être facilement résolue. La plupart des autres termes mentionnés dans la question ne sont d’ailleurs pas des types de modulation, mais des procédés de transmission numériques, que nous aborderons en partie plus tard.
+Sachant que SSB, FM et AM sont des types de modulation, il est facile de répondre à la question suivante. La plupart des autres termes mentionnés dans la question ne sont d'ailleurs pas des types de modulation, mais des procédés de transmission numérique, que nous aborderons en partie plus tard.
 
 [question:NE102]
 
 ---
 
-En BL, il faut veiller à sélectionner la bonne bande latérale (LSB ou USB). En radioamateurisme, à quelques exceptions près, on utilise la bande latérale inférieure en dessous de $\qty{10}{\mega\hertz}$ et la bande latérale supérieure à partir de $\qty{10}{\mega\hertz}$. C’est également ce qui est recommandé dans le plan de bandes de l’IARU.
+Pour la SSB, il faut veiller à sélectionner la bande latérale correcte (LSB ou USB). En radioamateurisme, avec quelques exceptions, on utilise la bande latérale inférieure en dessous de $\qty{10}{\mega\hertz}$ et la bande latérale supérieure à partir de $\qty{10}{\mega\hertz}$. C'est également recommandé ainsi dans le plan de bande de l'IARU. 
 
 <attention>
-Pour les procédés de transmission numériques, on utilise toujours la bande latérale supérieure en dessous de $\qty{10}{\mega\hertz}$ !
+Pour les procédés de transmission numérique, la bande latérale supérieure est toujours utilisée, même en dessous de $\qty{10}{\mega\hertz}$ !
 </attention>
-
-%[class:N]
-%<tip>
-% Conseil non applicable pour HB3 et commenté.
-%En raison des bandes autorisées, la classe N peut toujours utiliser USB.
-%</tip>
-%[/class]
 
 [question:NE209]
 [question:BC202]
@@ -37,12 +30,12 @@ Pour les procédés de transmission numériques, on utilise toujours la bande la
 
 ---
 
-En BL, si la mauvaise bande latérale est choisie, la voix devient totalement incompréhensible. Il est également important, en BL, de régler très précisément la fréquence de réception avec le bouton de réglage du VFO. Même de légères écarts par rapport à la bonne fréquence rendent la voix incompréhensible.
+Si la mauvaise bande latérale est choisie en SSB, la parole devient totalement incompréhensible. De même, en SSB, il est important de régler la fréquence de réception très finement avec le bouton rotatif VFO. De petits écarts par rapport à la fréquence correcte suffisent à rendre la parole incompréhensible.
 
 <indepth>
-Le fait que *le mauvais choix de la bande latérale* en BL entraîne une voix incompréhensible s’explique par le fait que les deux bandes latérales sont inversées. Alors qu’en bande latérale supérieure, les fréquences vocales basses sont plus basses et les fréquences vocales hautes sont plus hautes, c’est exactement l’inverse en bande latérale inférieure. Si donc on reçoit avec la mauvaise bande latérale, les tons normalement bas sont restitués comme des tons aigus et les tons normalement aigus comme des tons bas.
+Le fait que le *mauvais choix de la bande latérale* en SSB conduise à une parole incompréhensible est dû au fait que les deux bandes latérales sont en miroir. Alors que dans la bande latérale supérieure, les basses fréquences vocales sont plus basses et les hautes fréquences vocales plus hautes, c'est exactement l'inverse dans la bande latérale inférieure. Ainsi, si on reçoit avec la mauvaise bande latérale, les sons normalement graves sont reproduits comme des sons aigus et les sons normalement aigus comme des sons graves.
 
-En AM ou FM, de légères déviations de fréquence passent pratiquement inaperçues, car le récepteur utilise la porteuse pour la démodulation, c’est-à-dire pour la restitution du signal vocal. En BL, il n’y a pas de porteuse. C’est pourquoi, en BL, il faut régler la fréquence aussi précisément que possible pour que la voix sonne correctement.
+En revanche, avec l'AM ou la FM, des fréquences légèrement décalées passent pratiquement inaperçues, car le récepteur peut utiliser la porteuse pour la démodulation, c'est-à-dire la restitution du signal vocal. En SSB, il n'y a cependant pas de porteuse. C'est pourquoi en SSB, la fréquence doit être réglée aussi précisément que possible pour que la voix sonne correctement.
 </indepth>
 
 [question:NE212]

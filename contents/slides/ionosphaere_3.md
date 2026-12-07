@@ -1,17 +1,19 @@
-* Dans les classes N et E, les bases concernant l’ionosphère, l’activité des taches solaires, la « zone morte » et les régions ionosphériques ont déjà été abordées
-* Le rayonnement UV du soleil est responsable de l’ionisation des molécules dans l’ionosphère
+% ARK: Grundhelvetisierung abgeschlossen 
+
+* Dans le cours HB3, nous avons déjà abordé les bases de l'ionosphère, de l'activité des taches solaires, de la « zone morte » et des régions ionosphériques.
+* Le rayonnement UV du soleil est responsable de l'ionisation des molécules dans l'ionosphère.
 
 ---
 [question:AH101]
 ---
 
 <left>
-[picture:874:a_schichten_jahreszeiten:Hauteurs possibles des régions en fonction de la saison et de l’heure de la journée]
+[picture:874:a_schichten_jahreszeiten:Hauteurs possibles des couches en fonction de l'heure et de la saison]
 </left>
 <right>
-* Les régions les plus importantes de l’ionosphère sont les couches D, E et F
-* En classe A, il est important de connaître leurs plages de hauteur
-* Elles varient selon l’heure de la journée et la saison
+* Les principales couches de l'ionosphère sont les couches D, E et F
+* Pour les HB9, il est important de connaître les plages de hauteur de l'ionosphère
+* Elles varient selon l'heure de la journée et la saison
 </right>
 
 ---
@@ -25,28 +27,28 @@
 ---
 [question:AH108]
 ---
-### Minimum d’activité solaire
+### Minimum de taches solaires
 
-* La dépendance à l’heure de la journée influence la propagation des ondes radio
-* Au maximum d’activité solaire, la bande $\qty{10}{\meter}$ fonctionne bien en journée
-* Au minimum d’activité solaire, la bande $\qty{10}{\meter}$ est à peine utilisable en journée
-* Pendant le minimum d’activité solaire, la bande $\qty{20}{\meter}$ est souvent utilisée en journée pour les liaisons à longue distance
+* La dépendance à l'heure de la journée influence la propagation des ondes radio
+* Au maximum de taches solaires, la bande des $\qty{10}{\meter}$ fonctionne bien le jour
+* Au minimum de taches solaires, la bande des $\qty{10}{\meter}$ est à peine utilisable le jour
+* Pendant le minimum de taches solaires, la bande des $\qty{20}{\meter}$ est souvent utilisée pour les liaisons à grande distance le jour
 
 ---
 [question:AH202]
 ---
-* La bande $\qty{40}{\meter}$ est une bande fiable pour les communications
-* Tout comme la bande $\qty{20}{\meter}$, elle est réservée uniquement à la classe A
-* La bande $\qty{40}{\meter}$ est particulièrement adaptée aux communications sur de longues distances en Allemagne, par exemple de Hambourg à Munich
+* La bande des $\qty{40}{\meter}$ est une bande fiable pour la communication
+* Tout comme la bande des $\qty{20}{\meter}$, elle est réservée aux HB9
+* La bande des $\qty{40}{\meter}$ est particulièrement adaptée à la communication sur de grandes distances en Europe, comme de Berne à Copenhague
 
 ---
 [question:AH201]
 ---
-### De nuit
+### La nuit
 
-* Les bandes $\qty{80}{\meter}$ et $\qty{160}{\meter}$ sont à peine utilisables en journée en raison de la couche D, mais fiables la nuit
-* La bande $\qty{40}{\meter}$ permet des portées plus grandes la nuit, car la propagation se fait via la couche F2
-* Couche F1 : entraîne des distances de saut plus courtes en raison de sa faible hauteur et est généralement indésirable
+* Les bandes des $\qty{80}{\meter}$ et $\qty{160}{\meter}$ sont à peine utilisables le jour à cause de la couche D, mais sont fiables la nuit
+* La bande des $\qty{40}{\meter}$ permet des portées plus grandes la nuit, car la propagation se fait via la couche F2
+* Couche F1 : En raison de sa hauteur plus faible, elle entraîne des distances de saut plus courtes et est généralement indésirable
 
 ---
 [question:AH203]
@@ -63,9 +65,9 @@
 <right>
 * Rayonnement du soleil à $\qty{2,8}{\giga\hertz}$
 * Mesuré depuis le milieu du XXe siècle
-* Moins sujet aux variations brutales que le comptage des taches solaires
-* Varie entre 65 au minimum d’activité et plus de 300 lors des maxima intenses
-* Des valeurs supérieures à 100 entraînent une ionisation plus élevée et améliorent les conditions de propagation dans la bande OC
+* Est moins erratique que le comptage des taches solaires
+* Va de 65 au minimum d'activité à plus de 300 lors de maxima forts
+* Des valeurs supérieures à 100 entraînent une ionisation plus élevée et de meilleures conditions de propagation dans la gamme OC
 </right>
 
 ---
@@ -73,9 +75,9 @@
 ---
 ## Polarisation
 
-* La polarisation d’une onde électromagnétique change lors de la propagation par onde spatiale
-* Cela est dû à la rotation de Faraday, aux phénomènes de réflexion dans l’ionosphère et aux effets multipath
-* La polarisation reçue peut ne plus correspondre à celle émise initialement
+* La polarisation d'une onde électromagnétique change lors de la propagation par onde spatiale
+* Cela est dû à la rotation de Faraday, aux phénomènes de réflexion dans l'ionosphère et aux effets de trajets multiples
+* La polarisation reçue peut ne plus correspondre à celle émise à l'origine
 
 ---
 [question:AH219]

@@ -1,56 +1,58 @@
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
+
 ## Exploitation
 
 <left>
-* Les deux partenaires radio utilisent la même méthode de transmission (par exemple JS8, PSK, RTTY)
-* Les mêmes paramètres doivent être configurés
+* Les deux correspondants radio utilisent le même mode de transmission (par ex. JS8, PSK, RTTY)
+* Les mêmes paramètres doivent être réglés
 </left>
 <right>
 * Utilisation d'abréviations opérationnelles et de groupes Q
-* Plus de contenu informationnel par unité de temps
+* Plus de contenu d'information par unité de temps
 </right>
 <note>
-* Les abréviations arrivent bientôt
-* Groupes Q dans le prochain chapitre
+* Les abréviations arrivent tout de suite
+* Les groupes Q dans le chapitre suivant
 </note>
 
 ---
 [question:NE401]
 
 ---
-Voici à quoi ressemble un échange en pratique :
+Dans une conversation, cela se présente ainsi :
 
 <qso>
-CQ CQ CQ DE DL2AB DL2AB DL2AB PSE K
-> DL2AB DE DL1PZ K
-DL1PZ DE DL2AB = UR RST 599 599 = DL1PZ DE DL2AB K
-> DL2AB DE DL1PZ = TNX RPRT, UR 479 479 BK
-BK QSL = VY 73 DE DL2AB SK
-> R 73 DE DL1PZ SK
+CQ CQ CQ DE HB4CY HB4CY HB4CY PSE K
+> HB4CY DE HB9ARK K
+HB9ARK DE HB4CY = UR RST 599 599 = HB9ARK DE HB4CY K
+> HB4CY DE HB9ARK = TNX RPRT, UR 479 479 BK
+BK QSL = VY 73 DE HB4CY SK
+> R 73 DE HB9ARK SK
 </qso>
 <note>
-L'échange QSO sera expliqué étape par étape avec les abréviations après les explications
+Le QSO sera expliqué étape par étape après les explications sur les abréviations
 </note>
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 
-| l: Abrév. | l: Signification |
-| BK | Interruption de l'émission ; transmission informelle |
+| l: Abré. | l: Signification |
+| BK | Interruption de l'émission ; Transmission informelle |
 | CQ | Appel général (de l'anglais « Seek You ») |
 | DE | de |
 | K | Invitation à transmettre |
 | PSE | S'il vous plaît (de l'anglais « Please ») |
 | QSL | Je confirme la réception |
-| R | Reçu (confirmation de réception) |
+| R | Received (confirmation de réception) |
 | RPRT | Rapport (de l'anglais « Report ») |
 [table:n_funkfernschreiben_abkuerzungen_1:Abréviations opérationnelles en télégraphie]
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 
-| l: Abrév. | l: Signification |
+| l: Abré. | l: Signification |
 | RST | Rapport RST |
-| SK | Fin de la liaison (de l'anglais « Silent Key ») |
+| SK | Fin de la liaison |
 | TNX | Merci (de l'anglais « Thanks ») |
-| UR | tu es (dans le sens de « ton signal est », de l'anglais « you are ») |
+| UR | tu es (au sens de « ton signal est », de l'anglais « you are ») |
 | VY | très (de l'anglais « very ») |
 | 73 | meilleures salutations |
 | = | Séparateur |
@@ -58,75 +60,76 @@ L'échange QSO sera expliqué étape par étape avec les abréviations après le
 
 ---
 
-Première partie de notre exemple d'échange :
+Partie 1 de notre exemple de conversation :
 
 <qso>
-CQ CQ CQ DE DL2AB DL2AB DL2AB PSE K
-> DL2AB DE DL1PZ K
+CQ CQ CQ DE HB4CY HB4CY HB4CY PSE K
+> HB4CY DE HB9ARK K
 </qso>
 
 <fragment>
-Appel général de DL2AB – Répondez s'il vous plaît !
+Appel général de HB4CY – S'il vous plaît, à vous !
 </fragment>
 
 <fragment>
-DL2AB de DL1PZ – Je vous écoute !
+HB4CY de HB9ARK – À vous !
 </fragment>
 
 ---
-Deuxième partie de notre exemple d'échange :
+Partie 2 de notre exemple de conversation :
 
 <qso>
-DL1PZ DE DL2AB = UR RST 599 599 = DL1PZ DE DL2AB K
-> DL2AB DE DL1PZ = TNX RPRT, UR 479 479 BK
+HB9ARK DE HB4CY = UR RST 599 599 = HB9ARK DE HB4CY K
+> HB4CY DE HB9ARK = TNX RPRT, UR 479 479 BK
 </qso>
 
 <fragment>
-DL1PZ de DL2AB. Votre signal est de qualité 599, je répète, 599. DL1PZ de DL2AB – Je vous écoute !
+HB9ARK de HB4CY Ton signal est avec la valeur RST 599, je répète, 599. HB9ARK de HB4CY – À vous !
 </fragment>
 
 <fragment>
-DL2AB de DL1PZ. Merci pour le rapport, votre signal est de qualité 479, je répète, 479. À vous !
+HB4CY de HB9ARK Merci pour le rapport RST, ton signal est 479, je répète, 479. Retour à toi !
 </fragment>
 
 ---
-Troisième partie de notre exemple d'échange :
+Partie 3 de notre exemple de conversation :
 
 <qso>
-BK QSL = VY 73 DE DL2AB SK
-> R 73 DE DL1PZ SK
+BK QSL = VY 73 DE HB4CY SK
+> R 73 DE HB9ARK SK
 </qso>
 
 <fragment>
-Je reviens vers vous. Je confirme la réception. Très bonnes salutations de DL2AB. Fin de la liaison.
+Me revoilà. Je confirme la réception. Bien des salutations de HB4CY. Fin de la liaison.
 </fragment>
 
+
 <fragment>
-Compris. Très bonnes salutations de DL1PZ. Fin de la liaison.
+Reçu. Meilleures salutations de HB9ARK Fin de la liaison.
 </fragment>
 
 ---
 
-## Méthodes numériques comme FT8 ou FT4
-* Fonctionnent même dans des conditions radio difficiles (faible intensité du signal par rapport au bruit de fond)
-* Permettent de transmettre seulement quelques caractères par émission
-* Procédure encore plus concise
+## Modes numériques comme FT8 ou FT4
+* Fonctionnent même dans des conditions de propagation difficiles (faible intensité du signal par rapport au bruit de fond)
+* En contrepartie, très peu de caractères peuvent être transmis par émission
+* Déroulement encore plus compact en conséquence
 
 <note>
-D'autres méthodes numériques permettent également de transmettre des images ou des vidéos, avec une procédure adaptée – mais cela n'est pas pertinent pour l'examen
+D'autres modes numériques transmettent également des images ou des vidéos, avec une procédure opérationnelle adaptée – mais cela n'est pas pertinent pour l'examen
 </note>
 
 ---
 [question:BB101]
 
 ---
-[question:BB110]
+[question:BE112]
 
 ---
 [question:BB109]
 
 ---
-[question:BB108]
+[question:BB110]
 
 ---
-[question:BE112]
+[question:BB108]

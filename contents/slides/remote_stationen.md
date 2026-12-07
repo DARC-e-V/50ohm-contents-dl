@@ -2,79 +2,45 @@
 [picture:668:n_remotestation:Station à distance]
 </right>
 <left>
-* Les stations à distance permettent d'opérer depuis un autre emplacement
-* Par exemple, si une station personnelle ne peut pas être installée au domicile
-* L'ensemble des commandes s'effectue à distance
-* Exploitation par des radioamateurs de classe A
-* Possibilité d'utilisation partagée
+* Les stations à distance permettent un fonctionnement depuis un autre emplacement
+* Par exemple, lorsqu’une station personnelle ne peut pas être réalisée au lieu de résidence
+* L’ensemble de la commande s’effectue à distance
+* Une utilisation partagée est possible
 </left>
 
 <note>
-* Commandes à distance : mise en marche/arrêt de l'émetteur, réglage de la fréquence, transmission des signaux d'émission et de réception
-* Par exemple via Internet
-* L'utilisation partagée sera expliquée dans quelques diapositives
+* ensemble de la commande : mise en marche et arrêt de l’émetteur, réglage de la fréquence, transmission des signaux d’émission et de réception
+* par exemple via Internet
 </note>
 
 ---
-[question:VD601]
----
-[question:VD603]
----
-[question:VD607]
+[question:VU010]
 ---
 
-## Déclaration d'exploitation
-* L'exploitation à distance doit être déclarée par l'exploitant
-* Transmission d'un avis d'exploitation et des coordonnées à l'OFCOM
-* Disponibilité pendant l'exploitation aux coordonnées indiquées
+## Obligation de déclaration
+
+* Déclarer à l’OFCOM avant la mise en service (eGov)
+* Informations : emplacement exact, nom et indicatif d’appel du responsable technique
+* Également possible pour une personne individuelle disposant de l’autorisation correspondante
+* Le responsable technique doit être joignable pendant le fonctionnement
+
+---
+[question:VN005]
+---
+[question:VN027]
+---
+
+## Sécurité de fonctionnement
+* Contrôle continu, indirect et complet de la station
+* Peut être réalisé à l’aide de moyens auxiliaires ou d’assistants
+* En cas de perturbations, la station doit être mise dans un état sûr
 
 <note>
-* L'OFCOM souhaite éviter les perturbations et pouvoir toujours joindre un exploitant
+* par exemple, en cas de perte de connexion due à une coupure de réseau
 </note>
 
----
-[question:VD602]
----
-[question:VD608]
----
-
-## Sécurité d'exploitation
-* Contrôle permanent, indirect et complet de la station
-* Peut être assuré par des moyens auxiliaires ou des assistants
-* En cas de perturbation, la station doit être mise dans un état sûr
-
-<note>
-* Par exemple, en cas de perte de connexion par coupure du réseau
-</note>
-
----
-[question:VD605]
 ---
 
 ## Radioamateurs autorisés
-* L'autorisation de l'exploitant est nécessaire pour utiliser la station
-* L'exploitant ne peut autoriser que des radioamateurs autorisés à utiliser la station à distance
-
----
-[question:VD606]
----
-
-## Stations de club
-* Les stations de club de classe A peuvent être exploitées en tant que station à distance
-* Doit être limitée aux membres du groupe de radioamateurs
-
----
-[question:VD604]
----
-[question:VD609]
----
-
-## Trafic radio de formation
-* Possible sur une station à distance
-* Les mêmes règles s'appliquent que pour le trafic de formation classique
-* Possible également sur des stations à distance de club
-
-<note>
-* Surveillance directe requise
-* Ajouter /T ou /Trainee
-</note>
+* Autorisation de l’exploitant nécessaire pour l’utilisation
+* L’exploitant ne peut laisser utiliser la station à distance que par des radioamateurs autorisés

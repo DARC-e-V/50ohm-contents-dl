@@ -1,42 +1,42 @@
+%ARK: Hélvétisation de base effectuée, questions vérifiées, anciennes questions supprimées
+%ARK: nouvelles questions insérées provisoirement selon le commentaire sur le site web de YPA
+%ARK: Les aspects juridiques devraient être étayés par des sources.
+
 ### Infractions et conséquences
 
-* Les infractions à la loi sur le radioamateurisme (AFuG) ou à l’ordonnance sur le radioamateurisme (AFuV) ne sont pas toujours sanctionnées par des amendes
-* Les radioamateurs sont plus sévèrement touchés lorsque des restrictions d’exploitation, voire une interdiction d’exploitation, leur sont imposées
+* Les infractions aux prescriptions de l'OFCOM peuvent être sanctionnées.
+* Les mesures possibles sont les avertissements, les amendes, la confiscation d'appareils
+* Les restrictions d'exploitation ou même une interdiction d'exploitation
 
 ---
 
-* En cas de récidive d’infractions à l’AFuG et à l’AFuV, l’autorisation peut même être révoquée – la mesure la plus radicale de l’OFCOM
-* Même après la révocation de l’autorisation, on peut continuer à se désigner comme radioamateur, mais on est exclu de toute activité radioamateur
-* La suppression du certificat de radioamateur n’est pas prévue – quiconque a réussi l’examen reste radioamateur
-
+* En cas d'infractions répétées, la concession d'émission peut même être révoquée - l'arme la plus sévère de l'OFCOM
+* Même après révocation de l'autorisation, on peut continuer à se nommer radioamateur, mais on est exclu de l'activité radioamateur
+* Une révocation du certificat de radioamateur lui-même n'est pas prévue - celui qui a réussi l'examen reste radioamateur
+% ARK: Veuillez vérifier ces affirmations
 ---
-[question:VC122]
-
+[question:VQ001]
 ---
-[question:VC123]
-
+[question:VQ002]
+---
+[question:VQ003]
 ---
 
-Les infractions administratives au sens de la loi sur le radioamateurisme (AFuG), § 9, sont :
+Les infractions administratives sont :
 
-* Exploitation sans autorisation et donc sans indicatif d’appel
-* Prestation de services de télécommunications à titre professionnel
-* Transmission de messages pour des tiers ou en provenance de tiers
-
-<fragment>
-L’Office fédéral de la communication peut sanctionner une infraction par une amende.
-</fragment>
-
----
-[question:VC124]
-
----
-[question:VC125]
+* Fonctionnement sans autorisation et donc sans indicatif d’appel (« pirate »)
+* Prestation commerciale de services de télécommunication
+* Transmission de messages pour et à des tiers
+* Utilisation de fréquences sans attribution de fréquence
+* Utilisation de fréquences en dehors des bandes radioamateur attribuées
+* Dépassement de la puissance d'émission maximale autorisée
 
 ---
 
-* Une infraction administrative au sens de la loi sur les télécommunications (TKG) consiste à utiliser des fréquences sans attribution de fréquence
-* Si un radioamateur émet avec son installation de radioamateur en dehors des bandes de radioamateur qui lui sont attribuées, il utilise la fréquence sans attribution et commet une infraction administrative
-
+[question:VQ004]
 ---
-[question:VE103]
+[question:VQ005]
+---
+[question:VQ006]
+---
+[question:VQ007]

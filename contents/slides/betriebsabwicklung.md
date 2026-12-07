@@ -1,34 +1,34 @@
 * Les liaisons radio ont lieu sur la même fréquence
-* Une seule station peut parler – l’autre ne peut que recevoir
-* En cas d’émission simultanée, personne n’entend rien
-* Des connaissances pour une exploitation correcte sont nécessaires
+* Une seule partie peut parler – l’autre ne peut qu’écouter
+* En cas d’émission simultanée, personne ne s’entend
+* Des connaissances sont nécessaires pour un déroulement de trafic correct
 
 ---
 
-### Déroulement dans le radioamateurisme
+### Déroulement en radioamateurisme
 
-* Il n’y a pas d’obligations contraignantes en dehors de la mention de l’indicatif d’appel
-* Il est cependant judicieux de s’orienter sur la gestion des communications
+* Il n’y a pas d’instructions obligatoires hormis l’annonce de l’indicatif d’appel
+* Mais il est logique de s’orienter sur la procédure de trafic
 
 <note>
-* Dans d’autres services radio, la gestion des communications est strictement réglementée, par exemple en aviation, chez la police, les pompiers ou les services de secours
+* Dans d’autres services de radiocommunication, la procédure de trafic est précisément prescrite, p. ex. radio aéronautique, police, pompiers, services de secours
 </note>
 
 ---
 
 ### Trouver une fréquence libre
 
-* Les fréquences sont partagées
-* Écouter d’abord si la fréquence est libre
+* Les fréquences sont utilisées en commun
+* D’abord écouter si la fréquence est libre
 * Demander deux à trois fois brièvement si la fréquence est libre
 
 <note>
-* Parfois, on n’entend qu’une seule station, il faut donc laisser un peu de temps
+* Parfois on n’entend qu’une seule partie, donc laisser un peu de temps d’attente
 </note>
 
 ---
 
-### Démarrer un appel
+### Lancer un appel
 
 <fragment>
 #### Appel général
@@ -38,17 +38,17 @@
 
 <fragment>
 #### Appel ciblé
-* Attend une réponse d’une station déterminée
+* Réponse attendue d’une station spécifique
 </fragment>
 
 <fragment>
-Lors de la réponse, on commence par l’indicatif de la station appelante, puis on donne le sien
+Dans la réponse, on cite d’abord l’indicatif d’appel de la station appelante, puis le sien
 </fragment>
 
 <note>
 * On dit comme au téléphone « appel »
-* CQ se prononce à peu près comme « seek you »
-* En allemand aussi appelé « Allgemeiner Anruf »
+* CQ à peu près comme « seek you »
+* En allemand aussi « Allgemeiner Anruf »
 </note>
 
 ---
@@ -56,12 +56,12 @@ Lors de la réponse, on commence par l’indicatif de la station appelante, puis
 #### Appel général
 
 <qso>
-Cette fréquence est-elle libre ? DL1PZ
+Cette fréquence est-elle libre ? HB9RW
 > *(pas de réponse)*
-Cette fréquence est-elle libre ? DL1PZ
+Cette fréquence est-elle libre ? HB9RW
 > *(pas de réponse)*
-CQ CQ ici DL1PZ avec un appel général, ici DL1PZ et j’écoute.
-> DL1PZ ici DL9MJ, je vous reçois
+CQ CQ ici HB9RW avec un appel général, ici HB9RW et j’écoute.
+> HB9RW ici HB9CN à vous
 </qso>
 
 ---
@@ -69,8 +69,8 @@ CQ CQ ici DL1PZ avec un appel général, ici DL1PZ et j’écoute.
 #### Appel ciblé
 
 <qso>
-DL9MJ pour DL1PZ, je vous prie de répondre
-> DL1PZ ici DL9MJ
+HB9CN de HB9RW à vous
+> HB9RW ici HB9CN
 </qso>
 
 ---
@@ -83,15 +83,15 @@ DL9MJ pour DL1PZ, je vous prie de répondre
 [question:BE102]
 ---
 
-#### Communication peu claire
+#### Compréhension incertaine
 
 <qso>
-D*(krschkrsch)*MJ pour DK5WP, je vous prie de répondre
-> Ici DL9MJ, ai-je été appelé ?
+H*(krschkrsch)*RW de HB9CN, à vous
+> Ici HB9RW, est-ce que j’ai été appelé ?
 </qso>
 
 <fragment>
-Demander si l’on était bien la station visée
+Demander si l’on était concerné
 </fragment>
 
 ---
@@ -100,8 +100,8 @@ Demander si l’on était bien la station visée
 
 ### Terminer un appel
 
-* La fréquence est laissée à la disposition de la station appelante
-* Si la station répondante a été appelée par une autre station entre-temps, elle doit convenir avec cette dernière d’une autre fréquence pour libérer la fréquence à la station précédente
+* La fréquence est laissée à la station appelante
+* Si la station répondante a été appelée entre-temps par une autre station, elle doit convenir avec celle-ci d’une autre fréquence pour rendre la fréquence actuelle à la station précédente
 
 ---
 [question:BE108]

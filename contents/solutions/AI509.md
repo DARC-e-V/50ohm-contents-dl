@@ -1,9 +1,9 @@
 # Données
-* Valeur mesurée : $f = \qty{145}{\mega\hertz}$
-* Précision : $\qty{10}{\ppm}$
+* Valeur mesurée : $f = \qty{145}{\mega\hertz}$
+* Précision : $\qty{10}{\ppm}$
 
-# Méthode de résolution
-$\unit{ppm}$ signifie *parties par million* ; $\qty{10}{\ppm}$ équivaut donc à $10$ pour $10^6$. 
+# Démarche de résolution
+$\unit{ppm}$ signifie *parts per million*, $\qty{10}{\ppm}$ signifie donc $10$ par $10^6$.  
 
 $\Delta f = \qty{145}{\mega\hertz} \cdot \frac{10}{10^6} = 145\cdot \cancel{10^6}\unit{\hertz}\cdot\frac{10}{\cancel{10^6}} = \qty{1450}{\hertz}$
 

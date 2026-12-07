@@ -1,22 +1,24 @@
-Dans le radioamateurisme, de nombreuses méthodes de transmission digitales sont utilisées. Nous en avons déjà abordé une très simple. En télégraphie Morse avec une onde entretenue (CW), une porteuse est allumée et éteinte selon un rythme précis. Il n’y a donc que deux niveaux, $\qty{0}{\percent}$ et $\qty{100}{\percent}$ de l’amplitude maximale. La transmission est donc numérique.
+Dans le radioamateurisme également, de nombreux procédés de transmission numériques sont utilisés. Nous en avons déjà discuté un très simple. En télégraphie Morse avec onde entretenue (CW), une porteuse est activée et désactivée selon un certain rythme. Il n'y a donc que deux niveaux, $\qty{0}{\percent}$ et $\qty{100}{\percent}$ de l'amplitude maximale. La transmission est donc digitale.
 
-La télégraphie Morse est la plus ancienne méthode de transmission utilisée en radio. Les premiers émetteurs radio ne connaissaient pas d’autre procédé. La seule façon de transmettre des informations consistait à allumer et éteindre brièvement l’émetteur à l’aide d’une touche. À la réception, cela se traduit par un son qui s’allume et s’éteint selon le rythme donné.
+La télégraphie Morse est le plus ancien procédé de transmission utilisé en radio. Les premiers émetteurs radio ne connaissaient aucune autre méthode. La seule possibilité de transmettre des informations était d'activer et de désactiver brièvement l'émetteur à l'aide d'une touche. Au récepteur, cela s'entend alors comme un son qui s'allume et s'éteint selon le rythme donné.
 
-Pour transmettre différents caractères, c’est-à-dire des lettres, des chiffres et des signes de ponctuation, on utilise le code Morse. Chaque caractère est défini par une séquence précise de sons courts et longs. Les tableaux [ref:n_morsetelegrafie_morsecode_buchstaben], [ref:n_morsetelegrafie_morsecode_ziffern_satzzeichen] et [ref:n_morsetelegrafie_morsecode_spezial] présentent une partie du code Morse. Un point ([morse:e]) (prononcé « dit ») représente un son court et un trait ([morse:t]) (prononcé « dah ») un son long. Le décodage, c’est-à-dire la traduction des sons en caractères à la réception, se fait à l’oreille et avec le cerveau – ou, de nos jours, également avec un ordinateur.
+Pour transmettre différents caractères, c'est-à-dire des lettres, des chiffres et des signes de ponctuation, on utilise le code Morse. Pour chaque caractère, une séquence spécifique de sons courts et longs est définie. Les tableaux [ref:n_morsetelegrafie_morsecode_buchstaben], [ref:n_morsetelegrafie_morsecode_ziffern_satzzeichen] et [ref:n_morsetelegrafie_morsecode_spezial] présentent une partie du code Morse. Un point ([morse:e]) (prononcé : « dit ») représente un son court et un trait ([morse:t]) (prononcé : « dah ») un son long. Le décodage, c'est-à-dire la traduction des sons en caractères au récepteur, se fait avec les oreilles et le cerveau – ou de nos jours aussi avec l'ordinateur.
 
-**Le Morse est une manipulation temporellement définie d’une porteuse. L’information ne provient pas seulement des points et des traits, mais aussi des pauses strictement définies.**
+**Le Morse est une manipulation temporellement définie d'une porteuse. L'information ne naît pas seulement du point et du trait, mais aussi des pauses exactement définies.**
 
-Les rapports de temps entre point, trait et pauses sont définis comme suit :
+Les rapports temporels du point, du trait et des pauses sont définis comme suit :
 
 * Point = 1 unité de temps
 * Trait = 3 unités de temps
-* Pause entre les éléments d’un même caractère = 1 unité de temps
+* Pause entre les éléments d'un caractère = 1 unité de temps
 * Pause entre deux caractères = 3 unités de temps
-* Pause entre deux mots = 7 unités de temps
+* Pause entre les mots = 7 unités de temps
 
-La « vitesse » est exprimée en mots par minute [WPM] (Words Per Minute), le mot de référence international étant PARIS.
+La « vitesse » est indiquée en mots par minute [WPM] (Words Per Minute), la référence internationale usuelle étant le mot PARIS.
 
 <webmargin>
+En cliquant, le caractère Morse correspondant est émis.
+
 | c: | l: | c: | l: | c: | l: |
 |  |  |  |  |  |  |
 | A | [morse:a] | K | [morse:k] | U | [morse:u] |
@@ -33,7 +35,7 @@ La « vitesse » est exprimée en mots par minute [WPM] (Words Per Minute), le
 </webmargin>
 
 <webmargin>
-| c: | l: | c: | l: | c: | l: | 
+| c: | l: | c: | l: | c: | l: |
 |  |  |  |  |  |  | 
 | 0 | [morse:0] | 5 | [morse:5] | / | [morse:/] |
 | 1 | [morse:1] | 6 | [morse:6] | . | [morse:.] |
@@ -44,27 +46,29 @@ La « vitesse » est exprimée en mots par minute [WPM] (Words Per Minute), le
 [table:n_morsetelegrafie_morsecode_ziffern_satzzeichen:Code Morse (chiffres et signes de ponctuation)]
 </webmargin>
 
-% TODO ARK: Les prosignaux bk, sk et irrung ne fonctionnent pas encore sans l’espace gênant. Le programme morse.py dans le générateur doit être remplacé par le programme morse.py indiqué dans l’issue xxx.
+% TODO ARK: Les prosignes bk, sk et irrung ne fonctionnent pas encore sans l'espace gênant. Le programme morse.py dans le générateur doit être remplacé
+% par celui indiqué dans l'issue xxx.
 
 <webmargin>
 | l: | l: |
 |  |  |
 | Interruption (BK) | [morse:bk] |
-| Séparation dans un même passage (BT,=) | [morse:=] |
-| Fin du passage (AR) | [morse:ar] |
-| Fin de l’émission (SK) | [morse:sk] |
-| Erreur, rectification | [morse:correction] |
-[table:n_morsetelegrafie_morsecode_spezial:Code Morse (signes particuliers, sélection)]
+| Séparation à l'intérieur d'un passage (BT,=) | [morse:=] |
+| Fin du passage (AR)  | [morse:ar] |
+| Fin de l'émission (SK) | [morse:sk] |
+| Erreur, confusion | [morse:correction] |
+[table:n_morsetelegrafie_morsecode_spezial:Code Morse (caractères spéciaux, sélection)]
 </webmargin>
 
-Pendant longtemps, il était obligatoire dans le monde entier que chaque radioamateur réussisse l’examen de Morse avant de pouvoir émettre sur ondes courtes. Depuis les années 1990, chaque pays peut décider s’il exige un examen de Morse. Dans la plupart des pays, dont la Suisse, aucun examen de Morse n’est requis. Bien que des méthodes de transmission pour la voix, les images et même la vidéo aient été inventées, la télégraphie Morse est toujours pratiquée dans le radioamateurisme. Elle conserve un charme particulier : communiquer à l’échelle mondiale avec des moyens des plus simples.
+Pendant longtemps, il était obligatoire dans le monde entier que chaque radioamateur passe un examen de Morse avant de pouvoir émettre sur les ondes courtes. Depuis les années 1990, chaque pays peut décider lui-même s'il exige un examen de Morse. Dans la plupart des pays, y compris la Suisse, aucun examen de Morse n'est requis. Bien que des procédés de transmission pour la parole, les images et même la vidéo aient été inventés, la télégraphie Morse est encore pratiquée aujourd'hui en radioamateurisme. Elle a son charme particulier de permettre de communiquer dans le monde entier avec des moyens très simples.
 
 [question:VA304]
 
-Il existe une particularité à prendre en compte lors des échanges en télégraphie Morse : le choix d’une vitesse adaptée. Les signaux Morse peuvent être envoyés à différentes vitesses. Cependant, il faut beaucoup d’entraînement pour pouvoir capter des signaux Morse envoyés rapidement. Il est donc important de veiller à ne pas surcharger la station correspondante avec une vitesse trop élevée. Une bonne règle empirique consiste à ne pas envoyer plus vite que l’autre station et à ne pas dépasser la vitesse à laquelle on est capable de recevoir soi-même. Ainsi, tout le monde suit sans difficulté.
+Il y a une particularité à prendre en compte dans la conduite des opérations en télégraphie Morse : le choix d'une vitesse appropriée. Les caractères Morse peuvent être émis à des vitesses différentes. Cependant, il faut beaucoup d'entraînement pour pouvoir recevoir des caractères Morse émis rapidement. Il est donc important de veiller à ne pas dépasser les capacités de la station correspondante avec la vitesse. Une bonne règle empirique est de ne pas émettre plus vite que l'autre station et pas plus vite que l'on peut soi-même recevoir. Ainsi, on s'assure que tout le monde peut suivre.
 
 <indepth>
-Ce n’est pas un hasard si les lettres fréquentes (n, t, i, etc.) sont associées à des signaux Morse courts et les lettres rares (x, y, etc.) à des signaux longs. Cela permet d’économiser du temps lors de la transmission d’un message. On parle aussi de compression de données à la source.
+Ce n'est pas un hasard si des caractères Morse courts sont attribués aux lettres fréquentes (n, t, i, ...) et des caractères Morse longs aux lettres rares (x, y, ...).
+Cela permet d'économiser du temps lors de la transmission d'un message. On appelle cela aussi la compression de données à la source.
 </indepth>
 
 [question:BE117]

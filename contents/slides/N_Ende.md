@@ -1,56 +1,73 @@
-## Félicitations !
+% ARK: Grundhelvetisierung durchgeführt
 
+## Réussi !
+
+%ARK: TODO: Photo 50Ohm.ch Team anstelle Symbolbild einfügen
 <left>
-[photo:329:n_team:50ohm.de-Team]
+%[photo:329:n_team:50ohm.de-Team]  Nur ein Bild hat Platz
+[photo:1009:hb_team:Symbolbild 50ohm.ch-Team]
 </left>
 <right>
-* Préparer l'examen avec l'application d'apprentissage [50ohm](https://app.darc.de)
-* S'inscrire rapidement à l'examen auprès de l'Agence fédérale des réseaux (BNetzA)
-* Après avoir réussi l'examen, demander votre indicatif d’appel
+* Maintenant, préparez-vous à l’examen avec le [HamRadioTrainer](http://www.hamradiotrainer.de/)
+* Pour cela, sélectionnez impérativement le bon catalogue de questions selon les indications de votre moniteur de cours
+* Inscrivez-vous en temps utile auprès de l’OFCOM pour l’examen
+* Après avoir réussi l’examen, demandez votre indicatif d’appel
 </right>
 
 ---
 
-## Adhésion au DARC
+## Adhésion à l’USKA
 
-* Plus grande association allemande de radioamateurs
-* S'engage pour les bandes de fréquences, la formation et les jeunes
-* Une adhésion soutient activement ce travail
-
----
-
-## Sections locales (OV)
-
-* Trouver la section locale la plus proche via la recherche par code postal
-* 24 districts, identifiables par l'indicateur de district (DOK), par exemple B17
-* Les membres locaux facilitent l'entrée dans ce hobby
+* USKA = L’organisation suisse de radioamateurisme
+* L’association de radioamateurisme des radioamateurs suisses
+* Elle s’engage pour les fréquences, la formation et la relève
+* Une adhésion contribue activement à ce travail
 
 ---
 
-## Communauté en ligne
+## Sections USKA (groupes locaux)
 
-* [Chat du DARC](https://chat.darc.de)
-* [Rencontres du DARC](https://treff.darc.de)
-* Instance Mastodon dédiée [Mastodon du DARC](https://social.darc.de)
-
----
-
-## Activités après l'examen
-
-* Concours, construction personnelle, radio d'urgence, opérations portables, etc.
-* Devise : « Après l'examen, c'est avant l'examen »
-* Le [HAM-Challenge](https://www.hamchallenge.org) annuel offre un bon aperçu
+* Trouvez la [section](https://uska.ch/de/funkamateure/die-uska/sektionen/) la plus proche via le site web de l’USKA
+* Les membres locaux facilitent les débuts dans le loisir
+* Les sections (« groupes locaux ») organisent des rencontres régulières
 
 ---
 
-## Événements & Formation continue
+## Membres collectifs de l’USKA
 
-* HAM RADIO à Friedrichshafen
-* Funk.Tag à Cassel
-* AFUBarcamp et Rencontres du mardi
+* Ce sont des [associations de radioamateurisme](https://uska.ch/de/funkamateure/die-uska/kollektivmitglieder/) affiliées à l’USKA
+* Des clubs indépendants, des équipes de concours, des stations de club d’écoles supérieures et d’autres institutions en lien avec le radioamateurisme
 
 ---
 
-## Bonne chance avec votre nouveau hobby !
+## Communauté en ligne de l’USKA
 
-Au nom de l'équipe 50ohm.de : Lars DC4LW et Matthias DL9MJ
+* BigBlueButton (BBB) est le système de conférence de l’USKA
+* L’USKA met son [système de conférence BBB](https://bbb3.myuska.ch/) à disposition de ses membres
+* Les réunions en ligne peuvent ainsi être organisées et tenues facilement et gratuitement
+
+---
+
+## Activités après l’examen
+
+* Collectionner des pays, faire du DX
+* Concours, construction personnelle, radio de secours, opérations portables et bien plus encore
+* Rendez-vous au Stamm de la section
+* Devise : « Après l’examen, c’est avant l’examen »
+* Le HAMFEST de l’USKA, organisé (presque) chaque année, offre une bonne occasion de nouer des contacts
+
+---
+
+## Événements & formation continue
+
+* HAM RADIO à Friedrichshafen, la plus grande rencontre de radioamateurisme en Europe
+* Surplus Party à Zofingen
+
+---
+
+## Bon amusement avec votre nouveau loisir !
+
+
+Au nom de l’équipe 50ohm.ch :
+
+Sandy, HB3YPA et Matthias, HB9FRV

@@ -1,22 +1,22 @@
-## Trafic radio de formation
+%ARK: Helvétisation de base effectuée
 
-Il existe une exception permettant à des non-radioamateurs d’émettre sur les fréquences du radioamateurisme à des fins de formation.
+## Trafic radio de formation avec autorisation d’émettre de l’OFCOM
 
-Sous la direction immédiate et la supervision d’un radioamateur titulaire d’une licence de classe E ou A.
+Les clubs de radioamateurs peuvent, dans le cadre de cours de formation et d’événements spéciaux, demander à l’OFCOM une « autorisation d’émettre » temporaire.
+Avec celle-ci (et uniquement avec celle-ci), des non-radioamateurs, c’est-à-dire des personnes sans licence de radioamateurisme propre, peuvent émettre sur les fréquences radioamateurs sous la direction et la supervision d’un radioamateur titulaire d’une licence.
 
 ---
 [question:VD303]
 
 ---
 
-### Déroulement du trafic radio de formation
+### Gestion du trafic radio de formation
 
-* L’apprenant utilise l’indicatif d’appel de l’instructeur et ajoute le suffixe « /T » : DG2RON/T
-* Le T se prononce Trainee
-* En entier : « DG2RON Trainee »
+* Le stagiaire utilise l’indicatif d’appel du formateur et ajoute le suffixe Operator <Nom>
+* Complet : « HB9HSLU Operator Kevin »
 
 <note>
-* Prononciation : DG2RON Trainee
+* Prononcé : HB9HSLU Operator Kevin
 </note>
 
 ---

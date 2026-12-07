@@ -1,21 +1,23 @@
-* Un journal de trafic (également appelé *carnet de station*) permet de documenter ses activités radio
-* Peut être tenu sous forme électronique ou manuscrite
-* La tenue d’un journal de trafic est facultative
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+
+* Avec un journal de trafic (aussi appelé *journal de station*), on a la possibilité de documenter ses activités radio
+* Peut être tenu électroniquement ou sous forme manuscrite
+* La tenue d'un journal de trafic est facultative
 
 <note>
-* Pour les concours, les journaux de trafic doivent souvent être soumis
+* Pour les concours, il faut souvent soumettre des journaux de trafic
 </note>
 
 ---
 
 Les données suivantes sont généralement enregistrées dans un journal de trafic pour chaque liaison radio :
-* Indicatif de la station correspondante
+* Indicatif d’appel de la station correspondante
 * Fréquence ou bande
 * Date et heure
-* Mode de transmission (par exemple, BLU, FT8, RTTY, etc.)
+* Mode de transmission (par ex. SSB, FT8, RTTY, ...)
 * Rapport attribué et reçu
-* Puissance d’émission utilisée
-* Remarques (par exemple, nom du partenaire de QSO ou station utilisée)
+* Puissance d'émission utilisée
+* Remarques (par ex. nom du partenaire QSO ou station propre utilisée)
 
 ---
 [question:BG101]
@@ -23,32 +25,22 @@ Les données suivantes sont généralement enregistrées dans un journal de traf
 ---
 ## Tenue obligatoire du journal de trafic
 
-Il peut arriver que l’Agence fédérale des réseaux demande à un radioamateur de tenir un journal de trafic, par exemple :
+Il peut aussi arriver de recevoir une injonction de l'OFCOM qui oblige à tenir un journal de trafic.
 
-* Pour enquêter sur les causes de perturbations
-* Pour clarifier des questions techniques liées aux fréquences
-
----
-[question:VD109]
-
----
-[question:VD108]
+* Pour enquêter sur les causes de brouillage
+* Pour clarifier des questions techniques de fréquence
 
 ---
 
-Chaque membre du DARC peut utiliser un journal de trafic électronique basé sur le web sur [log.darc.de](https://50ohm.de/log) (basé sur Wavelog), incluant la synchronisation avec eQSL, LoTW, QRZ et DCL
-
-<note>
-Ici, promouvoir l’adhésion au DARC
-</note>
+Il existe différents journaux de trafic électroniques, parfois basés sur le web, par exemple Wavelog, avec synchronisation sur eQSL, LoTW et QRZ.
 
 ---
 ## Conservation du journal de trafic
 
-* En cas d’obligation de tenue du journal, celui-ci doit rester consultable pendant une certaine période, quel que soit le support utilisé
-* Passage papier → électronique : conserver l’ancien carnet papier
-* Passage électronique → papier : conserver l’ancien ordinateur avec le logiciel ou imprimer le journal
-* Changement de logiciel de journal : conserver l’ancien logiciel ou transférer les données, par exemple au format ADIF
+* En cas de tenue ordonnée, le journal de trafic doit rester consultable pendant une certaine durée, indépendamment du mode de tenue
+* Changement papier $\rightarrow$ électronique : conserver l'ancien journal papier
+* Changement électronique $\rightarrow$ papier : conserver l'ancien ordinateur avec le logiciel ou imprimer le journal
+* Changement de logiciel de journal : conserver l'ancien logiciel ou transférer les données, par exemple avec le format de fichier ADIF
 
 ---
 
@@ -58,10 +50,19 @@ Ici, promouvoir l’adhésion au DARC
 [question:BG103]
 
 ---
+[question:BG106]
+
+---
+[question:BG107]
+
+---
+[question:BG108]
+
 ## Temps universel coordonné
 
-* Enregistrer les heures en UTC (Temps universel coordonné)
-* Pas besoin de convertir les heures en fonction des fuseaux horaires
-* Pas de problème avec l’heure d’été/hiver
-* Berlin à l’heure normale d’Europe centrale (CET) : UTC+1
-* Berlin à l’heure d’été d’Europe centrale (CEST) : UTC+2
+* Noter les heures en UTC (Temps universel coordonné)
+* Les heures dans différents fuseaux horaires n'ont pas besoin d'être converties
+* Pas de problèmes avec l'heure d'été/hiver
+* Berlin en heure d'Europe centrale (CET) : UTC+1
+* Berlin en heure d'été d'Europe centrale (CEST) : UTC+2
+

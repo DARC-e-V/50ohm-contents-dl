@@ -2039,7 +2039,7 @@
           "video_url": null
         },
         {
-          "title": "Conversion A/N et N/A",
+          "title": "A/D- und D/A-Wandlung",
           "ident": "dac_adc",
           "status": "alpha",
           "class": "A",

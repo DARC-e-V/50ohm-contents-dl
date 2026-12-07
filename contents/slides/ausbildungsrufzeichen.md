@@ -1,46 +1,41 @@
-* Les radioamateurs de classe E et A sont automatiquement formateurs
-* Sous supervision
-* Dans le cadre de l'étendue des droits du formateur
-* Indicatif personnel + « /T » ou « /Trainee »
-* Station de club + « /T » ou « /Trainee »
+%ARK : Helvétisation de base effectuée
+
+* Les radioamatrices HB3 et HB9 peuvent enseigner des cours pour la concession respective
+* Avec une autorisation d’émettre valide de l’OFCOM, les participants aux cours peuvent émettre sous supervision
+* Dans le cadre des droits du formateur
+* Indicatif d’appel personnel + opérateur Silvia
+* Indicatif d’appel de station de club + opérateur Silvia
 
 <note>
-* Valable jusqu'à présent et jusqu'à fin 2028 : indicatifs de formation propres avec DN1-DN8
+* Il n’existe pas d’indicatifs d’appel de formation spéciaux
 </note>
 
 ---
-[question:VD302]
+[question:BD210]
+---
+[question:BD209]
 ---
 [question:BD211]
 ---
-[question:VD304]
----
-[question:BD210]
----
 
-## Le trafic radio de formation est …
+## Le trafic radio de formation est un trafic radio …
 
-* destiné aux personnes ne possédant pas de certificat de radioamateur correspondant
-* non destiné aux émissions de l'instructeur lui-même
-* la préparation pratique à l'examen technique
+* pour les personnes qui ne possèdent pas ou pas encore un certificat de compétence correspondant
+* pour la préparation pratique à la réussite de l’examen de radioamateurisme
+* pour des événements spéciaux, notamment dans le cadre d’événements STEM
 
----
-[question:VD301]
 ---
 
 ## Le formateur …
 
-* doit être à proximité immédiate de l'apprenant
-* doit guider lors de l'utilisation et de la gestion des opérations
+* doit être à proximité immédiate de l’apprenant
+* doit guider lors de l’utilisation et de la conduite du trafic
 * intervient de manière régulatrice dans le trafic radio de formation
-* coupe l'émetteur en cas d'urgence
-* doit fournir, sur demande de l'OFCOM, des informations sur la « nature et l'étendue » du trafic de formation
-
+* éteint l’émetteur en cas extrême
+* doit être en possession d’une autorisation d’émettre valide de l’OFCOM
 
 <note>
-* La supervision ne peut pas se faire à distance
+* L’encadrement ne peut se faire à plus grande distance
 * ni par radio
-* l'instruction et la surveillance immédiates doivent être garanties
+* L’encadrement et la supervision immédiats doivent être garantis
 </note>
----
-[question:VD305]

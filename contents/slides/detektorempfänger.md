@@ -1,7 +1,7 @@
 <left>
-* L'un des premiers et plus simples récepteurs pour la modulation d'amplitude (AM)
-* L'énergie est directement prélevée du signal reçu
-* Ne fonctionne que dans la zone locale des émetteurs radio puissants
+* L'un des premiers et plus simples récepteurs pour AM
+* L'énergie est directement extraite du signal reçu
+* Utilisable uniquement à proximité locale d'émetteurs radio puissants
 </left>
 <right>
 [photo:193:am_detektor:Récepteur à détecteur]
@@ -10,7 +10,7 @@
 ---
 
 <left>
-[picture:799:am_detektor:Schéma d'un récepteur à détecteur simple]
+[picture:799:am_detektor:Schéma d'un simple récepteur à détecteur]
 * Circuit oscillant parallèle composé d'une bobine et d'un condensateur variable
 </left>
 <right>
@@ -19,11 +19,11 @@
 [picture:802:am_detektor_kopfhoerer:Signal BF audible]
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 <left>
-[picture:799:am_detektor:Schéma d'un récepteur à détecteur simple]
-* Le signal de l'antenne (en rouge) excite le circuit oscillant s'il est accordé sur la fréquence
+[picture:799:am_detektor:Schéma d'un simple récepteur à détecteur]
+* Le signal de l'antenne (rouge) excite le circuit oscillant, si celui-ci est accordé sur la fréquence
 </left>
 <right>
 [picture:800:am_detektor_antenne:Signal à l'antenne]
@@ -31,11 +31,11 @@
 [picture:802:am_detektor_kopfhoerer:Signal BF audible]
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 <left>
-[picture:799:am_detektor:Schéma d'un récepteur à détecteur simple]
-* La diode (en bleu) redresse la modulation AM
+[picture:799:am_detektor:Schéma d'un simple récepteur à détecteur]
+* La diode (bleue) redresse la modulation AM
 </left>
 <right>
 [picture:800:am_detektor_antenne:Signal à l'antenne]
@@ -43,11 +43,11 @@
 [picture:802:am_detektor_kopfhoerer:Signal BF audible]
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 <left>
-[picture:799:am_detektor:Schéma d'un récepteur à détecteur simple]
-* Un casque à haute impédance (en vert) permet d'entendre le signal, car il est trop lent pour suivre les impulsions de courant individuelles
+[picture:799:am_detektor:Schéma d'un simple récepteur à détecteur]
+* Un casque haute impédance (vert) rend le signal audible, car le casque est inerte et ne peut pas suivre les impulsions de courant individuelles
 </left>
 <right>
 [picture:800:am_detektor_antenne:Signal à l'antenne]
@@ -55,7 +55,7 @@
 [picture:802:am_detektor_kopfhoerer:Signal BF audible]
 </right>
 <note>
-* Le casque agit comme un passe-bas et restitue l'enveloppe du signal
+* Le casque agit comme un passe-bas et restaure l'enveloppe
 </note>
 
 ---

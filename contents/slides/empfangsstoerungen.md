@@ -1,46 +1,54 @@
+%ARK : Hélvétisation de base effectuée, anciennes questions commentées, nouvelles questions insérées
+
 ## Recherche dans son propre foyer
 
 Causes fréquentes
 * Onduleurs d'installations solaires
 * Alimentations à découpage
 * Éclairages LED
-* Communication par courant porteur (Powerline)
+* Courants porteurs en ligne (CPL)
+* 
 
 <note>
-* Identifier la source du problème
+* Identifier le responsable
 * Éteindre les appareils
-* Couper les fusibles
-* La communication par courant porteur dispose souvent de filtres pour les bandes radioamateur, mais il n'est pas certain qu'ils reçoivent les mises à jour
+* Couper les disjoncteurs
+* Le CPL a souvent des filtres pour les bandes radioamateurs, mais on ne sait pas s'ils reçoivent aussi les mises à jour
 </note>
 
 ---
-[question:VE307]
+%[question:VE307]
+[question:VU018]
 
 ---
 
-## Perturbations acceptables
+## Perturbations tolérables
 
-* Essayer de déterminer les valeurs limites des appareils dans le voisinage
-* Si les valeurs limites (EMVG et FuAG) sont respectées, la perturbation doit être tolérée
-* Le voisin pourrait éventuellement être coopératif pour résoudre le problème
+* Essayer de déterminer les valeurs limites des appareils du voisinage
+* Si les valeurs limites (ORNI, ETSI EN-301783) sont respectées, la perturbation doit être tolérée
+* Le voisin peut éventuellement être coopératif pour y remédier
 
 <note>
-* EMVG : Loi sur la compatibilité électromagnétique des équipements (EMVG)
-* FuAG : Loi sur les installations radio
-* Le service DARC pour la compatibilité électromagnétique dispose d'appareils de mesure
-* Faire ici de la publicité pour le DARC
+* ORNI, ETSI EN-301783 : Ordonnances et normes sur la compatibilité électromagnétique
+* Groupe CEM de l'USKA pour la compatibilité électromagnétique
+* Faire ici de la publicité pour l'USKA
 </note>
 
 ---
-[question:VE308]
+%[question:VE308]
+[question:VU019]
 
 ---
 
-### Impliquer l'Agence fédérale des réseaux (BNetzA)
+### Impliquer l'USKA et l'OFCOM
 
-* Via l'acceptation des perturbations radio par l'Agence fédérale des réseaux
-* Établir un procès-verbal des perturbations
-* Date, type et source présumée
+* Couper le courant de son propre logement ou de sa propre maison pour s'exclure soi-même comme source de perturbation
+* Établir un protocole des perturbations
+* Documenter le moment, le type de perturbation et la source présumée
+* Prendre contact avec le groupe CEM de l'USKA
+* Signaler à l'OFCOM
 
 ---
-[question:VE309]
+%[question:VE309]
+[question:VU020]
+

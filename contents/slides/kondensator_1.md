@@ -1,38 +1,42 @@
+%ARK: Grundhelvetisierung durchgeführt
+%ARK: Reihenfolge der Fragen teilweise anders als auf der Webseite. Kann ja auch erwünscht sein.
+%ARK: Die Frage ED216 kommt nur auf der Webseite vor. 
+
 ## Capacité
 
-* Propriété la plus importante du condensateur : stocker des charges
+* Propriété principale du condensateur : stocker de la charge
 * $\rightarrow$ Capacité
 
 $C = \dfrac{Q}{U}$
 
 * avec $Q$ comme charge électrique
-* Unité : $\unit{\ampere\second\per\volt}$ ou farad $\unit{\farad}$
+* Unité : $\unit{\ampere\second\per\volt}$ soit le farad $\unit{\farad}$
 * La capacité est la charge électrique par volt
 
 <note>
 * Farad d'après Michael Faraday (1791 - 1867)
 </note>
 
---- style=« font-size: 0.7em; »
-## Capacité selon la construction
+--- style="font-size: 0.7em;"
+## Capacité par la structure
 
 <left>
 [picture:922:e_kondensator_aufbau:Structure de principe d'un condensateur]
-
-* La capacité peut être obtenue par la construction
+  
+* La capacité peut être obtenue par la structure
 
 $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 
-* $\rightarrow$ La capacité est plus grande si la surface est plus grande, l'écart plus petit ou le diélectrique différent
+* $\rightarrow$ La capacité est plus grande avec une surface plus grande, une distance plus petite ou un autre diélectrique / matériau isolant
 </left>
 <right>
 * $\varepsilon_0 = \qty{0,855e-11}{\ampere\second\per\volt\meter}$ : permittivité du vide
-* $\varepsilon_r$ : permittivité relative, dépend du diélectrique (sans unité)
+* $\varepsilon_r$ : permittivité relative, dépendant du diélectrique / matériau isolant (sans unité)
 * $A$ : surface des plaques du condensateur
 * $d$ : distance entre les plaques
 </right>
 <note>
-* Seule la compréhension est importante, le calcul relève du cours classe A
+* Seule la compréhension est importante, le calcul est du programme HB9
 </note>
 
 ---
@@ -48,9 +52,9 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 ### Condensateur variable
 
 <left>
-* Une plaque est fixe, l'autre peut être tournée
-* Seule la zone de chevauchement des plaques agit comme condensateur
-* La surface est modifiée par rotation $\rightarrow$ changement de capacité
+* Une plaque est fixe, l'autre plaque peut être déplacée par rotation
+* Le condensateur agit uniquement là où les plaques se chevauchent
+* La surface est modifiée par rotation $\rightarrow$ changement de la capacité
 </left>
 <right>
 [picture:840:e_kondensator_drehkondensator:Condensateur variable]
@@ -67,13 +71,13 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 ### Condensateur électrolytique
 
 <left>
-* Type de construction spécial
+* Forme de construction spéciale
 * Permet une grande capacité
-* Réservé à la tension continue
+* Uniquement pour tension continue
 * La polarité doit être respectée
 </left>
 <right>
-[photo:198:e_kondensator_elkos:Condensateurs électrolytiques avec marquage du pôle négatif]
+[photo:198:e_kondensator_elkos:Condensateurs électrolytiques avec marquage de la borne négative]
 </right>
 
 ---
@@ -83,7 +87,7 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 ## Courbe de charge
 
 <left>
-* Un condensateur vide est connecté à une tension continue
+* Un condensateur déchargé est connecté à une tension continue
 * La tension monte rapidement puis s'aplatit vers la tension appliquée
 </left>
 <right>
@@ -92,12 +96,12 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 
 ---
 [question:EC201]
----
+--- 
 
 ## Condensateur en courant alternatif
 
-* En courant continu, le condensateur se charge puis agit comme une résistance infinie
-* En courant alternatif, le condensateur se charge et se décharge en permanence
+* Dans un circuit à courant continu, le condensateur se charge, mais agit ensuite comme une résistance infiniment grande
+* Avec du courant alternatif, le condensateur est constamment chargé et déchargé
 * Plus la fréquence est élevée, plus l'impédance du condensateur est faible
 
 ---

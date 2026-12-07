@@ -1,38 +1,58 @@
-* Toute utilisation de fréquence nécessite une *attribution de fréquence* préalable
-* Ancrée dans la loi sur les télécommunications (TKG)
+* Toute utilisation d'une fréquence nécessite une *attribution de fréquence* préalable
+* Ancrée dans la loi sur les télécommunications (LTC)
 * Attribution individuelle
-  * À une entreprise, par exemple pour les radiocommunications professionnelles
+  * À une entreprise, p. ex. radiocommunication professionnelle
 * Attribution générale
-  * Pour le grand public, par exemple pour le radioamateurisme
+  * Au public ou à un groupe de personnes déterminé, p. ex. radioamateurs
+* Documenté dans le Plan national d'attribution des fréquences (PNAF) de l'OFCOM
 
 ---
 
 * Le radioamateurisme ne peut être pratiqué que sur les fréquences attribuées
-* Les plages de fréquences sont bien convenues au niveau international
-* *Cependant*, les réglementations nationales font foi
+* Les bandes de fréquences sont certes convenues au niveau international
+* *Mais* les dispositions nationales sont déterminantes
 
 ---
-[question:VE102]
+[question:VO034]
 ---
-[question:VD701]
+[question:VO037]
 ---
-[question:VC110]
----
-## Plages de fréquences pour le service d'amateur
+## Bandes de fréquences pour le service d'amateur
 
-* En Allemagne, elles sont définies à l'annexe 1 de l'*ordonnance sur le radioamateurisme (AFuV)*
-* Émission uniquement sur les fréquences attribuées à la classe de certificat
-* Autres conditions d'utilisation à respecter
-* Il existe des dispositions et communications contraignantes complémentaires
-* Publiées dans le journal officiel et sur le site web de l'Office fédéral des réseaux (BNetzA)
+* Sont réglementées en Suisse dans l'annexe 4 de la *OOUS*
+* Deux tableaux : licence radioamateur (HB9) et NOVICE (HB3)
+* Émission uniquement sur les fréquences assignées à la licence
 
 ---
-[photo:99:n_frequenzbereiche_afuv_anlage_1:Vue d'ensemble tabulaire, annexe 1, AFuV (correction nécessaire dans les puissances pour la classe N)]
+## Conditions d'utilisation
 
-<note>
-Pour la classe N, la puissance ERP indiquée dans le tableau officiel est désormais « 6,1 W ERP » sur 2 m et 70 cm. Techniquement équivalent, mais avec une base de calcul différente. Le graphique ici doit encore être mis à jour.
-</note>
+* P. ex. puissance maximale
+* Parfois utilisation secondaire uniquement : ne pas perturber le service primaire
+* Pour certaines fréquences, une déclaration à l'OFCOM est nécessaire (électronique)
+
 ---
-[question:VD101]
+[question:VN008]
 ---
-[question:VD702]
+[question:VN009]
+---
+## Tableau d'aide
+
+<left>
+[photo:1004:hb9_frequenzen:Extrait du tableau d'aide]
+</left>
+<right>
+* Annexe 4 OOUS = « tableau d'aide »
+* Est remis lors de l'examen
+* Ne pas apprendre par cœur, mais savoir le lire correctement
+</right>
+
+---
+[photo:1005:Legende_zu_Verweiszeichen:Légende des signes de renvoi]
+---
+[question:VO004]
+---
+[question:VO005]
+---
+[question:VO010]
+---
+[question:VO019]

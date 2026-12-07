@@ -1,55 +1,43 @@
-Certaines bandes de fréquences nous sont attribuées en priorité, d'autres en secondaire
-* *Primaire* signifie que nous avons la priorité sur les autres services de radiocommunication et ne devons pas subir leurs perturbations
-* *Secondaire* signifie que nous, radioamateurs, ne devons pas perturber les autres services de radiocommunication et devons accepter leurs perturbations
-* Le statut est indiqué dans la colonne 3 de l'annexe 1 de l'AFuV par les lettres P et S
+Certaines bandes de fréquences nous sont attribuées de manière primaire et d'autres de manière secondaire
+* *Primaire* signifie que nous avons la priorité sur les autres services de radiocommunication et ne devons pas accepter de perturbations de leur part
+* *Secondaire* signifie que nous, en tant que radioamateurs, ne devons pas perturber les autres services de radiocommunication et devons accepter les perturbations de leur part
+* Le statut figure dans l'annexe 4 de l'OOUS dans la colonne « Statut pour les liaisons terrestres »
+
+<note>
+Le b en exposant renvoie à la légende : La bande de fréquences est également mise à la disposition d'autres utilisateurs, qui ont la priorité lors de l'utilisation.
+</note>
 
 ---
-[question:VD704]
+[question:VO035]
 ---
-[question:VD705]
----
-[question:VD706]
+[question:VO036]
 ---
 
 ## Attributions dans d'autres pays
 
-* Les attributions en primaire et secondaire peuvent varier selon les pays
-* Avant de commencer à émettre, informez-vous sur la réglementation du pays hôte !
+* Les attributions primaires et secondaires peuvent différer dans d'autres pays
+* Avant de commencer à opérer, se renseigner sur les dispositions en vigueur dans le pays d'accueil !
 
----
-
-## Service maritime mobile
-
-* La bande $\qty{80}{\meter}$ est attribuée en priorité au radioamateurisme
-* Les stations côtières du service maritime mobile conservent cependant la priorité
-* Raison : attribution de fréquences fixes
-
-<note>
-* En pratique, grâce aux satellites, le service maritime sur 80m est rarement utilisé
-* Le service maritime civil a été arrêté en Allemagne le 31.12.1998
-* Il existe encore des stations côtières militaires
-</note>
----
-[question:VD707]
 ---
 
 ## Bande ISM
 
 <left>
-* « *I*ndustrielle, *S*cientifique et *M*édicale »
-* Sous-bande du $\qty{70}{\centi\meter}$ du service amateur
+* « *I*ndustrial, *S*cientific and *M*edical Band »
+* Partie de la bande radioamateur des $\qty{70}{\centi\meter}$
 * De nombreux appareils ménagers l'utilisent
-* Malgré l'attribution en priorité, les perturbations dans le service amateur doivent être acceptées
+* En Suisse, le radioamateurisme y est secondaire
 </left>
 
 <right>
-  * Ouvre-porte de garage
+  * Ouverture de portail de garage
   * Stations météo sans fil
   * Clés de voiture
-  * Immobiliseurs
+  * Antidémarrages
   * Capteurs de pression des pneus
   * …
 </right>
 
----
-[question:VD708]
+<note>
+En Allemagne, le radioamateurisme y est en principe primaire, mais doit exceptionnellement accepter les perturbations causées par les appareils ISM.
+</note>

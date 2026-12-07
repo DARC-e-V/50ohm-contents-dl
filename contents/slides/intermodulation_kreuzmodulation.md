@@ -1,6 +1,8 @@
-* Deux signaux HF puissants à l'entrée d'un récepteur → perturbations par intermodulation ou modulation croisée
-* En cas d'*intermodulation*, l'étage du récepteur présente un comportement non linéaire → fréquences indésirables avec des interférences de superposition
-* En cas de *modulation croisée*, le signal souhaité est influencé par un signal AM fort et adjacent → la modulation de l'émetteur adjacent est audible
+%ARK: Grundhelvetisierung durchgeführt
+
+* Deux signaux HF forts à l'entrée d'un récepteur $\rightarrow$ perturbations par intermodulation ou modulation croisée
+* En cas *d'intermodulation*, l'étage du récepteur présente un comportement non linéaire $\rightarrow$ fréquences indésirables avec des perturbations de superposition
+* En cas de *modulation croisée*, le signal utile est influencé par un signal AM fort et adjacent $\rightarrow$ la modulation de l'émetteur adjacent est audible
 
 ---
 [question:AF217]
@@ -25,22 +27,22 @@
 ---
 [question:AF223]
 ---
-### Robustesse aux forts signaux IP3
+### Résistance aux signaux forts IP3
 
-* Point d'interception d'ordre 3 (IP3)
-* Mesure du point où les produits de mélange indésirables d'ordre 3 atteignent la valeur d'amplitude du signal d'entrée
-* Plus l'IP3 d'un récepteur est élevé, plus de grands signaux peuvent être traités sans perturbation
+* Point d'interception du troisième ordre IP3
+* Mesure du point où les produits de mélange indésirables du troisième ordre atteignent l'amplitude du signal d'entrée
+* Plus l'IP3 d'un récepteur est élevé, plus il peut traiter des signaux importants sans perturbation
 
 ---
 [question:AF221]
 ---
 ### Atténuateur
 
-* Atténuateur commutable à l'entrée du récepteur
+* Atténuateur pouvant être connecté à l'entrée du récepteur
 * Les produits d'intermodulation et la modulation croisée sont réduits
 * Le signal utile est réduit du facteur de l'atténuateur
-* Les signaux parasites sont atténués de $\num{3}$ (ordre 3) en $\unit{dB}$
-* Exemple : Atténuateur $\qty{10}{\dB}$ → signal utile $\qty{10}{\dB}$ → produits de mélange $\qty{30}{\dB}$
+* Les signaux parasites sont atténués d'un facteur $\num{3}$ (3e ordre) en $\unit{dB}$
+* Exemple : atténuateur $\qty{10}{\dB}\rightarrow$ signal utile $\qty{10}{\dB}\rightarrow$ produits de mélange $\qty{30}{\dB}$
 
 ---
 [question:AF220]

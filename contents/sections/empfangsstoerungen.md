@@ -1,23 +1,33 @@
-Il est possible que non seulement d'autres stations soient perturbées par notre installation de radioamateur, mais que la réception de notre installation soit également affectée. Les causes fréquentes sont les onduleurs des installations solaires, les alimentations à découpage et les lampes LED.
+Cependant, non seulement d'autres peuvent être perturbés par notre station de radioamateurisme, mais l'inverse est aussi possible : la réception de notre installation de radioamateur peut être perturbée. Les causes fréquentes sont les onduleurs d'installations solaires, les alimentations à découpage et les éclairages LED.
 
-La toute première mesure à prendre en cas de perturbation de la réception doit être effectuée chez soi. En effet, la source de la perturbation provient souvent d'un appareil de la maison.
+La toute première mesure en cas de perturbation de la réception devrait avoir lieu chez nous-mêmes. En effet, la perturbation provient souvent d'un appareil de notre propre foyer.
 
-[question:VE307]
 [question:VU018]
 ---
 
-Si l'on peut exclure la perturbation au sein de son propre foyer, il faut chercher dans le voisinage. Une fois la source de perturbation identifiée, il convient de vérifier si l'appareil perturbateur dépasse les valeurs limites autorisées. Si les valeurs limites sont respectées, il ne reste plus qu'à compter sur la coopération volontaire du voisin, car nous devons en principe accepter les perturbations si l'appareil en cause respecte les exigences légales.
+Si l'on peut exclure son propre foyer, on continue à chercher dans le voisinage. Une fois la source de perturbation identifiée, on devrait essayer de déterminer si l'appareil perturbateur dépasse les valeurs limites autorisées. Si les valeurs limites sont respectées, on ne peut compter que sur la coopération volontaire du voisin, car nous devons fondamentalement tolérer les perturbations si l'appareil responsable respecte les exigences légales.
 
 <tip>
-Pour la *mesure des appareils perturbateurs*, les membres disposant de connaissances techniques et d'appareils de mesure peuvent être soutenus par les référents en compatibilité électromagnétique du DARC.
+  
+CEM : Compatibilité électromagnétique
 
-[Devenir membre du DARC !](https://50ohm.de/mw)
+EMC : Electromagnetic Compatibility (désignation anglaise pour CEM)
+
 </tip>
 
-[question:VE308]
+<tip>
+Pour la *mesure d'appareils perturbateurs*, l'USKA peut soutenir ses membres avec ses
+[spécialistes CEM](https://uska.ch/de/mitglieder/emc/) et le
+[service spécialisé CEM](https://uska.ch/de/mitglieder/emc/emc-fachstelle/). Ces entités disposent d'expertise et d'appareils de mesure.
+
+[Devenir membre de l'USKA maintenant !](https://uska.ch/de/uska-beitreten/)
+</tip>
+
 [question:VU019]
 
-En dernier recours, il reste à contacter le service de réception des perturbations radio de l'Agence fédérale des réseaux. Si cela ne peut plus être évité, il est conseillé de se préparer en conséquence. Il peut être très utile de noter à quel moment surviennent les perturbations afin de pouvoir les communiquer à l'Agence fédérale des réseaux. Les sources présumées doivent également être mentionnées.
+À l'[USKA](https://uska.ch/de/), il existe des spécialistes CEM niveau 1 et CEM niveau 2. Les spécialistes CEM niveau 1 sont responsables des questions CEM des membres de section dans les sections de l'USKA et
+ils sont soutenus par un petit cercle de spécialistes CEM niveau 2 de l'USKA.
 
-[question:VE309]
+En dernier recours, il reste le [signalement de dérangement](https://www.egov.swiss/de/funk/stoerungsmeldung-beschreibung) à l'OFCOM. Si cela ne peut plus être évité, il faut se préparer en conséquence. Il peut être très utile de noter quand quelles perturbations surviennent, afin de pouvoir en informer l'OFCOM. Les sources suspectées devraient également être nommées.
+
 [question:VU020]
