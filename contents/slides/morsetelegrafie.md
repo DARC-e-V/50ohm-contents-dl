@@ -1,14 +1,14 @@
-* Activation et désactivation d'une porteuse
-* Introduction de l'*alphabet Morse* en 1838 par Samuel Morse, optimisé par Friedrich Clemens Gerke
-* L'*examen de Morse* était longtemps obligatoire pour les radioamateurs sur ondes courtes
-* Depuis le milieu des années 1990, les pays déterminent si l'examen de Morse est nécessaire
-* Ce n'est qu'à partir de 2003 que l'examen de Morse est devenu facultatif en Allemagne
+* Allumage et extinction d’une porteuse
+* Introduction d’un *alphabet Morse* en 1838 par Samuel Morse, optimisé par Friedrich Clemens Gerke
+* L’examen de Morse a longtemps été une exigence pour les radioamateurs en ondes courtes
+* Depuis le milieu des années 1990, les pays décident si un *examen de Morse* est nécessaire
+* En Suisse, aucun examen de Morse n’est requis
 
 <note>
-Il existe des pays où l'examen de Morse reste obligatoire si cette mode de transmission y est utilisée.
+Il existe des pays où un examen de Morse reste nécessaire si l’on souhaite utiliser ce mode de fonctionnement.
 </note>
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 | c: | l:  | c:  | l:  | c:  | l:  |
 | A | [morse:a] | K | [morse:k] | U | [morse:u] |
 | B | [morse:b] | L | [morse:l] | V | [morse:v] |
@@ -19,10 +19,10 @@ Il existe des pays où l'examen de Morse reste obligatoire si cette mode de tran
 | G | [morse:g] | Q | [morse:q] | Ä | [morse:ä] |
 | H | [morse:h] | R | [morse:r] | Ö | [morse:ö] |
 | I | [morse:i] | S | [morse:s] | Ü | [morse:ü] |
-| J | [morse:j] | T | [morse:t] | ẞ | [morse:ß] |
+| J | [morse:j] | T | [morse:t] |  |  |
 [table:n_morsetelegrafie_morsecode_buchstaben:Code Morse (lettres)]
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 | c:  | l:  | c:  | l:  | c:  | l:  | 
 | 0 | [morse:0] | 5 | [morse:5] | / | [morse:/] |
 | 1 | [morse:1] | 6 | [morse:6] | . | [morse:.] |
@@ -35,20 +35,20 @@ Il existe des pays où l'examen de Morse reste obligatoire si cette mode de tran
 %TODO: Update to correct notation when morse generator can handle "double-characters"
 | l:  | l:  |
 | Interruption (BK) | [morse:BK] |
-| Séparation dans un passage (BT, =) | [morse:=] |
+| Séparation à l’intérieur d’un passage (BT, =) | [morse:=] |
 | Fin du passage (AR)  | [morse:AR] |
-| Fin de l'émission (SK) | [morse:SK] |
-| Correction | [morse:HH] |
-[table:n_morsetelegrafie_morsecode_spezial:Code Morse (signes particuliers, sélection)]
+| Fin de l’émission (SK) | [morse:SK] |
+| Erreur, méprise | [morse:correction] |
+[table:n_morsetelegrafie_morsecode_spezial:Code Morse (caractères spéciaux, sélection)]
 
 ---
 [question:VA304]
 ---
 
 ## Vitesse
-* Les signaux Morse peuvent être transmis à des vitesses différentes
-* Ne pas surcharger la station correspondante avec la vitesse
-* Règle empirique : ne pas transmettre plus vite que la station correspondante et ne pas plus vite que ce que l'on peut recevoir soi-même
+* Les signaux Morse peuvent être émis à des vitesses différentes
+* Ne pas surcharger la station correspondante avec une vitesse excessive
+* Règle empirique : Ne pas émettre plus vite que la station correspondante et pas plus vite que l’on peut soi-même recevoir
 
 ---
 [question:BE117]

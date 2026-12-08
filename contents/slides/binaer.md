@@ -1,12 +1,12 @@
 <left>
 *Système décimal*
-* Les humains ont l’habitude d’utiliser les dix chiffres de $\num{0}$ à $\num{9}$
-* On parle d’un système à base dix ou décimal
+* Les humains sont habitués à utiliser les dix chiffres de $\num{0}$ à $\num{9}$
+* On parle d'un système en base dix ou système décimal
 </left>
 <right>
 *Système binaire*
 * Pour les ordinateurs, il est plus simple de travailler avec seulement 2 chiffres : le $\num{0}$ et le $\num{1}$
-* Cela correspond à deux états : par exemple éteint et allumé ou aussi $\qty{0}{\volt}$ et $\qty{5}{\volt}$
+* Cela correspond à deux états : par exemple éteint et allumé ou encore $\qty{0}{\volt}$ et $\qty{5}{\volt}$
 </right>
 
 ---
@@ -15,7 +15,7 @@
 ---
 
 * Avec un bit, deux valeurs sont possibles ($\num{0}$ et $\num{1}$)
-* Avec deux bits déjà quatre ($\num{00}$, $\num{01}$, $\num{10}$ et $\num{11}$) et avec chaque bit supplémentaire, deux fois plus
+* Avec deux bits, déjà quatre ($\num{00}$, $\num{01}$, $\num{10}$ et $\num{11}$) et avec chaque bit supplémentaire, deux fois plus
 * Exprimé mathématiquement : avec $n$ bits, on peut représenter $2^n$ nombres différents
 
 ---
@@ -31,7 +31,7 @@
 
 ## Conversion
 
-Nombres binaires en nombres décimaux avec l’exemple de $\num{10001110}$
+Nombres binaires en nombres décimaux, exemple de $\num{10001110}$
 
 |c: |c: |c: |c: |c: |c: |c: |c: |
 | $2^7$ | $2^6$ | $2^5$ | $2^4$ | $2^3$ | $2^2$ | $2^1$ | $2^0$ |

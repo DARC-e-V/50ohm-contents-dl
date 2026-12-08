@@ -2,9 +2,9 @@
 
 ## De la diode au transistor
 <left>
-La fonction peut être imaginée ainsi :
-* Au moyen d'un canal de commande, le débit d'un barrage est régulé
-* Si aucune eau ne coule dans le canal de commande, le barrage est fermé
+La fonction peut être imaginée ainsi :
+* Au moyen d'un canal de commande, le débit d'un barrage est réglé
+* S'il n'y a pas d'eau dans le canal de commande, le barrage est fermé
 </left>
 <right>
 [picture:835:e_transistor_wehr_geschlossen:Canal de commande ferme complètement le barrage]
@@ -14,8 +14,8 @@ La fonction peut être imaginée ainsi :
 
 ## De la diode au transistor
 <left>
-La fonction peut être imaginée ainsi :
-* Si un peu d'eau coule dans le canal de commande, le barrage s'ouvre à moitié
+La fonction peut être imaginée ainsi :
+* S'il y a un peu d'eau dans le canal de commande, le barrage s'ouvre à moitié
 </left>
 <right>
 [picture:837:e_transistor_wehr_halb_offen:Canal de commande ouvre le barrage à moitié]
@@ -25,8 +25,8 @@ La fonction peut être imaginée ainsi :
 
 ## De la diode au transistor
 <left>
-La fonction peut être imaginée ainsi :
-* Si plus d'eau coule dans le canal de commande, le barrage est complètement ouvert
+La fonction peut être imaginée ainsi :
+* S'il y a plus d'eau dans le canal de commande, le barrage est complètement ouvert
 </left>
 <right>
 [picture:836:e_transistor_wehr_geoeffnet:Canal de commande ouvre complètement le barrage]
@@ -42,14 +42,14 @@ La fonction peut être imaginée ainsi :
 
 ---
 
-### Transistor bipolaire et symbole schématique
+### Transistor bipolaire et symbole
 
 <left>
-Mnémonique pour PNP $\rightarrow$ Pointe Vers la Plaque
+Mnémonique pour PNP $\rightarrow$ Pointe vers la Plaque
 </left>
 <right>
-[picture:374:e_schaltbild_npn_transistor:Symbole schématique d'un transistor NPN]
-[picture:375:e_schaltbild_pnp_transistor:Symbole schématique d'un transistor PNP]
+[picture:374:e_schaltbild_npn_transistor:Symbole de transistor NPN]
+[picture:375:e_schaltbild_pnp_transistor:Symbole de transistor PNP]
 </right>
 
 ---
@@ -70,8 +70,8 @@ Mnémonique pour PNP $\rightarrow$ Pointe Vers la Plaque
 
 ---
 
-### Interrupteur ou amplificateur ?
-* La commande peut être réglée de sorte que le transistor bloque ou conduise complètement, on parle alors d'un transistor de commutation.
+### Interrupteur ou amplificateur ?
+* La commande peut être réglée de sorte que le transistor bloque ou soit complètement saturé, on parle alors d'un transistor de commutation.
 * La commande peut être réglée de sorte que le transistor soit commandé de manière continue, on parle alors d'un amplificateur.
 
 ---
@@ -84,12 +84,12 @@ Mnémonique pour PNP $\rightarrow$ Pointe Vers la Plaque
 ---
 
 ## Tension de commande et sa polarité
-Selon le type de transistor bipolaire, on a différentes polarités.
+Selon le type de transistor bipolaire, différentes polarités s'appliquent.
 
-* Pour un transistor NPN, une tension de commande positive est nécessaire pour le faire conduire.
-* Pour un transistor PNP, une tension de commande négative est nécessaire pour le faire conduire.
+* Pour un transistor NPN, une tension de commande positive est nécessaire pour la saturation.
+* Pour un transistor PNP, une tension de commande négative est nécessaire pour la saturation.
 
-La tension de commande est, comme pour une diode au silicium, d'environ $\qty{0,6}{\volt}$.
+La tension de commande est d'environ $\qty{0,6}{\volt}$, comme pour une diode au silicium.
 
 ---
 
@@ -97,7 +97,7 @@ La tension de commande est, comme pour une diode au silicium, d'environ $\qty{0,
 
 ---
 
-Comme, outre le courant de collecteur, le courant de base traverse également le transistor, c'est par la borne d'émetteur que le courant le plus élevé circule.
+Comme, outre le courant de collecteur, le courant de base circule également à travers le transistor, c'est par la borne d'émetteur que circule le courant le plus important.
 
 ---
 
@@ -105,9 +105,9 @@ Comme, outre le courant de collecteur, le courant de base traverse également le
 
 --- style="font-size: smaller;"
 
-### Quand le transistor NPN conduit-il ?
-La tension base-émetteur est-elle suffisante et présente-t-elle un potentiel positif ?
-Il faut ici faire attention aux signes et réfléchir différemment pour les signes négatifs, exemples :
+###  Quand un transistor NPN conduit-il ?
+La tension base-émetteur est-elle suffisante et présente-t-elle un potentiel positif ?
+Il faut ici faire attention aux signes et réfléchir différemment en cas de signes négatifs, exemples :
 
 * Base $\qty{+2}{\volt}$ et Émetteur $\qty{+1,4}{\volt} \rightarrow$ La tension base-émetteur est positive et vaut $\qty{+0,6}{\volt}$
 * Base $\qty{-5,6}{\volt}$ et Émetteur $\qty{-6,2}{\volt} \rightarrow$ La tension base-émetteur est positive et vaut $\qty{+0,6}{\volt}$
@@ -128,9 +128,9 @@ $U_{ BE } = U_{ B } - U_{ E }$
 
 --- style="font-size: smaller;"
 
-### Quand le transistor PNP conduit-il ?
-La tension base-émetteur est-elle suffisante et présente-t-elle un potentiel négatif ?
-Il faut ici faire attention aux signes et réfléchir différemment pour les signes négatifs, exemples :
+### Quand un transistor PNP conduit-il ?
+La tension base-émetteur est-elle suffisante et présente-t-elle un potentiel négatif ?
+Il faut ici faire attention aux signes et réfléchir différemment en cas de signes négatifs, exemples :
 
 * Base $\qty{+5,6}{\volt}$ et Émetteur $\qty{+6,2}{\volt} \rightarrow$ La tension base-émetteur est négative et vaut $\qty{-0,6}{\volt}$
 * Base $\qty{-2}{\volt}$ et Émetteur $\qty{-1,4}{\volt} \rightarrow$ La tension base-émetteur est négative et vaut $\qty{-0,6}{\volt}$
@@ -152,7 +152,7 @@ $U_{ BE } = U_{ B } - U_{ E }$
 ---
 
 ## Types de transistors
-Les transistors traités jusqu'à présent sont appelés *transistors bipolaires*. Ils sont le type de transistors qui, dans les années 50, ont déclenché une révolution technique et ont remplacé le tube électronique. Contrairement aux transistors bipolaires commandés en courant, les *transistors à effet de champ (FET)* sont commandés en tension, donc aucun courant de commande n'y pénètre. Nous les étudierons plus en détail dans le cours HB3.
+Les transistors traités jusqu'à présent sont appelés *transistors bipolaires*. Ils sont le type de transistors qui, dans les années 50, ont déclenché une révolution technique et ont remplacé le tube électronique. Contrairement aux transistors bipolaires commandés en courant, les *transistors à effet de champ (FET)* sont commandés en tension, donc aucun courant de commande n'y pénètre. Nous les étudierons plus en détail dans le cours HB9 dans la section *Transistor II*.
 
 ---
 

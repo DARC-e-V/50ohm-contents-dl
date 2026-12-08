@@ -1,6 +1,6 @@
 <left>
-* Grâce au préfixe, on peut identifier le pays d’origine d’un partenaire radio
-* Les pays en bleu apparaissent dans le catalogue de questions
+* Le préfixe permet de savoir de quel pays vient un correspondant radio
+* Les pays marqués en bleu apparaissent dans le catalogue de questions
 </left>
 <right>
 [picture:656:n_internationale_landeskenner_eu:Préfixes nationaux en Europe]
@@ -10,116 +10,130 @@
 
 ## Sources pour les préfixes nationaux
 
-* Listes de préfixes nationaux de l’UIT
+* Listes de préfixes nationaux de l'UIT
 * Manuels de radioamateur
 * Internet
-* Diverses listes d’indicatifs
+* diverses listes d'indicatifs
 
 <note>
-Certains préfixes disposent d’astuces mnémotechniques pour faciliter leur mémorisation.
+Pour certains préfixes, il existe des moyens mnémotechniques pour faciliter la mémorisation
 </note>
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 
-| l: Préfixe | l: Astuce mnémotechnique | X: Pays |
-| *CT* | CosTa (côte) | Portugal |
+| l: Préfixe national | l: Moyen mnémotechnique | X: Pays |
+| *CT* | CosTa (Côte) | Portugal |
 | *DA-DR* | | Allemagne |
-| *EA* | EspaniA | Espagne |
+| *EA* | EspagnA | Espagne |
 | EI | | Irlande |
 | *EM* | | Ukraine |
 | ES | | Estonie |
 | EU | | Biélorussie |
-| F | | France |
-| G | | Royaume-Uni |
-[table:n_europaeische_landeskenner_eselsbruecken_1:Préfixes nationaux européens et astuces mnémotechniques]
+| F | France | France |
+| G | Grande-Bretagne | Royaume-Uni |
+[table:n_europaeische_landeskenner_eselsbruecken_1:Préfixes nationaux européens et moyens mnémotechniques]
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 
-| l: Préfixe | l: Astuce mnémotechnique | X: Pays |
-| HBØ | Hautes montagnes (petit) | Liechtenstein |
-| HB9 | Hautes montagnes (grand) | Suisse |
-| HV | Haut et Vénérable | Vatican |
+| l: Préfixe national | l: Moyen mnémotechnique | X: Pays |
+| HBØ | Hautes Montagnes (petit) | Liechtenstein |
+| HB9 | Hautes Montagnes (grand) | Suisse |
+| HV | Saint-Père | Vatican |
 | I | | Italie |
-| LA | LAbre (à gauche) | Norvège |
+| LA | LAchse (Aile Gauche) | Norvège |
 | LX | | Luxembourg |
 | LZ | | Bulgarie |
 | OE | OEsterreich | Autriche |
-| OH | Haut et Haut | Finlande |
-[table:n_europaeische_landeskenner_eselsbruecken_2:Préfixes nationaux européens et astuces mnémotechniques]
+| OH | Oben Hinten (En haut à l'arrière) | Finlande |
+[table:n_europaeische_landeskenner_eselsbruecken_2:Préfixes nationaux européens et moyens mnémotechniques]
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 
-| l: Préfixe | l: Astuce mnémotechnique | X: Pays |
+| l: Préfixe national | l: Moyen mnémotechnique | X: Pays |
 | OK | | République tchèque |
 | OM | | Slovaquie |
 | ON | | Belgique |
-| *OZ* | Pointe supérieure | Danemark |
+| *OZ* | Bout Supérieur (pointe supérieure) | Danemark |
 | PA | | Pays-Bas |
 | S5 | | Slovénie |
-| *SM* | Meubles suédois | Suède |
+| *SM* | Meubles Suédois | Suède |
 | *SP* | Super Pologne | Pologne |
 | SV | | Grèce |
-[table:n_europaeische_landeskenner_eselsbruecken_3:Préfixes nationaux européens et astuces mnémotechniques]
+[table:n_europaeische_landeskenner_eselsbruecken_3:Préfixes nationaux européens et moyens mnémotechniques]
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 
-| l: Préfixe | l: Astuce mnémotechnique | X: Pays |
-| *BY* | payé en Yuan | Chine |
+| l: Préfixe national | l: Moyen mnémotechnique | X: Pays |
+| *BY* | paie en Yuan | Chine |
 | CE | | Chili |
 | DS-DT | | Corée du Sud |
 | DU-DZ | | Philippines |
 | EK | | Arménie |
 | *JA* | JApon | Japon |
-| *K*, *W*, N, AA-AL | Personne ne veut aller en Amérique | États-Unis |
-| LU | Bas et à gauche | Argentine |
-[table:n_internationale_landeskenner_eselsbruecken_1:Autres préfixes nationaux et astuces mnémotechniques]
+| *K*, *W*, N, AA-AL | Personne Ne Veut Aller en Amérique | États-Unis |
+| LU | Links Unten (En bas à gauche) | Argentine |
+[table:n_internationale_landeskenner_eselsbruecken_1:Autres préfixes nationaux et moyens mnémotechniques]
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 
-| l: Préfixe | l: Astuce mnémotechnique | X: Pays |
+| l: Préfixe national | l: Moyen mnémotechnique | X: Pays |
 | *PY* | « Pyranhas » | Brésil |
-| *VE* | Beaucoup d’élans | Canada |
-| VK | Beaucoup de kangourous | Australie |
+| *VE* | VElks (Beaucoup d'élans) | Canada |
+| VK | VKangourous (Beaucoup de kangourous) | Australie |
 | *VU* | | Inde |
 | *XE* | mEXique | Mexique |
-| *ZL* | Terre de Zea | Nouvelle-Zélande |
+| *ZL* | Zéa-Lande (Pays de Zéa) | Nouvelle-Zélande |
 | ZS | | Afrique du Sud |
 | 4X | | Israël |
-[table:n_internationale_landeskenner_eselsbruecken_2:Autres préfixes nationaux et astuces mnémotechniques]
+[table:n_internationale_landeskenner_eselsbruecken_2:Autres préfixes nationaux et moyens mnémotechniques]
 
 ---
 [question:BD301]
 ---
-[question:BD314]
+[question:BD319]
 ---
-[question:BD311]
----
-[question:BD304]
----
-[question:BD307]
----
-[question:BD303]
----
-[question:BD305]
----
-[question:BD306]
----
-[question:BD308]
----
-[question:BD310]
+[question:BD320]
 ---
 [question:BD302]
 ---
-[question:BD312]
+[question:BD321]
 ---
-[question:BD313]
+[question:BD322]
 ---
-[question:BD316]
+[question:BD112]
 ---
-[question:BD318]
+[question:BD113]
 ---
-[question:BD317]
+[question:BD314]
 ---
-[question:BD309]
----
-[question:BD315]
+[question:BD307]
+
+% Sélection et ordre comme sur le site web (HB3YPA). Les questions suivantes sont marquées pour suppression sur le site web et sont désactivées ici :
+% ---
+% [question:BD311]
+% ---
+% [question:BD304]
+% ---
+% [question:BD303]
+% ---
+% [question:BD305]
+% ---
+% [question:BD306]
+% ---
+% [question:BD308]
+% ---
+% [question:BD310]
+% ---
+% [question:BD312]
+% ---
+% [question:BD313]
+% ---
+% [question:BD316]
+% ---
+% [question:BD318]
+% ---
+% [question:BD317]
+% ---
+% [question:BD309]
+% ---
+% [question:BD315]

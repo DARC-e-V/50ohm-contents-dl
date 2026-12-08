@@ -10,7 +10,7 @@
 
 % Ruhezustand
 \draw (-0.8,\H) -- (0,\H);
-\node[above] at (-1.11,1.75) {Ruhezustand};
+\node[above] at (-1.11,1.75) {État de repos};
 
 % Startbit
 \draw (0,\H) -- (0,\L) -- (1,\L);
@@ -30,7 +30,7 @@
   \node[below] at (\x,-0.15) {$d_{\b}$};
 
 % Zeichenbezeichnung
-\node[above] at (3.75,1.75) {Zeichen „Y“ im Baudot Code  1  0  1  0  1 };
+\node[above] at (3.75,1.75) {Caractère « Y » en code Baudot  1  0  1  0  1 };
 
 % Datenklammer
 \draw[
@@ -39,13 +39,13 @@
 ]
 (1,-0.55) -- (6,-0.55)
 node[midway,below=8pt]
-{Datenbits für Baudot „Y“};
+{Bits de données pour Baudot « Y »};
 
 % Start-/Stoppfeile
 \draw[->] (0.5,-1.05) -- (0.5,-0.05);
-\node[below] at (0.74,-1.11) {Startbit};
+\node[below] at (0.74,-1.11) {Bit de départ};
 
 \draw[->] (6.75,-1.05) -- (6.75,1.15);
-\node[below] at (6.75,-1.05) {Stopbit};
+\node[below] at (6.75,-1.05) {Bit d'arrêt};
 
 \end{tikzpicture}

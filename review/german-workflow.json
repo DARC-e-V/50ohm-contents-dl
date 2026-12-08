@@ -1,2285 +1,2665 @@
 {
-  "captured_at": "2026-12-07T17:51:43.551084+00:00",
+  "captured_at": "2026-12-08T08:48:41.099137+00:00",
   "items": [
     {
       "id": "9600_port",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 08:04:44.492405"
+      "updated_at": "2026-07-03 08:04:44.492405",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "N_Ende",
       "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-11-11 16:34:58.973519"
+      "updated_at": "2026-11-11 16:34:58.973519",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "abtasttheorem",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-05 14:53:20.010962"
+      "updated_at": "2026-10-05 14:53:20.010962",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "aequivalente_isotrope_strahlungsleistung_eirp_1",
       "stage": "2W",
       "status": "Freigegeben",
-      "updated_at": "2026-08-15 11:11:11.826907"
+      "updated_at": "2026-08-15 11:11:11.826907",
+      "assignee": "cdp224"
     },
     {
       "id": "aequivalente_isotrope_strahlungsleistung_eirp_2",
       "stage": "2W",
       "status": "Freigegeben",
-      "updated_at": "2026-08-15 11:11:20.240728"
+      "updated_at": "2026-08-15 11:11:20.240728",
+      "assignee": "cdp224"
     },
     {
       "id": "afsk",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.084772"
+      "updated_at": "2026-09-17 14:13:14.084772",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "agc_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:55:01.575661"
+      "updated_at": "2026-07-03 07:55:01.575661",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "agc_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 19:53:45.624786"
+      "updated_at": "2026-10-01 19:53:45.624786",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "akku",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:24:41.837815"
+      "updated_at": "2026-09-30 11:24:41.837815",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "alc",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:56:40.711668"
+      "updated_at": "2026-07-03 07:56:40.711668",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "am",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 17:58:13.230262"
+      "updated_at": "2026-10-01 17:58:13.230262",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "am_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 17:55:47.536910"
+      "updated_at": "2026-10-01 17:55:47.536910",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "amateurfunkbaender",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-12-06 19:54:31.899387"
+      "updated_at": "2026-12-06 19:54:31.899387",
+      "assignee": "HB3YPA"
     },
     {
       "id": "amateurfunkdienst",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-08-11 19:00:18.139735"
+      "updated_at": "2026-08-11 19:00:18.139735",
+      "assignee": "HB3YPA"
     },
     {
       "id": "amateurfunkstelle",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194319"
+      "updated_at": "2026-05-04 20:11:22.194319",
+      "assignee": null
     },
     {
       "id": "amplitude_periode",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 12:41:52.996460"
+      "updated_at": "2026-10-28 12:41:52.996460",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "analog_vs_digital",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 08:02:48.831812"
+      "updated_at": "2026-07-03 08:02:48.831812",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "anschrift",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194320"
+      "updated_at": "2026-05-04 20:11:22.194320",
+      "assignee": null
     },
     {
       "id": "antenne_laenge_resonanz",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-07 14:30:09.464751"
+      "updated_at": "2026-07-07 14:30:09.464751",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "antennen",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:18:17.449098"
+      "updated_at": "2026-09-29 17:18:17.449098",
+      "assignee": "Duuderino"
     },
     {
       "id": "antennen_baurecht_haftung",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-11 21:03:33.188254"
+      "updated_at": "2026-06-11 21:03:33.188254",
+      "assignee": "HB3YPA"
     },
     {
       "id": "antennen_beruehrung_1",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-14 19:27:10.216841"
+      "updated_at": "2026-06-14 19:27:10.216841",
+      "assignee": "HB3YPA"
     },
     {
       "id": "antennen_beruehrung_2",
       "stage": "1W",
       "status": "Katalogteam",
-      "updated_at": "2026-11-10 17:48:58.650420"
+      "updated_at": "2026-11-10 17:48:58.650420",
+      "assignee": "HB3YPA"
     },
     {
       "id": "antennen_energieleitungen",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-14 17:01:17.669732"
+      "updated_at": "2026-06-14 17:01:17.669732",
+      "assignee": "HB3YPA"
     },
     {
       "id": "antennenformen_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-05 17:44:16.094645"
+      "updated_at": "2026-10-05 17:44:16.094645",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "antennenformen_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 13:39:38.924856"
+      "updated_at": "2026-10-21 13:39:38.924856",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "antennengewinn",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 11:49:18.668003"
+      "updated_at": "2026-10-28 11:49:18.668003",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "anti_alias_rekonstruktionsfilter",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-05 14:57:19.469594"
+      "updated_at": "2026-10-05 14:57:19.469594",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "anzeige_ortsfester_amateurfunkanlagen",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194324"
+      "updated_at": "2026-05-04 20:11:22.194324",
+      "assignee": null
     },
     {
       "id": "ardf",
       "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-12-03 15:00:26.608388"
+      "updated_at": "2026-12-03 15:00:26.608388",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "ask_fsk_afsk",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 15:52:59.813279"
+      "updated_at": "2026-10-04 15:52:59.813279",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "aufbau_empfaenger",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:53:27.805703"
+      "updated_at": "2026-07-03 07:53:27.805703",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "aufbau_sender",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 11:21:55.780520"
+      "updated_at": "2026-10-28 11:21:55.780520",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "aurora_1",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:13:12.041433"
+      "updated_at": "2026-09-29 17:13:12.041433",
+      "assignee": "Duuderino"
     },
     {
       "id": "aurora_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 11:31:07.559245"
+      "updated_at": "2026-09-29 11:31:07.559245",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "ausbildungsfunk",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-09-13 08:36:19.337457"
+      "updated_at": "2026-09-13 08:36:19.337457",
+      "assignee": "HB3YPA"
     },
     {
       "id": "ausbildungsrufzeichen",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-09-13 08:36:35.496230"
+      "updated_at": "2026-09-13 08:36:35.496230",
+      "assignee": "HB3YPA"
     },
     {
       "id": "ausgangsleistung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-12 14:21:09.320614"
+      "updated_at": "2026-08-12 14:21:09.320614",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "automatische_empfangsberichte",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 08:23:54.778949"
+      "updated_at": "2026-07-03 08:23:54.778949",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "baken",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-04 10:26:03.538614"
+      "updated_at": "2026-09-04 10:26:03.538614",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "bandbreite",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-30 08:32:33.532443"
+      "updated_at": "2026-11-30 08:32:33.532443",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "bandbreite_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-30 08:32:50.018371"
+      "updated_at": "2026-11-30 08:32:50.018371",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "bandreite_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-30 08:32:56.107095"
+      "updated_at": "2026-11-30 08:32:56.107095",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "batterien_und_akkus",
       "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-12-07 15:45:56.262739"
+      "updated_at": "2026-12-07 15:45:56.262739",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "bauelemente",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-29 15:11:38.523390"
+      "updated_at": "2026-07-29 15:11:38.523390",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "begrenzerverstaerker",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 19:00:45.536276"
+      "updated_at": "2026-10-01 19:00:45.536276",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "besondere_anlaesse",
       "stage": "2W",
       "status": "Katalogteam",
-      "updated_at": "2026-08-29 21:07:31.363065"
+      "updated_at": "2026-08-29 21:07:31.363065",
+      "assignee": "pepe-hb9evt"
     },
     {
       "id": "betriebliche_abkuerzungen",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194331"
+      "updated_at": "2026-05-04 20:11:22.194331",
+      "assignee": null
     },
     {
       "id": "betriebsabwicklung",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-08-04 20:06:24.480322"
+      "updated_at": "2026-08-04 20:06:24.480322",
+      "assignee": "HB3YPA"
     },
     {
       "id": "bfo_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:54:34.047034"
+      "updated_at": "2026-07-03 07:54:34.047034",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "bfo_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 18:58:29.117615"
+      "updated_at": "2026-10-01 18:58:29.117615",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "binaer",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 08:03:03.630213"
+      "updated_at": "2026-07-03 08:03:03.630213",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "blitzerdung",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-23 19:32:04.702799"
+      "updated_at": "2026-06-23 19:32:04.702799",
+      "assignee": "HB3YPA"
     },
     {
       "id": "blitzschutz",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-23 19:32:09.178604"
+      "updated_at": "2026-06-23 19:32:09.178604",
+      "assignee": "HB3YPA"
     },
     {
       "id": "bodenwelle",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:14:23.596902"
+      "updated_at": "2026-09-29 17:14:23.596902",
+      "assignee": "Duuderino"
     },
     {
       "id": "brueckengleichrichter",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:26:57.270371"
+      "updated_at": "2026-09-30 11:26:57.270371",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "brueckenschaltung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:22:23.620986"
+      "updated_at": "2026-09-30 11:22:23.620986",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "buchstabiertafel",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-08-04 19:57:32.935325"
+      "updated_at": "2026-08-04 19:57:32.935325",
+      "assignee": "HB3YPA"
     },
     {
       "id": "computersteuerung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 08:03:48.044521"
+      "updated_at": "2026-07-03 08:03:48.044521",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "contest",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-25 10:02:29.741196"
+      "updated_at": "2026-11-25 10:02:29.741196",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "dac_adc",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-12 12:10:49.909238"
+      "updated_at": "2026-11-12 12:10:49.909238",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "daempfungsglieder",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 19:50:24.719420"
+      "updated_at": "2026-10-01 19:50:24.719420",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "datenuebertragungsrate",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-20 08:43:07.316234"
+      "updated_at": "2026-11-20 08:43:07.316234",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "demodulator",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 20:40:36.118501"
+      "updated_at": "2026-10-01 20:40:36.118501",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "detektorempfänger",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-12 12:21:56.575021"
+      "updated_at": "2026-11-12 12:21:56.575021",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "dezibel_1",
       "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-12-06 14:24:26.146689"
+      "updated_at": "2026-12-06 14:24:26.146689",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "dezibel_2",
       "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-12-06 14:24:34.722760"
+      "updated_at": "2026-12-06 14:24:34.722760",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "digimod_uebersteuerung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 08:23:25.754870"
+      "updated_at": "2026-07-03 08:23:25.754870",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "digimode_ssb",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-20 08:46:50.004996"
+      "updated_at": "2026-11-20 08:46:50.004996",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "digital_iq",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 07:27:06.279326"
+      "updated_at": "2026-10-21 07:27:06.279326",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "digital_voice",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-12 12:31:35.610910"
+      "updated_at": "2026-11-12 12:31:35.610910",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "digitale_filter",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-22 08:28:28.756608"
+      "updated_at": "2026-10-22 08:28:28.756608",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "digitale_signalverarbeitung_einleitung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-05 14:17:21.988204"
+      "updated_at": "2026-10-05 14:17:21.988204",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "diode_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 17:10:56.130227"
+      "updated_at": "2026-10-21 17:10:56.130227",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "diode_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:18:49.087873"
+      "updated_at": "2026-09-30 11:18:49.087873",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "dipol",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:18:22.525075"
+      "updated_at": "2026-09-29 17:18:22.525075",
+      "assignee": "Duuderino"
     },
     {
       "id": "doppelueberlagerungsempfaenger_doppelsuper",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-29 08:31:08.141128"
+      "updated_at": "2026-10-29 08:31:08.141128",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "dummy_load_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 14:29:50.687142"
+      "updated_at": "2026-10-28 14:29:50.687142",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "dummy_load_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 10:36:37.908817"
+      "updated_at": "2026-10-04 10:36:37.908817",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "dx",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-12-06 20:21:44.419955"
+      "updated_at": "2026-12-06 20:21:44.419955",
+      "assignee": "HB3YPA"
     },
     {
       "id": "dynamik_compressor_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 18:28:10.581369"
+      "updated_at": "2026-10-01 18:28:10.581369",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "dynamik_kompressor_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:52:45.114659"
+      "updated_at": "2026-07-03 07:52:45.114659",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "e_feld",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-26 20:32:55.635487"
+      "updated_at": "2026-10-26 20:32:55.635487",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "effektive_strahlungsleistung_erp_1",
       "stage": "2W",
       "status": "Freigegeben",
-      "updated_at": "2026-08-15 11:11:03.372499"
+      "updated_at": "2026-08-15 11:11:03.372499",
+      "assignee": "cdp224"
     },
     {
       "id": "effektive_strahlungsleistung_erp_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-04 11:13:02.652967"
+      "updated_at": "2026-11-04 11:13:02.652967",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "einbau_kfz",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 17:19:03.811994"
+      "updated_at": "2026-10-21 17:19:03.811994",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "elektrische_geaete_oeffnen_1",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-14 17:02:44.948353"
+      "updated_at": "2026-06-14 17:02:44.948353",
+      "assignee": "HB3YPA"
     },
     {
       "id": "elektrische_geaete_oeffnen_2",
       "stage": "1W",
       "status": "Katalogteam",
-      "updated_at": "2026-11-10 17:48:28.444708"
+      "updated_at": "2026-11-10 17:48:28.444708",
+      "assignee": "HB3YPA"
     },
     {
       "id": "elektrische_verlaengerung_verkuerzung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 08:01:46.642817"
+      "updated_at": "2026-10-21 08:01:46.642817",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "elektromagnetische_vertraeglichkeit",
       "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-12-01 09:34:32.244071"
+      "updated_at": "2026-12-01 09:34:32.244071",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "em_feld",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:16:29.255153"
+      "updated_at": "2026-09-29 17:16:29.255153",
+      "assignee": "Duuderino"
     },
     {
       "id": "emitterschaltung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 15:20:47.375606"
+      "updated_at": "2026-10-01 15:20:47.375606",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "empfangsstoerungen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-20 19:10:41.887172"
+      "updated_at": "2026-11-20 19:10:41.887172",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "endgespeiste_antennen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 12:06:27.494046"
+      "updated_at": "2026-10-28 12:06:27.494046",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "erste_schritte",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-08-06 13:54:08.692940"
+      "updated_at": "2026-08-06 13:54:08.692940",
+      "assignee": "HB3YPA"
     },
     {
       "id": "experimentelle_studien",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-09-17 14:13:14.084776"
+      "updated_at": "2026-09-17 14:13:14.084776",
+      "assignee": "cdp224"
     },
     {
       "id": "exterritoriale_stationen",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-09-17 14:13:14.084777"
+      "updated_at": "2026-09-17 14:13:14.084777",
+      "assignee": "cdp224"
     },
     {
       "id": "fading",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:14:02.567036"
+      "updated_at": "2026-09-29 17:14:02.567036",
+      "assignee": "Duuderino"
     },
     {
       "id": "fehlererkennung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 17:37:08.027610"
+      "updated_at": "2026-10-04 17:37:08.027610",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "fehlerkorrektur",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 18:07:53.269677"
+      "updated_at": "2026-10-04 18:07:53.269677",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "fernbediente_automatische_stationen",
       "stage": "2W",
       "status": "Katalogteam",
-      "updated_at": "2026-08-30 14:37:04.911634"
+      "updated_at": "2026-08-30 14:37:04.911634",
+      "assignee": "cdp224"
     },
     {
       "id": "fernmeldegeheimnis_abhoerverbot",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-09-18 07:21:43.754023"
+      "updated_at": "2026-09-18 07:21:43.754023",
+      "assignee": "HB3YPA"
     },
     {
       "id": "fernspeiseweiche",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 19:28:29.396728"
+      "updated_at": "2026-10-01 19:28:29.396728",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "fm",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:35:14.324281"
+      "updated_at": "2026-07-03 07:35:14.324281",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "fm_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-12 12:41:27.177727"
+      "updated_at": "2026-11-12 12:41:27.177727",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "fm_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-12-07 17:23:10.558854"
+      "updated_at": "2026-12-07 17:23:10.558854",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "formeln_umstellen",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-12-06 19:54:53.054852"
+      "updated_at": "2026-12-06 19:54:53.054852",
+      "assignee": "HB3YPA"
     },
     {
       "id": "fourier_transformation",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-05 15:02:46.389677"
+      "updated_at": "2026-10-05 15:02:46.389677",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "frequenz",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 20:24:07.181614"
+      "updated_at": "2026-09-30 20:24:07.181614",
+      "assignee": "HB3YPA"
     },
     {
       "id": "frequenzgenauigkeit",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-23 09:07:00.829118"
+      "updated_at": "2026-10-23 09:07:00.829118",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "frequenzmessung_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:56:06.065570"
+      "updated_at": "2026-07-03 07:56:06.065570",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "frequenzmessung_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 20:42:55.512659"
+      "updated_at": "2026-10-01 20:42:55.512659",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "frequenzspektrum",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-12-06 19:54:22.564405"
+      "updated_at": "2026-12-06 19:54:22.564405",
+      "assignee": "HB3YPA"
     },
     {
       "id": "frequenzvervielfacher_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-10 10:58:19.884441"
+      "updated_at": "2026-07-10 10:58:19.884441",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "frequenzvervielfacher_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 14:50:41.916298"
+      "updated_at": "2026-10-01 14:50:41.916298",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "frequenzzuteilung",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-10-01 18:09:46.903839"
+      "updated_at": "2026-10-01 18:09:46.903839",
+      "assignee": "HB3YPA"
     },
     {
       "id": "funkamateur",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194358"
+      "updated_at": "2026-05-04 20:11:22.194358",
+      "assignee": null
     },
     {
       "id": "funken_im_ausland",
       "stage": "1A",
       "status": "Katalogteam",
-      "updated_at": "2026-10-01 19:16:22.741238"
+      "updated_at": "2026-10-01 19:16:22.741238",
+      "assignee": null
     },
     {
       "id": "funkfernschreiben",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-20 09:06:37.355774"
+      "updated_at": "2026-11-20 09:06:37.355774",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "funkhorizont",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:12:56.193338"
+      "updated_at": "2026-09-29 17:12:56.193338",
+      "assignee": "Duuderino"
     },
     {
       "id": "funkwellen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-05 12:55:03.236086"
+      "updated_at": "2026-08-05 12:55:03.236086",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "fusspunktimpedanz_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-07 14:34:02.797137"
+      "updated_at": "2026-07-07 14:34:02.797137",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "fusspunktimpedanz_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 08:00:32.978730"
+      "updated_at": "2026-10-21 08:00:32.978730",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "gebuehren_beitraege",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194360"
+      "updated_at": "2026-05-04 20:11:22.194360",
+      "assignee": null
     },
     {
       "id": "gefahren",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-30 14:50:18.677471"
+      "updated_at": "2026-08-30 14:50:18.677471",
+      "assignee": "HB3YPA"
     },
     {
       "id": "gesetze_vorschriften",
       "stage": "1A",
       "status": "Katalogteam",
-      "updated_at": "2026-08-11 18:02:40.378840"
+      "updated_at": "2026-08-11 18:02:40.378840",
+      "assignee": "HB3YPA"
     },
     {
       "id": "gewerblich",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-08-07 08:11:40.872913"
+      "updated_at": "2026-08-07 08:11:40.872913",
+      "assignee": "HB3YPA"
     },
     {
       "id": "gleich_und_wechselspannung",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:10:53.614272"
+      "updated_at": "2026-09-29 17:10:53.614272",
+      "assignee": "Duuderino"
     },
     {
       "id": "gleichrichter_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.084779"
+      "updated_at": "2026-09-17 14:13:14.084779",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "gleichrichter_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 21:15:01.063697"
+      "updated_at": "2026-10-21 21:15:01.063697",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "greyline",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:14:40.602204"
+      "updated_at": "2026-09-29 17:14:40.602204",
+      "assignee": "Duuderino"
     },
     {
       "id": "h_feld",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-27 08:02:18.776156"
+      "updated_at": "2026-10-27 08:02:18.776156",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "halbleiter",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 08:12:51.731420"
+      "updated_at": "2026-09-30 08:12:51.731420",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "halbleiter_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:18:11.472918"
+      "updated_at": "2026-09-30 11:18:11.472918",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "halbwertsbreite",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 08:06:14.172337"
+      "updated_at": "2026-10-21 08:06:14.172337",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "iaru_bandplan",
       "stage": "1W",
       "status": "Katalogteam",
-      "updated_at": "2026-08-04 19:41:12.072612"
+      "updated_at": "2026-08-04 19:41:12.072612",
+      "assignee": "pepe-hb9evt"
     },
     {
       "id": "iaru_bandplan_2m",
       "stage": "1W",
       "status": "Katalogteam",
-      "updated_at": "2026-08-04 19:41:04.609517"
+      "updated_at": "2026-08-04 19:41:04.609517",
+      "assignee": "pepe-hb9evt"
     },
     {
       "id": "iaru_bandplan_70cm",
       "stage": "1W",
       "status": "Katalogteam",
-      "updated_at": "2026-08-04 19:41:20.819275"
+      "updated_at": "2026-08-04 19:41:20.819275",
+      "assignee": "pepe-hb9evt"
     },
     {
       "id": "impedanztransformation",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 09:48:41.051306"
+      "updated_at": "2026-10-21 09:48:41.051306",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "innenwiderstand",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 20:50:42.417559"
+      "updated_at": "2026-10-01 20:50:42.417559",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "integrierte_schaltkreise",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 14:36:13.843040"
+      "updated_at": "2026-10-01 14:36:13.843040",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "intermodulation_kreuzmodulation",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-24 20:15:21.803471"
+      "updated_at": "2026-11-24 20:15:21.803471",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "internationale_landeskenner",
       "stage": "1W",
       "status": "Katalogteam",
-      "updated_at": "2026-09-30 20:39:29.511748"
+      "updated_at": "2026-09-30 20:39:29.511748",
+      "assignee": "HB3YPA"
     },
     {
       "id": "ionosphaere",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:13:35.696754"
+      "updated_at": "2026-09-29 17:13:35.696754",
+      "assignee": "Duuderino"
     },
     {
       "id": "ionosphaere_2",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:13:41.576785"
+      "updated_at": "2026-09-29 17:13:41.576785",
+      "assignee": "Duuderino"
     },
     {
       "id": "ionosphaere_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 11:31:27.975255"
+      "updated_at": "2026-09-29 11:31:27.975255",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "iq_verfahren",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-05 15:32:27.966391"
+      "updated_at": "2026-10-05 15:32:27.966391",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "itu_regionen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 20:49:14.807240"
+      "updated_at": "2026-09-30 20:49:14.807240",
+      "assignee": "HB3YPA"
     },
     {
       "id": "kabeldaempfung_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086380"
+      "updated_at": "2026-09-17 14:13:14.086380",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "kabeldaempfung_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 08:43:52.287245"
+      "updated_at": "2026-10-21 08:43:52.287245",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "kanalcodierung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 17:34:52.445588"
+      "updated_at": "2026-10-04 17:34:52.445588",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "klubstationen",
       "stage": "2W",
       "status": "Katalogteam",
-      "updated_at": "2026-08-29 21:06:18.505928"
+      "updated_at": "2026-08-29 21:06:18.505928",
+      "assignee": "cdp224"
     },
     {
       "id": "koaxsteckverbinder",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086382"
+      "updated_at": "2026-09-17 14:13:14.086382",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "kollektorschaltung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 15:17:38.682224"
+      "updated_at": "2026-10-01 15:17:38.682224",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "kondensator_1",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-29 08:07:56.640873"
+      "updated_at": "2026-10-29 08:07:56.640873",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "kondensator_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:15:34.779681"
+      "updated_at": "2026-09-30 11:15:34.779681",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "ladung_energie",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 08:14:17.008557"
+      "updated_at": "2026-09-30 08:14:17.008557",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "langer_kurzer_weg_1",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 20:46:21.879244"
+      "updated_at": "2026-09-29 20:46:21.879244",
+      "assignee": "HB3YPA"
     },
     {
       "id": "langer_kurzer_weg_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 11:32:17.937936"
+      "updated_at": "2026-09-29 11:32:17.937936",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "latenz",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-05 15:37:25.742537"
+      "updated_at": "2026-10-05 15:37:25.742537",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "lecherleitung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 13:43:49.447038"
+      "updated_at": "2026-10-21 13:43:49.447038",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "leistung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 12:32:42.759888"
+      "updated_at": "2026-10-28 12:32:42.759888",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "leistung_2",
       "stage": "2W",
       "status": "Freigegeben",
-      "updated_at": "2026-10-12 14:45:58.278298"
+      "updated_at": "2026-10-12 14:45:58.278298",
+      "assignee": "HB3YPA"
     },
     {
       "id": "leistungsvertaerker",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-02 09:29:11.202565"
+      "updated_at": "2026-10-02 09:29:11.202565",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "leiter_nichtleiter",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-05 10:52:43.016508"
+      "updated_at": "2026-08-05 10:52:43.016508",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "leiterwiderstand",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 08:12:30.677655"
+      "updated_at": "2026-09-30 08:12:30.677655",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "leitung_phasenverschiebung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 09:39:18.705381"
+      "updated_at": "2026-10-21 09:39:18.705381",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "linkstrecken",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 17:07:11.242387"
+      "updated_at": "2026-10-21 17:07:11.242387",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "locator",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194381"
+      "updated_at": "2026-05-04 20:11:22.194381",
+      "assignee": null
     },
     {
       "id": "logbuch",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-28 10:32:51.508588"
+      "updated_at": "2026-11-28 10:32:51.508588",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "low_noise_block",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 19:29:09.902693"
+      "updated_at": "2026-10-01 19:29:09.902693",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "mantelwellen_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086384"
+      "updated_at": "2026-09-17 14:13:14.086384",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "mantelwellen_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 09:49:54.493516"
+      "updated_at": "2026-10-21 09:49:54.493516",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "mapping",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 16:18:17.537171"
+      "updated_at": "2026-10-04 16:18:17.537171",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "mehrwegeausbreitung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 11:30:59.637831"
+      "updated_at": "2026-09-29 11:30:59.637831",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "mischer",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-24 20:48:44.038122"
+      "updated_at": "2026-11-24 20:48:44.038122",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "mischer_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-23 19:07:32.120083"
+      "updated_at": "2026-11-23 19:07:32.120083",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "modulationsarten",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-24 20:50:14.471017"
+      "updated_at": "2026-11-24 20:50:14.471017",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "modulatoren",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-24 20:55:31.101943"
+      "updated_at": "2026-11-24 20:55:31.101943",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "moegel_dellinger_effekt",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:14:48.409357"
+      "updated_at": "2026-09-29 17:14:48.409357",
+      "assignee": "Duuderino"
     },
     {
       "id": "morsetelegrafie",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-23 09:26:50.428018"
+      "updated_at": "2026-11-23 09:26:50.428018",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "muf_luf_1",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:14:16.868072"
+      "updated_at": "2026-09-29 17:14:16.868072",
+      "assignee": "Duuderino"
     },
     {
       "id": "muf_luf_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 12:36:41.942769"
+      "updated_at": "2026-10-28 12:36:41.942769",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "n_blitzschutz",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-23 19:31:59.332655"
+      "updated_at": "2026-06-23 19:31:59.332655",
+      "assignee": "HB3YPA"
     },
     {
       "id": "naeherungsformel_1",
       "stage": "2W",
       "status": "Freigegeben",
-      "updated_at": "2026-08-15 11:11:35.112777"
+      "updated_at": "2026-08-15 11:11:35.112777",
+      "assignee": "cdp224"
     },
     {
       "id": "naeherungsformel_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 10:15:16.701327"
+      "updated_at": "2026-10-21 10:15:16.701327",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "nahfeld",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-29 09:41:16.372018"
+      "updated_at": "2026-10-29 09:41:16.372018",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "netzgeraet_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-12-07 16:17:51.045992"
+      "updated_at": "2026-12-07 16:17:51.045992",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "nicht_sinus_signale",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-02 09:17:08.117419"
+      "updated_at": "2026-10-02 09:17:08.117419",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "noise_reduction",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:55:52.965340"
+      "updated_at": "2026-07-03 07:55:52.965340",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "notchfilter",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:55:43.963073"
+      "updated_at": "2026-07-03 07:55:43.963073",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "notfunk",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-28 11:13:08.814924"
+      "updated_at": "2026-11-28 11:13:08.814924",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "nur_mit_afu_stellen",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-08-07 08:11:35.607272"
+      "updated_at": "2026-08-07 08:11:35.607272",
+      "assignee": "HB3YPA"
     },
     {
       "id": "nvis",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-22 14:26:41.196308"
+      "updated_at": "2026-10-22 14:26:41.196308",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "ofdm",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 07:25:25.802356"
+      "updated_at": "2026-10-21 07:25:25.802356",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "offene_sprache",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-08-06 13:55:02.266026"
+      "updated_at": "2026-08-06 13:55:02.266026",
+      "assignee": "HB3YPA"
     },
     {
       "id": "offsetspiegel",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 08:05:15.915911"
+      "updated_at": "2026-10-21 08:05:15.915911",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "ohmsches_gesetz",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-05 10:55:55.227707"
+      "updated_at": "2026-08-05 10:55:55.227707",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "oszillator_dds",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 14:49:25.342912"
+      "updated_at": "2026-10-01 14:49:25.342912",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "oszillator_gpsdo",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 14:46:48.752901"
+      "updated_at": "2026-10-01 14:46:48.752901",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "oszillator_pll",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 14:50:03.862429"
+      "updated_at": "2026-10-01 14:50:03.862429",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "oszillator_schaltungen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 14:48:48.937272"
+      "updated_at": "2026-10-01 14:48:48.937272",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "oszillator_spannungsstabilitaet",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 14:47:54.785999"
+      "updated_at": "2026-10-01 14:47:54.785999",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "oszillator_tcxo_ocxo",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 14:46:28.701873"
+      "updated_at": "2026-10-01 14:46:28.701873",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "oszillator_vco",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 14:46:00.853930"
+      "updated_at": "2026-10-01 14:46:00.853930",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "oszillatoren",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-27 12:22:21.754879"
+      "updated_at": "2026-08-27 12:22:21.754879",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "oszilloskop_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 12:43:41.465591"
+      "updated_at": "2026-10-28 12:43:41.465591",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "oszilloskop_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 20:48:31.698567"
+      "updated_at": "2026-10-01 20:48:31.698567",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "paketvermittelte_netzwerke",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-16 18:41:39.436292"
+      "updated_at": "2026-12-07 20:15:57.513602",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "parabolspiegel_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086386"
+      "updated_at": "2026-09-17 14:13:14.086386",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "parasitaere_schwingungen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-02 09:29:41.406960"
+      "updated_at": "2026-10-02 09:29:41.406960",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "parbolspiegel_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 08:04:51.240085"
+      "updated_at": "2026-10-21 08:04:51.240085",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "persoenliche_rufzeichen",
       "stage": "2W",
       "status": "Katalogteam",
-      "updated_at": "2026-08-29 19:05:58.095675"
+      "updated_at": "2026-08-29 19:05:58.095675",
+      "assignee": "pepe-hb9evt"
     },
     {
       "id": "personenschutzabstand",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-08-10 13:13:30.484512"
+      "updated_at": "2026-08-10 13:13:30.484512",
+      "assignee": "cdp224"
     },
     {
       "id": "personenschutzabstand_2",
       "stage": "1W",
       "status": "Freigegeben",
-      "updated_at": "2026-08-14 07:59:10.300756"
+      "updated_at": "2026-08-14 07:59:10.300756",
+      "assignee": "cdp224"
     },
     {
       "id": "personenschutzabstand_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-29 09:43:16.129480"
+      "updated_at": "2026-10-29 09:43:16.129480",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "personenschutzabstand_grenzwerte",
       "stage": "1W",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086388"
+      "updated_at": "2026-09-17 14:13:14.086388",
+      "assignee": "cdp224"
     },
     {
       "id": "personenschutzabstand_richtantennen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-22 14:33:28.933252"
+      "updated_at": "2026-10-22 14:33:28.933252",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "phase",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 11:27:02.063165"
+      "updated_at": "2026-10-28 11:27:02.063165",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "photovoltaik",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 12:28:38.824251"
+      "updated_at": "2026-09-30 12:28:38.824251",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "physikalische_stromrichtung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 08:07:07.509421"
+      "updated_at": "2026-09-30 08:07:07.509421",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "pileup",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-25 09:44:20.986416"
+      "updated_at": "2026-11-25 09:44:20.986416",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "pm",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 18:17:04.170085"
+      "updated_at": "2026-10-01 18:17:04.170085",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "polarisation",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-29 15:31:29.023226"
+      "updated_at": "2026-07-29 15:31:29.023226",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "polarisation_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-29 15:33:30.007357"
+      "updated_at": "2026-07-29 15:33:30.007357",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "polarisation_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-05 17:15:43.378560"
+      "updated_at": "2026-10-05 17:15:43.378560",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "polarmodulation",
-      "stage": "1F",
+      "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 18:22:19.563777"
+      "updated_at": "2026-12-07 21:21:24.827365",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "primaerer_sekundaerer_funkdienst",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-09-13 17:18:37.620164"
+      "updated_at": "2026-09-13 17:18:37.620164",
+      "assignee": "HB3YPA"
     },
     {
       "id": "psk",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 16:25:17.510239"
+      "updated_at": "2026-10-04 16:25:17.510239",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "q_schluessel",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194407"
+      "updated_at": "2026-05-04 20:11:22.194407",
+      "assignee": null
     },
     {
       "id": "qam",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 16:31:45.908909"
+      "updated_at": "2026-10-04 16:31:45.908909",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "qsl_karten",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-28 12:49:06.274791"
+      "updated_at": "2026-11-28 12:49:06.274791",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "quellencodierung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 17:28:40.967570"
+      "updated_at": "2026-10-04 17:28:40.967570",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "rauch_und_morsezeichen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:28:19.048936"
+      "updated_at": "2026-07-03 07:28:19.048936",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "rauschen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 20:31:05.579096"
+      "updated_at": "2026-10-01 20:31:05.579096",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "recht_zum_selbstbau",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194411"
+      "updated_at": "2026-05-04 20:11:22.194411",
+      "assignee": null
     },
     {
       "id": "reihe_parallel_gemischt",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:23:05.359730"
+      "updated_at": "2026-09-30 11:23:05.359730",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "reihe_parallel_kondensator",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-11 11:50:08.707501"
+      "updated_at": "2026-08-11 11:50:08.707501",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "reihe_parallel_widerstand",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-11 11:37:55.690034"
+      "updated_at": "2026-08-11 11:37:55.690034",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "reihe_parallel_widerstandsnetz_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-11 11:47:42.523343"
+      "updated_at": "2026-08-11 11:47:42.523343",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "reihe_parallel_widerstandsnetz_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:20:56.428637"
+      "updated_at": "2026-09-30 11:20:56.428637",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "reihenschaltung_spule",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:22:38.527746"
+      "updated_at": "2026-09-30 11:22:38.527746",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "relaisfunkstellen",
       "stage": "1W",
       "status": "Katalogteam",
-      "updated_at": "2026-08-30 17:06:08.874078"
+      "updated_at": "2026-08-30 17:06:08.874078",
+      "assignee": "pepe-hb9evt"
     },
     {
       "id": "remote_station",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 15:16:43.937816"
+      "updated_at": "2026-10-04 15:16:43.937816",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "remote_stationen",
       "stage": "2W",
       "status": "Katalogteam",
-      "updated_at": "2026-08-30 14:35:40.309929"
+      "updated_at": "2026-08-30 14:35:40.309929",
+      "assignee": "cdp224"
     },
     {
       "id": "restwelligkeit",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 17:48:56.404656"
+      "updated_at": "2026-10-01 17:48:56.404656",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "rit",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:55:10.814112"
+      "updated_at": "2026-07-03 07:55:10.814112",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "rst",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-23 19:31:26.649757"
+      "updated_at": "2026-06-23 19:31:26.649757",
+      "assignee": "HB3YPA"
     },
     {
       "id": "rufzeichen",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-23 19:31:14.738460"
+      "updated_at": "2026-06-23 19:31:14.738460",
+      "assignee": "HB3YPA"
     },
     {
       "id": "rufzeichenaufbau",
       "stage": "2W",
       "status": "Katalogteam",
-      "updated_at": "2026-08-29 19:00:54.477571"
+      "updated_at": "2026-08-29 19:00:54.477571",
+      "assignee": "pepe-hb9evt"
     },
     {
       "id": "rufzeichenzusaetze",
       "stage": "2W",
       "status": "Katalogteam",
-      "updated_at": "2026-08-30 14:35:33.222655"
+      "updated_at": "2026-08-30 14:35:33.222655",
+      "assignee": "cdp224"
     },
     {
       "id": "rundstrahler",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-04 19:38:26.832472"
+      "updated_at": "2026-07-04 19:38:26.832472",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "s_meter",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 19:37:00.997295"
+      "updated_at": "2026-10-01 19:37:00.997295",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "sampling_quantisierung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-05 14:35:38.425202"
+      "updated_at": "2026-10-05 14:35:38.425202",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "satelliten",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 15:39:42.881860"
+      "updated_at": "2026-10-04 15:39:42.881860",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "satelliten_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-25 13:22:44.546310"
+      "updated_at": "2026-09-25 13:22:44.546310",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "scatter",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 15:08:35.222276"
+      "updated_at": "2026-09-29 15:08:35.222276",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "schaltnetzteil_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086390"
+      "updated_at": "2026-09-17 14:13:14.086390",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "schaltnetzteil_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:27:49.038565"
+      "updated_at": "2026-09-30 11:27:49.038565",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "schutzerdung_1",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-14 18:42:21.199565"
+      "updated_at": "2026-06-14 18:42:21.199565",
+      "assignee": "HB3YPA"
     },
     {
       "id": "schutzerdung_2",
       "stage": "1W",
       "status": "Katalogteam",
-      "updated_at": "2026-11-10 17:48:46.101909"
+      "updated_at": "2026-11-10 17:48:46.101909",
+      "assignee": "HB3YPA"
     },
     {
       "id": "schwingkreis_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-12-07 16:37:25.783926"
+      "updated_at": "2026-12-07 16:37:25.783926",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "schwingkreis_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 14:45:23.951549"
+      "updated_at": "2026-10-01 14:45:23.951549",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "sende_empfangsketten",
-      "stage": "1F",
+      "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-10-22 08:07:51.046611"
+      "updated_at": "2026-12-07 20:31:08.974781",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "sendeleistung_klasse_n",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194426"
+      "updated_at": "2026-05-04 20:11:22.194426",
+      "assignee": null
     },
     {
       "id": "sender_messungen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 10:30:37.363703"
+      "updated_at": "2026-10-04 10:30:37.363703",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "senderausgangsleistung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-29 08:44:21.866489"
+      "updated_at": "2026-10-29 08:44:21.866489",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "shannon_hartley_gesetzt",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 07:29:47.815563"
+      "updated_at": "2026-10-21 07:29:47.815563",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "sicherungen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086391"
+      "updated_at": "2026-09-17 14:13:14.086391",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "sinusschwingung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-23 18:24:35.865704"
+      "updated_at": "2026-10-23 18:24:35.865704",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "skineffekt",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-22 10:01:40.171519"
+      "updated_at": "2026-10-22 10:01:40.171519",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "snr_rauschzahl",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 20:30:36.033153"
+      "updated_at": "2026-10-01 20:30:36.033153",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "spannung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-05 10:51:42.032620"
+      "updated_at": "2026-08-05 10:51:42.032620",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "spannungsmessung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-05 10:53:29.364191"
+      "updated_at": "2026-08-05 10:53:29.364191",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "spannungsquelle",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 12:58:29.565184"
+      "updated_at": "2026-10-28 12:58:29.565184",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "spannungsstabilisierung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:28:22.834308"
+      "updated_at": "2026-09-30 11:28:22.834308",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "spannungsteiler_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:21:39.696965"
+      "updated_at": "2026-09-30 11:21:39.696965",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "spannungsteiler_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:22:03.432487"
+      "updated_at": "2026-09-30 11:22:03.432487",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "spannungswandler",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:26:25.402037"
+      "updated_at": "2026-09-30 11:26:25.402037",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "spiegelfrequenzen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 18:45:01.993845"
+      "updated_at": "2026-10-01 18:45:01.993845",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "spitze_effektiv_wert",
       "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-12-07 15:09:40.372592"
+      "updated_at": "2026-12-07 15:09:40.372592",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "split_betrieb",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-25 09:50:11.079802"
+      "updated_at": "2026-11-25 09:50:11.079802",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "sporadic_e_1",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:13:25.751692"
+      "updated_at": "2026-09-29 17:13:25.751692",
+      "assignee": "Duuderino"
     },
     {
       "id": "sporadic_e_2",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:20:35.633930"
+      "updated_at": "2026-09-29 17:20:35.633930",
+      "assignee": "Duuderino"
     },
     {
       "id": "sporadic_e_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 11:31:18.048618"
+      "updated_at": "2026-09-29 11:31:18.048618",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "sprachsignale",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-12-07 16:18:31.229576"
+      "updated_at": "2026-12-07 16:18:31.229576",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "sprungdistanz_1",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:14:09.806268"
+      "updated_at": "2026-09-29 17:14:09.806268",
+      "assignee": "Duuderino"
     },
     {
       "id": "sprungdistanz_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 11:31:50.650992"
+      "updated_at": "2026-09-29 11:31:50.650992",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "spule_1",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-27 08:14:57.837195"
+      "updated_at": "2026-10-27 08:14:57.837195",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "spule_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 13:24:56.113126"
+      "updated_at": "2026-10-28 13:24:56.113126",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "squelch",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:55:33.769359"
+      "updated_at": "2026-07-03 07:55:33.769359",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "squelch_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 20:38:46.528144"
+      "updated_at": "2026-10-01 20:38:46.528144",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "ssb",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 18:01:39.828773"
+      "updated_at": "2026-10-01 18:01:39.828773",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "ssb_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 13:33:08.496725"
+      "updated_at": "2026-10-28 13:33:08.496725",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "ssb_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 18:03:48.448759"
+      "updated_at": "2026-10-01 18:03:48.448759",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "sstv",
       "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-11-11 06:31:38.189012"
+      "updated_at": "2026-11-11 06:31:38.189012",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "standortbescheinigung",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194435"
+      "updated_at": "2026-05-04 20:11:22.194435",
+      "assignee": null
     },
     {
       "id": "standortwahl",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086393"
+      "updated_at": "2026-09-17 14:13:14.086393",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "statische_aufladung",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-14 19:27:03.799867"
+      "updated_at": "2026-06-14 19:27:03.799867",
+      "assignee": "HB3YPA"
     },
     {
       "id": "steckverbinder_bnc",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086393"
+      "updated_at": "2026-09-17 14:13:14.086393",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "steckverbinder_n",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086394"
+      "updated_at": "2026-09-17 14:13:14.086394",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "steckverbinder_pl",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086394"
+      "updated_at": "2026-09-17 14:13:14.086394",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "steckverbinder_sma",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086395"
+      "updated_at": "2026-09-17 14:13:14.086395",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "stoerungen_elektronischer_geraete_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-12 19:59:49.148845"
+      "updated_at": "2026-12-07 18:14:02.703713",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "stoerungen_elektronischer_geraete_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 11:26:58.605452"
+      "updated_at": "2026-10-04 11:26:58.605452",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "stoerungen_vermeiden",
       "stage": "1W",
       "status": "Katalogteam",
-      "updated_at": "2026-11-12 09:14:08.280524"
+      "updated_at": "2026-11-12 09:14:08.280524",
+      "assignee": "cdp224"
     },
     {
       "id": "strahlengang_aufenthalt",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-06-14 19:27:17.814502"
+      "updated_at": "2026-06-14 19:27:17.814502",
+      "assignee": "HB3YPA"
     },
     {
       "id": "strom",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-05 10:51:57.479964"
+      "updated_at": "2026-08-05 10:51:57.479964",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "strom_spannung_messung_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 13:35:03.074732"
+      "updated_at": "2026-10-28 13:35:03.074732",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "strom_spannung_messung_3",
       "stage": "2W",
       "status": "Freigegeben",
-      "updated_at": "2026-12-07 16:51:32.869196"
+      "updated_at": "2026-12-07 16:51:32.869196",
+      "assignee": "HB3YPA"
     },
     {
       "id": "strom_spannung_speisung_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086395"
+      "updated_at": "2026-09-17 14:13:14.086395",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "strom_spannung_speisung_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-12-07 16:53:19.903123"
+      "updated_at": "2026-12-07 16:53:19.903123",
+      "assignee": "HB3YPA"
     },
     {
       "id": "stromkreis",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 15:37:49.263633"
+      "updated_at": "2026-09-29 15:37:49.263633",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "strommessung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-05 10:54:04.860814"
+      "updated_at": "2026-08-05 10:54:04.860814",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "swr",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086396"
+      "updated_at": "2026-09-17 14:13:14.086396",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "swr_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086396"
+      "updated_at": "2026-09-17 14:13:14.086396",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "swr_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 13:42:51.485571"
+      "updated_at": "2026-10-21 13:42:51.485571",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "swr_meter_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086397"
+      "updated_at": "2026-09-17 14:13:14.086397",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "swr_meter_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 09:27:29.602292"
+      "updated_at": "2026-10-21 09:27:29.602292",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "symbole_symbolrate",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-16 16:02:49.813074"
+      "updated_at": "2026-11-16 16:02:49.813074",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "symbolumschaltung_bandbreite",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-04 16:33:34.301373"
+      "updated_at": "2026-10-04 16:33:34.301373",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "synchronisation",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-22 07:56:23.665671"
+      "updated_at": "2026-10-22 07:56:23.665671",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "tote_zone_1",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:13:55.016995"
+      "updated_at": "2026-09-29 17:13:55.016995",
+      "assignee": "Duuderino"
     },
     {
       "id": "tote_zone_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 11:31:40.665216"
+      "updated_at": "2026-09-29 11:31:40.665216",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "transistor_1",
       "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-12-07 15:37:04.633304"
+      "updated_at": "2026-12-07 15:37:04.633304",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "transistor_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:19:43.508377"
+      "updated_at": "2026-09-30 11:19:43.508377",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "transverter_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-10 11:25:44.639796"
+      "updated_at": "2026-07-10 11:25:44.639796",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "transverter_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 14:52:27.426450"
+      "updated_at": "2026-10-01 14:52:27.426450",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "traps",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 08:30:35.844943"
+      "updated_at": "2026-10-21 08:30:35.844943",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "trennschaerfe_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:54:25.914218"
+      "updated_at": "2026-07-03 07:54:25.914218",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "trennschaerfe_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 18:55:41.293603"
+      "updated_at": "2026-10-01 18:55:41.293603",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "troposphaere",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:13:03.535240"
+      "updated_at": "2026-09-29 17:13:03.535240",
+      "assignee": "Duuderino"
     },
     {
       "id": "troposphaere_2",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 20:33:05.923943"
+      "updated_at": "2026-09-29 20:33:05.923943",
+      "assignee": "Duuderino"
     },
     {
       "id": "troposphaere_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 11:30:53.528900"
+      "updated_at": "2026-09-29 11:30:53.528900",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "trxmodulation",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 13:45:46.479298"
+      "updated_at": "2026-10-28 13:45:46.479298",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "ueberlagerungsempfaenger_einfachsuper_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 14:01:45.947425"
+      "updated_at": "2026-10-28 14:01:45.947425",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "ueberlagerungsempfaenger_einfachsuper_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 18:42:34.336394"
+      "updated_at": "2026-10-01 18:42:34.336394",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "uebertrager_1",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-27 08:21:30.636006"
+      "updated_at": "2026-10-27 08:21:30.636006",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "uebertrager_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:17:23.292084"
+      "updated_at": "2026-09-30 11:17:23.292084",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "uebertragungsleitungen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086399"
+      "updated_at": "2026-09-17 14:13:14.086399",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "uebertragungsleitungen_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086399"
+      "updated_at": "2026-09-17 14:13:14.086399",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "uebertragungsleitungen_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 14:09:30.876906"
+      "updated_at": "2026-10-28 14:09:30.876906",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "umwegleitung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 09:54:14.524434"
+      "updated_at": "2026-10-21 09:54:14.524434",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "unerwuenschte_aussendungen_1",
       "stage": "1A",
       "status": "Freigegeben",
-      "updated_at": "2026-12-07 17:46:33.929599"
+      "updated_at": "2026-12-07 17:46:33.929599",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "unerwuenschte_aussendungen_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-30 08:36:49.532867"
+      "updated_at": "2026-11-30 08:36:49.532867",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "unerwuenschte_aussendungen_3",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-30 11:37:28.289353"
+      "updated_at": "2026-11-30 11:37:28.289353",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "unmodulierter_traeger",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:28:44.351466"
+      "updated_at": "2026-07-03 07:28:44.351466",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "verkuerzungsfaktor_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-07 14:32:19.185157"
+      "updated_at": "2026-07-07 14:32:19.185157",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "verkuerzungsfaktor_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 07:57:42.889020"
+      "updated_at": "2026-10-21 07:57:42.889020",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "verstaerker",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 15:00:00.234340"
+      "updated_at": "2026-10-01 15:00:00.234340",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "verstaerker_begrenzung_bandbreite",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 15:23:21.991588"
+      "updated_at": "2026-10-01 15:23:21.991588",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "verstaerker_eigenschwingung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 15:23:07.368156"
+      "updated_at": "2026-10-01 15:23:07.368156",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "verstaerker_klasse",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 15:22:20.974016"
+      "updated_at": "2026-10-01 15:22:20.974016",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "verstaerker_linearverstaerker",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 15:22:36.452102"
+      "updated_at": "2026-10-01 15:22:36.452102",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "verstaerker_wirkungsgrad",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 15:21:14.454592"
+      "updated_at": "2026-10-01 15:21:14.454592",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "verstoesse_und_folgen",
       "stage": " ",
       "status": "Katalogteam",
-      "updated_at": "2026-05-04 20:11:22.194453"
+      "updated_at": "2026-05-04 20:11:22.194453",
+      "assignee": null
     },
     {
       "id": "vielfachzugriff",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 08:26:01.667422"
+      "updated_at": "2026-07-03 08:26:01.667422",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "vna_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086402"
+      "updated_at": "2026-09-17 14:13:14.086402",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "vna_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 09:38:33.659177"
+      "updated_at": "2026-10-21 09:38:33.659177",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "vollweggleichrichter",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 11:27:15.809188"
+      "updated_at": "2026-09-30 11:27:15.809188",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "vor_rueck_verhaeltnis",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 08:05:40.787587"
+      "updated_at": "2026-10-21 08:05:40.787587",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "vorverstaerker_daempfungsglied",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-01 19:48:10.905094"
+      "updated_at": "2026-10-01 19:48:10.905094",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "vox",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-03 07:55:22.889046"
+      "updated_at": "2026-07-03 07:55:22.889046",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "wasserfall",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 17:19:40.266225"
+      "updated_at": "2026-09-29 17:19:40.266225",
+      "assignee": "Duuderino"
     },
     {
       "id": "wechselstrom_leistung",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-30 08:13:07.011996"
+      "updated_at": "2026-09-30 08:13:07.011996",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "wellenausbreitung",
       "stage": "2F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 20:31:29.843609"
+      "updated_at": "2026-09-29 20:31:29.843609",
+      "assignee": "Duuderino"
     },
     {
       "id": "wellenlaenge",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-12-06 19:55:02.086737"
+      "updated_at": "2026-12-06 19:55:02.086737",
+      "assignee": "HB3YPA"
     },
     {
       "id": "wellenlaenge_2",
       "stage": "1F",
       "status": "Katalogteam",
-      "updated_at": "2026-12-06 19:54:42.367292"
+      "updated_at": "2026-12-06 19:54:42.367292",
+      "assignee": "HB3YPA"
     },
     {
       "id": "wellenwiderstand",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 08:39:04.167440"
+      "updated_at": "2026-10-21 08:39:04.167440",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "widerstand_materialien",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-28 14:31:17.905772"
+      "updated_at": "2026-10-28 14:31:17.905772",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "widerstand_ntc_ptc",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-29 19:06:42.005213"
+      "updated_at": "2026-09-29 19:06:42.005213",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "widerstand_smd",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-05 10:56:27.541119"
+      "updated_at": "2026-08-05 10:56:27.541119",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "widerstand_toleranz",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-05 11:02:27.790818"
+      "updated_at": "2026-08-05 11:02:27.790818",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "widerstandsfarbcode",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-07-29 14:08:01.350758"
+      "updated_at": "2026-07-29 14:08:01.350758",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "yagi_uda_1",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-11-09 19:05:45.120005"
+      "updated_at": "2026-11-09 19:05:45.120005",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "yagi_uda_2",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-09-17 14:13:14.086404"
+      "updated_at": "2026-09-17 14:13:14.086404",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "yagi_uda_3",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-10-21 08:03:54.171244"
+      "updated_at": "2026-10-21 08:03:54.171244",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "zehnerpotenzen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-07 08:12:21.159950"
+      "updated_at": "2026-08-07 08:12:21.159950",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "zeigerinstrumente_ablesen",
       "stage": "1F",
       "status": "Freigegeben",
-      "updated_at": "2026-08-05 10:54:41.609612"
+      "updated_at": "2026-08-05 10:54:41.609612",
+      "assignee": "Helvetic50OhmARK"
     },
     {
       "id": "zulassung",
       "stage": "1A",
       "status": "Katalogteam",
-      "updated_at": "2026-08-07 08:17:09.037179"
+      "updated_at": "2026-08-07 08:17:09.037179",
+      "assignee": null
     }
   ]
 }

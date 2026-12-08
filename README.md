@@ -9,7 +9,7 @@ of this content review.
 
 Eligibility is per section: German stages `1F`, `2W`, `2A` and `2F` are allowed.
 Blank, `1W`, `1A`, missing and unknown stages are blocked. The proposed current
-snapshot contains 342 eligible and 38 blocked sections. German eligibility is
+snapshot contains 340 eligible and 40 blocked sections. German eligibility is
 not approval of the translation and is not an automatic live database refresh.
 
 ## Builds
