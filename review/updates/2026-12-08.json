@@ -747,5 +747,18 @@
   "databases_modified": false,
   "original_worktrees_modified": false,
   "deployment_triggered": false,
-  "rollout_requirements": "Recheck Git and live workflow before merge. Deploy review branches with existing workflows. Coordinate original comparison baseline and gate refresh without resetting reservations, stages or audit history."
+  "rollout_requirements": "Recheck Git and live workflow before merge. Deploy review branches with existing workflows. Coordinate original comparison baseline and gate refresh without resetting reservations, stages or audit history.",
+  "local_build_validation": {
+    "language": "fr",
+    "build_exit_code": 0,
+    "search": "passed",
+    "german_language_button": true,
+    "section_widget_language": "fr",
+    "diff_baselines": [
+      "original",
+      "review"
+    ],
+    "databases_modified": false
+  },
+  "reviewer_conflicts": 0
 }
