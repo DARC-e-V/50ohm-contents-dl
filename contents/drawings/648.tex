@@ -1,18 +1,8 @@
-\documentclass[tikz,border=4pt]{standalone}
-\usepackage{tikz}
-\usetikzlibrary{arrows.meta}
-\usepackage[T1]{fontenc}
-\usepackage{helvet}
-\usepackage{sansmath}
-\renewcommand{\familydefault}{\sfdefault}
-\sansmath
-
 % Farben: f1 = Eingabe/RX zum Relais (blau), f2 = Ausgabe/TX vom Relais (orange, wie im Original)
-\definecolor{rxblau}{rgb}{0.10,0.35,0.75}
-\definecolor{txorange}{rgb}{0.8823,0.3137,0.1372}
 
-\begin{document}
 \begin{tikzpicture}[yscale=-1,x=1bp,y=1bp]
+  \definecolor{rxblau}{rgb}{0.10,0.35,0.75}
+  \definecolor{txorange}{rgb}{0.8823,0.3137,0.1372}
 
   % --- Grundlinie (Boden) ---
   \draw[line width=0.8bp] (0.70,102.79) -- (254.53,102.79);
@@ -110,4 +100,3 @@
     {Émetteur-récepteur portatif : semi-duplex -- émet \textbf{ou} reçoit, commandé par la touche Push-to-Talk (PTT)};
 
 \end{tikzpicture}
-\end{document}

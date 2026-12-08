@@ -1,15 +1,15 @@
 ## Application
 
 <left>
-* Une diode ne laisse passer le courant que dans un seul sens
-* Dans l’autre sens, elle se comporte comme une résistance élevée
-* Les diodes sont notamment utilisées pour redresser une tension alternative
+* Une diode ne laisse passer le courant que dans une seule direction
+* Dans l'autre direction, elle agit comme une résistance élevée
+* Les diodes sont utilisées notamment pour le redressement de la tension alternative
 </left>
 <right>
-[picture:689:e_led:Diverses LED sous différentes formes et couleurs]
+[picture:689:e_led:Diverse LED in verschiedenen Bauformen und Farben]
 </right>
 <note>
-* Une forme particulière nous est déjà connue sous le nom de LED
+* Nous avons déjà rencontré une forme spéciale sous le nom de LED
 </note>
 
 ---
@@ -21,15 +21,17 @@
 ## Tension de seuil
 
 <left>
-* Pour qu’une diode conduise en polarisation directe, une certaine tension – la tension de seuil ou tension directe – doit être dépassée
-* Selon la base de l’élément chimique, la tension de seuil varie
+* Une diode ne conduit qu'à partir d'une certaine tension : la tension de seuil (tension directe)
+* Sa valeur dépend du matériau semi-conducteur
 </left>
 <right>
+Valeurs typiques :
+
 * Germanium : $\qtyrange{0,2}{0,4}{\volt}$
 * Silicium : $\qtyrange{0,6}{0,8}{\volt}$
 * LED (rouge) : $\qtyrange{1,6}{2,2}{\volt}$
 * LED (jaune, vert) : $\qtyrange{1,9}{2,5}{\volt}$
-* LED (bleu, blanc) : $\qtyrange{2,7}{3,5}{\volt}$
+* LED (bleue, blanche) : $\qtyrange{2,7}{3,5}{\volt}$
 </right>
 
 ---
@@ -39,7 +41,7 @@
 ## Diode Schottky
 
 * Permet une fréquence de commutation élevée
-* Nécessite une très faible tension de seuil, comprise entre $\qty{0,4}{\volt}$ et moins de $\qty{0,1}{\volt}$
+* Seule une tension de seuil très basse de $\qty{0,4}{\volt}$ à moins de $\qty{0,1}{\volt}$ est nécessaire
 
 ---
 [question:EC504]
@@ -57,15 +59,15 @@
 [question:EC505]
 ---
 
-## Diode passante
+## Diode conductrice
 
 <left>
-* Une diode conduit toujours lorsque la tension à l’anode est plus positive que celle à la cathode d’une valeur égale à la tension de seuil
-* Cela s’applique également aux tensions négatives
-* À l’examen, seules les diodes au silicium avec une tension de seuil de $\qty{0,7}{\volt}$ sont considérées
+* Une diode conduit toujours lorsque la tension à l'anode est plus positive d'environ la tension de seuil que celle à la cathode
+* Vaut également pour les tensions négatives
+* À l'examen, seules les diodes au silicium avec une tension de seuil de $\qty{0,7}{\volt}$ apparaissent
 </left>
 <right>
-[picture:113:e_leitende_siliziumdiode:Tensions aux bornes d’une diode au silicium passante]
+[picture:113:e_leitende_siliziumdiode:Spannungen an einer leitenden Siliziumdiode]
 </right>
 
 ---
@@ -83,10 +85,10 @@
 ## Application de la LED
 
 <left>
-* Une LED sert d’indicateur lumineux
+* Une LED sert d'indicateur lumineux
 </left>
 <right>
-[picture:324:e_led_schaltung:LED avec résistance en série]
+[picture:324:e_led_schaltung:LED mit Vorwiderstand]
 </right>
 
 ---
@@ -95,18 +97,18 @@
 ### Résistance en série
 
 <left>
-* Comme la LED elle-même présente une résistance quasi nulle, elle se comporterait comme un court-circuit si elle était directement connectée à une source de tension
-* Une résistance en série limite le courant de conduction
+* Comme la LED elle-même a une résistance négligeable, elle agirait comme un court-circuit si elle était connectée directement à une source de tension
+* Avec une résistance en série, le courant direct est limité
 </left>
 <right>
-[picture:324:e_led_schaltung:LED avec résistance en série]
+[picture:324:e_led_schaltung:LED mit Vorwiderstand]
 </right>
 
 ---
 * Calcul : $R = \dfrac{U_q - U_{\mathrm{LED}}}{I_D}$
 * $U_q$ : source de tension
 * $U_{\mathrm{LED}}$ : tension de seuil de la LED
-* $I_D$ : courant de conduction
+* $I_D$ : courant direct
 
 ---
 [question:EC515]
@@ -117,16 +119,16 @@
 ## Diode Zener
 
 <left>
-* Normalement, la tension inverse maximale d’une diode est d’environ $\qty{1000}{\volt}$
-* Pour les diodes Zener, un claquage en tension inverse se produit, selon le modèle, entre $\qty{3}{\volt}$ et $\qty{100}{\volt}$
+* Normalement, la tension inverse maximale d'une diode est d'environ $\qty{1000}{\volt}$
+* Pour les diodes Zener, un claquage se produit selon le type entre $\qty{3}{\volt}$ et $\qty{100}{\volt}$
 * Elles servent à la stabilisation de tension
 </left>
 <right>
-[picture:560:_e_z_diode:symbole de circuit diode Zener]
+[picture:560:_e_z_diode:Schaltzeichen Z-Diode]
 </right>
 <note>
-* Autrefois nommée d’après Clarence Melvin Zener
-* Aujourd’hui, d’autres effets sont déterminants, mais le terme diode Zener est resté
+* Nommée à l'origine d'après Clarence Melvin Zener
+* Aujourd'hui, d'autres effets sont déterminants, mais le nom diode Zener est resté
 </note>
 
 ---
@@ -136,7 +138,7 @@
 * Les diodes Zener sont utilisées avec une résistance en série en polarisation inverse
 </left>
 <right>
-[picture:549:e_z_diode_polung:Diode Zener correctement polarisée en inverse]
+[picture:549:e_z_diode_polung:Z-Diode korrekt in Sperrrichtung eingesetzt]
 </right>
 
 ---
@@ -152,7 +154,7 @@
 ### Résistance en série
 
 <left>
-[picture:753:e_z_diode_spannungsstabilisierung:Diode Zener pour stabilisation de tension]
+[picture:753:e_z_diode_spannungsstabilisierung:Z-Diode zur Spannungsstabilisierung]
 </left>
 <right>
 * $U_Z$ est la tension à laquelle la diode Zener stabilise
@@ -165,6 +167,6 @@
 [question:EC522]
 
 <note>
-* Les courants dans la résistance en série s’additionnent
-* Les règles de Kirchhoff n’ont pas encore été abordées
+* Les courants sur la résistance en série s'additionnent
+* Les lois de Kirchhoff n'étaient pas encore abordées
 </note>

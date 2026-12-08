@@ -1,11 +1,11 @@
-## Émissions indésirables dues aux produits de mélange
+## Émissions indésirables par produits d'intermodulation
 
 <left>
 [picture:243:a_unerwuenschte_aussendungen_bandpassfilter:Réponse en fréquence d'un filtre passe-bande]
 </left>
 <right>
 * Se forment dans la préparation de fréquence des émetteurs  
-* Les produits de mélange apparaissent dans les mélangeurs  
+* Les produits d'intermodulation se forment dans les mélangeurs  
 * Les filtres passe-bande suppriment les signaux indésirables  
 </right>
 
@@ -21,21 +21,21 @@
 
 [question:AJ209]
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 
-### Harmoniques et ondes supérieures
+### Harmoniques et harmoniques supérieures
 
 <left>
-[picture:868:a_harmonische: Harmoniques (Harm.) et ondes supérieures (OW) ainsi que émissions secondaires (ES)]
+[picture:868:a_harmonische: Harmoniques supérieures (OW), Harmoniques (Harm.) et émissions secondaires (NA)]
 </left>
 <right>
 * Multiples de la fréquence fondamentale d'un signal  
-* Différence dans la définition et le mode de comptage  
+* Différence dans la définition et la numérotation  
 * 1ère harmonique = fréquence fondamentale  
-* 2ème harmonique = 1ère onde supérieure  
-* 3ème harmonique = 2ème onde supérieure  
+* 2ème harmonique = 1ère harmonique supérieure  
+* 3ème harmonique = 2ème harmonique supérieure  
 </right>
-
+  
 ---
 
 [question:AJ204]
@@ -44,7 +44,7 @@
 #### Méthode de résolution
 * donné : $f = \qty{29,5}{\mega\hertz}$
 * donné : $n = 3$
-* donné : plage radio : $\qtyrange{88,5}{108,0}{\mega\hertz}$
+* donné : Plage radio : $\qtyrange{87,5}{108,0}{\mega\hertz}$
 
 <fragment>
 $f \cdot n = \qty{29,5}{\mega\hertz} \cdot 3 = \qty{88,5}{\mega\hertz}$
@@ -58,7 +58,7 @@ $f \cdot n = \qty{29,5}{\mega\hertz} \cdot 3 = \qty{88,5}{\mega\hertz}$
 #### Méthode de résolution
 * donné : $f = \qty{7,20}{\mega\hertz}$
 * donné : $n = 4$
-* recherché : 3ème onde supérieure
+* recherché : 3ème harmonique supérieure
 
 <fragment>
 $f \cdot n = \qty{7,20}{\mega\hertz} \cdot 4 = \qty{28,80}{\mega\hertz}$
@@ -66,19 +66,19 @@ $f \cdot n = \qty{7,20}{\mega\hertz} \cdot 4 = \qty{28,80}{\mega\hertz}$
 
 ---
 
-### Formation des ondes supérieures
+### Formation des harmoniques supérieures
 
 <left>
 [picture:106:a_unerwuenschte_aussendungen_uebersteuerung:Signal surmodulé]
 </left>
 <right>
-* Cause : surmodulation des étages amplificateurs  
-* La limitation des pics d'amplitude entraîne des distorsions  
-* Des ondes supérieures apparaissent lorsque la forme sinusoïdale n'est pas idéale  
+* Cause : Surmodulation des étages amplificateurs  
+* La limitation des crêtes d'amplitude entraîne des distorsions  
+* Les harmoniques supérieures apparaissent lorsque la forme sinusoïdale n'est pas idéale  
 </right>
 
 <note>
-Les ondes supérieures et les harmoniques apparaissent toujours lorsqu'il y a des écarts par rapport à la courbe sinusoïdale idéale.
+Les harmoniques supérieures et les harmoniques se forment toujours lorsque des écarts par rapport à la courbe sinusoïdale idéale apparaissent.
 </note>
 
 ---
@@ -89,9 +89,9 @@ Les ondes supérieures et les harmoniques apparaissent toujours lorsqu'il y a de
 
 ## Circuits bouchons pour la suppression
 
-* Suppression d'une onde supérieure ou d'une harmonique spécifique  
-* Circuit bouchon : atténue au maximum une fréquence précise  
-* Les autres fréquences sont presque transmises sans atténuation
+* Suppression d'harmoniques supérieures ou d'harmoniques individuelles  
+* Circuit bouchon : Atténue au maximum exactement une fréquence  
+* Les autres fréquences passent presque sans entrave  
 
 ---
 
@@ -102,8 +102,8 @@ Les ondes supérieures et les harmoniques apparaissent toujours lorsqu'il y a de
 ## Émissions secondaires
 
 * Apparaît à proximité immédiate du signal d'émission  
-* Difficile à supprimer par filtrage  
-* Formation due à la surmodulation de l'amplificateur microphonique  
+* Difficile à supprimer par des filtres  
+* Formation due à une amplification excessive du microphone  
 * Élargit involontairement le signal d'émission (émission secondaire, produits secondaires, « splatter »)  
 
 ---
@@ -112,12 +112,12 @@ Les ondes supérieures et les harmoniques apparaissent toujours lorsqu'il y a de
 
 ---
 
-## Perturbations dues à une tension d'alimentation instable
+## Perturbations par une tension d'alimentation instable
 
 * Les mauvaises alimentations génèrent une tension de ronflement  
-* Peut entraîner des émissions en AM  
-* Les perturbations BF influencent l'émetteur  
-* Problème particulièrement marqué sur les anciens émetteurs  
+* Peut conduire à des émissions AM  
+* Les infiltrations BF influencent l'émetteur  
+* Particulièrement problématique avec les émetteurs plus anciens  
 
 ---
 
@@ -129,33 +129,27 @@ Les ondes supérieures et les harmoniques apparaissent toujours lorsqu'il y a de
 
 ---
 
-## Limites légales pour les ondes supérieures et les émissions secondaires
+## Limites pour les harmoniques supérieures et les émissions secondaires
 
-* Les radioamateurs doivent respecter des limites légales  
-* Deux plages de fréquences avec des exigences différentes  
-
-<note>
-Pour plus d'informations, consulter la [disposition 33](http://50ohm.de/vfg33) de 2007.
-</note>
+* Les radioamateurs doivent respecter des limites
+* L'OFCOM renvoie à la RIR1101, basée sur la norme ETSI EN 301 783
+* Deux plages de fréquences avec des exigences différentes
 
 ---
 
-### Plage HF ($\qtyrange{1,7}{35}{\mega\hertz}$)
+### En dessous de $\qty{30}{\mega\hertz}$
 
-* Atténuation minimale de $\qty{40}{\dB}$
-* Puissance de signal supérieure à $\qty{0,25}{\micro\watt}$ pertinente
+* Atténuation d'au moins $\qty{50}{\dB}$ par rapport à la PEP
+* Dès que l'émission indésirable dépasse $\qty{50}{\micro\watt}$
 
 ---
-
 [question:AJ224]
-
 ---
 
-### Plages VHF/UHF/SHF ($\qtyrange{50}{1000}{\mega\hertz}$)
+### $\qtyrange{30}{1000}{\mega\hertz}$
 
-* Atténuation minimale de $\qty{60}{\dB}$
-* Puissance de signal supérieure à $\qty{0,25}{\micro\watt}$ pertinente
+* Atténuation d'au moins $\qty{70}{\dB}$ par rapport à la PEP
+* Dès que l'émission indésirable dépasse $\qty{50}{\micro\watt}$
 
 ---
-
 [question:AJ225]

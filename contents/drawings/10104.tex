@@ -20,18 +20,18 @@
 \draw[densely dashed] (2.0,0) -- (2.0,\H);
 \node (qrp) at (0.9,2.3) {QRP};
 \draw (qrp.south east) -- (2.0,\H);
-\node[align=center] at (7.917,0.75) {Alle Betriebsarten\\{\footnotesize (vorwiegend SSB)}\\2,7\,kHz};
+\node[align=center] at (7.917,0.75) {Tous les modes de fonctionnement\\{\footnotesize (principalement SSB)}\\2,7\,kHz};
 
 % Beschriftung schmaler Segmente oberhalb
-\node[align=center] (dig) at (2.2,2.5) {Digital\\500\,Hz};
+\node[align=center] (dig) at (2.2,2.5) {Numérique\\500\,Hz};
 \draw (dig.south) -- (2.8,\H);
-\node (bak) at (3.7,3.2) {Baken};
+\node (bak) at (3.7,3.2) {Balises};
 \draw (bak.south) -- (3.333,\H);
-\node[align=center] (mix) at (6.0,2.5) {Digital und andere\\2,7\,kHz};
+\node[align=center] (mix) at (6.0,2.5) {Numérique et autres\\2,7\,kHz};
 \draw (mix.south west) -- (3.767,\H);
 
 % Frequenzachse
-\draw[-Triangle] (0,0) -- (12.4,0) node[anchor=west] {$f$ in MHz};
+\draw[-Triangle] (0,0) -- (12.4,0) node[anchor=west] {$f$ en MHz};
 \foreach \x/\f in {0/14{,}000, 2.333/14{,}070, 4.167/14{,}125, 10/14{,}300, 11.667/14{,}350}
   \draw (\x,0.1) -- (\x,-0.1) node[anchor=north, font=\footnotesize] {\f};
 

@@ -15,7 +15,7 @@
 
 % Beschriftung in den Segmenten
 \node[align=center] at (1.2,0.75) {CW\\200\,Hz};
-\node[align=center] at (8.4,0.75) {Alle Betriebsarten\\{\footnotesize (vorwiegend SSB)}\\2,7\,kHz};
+\node[align=center] at (8.4,0.75) {Tous les modes de fonctionnement\\{\footnotesize (principalement SSB)}\\2,7\,kHz};
 
 % QRP-Aktivitaetszentrum 3,560 MHz
 \draw[densely dashed] (2.4,0) -- (2.4,\H);
@@ -23,13 +23,13 @@
 \draw (qrp.south east) -- (2.4,\H);
 
 % Beschriftung schmaler Segmente oberhalb
-\node[align=center] (dig) at (3.2,2.5) {Digital\\200\,/\,500\,Hz};
+\node[align=center] (dig) at (3.2,2.5) {Numérique\\200\,/\,500\,Hz};
 \draw (dig.south) -- (3.4,\H);
-\node[align=center] (mix) at (6.8,2.5) {Digital und andere\\2,7\,kHz};
+\node[align=center] (mix) at (6.8,2.5) {Numérique et autres\\2,7\,kHz};
 \draw (mix.south west) -- (4.4,\H);
 
 % Frequenzachse
-\draw[-Triangle] (0,0) -- (12.7,0) node[anchor=west] {$f$ in MHz};
+\draw[-Triangle] (0,0) -- (12.7,0) node[anchor=west] {$f$ en MHz};
 \foreach \x/\f in {0/3{,}500, 2.8/3{,}570, 4.0/3{,}600, 8.0/3{,}700, 12.0/3{,}800}
   \draw (\x,0.1) -- (\x,-0.1) node[anchor=north, font=\footnotesize] {\f};
 

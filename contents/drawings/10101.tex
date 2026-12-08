@@ -1,7 +1,4 @@
 % Umlaufzeit eines Satelliten in Abhängigkeit von der Bahnhöhe
-% Benötigt: pgfplots, tikz
-
-
 \begin{tikzpicture}
 \begin{axis}[
     width=15cm,
@@ -32,7 +29,7 @@
 ]
 {2*pi*sqrt((6371+x)^3/398600.4418)/3600};
 
-% LEO : 400 km
+% LEO: 400 km
 \addplot[only marks, mark=*, mark size=2pt]
 coordinates {(400,{2*pi*sqrt((6371+400)^3/398600.4418)/3600})};
 
@@ -40,7 +37,7 @@ coordinates {(400,{2*pi*sqrt((6371+400)^3/398600.4418)/3600})};
 (axis cs:1500,1.8)
 {LEO : $h=400$ km,\quad $T\approx1{,}54$ h};
 
-% MEO : GPS altitude 20200 km
+% MEO: GPS altitude 20200 km
 \addplot[only marks, mark=*, mark size=2pt]
 coordinates {(20200,{2*pi*sqrt((6371+20200)^3/398600.4418)/3600})};
 
@@ -52,10 +49,9 @@ coordinates {(20200,{2*pi*sqrt((6371+20200)^3/398600.4418)/3600})};
 \addplot[only marks, mark=*, mark size=2pt]
 coordinates {(35786,{2*pi*sqrt((6371+35786)^3/398600.4418)/3600})};
 
-\node[anchor=west, font=\small] at
-(axis cs:36500,21.0)
-{géostationnaire : $h=35\,786$ km,\quad $T\approx23{,}93$ h};
+\node[anchor=north west, align=left, font=\small] at
+(axis cs:36800,23.2)
+{géostationnaire :\\ $h=35\,786$ km\\ $T\approx23{,}93$ h};
 
 \end{axis}
 \end{tikzpicture}
-
