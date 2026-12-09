@@ -1,11 +1,12 @@
 Un composant très important et fréquemment utilisé en technique radio et en électronique est le condensateur. Comme illustré dans la figure [ref:e_kondensator_aufbau], un condensateur est constitué en principe de deux surfaces conductrices (plaques, couches ou électrodes), séparées l'une de l'autre par un isolant – le diélectrique.
 
 
+
 <margin>
 [picture:922:e_kondensator_aufbau:Structure de principe d'un condensateur]
 </margin>
 
-Les dimensions géométriques déterminent une propriété importante d'un condensateur, à savoir sa capacité à stocker des charges. Cette capacité est appelée capacité et est désignée par la lettre de formule $C$. Plus la capacité est grande, plus on peut stocker de charges électriques $Q$. Si la tension appliquée est augmentée, davantage de charges sont stockées.
+Les dimensions géométriques déterminent sa capacité à stocker des charges. Elle est appelée capacité et désignée par la lettre $C$. Plus la capacité est grande, plus on peut stocker de charges électriques $Q$. Si la tension appliquée est augmentée, davantage de charges sont stockées.
 
 La formule suivante montre la relation.
 
