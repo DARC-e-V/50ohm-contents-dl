@@ -3,7 +3,7 @@
 ## Sporadic-E
 
 <left>
-[picture:733:swl_sporadic_e_ausbreitung:Brechung von Funkwellen an einem stark ionisierten Bereich der E-Region]
+[picture:733:swl_sporadic_e_ausbreitung:Brechung von Funkwellen an einem stark ionisierten Bereich der E-Region; nicht maßstabgetreues Prinzipbild]
 </left>
 <right>
 * oberhalb von $\qty{30}{\mega\hertz}$ breiten sich Funkwellen normalerweise eher geradlinig aus

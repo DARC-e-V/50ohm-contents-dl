@@ -9,7 +9,7 @@
 * Refraktion von Kurzwellen, wodurch weltweite Kommunikation ermöglicht wird
 </left>
 <right>
-[picture:731:e_atmosphaeren_schichten:Für den Amateurfunk relevante Schichten in der Atmosphäre]
+[picture:731:e_atmosphaeren_schichten:Für den Amateurfunk relevante Schichten in der Atmosphäre; nicht maßstabgetreues Prinzipbild]
 </right>
 
 ---

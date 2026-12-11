@@ -1,6 +1,6 @@
 <left>
 Je nach Frequenz breitet sich eine Funkwelle anders über unseren Planeten aus.
-[picture:731:n_ionosphäre:Ionosphäre, Troposphäre und Sporadic-E]
+[picture:731:n_ionosphäre:Ionosphäre, Troposphäre und Sporadic-E; nicht maßstabgetreues Prinzipbild]
 </left>
 <right>
 * Der Funkhorizont, der etwas weiter geht als der sichtbare Horizont (VHF, UHF und höher)

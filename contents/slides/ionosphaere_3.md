@@ -6,12 +6,12 @@
 ---
 
 <left>
-[picture:874:a_schichten_jahreszeiten:Mögliche höhen der Regionen in Abhängigkeit von der Jahres- und Tageszeit]
+[picture:874:a_schichten_jahreszeiten:Mögliche Höhen der Regionen in Abhängigkeit von der Jahres- und Tageszeit; Erdkrümmung nicht maßstabgetreu]
 </left>
 <right>
 * Die wichtigsten Regionen der Ionosphäre sind die D-, E- und F-Region
-* In der Klasse A, es ist wichtig, ihre Höhenbereiche zu kennen
-* Sie variieren je nach Tageszeit und Jahreszeit
+* Für die Klasse A ist es wichtig, ihre Höhenbereiche zu kennen
+* Sie variieren je nach Tages- und Jahreszeit
 </right>
 
 ---
