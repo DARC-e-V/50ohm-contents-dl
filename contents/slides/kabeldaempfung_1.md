@@ -32,28 +32,23 @@
 ---
 [question:EG307]
 ---
-## Kabeldämpfungsdiagramm
+## Kabeldämpfungstabelle
 
-<left>
 * Im Anhang der Formelsammlung
 * Dämpfungen verschiedener Kabel in Abhängigkeit zur Frequenz
-* Bezug auf $\qty{100}{\meter}$ – bei kürzeren Kabeln muss umgerechnet werden
-</left>
-<right>
-[picture:202:e_kabeldaempfung_diagramm:Kabeldämpfungsdiagramm im Anhang der Formelsammlung]
-</right>
-<note>
-* ggf. hier zoomen
-</note>
+* Bezug auf $\qty{100}{\meter}$ – bei Kabeln mit anderer Länge muss umgerechnet werden
 ---
 
-[question:EG312]
+[question:EG317]
 ---
 ### Lösungsweg
 
-* gesucht: Dämpfung für $\qty{100}{\meter}$ RG58 Kabel bei $\qty{145}{\mega\hertz}$
-* Lösung: Ablesen aus Diagramm
-* Schnittpunkt der RG58 Linie mit $\qty{145}{\mega\hertz}\rightarrow \qty{20}{\dB}$
+* gesucht: Dämpfung für $\qty{60}{\meter}$ RG58 Kabel bei $\qty{14}{\mega\hertz}$
+* Lösung: Ablesen aus Tabelle und Dreisatz
+* Aus Tabelle: $\qty{14}{\mega\hertz} \rightarrow \qty{5,1}{\dB}$
+
+$\dfrac{\qty{5,1}{\dB}}{\qty{100}{\meter}} = \dfrac{x}{\qty{60}{\meter}}$
+$x = \dfrac{\qty{5,1}{\dB}\cdot\qty{60}{\meter}}{\qty{100}{\meter}} \approx \qty{3}{\dB}$
 
 ---
 [question:EG311]
@@ -67,20 +62,18 @@ $\dfrac{\qty{20}{\dB}}{\qty{100}{\meter}} = \dfrac{x}{\qty{20}{\meter}}$
 $x = \dfrac{\qty{20}{\dB}\cdot \qty{20}{\meter}}{\qty{100}{\meter}} = \qty{4}{\dB}$
 
 ---
-[question:EG313]
+[question:EG318]
 ---
 ### Lösungsweg
 
-* gesucht: Dämpfung für $\qty{15}{\meter}$ RG58 Kabel bei $\qty{145}{\mega\hertz}$
-* Lösung: Ablesen aus Diagramm und Dreisatz
-* Schnittpunkt der RG58 Linie mit $\qty{145}{\mega\hertz}\rightarrow \qty{20}{\dB}$
+* gesucht: Dämpfung für $\qty{50}{\meter}$ Koaxialkabel mit Schaum-PE-Dielektrikum bei $\qty{14}{\mega\hertz}$
+* Lösung: Ablesen aus Tabelle und Dreisatz
+* Aus Tabelle: $\qty{14}{\mega\hertz} \rightarrow \qty{3,9}{\dB}$
 
-$\dfrac{\qty{20}{\dB}}{\qty{100}{\meter}} = \dfrac{x}{\qty{15}{\meter}}$
-$x = \dfrac{\qty{20}{\dB}\cdot \qty{15}{\meter}}{\qty{100}{\meter}} = \qty{3}{\dB}$
+$\dfrac{\qty{3,9}{\dB}}{\qty{100}{\meter}} = \dfrac{x}{\qty{50}{\meter}}$
+$x = \dfrac{\qty{3,9}{\dB}\cdot\qty{50}{\meter}}{\qty{100}{\meter}} \approx \qty{2}{\dB}$
 
 ---
-[question:EG314]
+[question:EG319]
 ---
-[question:EG315]
----
-[question:EG316]
+[question:EG320]
