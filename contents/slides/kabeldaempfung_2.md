@@ -2,13 +2,13 @@
 
 * Dämpfung ist oft unerwünscht
 * Ziel: Finde ein Kabel, dessen Dämpfung unter dem vorgegebenen Wert liegt
-* Kabeldämpfungsdiagramm aus der Formelsammlung
+* Kabeldämpfungstabelle aus der Formelsammlung
 
 ---
-[question:AG309]
+[question:AG323]
 
 ---
-[question:AG310]
+[question:AG324]
 ---
 
 ### Kabeldämpfung und Frequenz
@@ -17,7 +17,9 @@
 * Höchste Frequenz (kleinste Wellenlänge) entspricht der stärksten Dämpfung
 
 ---
-[question:AG308]
+[question:AG321]
+---
+[question:AG322]
 ---
 
 ### Einfluss von Dielektrika auf die Dämpfung
