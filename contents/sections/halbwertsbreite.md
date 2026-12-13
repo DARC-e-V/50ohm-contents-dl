@@ -7,5 +7,3 @@ Unter dem *Öffnungswinkel* oder der *Halbwertsbreite* verstehen wir den Winkel 
 </margin>
 
 [question:AG219]
-[question:AG220]
-[question:AG221]
