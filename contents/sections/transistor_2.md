@@ -64,14 +64,6 @@ Um eine bessere Stabilität des Arbeitspunkts zu erreichen, wird der Arbeitspunk
 Auch diese Schaltung ist aus Praxissicht nicht sehr empfehlenswert. Zum einen hängt der Kollektorstrom exponentiell von der Basis-Emitter-Spannung ab. Die Widerstände haben eine Toleranz, durch die das Basispotential durchaus etwas vom Soll abweichen kann - mit einer großen Auswirkung auf den Kollektorstrom. Außerdem ist die Schwellspannung der Basis-Emitter-Diode mit etwa $\qty{-2}{\milli\volt\per\kelvin}$ recht stark temperaturabhängig. Daher wird diese Schaltung einen starken Temperaturgang des Kollektorstroms haben. Das kann manchmal erwünscht sein, aber man muss es im Blick haben. Wir lernen noch eine Schaltung kennen, die eine Gegenkopplung enthält, die den Arbeitspunkt stabilisiert.
 </indepth>
 
-Auch zu dieser Schaltung gibt es eine Rechenaufgabe:
-
-[question:AC518]
-
-Der Spannungsteiler $R_1$ und $R_2$ stellt das Basispotential ein, das, weil der Emitter auf Masse liegt, etwa $\qty{0,6}{\volt}$ betragen muss. Bei einem Kollektorstrom von $\qty{2}{\milli\ampere}$ und einer Stromverstärkung von $\num{200}$ ist der Basisstrom $\qty{2}{\milli\ampere} / 200 = \qty{10}{\micro\ampere}$. Der Strom durch $R_2$ soll der zehnfache Basisstrom sein, durch $R_1$ fließt $11 \cdot \qty{10}{\micro\ampere} = \qty{110}{\micro\ampere}$. Der Widerstand $R_1$ ist dann:
-
-$R_1 = \frac{\qty{10}{\volt} - \qty{0,6}{\volt}}{\qty{110}{\micro\ampere}} = \qty{85,5}{\kilo\ohm}$
-
 Die nächste Schaltung zeigt eine typische Arbeitspunkteinstellung für den Bipolartransistor, wie sie auch in der Praxis verwendet wird.
 
 ---
