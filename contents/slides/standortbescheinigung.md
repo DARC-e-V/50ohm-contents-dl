@@ -21,7 +21,4 @@
 * z. B. Kommerzielle Anlagen wie Mobilfunk
 
 ---
-[question:VE519]
-
----
 [question:VE518]
