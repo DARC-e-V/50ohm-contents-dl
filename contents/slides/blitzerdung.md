@@ -36,8 +36,6 @@
 ---
 [question:EK209]
 ---
-[question:EK210]
----
 ### Blitzschutzkonzept
 
 * Bei Änderungen an der Blitzschutzanlage eine Blitzschutz-Fachkraft einbeziehen
