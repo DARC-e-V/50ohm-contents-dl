@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Horizontale Linie mit einem Symbol aus zwei vertikalen Linien in der Mitte.
-
-2) Ausführliche Beschreibung: Eine horizontale Linie ist in der Mitte durch ein Symbol aus zwei nicht miteinander verbundenen vertikalen Linien unterbrochen. Es sind keine Beschriftungen, Maße, Achsen oder weiteren Bauteile vorhanden.
+Zwei parallele, gleich lange, senkrechte Linien mit einem kleinen Abstand dazwischen. Links und rechts je ein Anschluss im rechten Winkel zur Linie.

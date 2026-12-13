@@ -1,3 +1,2 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Diagramm mit einem Koordinatensystem. Die y-Achse ist mit "Amplitude" beschriftet und die x-Achse mit "f". Sieben vertikale Linien unterschiedlichen Längen stehen auf der x-Achse bei den Positionen "1/T", "2/T", "3/T", "4/T", "5/T", "6/T" und "7/T", beginnend mit der längsten bei "1/T".
+Ein Säulendiagramm. Die x-Achse ist mit f beschriftet, die y-Achse mit Amplitude. Die x-Achse ist beschriftet mit Werten von Bruchanfang 1 geteilt durch T Bruchende bis Bruchanfang 7 geteilt durch T Bruchende.
+Säulen sind bei allen Werten eingezeichnet. Die Höhe der Säule bei Bruchanfang 1 geteilt durch T Bruchende beträgt etwas mehr als die Hälfte der Höhe der sichtbaren y-Achse. Die Höhe der restlichen Säulen nimmt stark exponentiell ab. Die Säule bei Bruchanfang 7 geteilt durch T Bruchende ist kaum noch zu erkennen.

@@ -1,3 +1,1 @@
-Kurzbeschreibung: Horizontale Linie mit einem in der Mitte eingefügten Kreis mit einem „V“ in der Mitte.
-
-Detailbeschreibung: Eine horizontale Linie verläuft über die gesamte Breite. Etwa in der Mitte ist das folgende Schaltzeichen eingezeichnet: ein Kreis mit einem „V“ in der Mitte. Es sind keine Beschriftungen oder Maße vorhanden.
+Ein Schaltzeichen. Ein Kreis, in dessen Zentrum ein großes V steht. Rechts und links des Kreises je ein Anschluss.

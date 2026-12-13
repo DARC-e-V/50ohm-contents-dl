@@ -1,5 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-1) Kurzfassung: Diagramm mit den Achsen A (vertikal) und f (horizontal); eine Kurve verläuft links auf hohem Niveau, bleibt bis nahe f_A nahezu horizontal und fällt dort steil ab, danach bleibt sie nahe der Nulllinie.
-
-2) Detaillierte Beschreibung: Ein Koordinatensystem mit Pfeilen zeigt die vertikale Achse mit der Beschriftung „A“ und die horizontale Achse mit der Beschriftung „f“. Auf der f-Achse sind drei markierte Positionen mit Text: „1/2 f_A“, „f_A“ und „3/2 f_A“. Links der Marke „f_A“ steht der Text „Durchlassbereich“, rechts davon „Sperrbereich“. Die gezeichnete Kurve beginnt links oberhalb der Nulllinie, verläuft bis kurz vor „f_A“ nahezu waagerecht, knickt dort ab und fällt sehr steil nach unten bis nahe zur f-Achse, um anschließend rechts von „f_A“ flach und nahe der Nulllinie weiterzulaufen.
+Ein Diagramm. Die x-Achse ist mit f beschriftet, die y-Achse mit A.
+Die Kurve beginnt am oberen Ende der y-Achse und verläuft zunächst horizontal. Kurz vor f tiefgestellt A fällt sie schlagartig sehr steil bis zur x-Achse ab.
+Das Intervall von 0 bis f tiefgestellt A ist bezeichnet mit Durchlassbereich und das Intervall von f tiefgestellt A bis Bruchanfang 3 geteilt durch 2 Bruchende f tiefgestellt A mit Sperrbereich.

@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Koordinatensystem mit einer horizontalen Achse („0 V“); sinusförmige Kurve, deren negative Anteile jeweils um die Nulllinie gespiegelt im positiven Bereich dargestellt werden.
-
-2) Ausführliche Beschreibung: Das Bild zeigt ein Koordinatensystem mit einer horizontalen Achse („0 V“). Eine sinusförmige Kurve verläuft von links nach rechts: Sie startet am linken Rand auf der Nulllinie, steigt zu einem Maximum, fällt bis zur Nulllinie zurück usw.
+Eine x-Achse, die am linken Rand mit 0 V beschriftet ist. Eingezeichnet ist eine Sinuskurve, deren negative Anteile invertiert sind, sodass sich eine Aneinanderreihung von Bögen oberhalb der x-Achse ergibt.

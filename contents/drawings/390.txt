@@ -1,3 +1,2 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Diagramm mit einer horizontalen Achse, beschriftet als "f", und einer vertikalen Achse, beschriftet als "Amplitude". Auf der horizontalen Achse sind die Punkte "1/T", "2/T", "3/T", "4/T", "5/T", "6/T" und "7/T" markiert. Bei "1/T" ist ein vertikaler Balken eingezeichnet.
+Ein Säulendiagramm. Die x-Achse ist mit f beschriftet, die y-Achse mit Amplitude. Die x-Achse ist beschriftet mit Werten von Bruchanfang 1 geteilt durch T Bruchende bis Bruchanfang 7 geteilt durch T Bruchende.
+Eine Säule ist nur beim Wert Bruchanfang 1 geteilt durch T Bruchende eingezeichnet. Ihre Höhe beträgt etwas mehr als die Hälfte der Höhe der sichtbaren y-Achse.

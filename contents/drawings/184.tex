@@ -31,9 +31,9 @@
         \draw[-Triangle](0.0,0.0) -- (0.0,5.0) coordinate(m1);
         \draw[dashed]   (2.5,0.0) coordinate(m3) -- (2.5,5.0);
 
-        \draw(m3) node[anchor=north] () {$f_{\mbox{m}}$};
+        \draw(m3) node[anchor=north] () {$f_\text{m}$};
         \draw(m0) node[anchor=north] () {$f$};
-        \draw(m1) node[anchor=south] () {$U_{\mbox{2}}$};
+        \draw(m1) node[anchor=south, anchor=south west] () {Verstärkung $U_\text{2}/U_\text{1}$};
 
         \draw [thick] plot [smooth, tension=1] coordinates {
             (2.00,0.50)

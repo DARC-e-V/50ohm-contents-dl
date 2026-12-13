@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Perspektivische Darstellung einer Richtantenne mit fünf horizontalen Elementen. Die Antenne ist an einem vertikalen Mast auf einem Gitterturm befestigt.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt eine Richtantenne bestehend aus einem horizontalen Träger mit drei kürzeren horizontalen Elementen links, einem horizontalen Schleifenelement und einem längeren horizontalen Element rechts davon. Die Antenne ist an einem vertikalen Mast auf einem Gitterturm befestigt.
+Ein Antennenmast mit einer Yagi-Uda-Antenne an der Spitze. Die Direktoren sind horizontal ausgerichtet.

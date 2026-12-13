@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Antennendiagramm mit einer vertikalen Linie in der Mitte und zwei großen, horizontal nebeneinanderliegenden Kreisen, die sich auf der Linie berühren.
-
-2) Ausführliche Beschreibung: Das Antennendiagramm zeigt in der Mitte eine vertikale Linie. Links und rechts davon befinden sich zwei große Kreise, die auf gleicher Höhe nebeneinanderliegen und sich auf der Linie berühren. Es gibt keine Beschriftungen.
+Ein Antennendiagramm. Eine dicke, senkrechte Linie. Rechts und links der dicken Linie je ein Kreis mit geringerer Strichstärke. Beide Kreise berühren die Mitte der Linie.

@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Schaltplan eines Transformators mit zwei Anschlüssen links, beschriftet mit „230 V“ und einer Wellenlinie, und zwei Anschlüssen rechts, beschriftet mit „a“ und „b“.
-
-2) Ausführliche Beschreibung: Schaltplan eines Transformators bestehend aus zwei vertikalen Spulen, die linke mit nach rechts gerichteten Halbbögen und die rechte mit nach links gerichteten Halbbögen, dazwischen zwei vertikale Linien. Die Spulen haben an beiden Enden jeweils einen Anschluss. Die Anschlüsse der linken Spule sind mit „230 V“ und einer Wellenlinie beschriftet, die Anschlüsse der rechten Spule mit „a“ und „b“.
+Ein Transformator mit Eisenkern; die Schaltzeichen zweier gegenüberliegender, senkrecht dargestellter Spulen mit einem senkrechten Strich dazwischen. An der Primärspule liegt eine Wechselspannung von 230 V an. Die Anschlüsse der Sekundärspule sind mit den Buchstaben a und b beschriftet.

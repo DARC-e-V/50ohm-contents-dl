@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Modulationshüllkurve eines CW-Signals aus einem einzigen Impuls, links und rechts mit einer rechteckigen Kante.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt die horizontale Modulationshüllkurve eines CW-Signals bestehend aus einem einzigen Impuls mit grauer Innenfläche und schwarzer Umrandung. Links und rechts weist die Hüllkurve eine rechteckige Kante auf.
+Die Amplitude des Signals steigt sprunghaft an, bleibt eine gewisse Zeit konstant und fällt dann sprunghaft ab.

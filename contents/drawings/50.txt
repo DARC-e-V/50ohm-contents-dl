@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Schematische Darstellung einer zylindrischen Spule mit sieben Windungen und zwei Anschlusspunkten.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt eine Spule mit sieben Windungen, die an beiden Enden jeweils einen Anschlusspunkt hat. Die Windungen selbst sind innerhalb der Spule durch gestrichelte Linien angedeutet. Durch die gesamte Spule verlaufen von links nach rechts sechs hellgraue Linien.
+Eine schematische Darstellung einer Spule mit sechs Windungen. Durch das Spuleninnere führen sechs Feldlinien parallel zur Windungsachse.

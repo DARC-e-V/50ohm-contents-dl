@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Positive Anteile einer sinusförmigen Kurve in einem Koordinatensystem ohne Achsenbeschriftung.
-
-2) Ausführliche Beschreibung: Das Bild zeigt ein Koordinatensystem ohne Achsenbeschriftung. Eine Sinuskurve verläuft von links nach rechts: Sie startet am linken Rand auf der Nulllinie, steigt zu einem Maximum, fällt bis zur Nulllinie zurück, verläuft dort, bis sie wieder zu einem zweiten Maximum ansteigt und wieder zur Nulllinie zurückfällt.
+Ein Diagramm. Eingezeichnet ist eine sinusförmige Kurve. In dem Intervall, wo ein negativer Verlauf zu erwarten wäre, verläuft die Kurve jedoch auf der x-Achse.

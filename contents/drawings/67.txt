@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Schaltplan eines Brückengleichrichters mit zwei Anschlüssen „~“ links und rechts sowie einem „+“-Anschluss oben und einem „−“-Anschluss unten.
-
-2) Ausführliche Beschreibung: Der Schaltplan zeigt einen Brückengleichrichter aus vier Dioden. Die beiden Wechselstromeingänge („~“) liegen links und rechts, die beiden Gleichstromausgänge oben („+“) und unten („–“). Die Spitzen der Dreiecke in den Schaltzeichen der Dioden zeigen alle nach links oben bzw. rechts oben.
+Ein Schaltbild. Vier Kontakte, einer oben mittig, einer links, einer rechts, einer unten mittig. Der obere Kontakt ist mit einem Pluszeichen gekennzeichnet, der untere mit einem Minuszeichen. Der linke und der rechte Kontakt sind jeweils mit einer Tilde beschriftet. In die Schaltung sind vier Dioden eingesetzt, von den mit Tilden gekennzeichneten Kontakten jeweils eine zum Plus-Kontakt und eine zum Minus-Kontakt.
+Die Dioden sind in Richtung Plus ausgerichtet.

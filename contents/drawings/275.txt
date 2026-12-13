@@ -1,3 +1,7 @@
-1) Kurzbeschreibung: Schaltzeichen mit einem Kreis, einem Anschluss links und zwei Anschlüssen rechts sowie einem Pfeil nach rechts.
-
-) Ausführliche Beschreibung: Das Schaltzeichen besteht aus einem Kreis mit einer vertikalen Linie links im Kreis. Von links führt ein Anschluss von außen horizontal in den Kreis und trifft im unteren Bereich auf diese vertikale Linie. Parallel zu dieser Linie gibt es drei kleine vertikale Striche, von denen jeweils eine parallele horizontale Linie nach rechts führt. Die obere endet an einem kurzen vertikalen Anschluss nach oben, die mittlere weist einen Pfeil nach rechts von der vertikalen Linie weg auf und ist im Kreis mit der unteren horizontalen Linie verbunden. Die untere horizontale Linie hat einen kurzen vertikalen Anschluss nach unten.
+Ein Schaltzeichen. Ein Kreis mit je einem Anschluss links, oben und unten.
+In der linken Hälfte des Kreises befindet sich eine gestrichelte senkrechte Linie, die keine Schnitt- oder Berührungspunkte mit dem Kreis hat. Die gestrichelte Linie besteht aus drei Strichsegmenten und zwei Lücken. Aus dieser Linie gehen rechts drei weitere Linien hervor.
+Die aus dem oberen Strichsegment kommende Linie verläuft zunächst waagerecht und knickt dann noch innerhalb des Kreises rechtwinklig nach oben ab, um in den oberen Anschluss überzugehen.
+Die aus dem unteren Strichsegment kommende Linie verläuft ebenfalls zunächst waagerecht und knickt dann noch innerhalb des Kreises rechtwinklig nach unten ab, um in den unteren Anschluss überzugehen.
+Auch die Linie aus dem mittleren Strichsegment verläuft zunächst waagerecht und knickt dann nach unten ab, um sich in einem schwarzen Punkt auf dem Knick der unteren Linie mit dieser zu vereinen.
+Auf der mittleren Linie befindet sich eine Pfeilspitze, die nach rechts weist.
+Links neben der senkrechten Linie befindet sich eine weitere, aber etwas kürzere senkrechte Linie. An ihrem unteren Ende knickt sie im rechten Winkel ab und geht in den linken Anschluss über.

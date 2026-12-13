@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Diagramm eines Hüllkurvendemodulators mit einer horizontalen Achse „t“ und einer vertikalen Achse „U“; Kurve besteht aus einer um die Nulllinie oszillierenden Linie, deren Hüllform einer Kurve mit Maxima und Minima folgt.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt das Diagramm eines Hüllkurvendemodulators mit einer horizontalen Achse „t“ und einer vertikalen Achse „U“. Die Kurve besteht aus einer um die Nulllinie oszillierenden Linie, deren Hüllform einer Kurve mit Maxima und Minima folgt.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U.
+Eingezeichnet ist eine Sinuskurve mit sich verändernder Amplitude. Die Amplitude nimmt zunächst zu, dann ab und wieder zu bis zum vorherigen Maximum und wird schließlich wieder niedriger. Die gedachte Konturen entlang der Maxima und Minima der Kurve sind wellenförmig und entsprechen sich oberhalb und unterhalb der x-Achse spiegelbildlich.

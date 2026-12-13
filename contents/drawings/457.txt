@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Schaltplan mit einem horizontalen Leiter und drei Kondensatoren „C_1“, „C_2“ und „C_3“, von denen die beiden ersten in Reihe geschaltet sind und parallel zu „C_3“ liegen.
-
-2) Ausführliche Beschreibung: Der Schaltplan besteht aus einem horizontalen Leiter, der an beiden Enden jeweils einen Anschlusspunkt besitzt. Oben sind zwei in Reihe geschaltete Kondensatoren „C_1“ und „C_2“ eingezeichnet, dazu ist unten ein dritter Kondensator „C_3“ parallel geschaltet.
+Ein Schaltbild. Zwei Kondensatoren, C tiefgestellt 1 und C tiefgestellt 2, sind in Reihe geschaltet. Parallel zu diesen beiden Kondensatoren ist ein weiterer Kondensator C tiefgestellt 3 geschaltet.

@@ -2,7 +2,8 @@
 % Year: 2021
 \begin{circuitikz}
     \draw[-Triangle](0.0,0.0) -- (5.0,0.0) node[anchor=north] () {$f$};
-    \draw[-Triangle](0.0,0.0) -- (0.0,3.0) node[anchor=east] () {$U$} ;
+    \draw[-Triangle](0.0,0.0) -- (0.0,3.0)
+        node[anchor=south east, rotate=90] () {Verstärkung};
     \draw[rounded corners=2.5mm*\getDarcImageFactor, thick, black] 
     (0,2.5) --
     ++(2.0,0) --

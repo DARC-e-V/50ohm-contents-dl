@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Blockschaltbild mit Signalfluss von links nach rechts: Oszillator, drei Vervielfacher in Reihe, PA.
-
-2) Ausführliche Beschreibung: Gezeigt ist ein Blockschaltbild aus mehreren, mit einer horizontalen Linie verbundenen Baugruppen. Ganz links befindet sich ein Block mit der Aufschrift „G“, drei wellenförmigen Linien und einem kleinen Rechteck mit je einer Linie darüber und darunter (Oszillator). Es schließt sich ein Block mit einem Schrägstrich und der Aufschrift „f“ (oben links) und „2 f“ (unten rechts) (Frequenzvervielfacher) an. Ein zweiter Frequenzvervielfacher mit der Aufschrift „3 f“ (unten rechts) und ein dritter Frequenzvervielfacher mit der Aufschrift „2 f“ (unten rechts) folgen. Ganz rechts befindet sich ein Block mit einem nach rechts zeigenden Dreieck (Verstärker) und der Beschriftung „PA“. Weitere Beschriftungen sind nicht vorhanden.
+Ein Blockschaltbild. Folgende Funktionsblöcke sind hintereinandergeschaltet:
+Quarzoszillator, Frequenzvervielfacher f nach 2f, Frequenzvervielfacher f nach 3f, Frequenzvervielfacher f nach 2f, mit PA beschrifteter Verstärker.

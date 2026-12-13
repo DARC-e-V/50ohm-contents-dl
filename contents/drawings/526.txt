@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Diagramm aus einem rechteckigen Gitter und mit einer horizontalen Achse „MHz:“ und einer vertikalen Achse „SWR:“; V-förmige Kurve mit einem Minimum bei etwa 3,1 MHz bei einem SWR von etwa 1.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt ein Koordinatensystem aus einem rechteckigen Gitter mit einer horizontalen Achse „MHz:“ und einer vertikalen Achse „SWR:“. Die horizontale Achse hat Markierungen bei 2,5, 3,0, 3,5, 4,0, 4,5, 5,0 und 5,5 MHz, die vertikale Achse hat Markierungen bei 1, 2, 3, 4 und 5. Eine V-förmige Kurve beginnt am oberen Rand bei etwa 2,7 MHz und verläuft steil nach unten, erreicht ihr Minimum bei etwa 3,1 MHz bei einem SWR von etwa 1 und steigt dann wieder steil an und endet bei etwa 3,7 MHz am oberen Rand.
+Ein Oszillogramm. Die x-Achse ist beschriftet mit MHz und ist unterteilt in sieben Skalenteile. Sie reicht von 2 MHz bis 5,5 MHz. Die y-Achse ist beschriftet mit SWR und ist unterteilt in fünf Skalenteile. Sie reicht von 1 bis 6.
+Eingezeichnet ist eine v-förmige Kurve, die oben bis zum Rand des Oszillogramms reicht. Das Minimum befindet sich ein kleines Stück über der x-Achse bei etwa 3,1 MHz.

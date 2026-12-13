@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „t“ und einer vertikalen Achse „U_A“; Markierungen auf der vertikalen Achse bei „+10 V“ und „–10 V“; Kurve in Höhe von „+10 V“ parallel zur horizontalen Achse; an zwei Stellen parabelförmige Auslenkung nach unten bis zur Nulllinie.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt ein Koordinatensystem mit einer horizontalen Achse „t“ und einer vertikalen Achse „U_A“. Auf der vertikalen Achse befinden sich Markierungen bei „+10 V“ und „–10 V“. An zwei Stellen weist die Kurve eine parabelförmige Auslenkung nach unten bis zur Nulllinie auf. Die Position der Auslenkungen entspricht der Position der Maxima in der Kurve, die im Diagramm zur Frage abgebildet ist.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U tiefgestellt A. Horizontale Hilfslinien sind eingezeichnet bei +10 V und -10 V.
+Eingezeichnet ist ein horizontal verlaufendes Signal bei +10 V.
+Kurz hinter der y-Achse sowie kurz hinter der Mitte der x-Achse ist das lineare Signal jeweils kurz durch eine parabelförmige Ausbuchtung nach unten unterbrochen. Die Minimalstellen befinden sich auf der x-Achse.

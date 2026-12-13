@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „f“ und einer vertikalen Achse „Z“; in der Mitte eine schmale Kurve mit umgekehrter V-Form, deren Anfang und Ende bis in die Nähe der Nulllinie reichen.
-
-2) Ausführliche Beschreibung: Ein Koordinatensystem hat eine horizontale Achse mit der Beschriftung „f“ und eine vertikale Achse mit der Beschriftung „Z“. In der Mitte gibt es eine schmale Kurve mit umgekehrter V-Form, deren Anfang und Ende bis in die Nähe der Nulllinie reichen. Es sind keine weiteren Beschriftungen oder Maße vorhanden.
+Ein Diagramm. Die x-Achse ist mit f beschriftet, die y-Achse mit Z.
+Die eingezeichnete Kurve beginnt ein Stück hinter dem Nullpunkt, jedoch ein kleines bisschen über der x-Achse. Die Kurve steigt zunächst in einem Winkel von etwa 45 Grad an und wird immer steiler. Bei ihrem Maximum macht die Kurve einen Bogen und fällt dann erst sehr steil und dann weniger steil ab. Die Kurvenstücke links und rechts des Maximums entsprechen einander spiegelbildlich.

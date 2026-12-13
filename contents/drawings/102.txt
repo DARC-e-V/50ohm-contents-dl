@@ -1,3 +1,4 @@
-1) Kurzbeschreibung: Blockschaltbild aus einer Baugruppe mit Signalfluss von links nach rechts: Mischer mit zwei Eingängen und einem Ausgang.
-
-2) Ausführliche Beschreibung: Gezeigt ist ein Blockschaltbild aus einer einzigen Baugruppe und einem Signalfluss von links nach rechts. In der Mitte steht ein Block mit einem diagonalen Kreuz im Kreis (Mischer). Ein Pfeil von links ist mit „21 MHz“ beschriftet, ein Pfeil von unten mit „31,7 MHz“. Ein aus dem Mischer nach rechts zeigender Pfeil ist mit „? MHz“ beschriftet.
+Ein Blockschaltbild. Das Schaltbild zeigt nur einen Funktionsblock, einen Mischer.
+Ein horizontaler Pfeil zeigt auf die linke Seite des Funktionsblocks. Dieser Pfeil ist mit 21 MHz beschriftet.
+Ein senkrechter Pfeil zeigt auf die untere Seite des Funktionsblocks. Dieser Pfeil ist mit 31,7 MHz beschriftet.
+Ein weiterer horizontaler Pfeil zeigt von der rechten Seite des Funktionsblocks weg. Dieser Pfeil mit ? MHz beschriftet.

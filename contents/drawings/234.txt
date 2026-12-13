@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Schematische Darstellung einer horizontalen Drahtantenne mit zwei Einspeisepunkten „X   X“ in der Mitte und links und rechts jeweils einer Spule und einem Kondensator parallel geschaltet; Anschlusspunkte am linken und am rechten Ende.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt die schematische Darstellung einer horizontalen Drahtantenne mit zwei Einspeisepunkten „X   X“ in der Mitte und Anschlusspunkten am linken und am rechten Ende. In beiden Teilstücken links und rechts der Einspeisung befinden sich jeweils eine Spule und ein Kondensator in Parallelschaltung.
+Eine Dipolantenne, bestehend aus zwei Drähten, einer vom Einspeisepunkt aus nach links abgespannt, der andere nach rechts. Die Kontakte des Einspeisepunkts sind jeweils mit einem X beschriftet. Beide Drähte sind in ihren äußeren Hälften unterbrochen. An diesen Stellen sind Parallelschaltungen aus einer schmalen Spule und einem Kondensator eingesetzt.

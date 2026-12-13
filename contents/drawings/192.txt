@@ -1,3 +1,4 @@
-1) Kurzbeschreibung: Schematische Darstellung eines vertikalen Leiters über einer mit „Erde“ beschrifteten Bodenfläche und mit einer in der Mitte eingefügten Spule; vertikale Feldlinien zwischen beiden Enden des Leiters und große konzentrische horizontale Ringe um die Feldlinien mit Kennzeichnung durch „X“.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt einen vertikalen Leiter über einer mit „Erde“ beschrifteten Bodenfläche und mit einem in der Mitte vertikal eingefügten Schaltzeichen aus fünf nach links gerichteten Halbbögen (Spule). Zwischen beiden Enden des vertikalen Leiters verlaufen vertikale Linien (Feldlinien), um die große konzentrische horizontale Ringe eingezeichnet sind. Diese sind mit „X“ gekennzeichnet.
+Eine auf der Erde stehende Vertikalantenne mit Verlängerungsspule. Eingezeichnet sind zwei Arten von Feldlinien.
+Eine Art Feldlinien entspringt der Spitze der Antenne, macht einen Bogen nach außen und verläuft parallel zur Antenne nach unten. In der Erde machen die Feldlinien wieder einen Bogen zum unteren Ende der Antenne. Die Ebene dieser Feldlinien ist senkrecht zum Erdboden ausgerichtet.
+Die andere Art Feldlinien ist als konzentrische Kreise um die Antenne dargestellt. Die Ebene dieser Kreise ist parallel zum Erdboden ausgerichtet.
+Mit einem X markiert sind die Feldlinien, die als Kreise um die Antenne verlaufen.

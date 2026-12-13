@@ -1,3 +1,5 @@
-1) Kurzbeschreibung: Diagramm der Stromverteilung auf einem Dipol (Länge 40 m); acht („a“), vier („b“), zwei („c“) Bögen und ein Bogen („d“), jeweils symmetrisch zur Mitte.
-
-2) Ausführliche Beschreibung: Das Diagramm zeigt die Stromverteilung auf einem Dipol, der durch eine horizontale Linie dargestellt wird. Die Mitte der Linie ist durch zwei kurze vertikale Linien markiert. Unterhalb dieser Linie gibt es zu beiden Seiten einen Pfeil und die Beschriftung „40 m“. Oberhalb der horizontalen Linie sind bogenförmige Kurven symmetrisch zur Mitte angeordnet, die jeweils über dem linken und rechten Ende der horizontalen Linie ansetzen. Die mit „a“ beschriftete Kurve besteht aus jeweils 4 gleich großen Bögen links und 4 Bögen rechts der Mitte. Darüber folgt eine mit „b“ beschriftete Kurve mit 2 etwas größeren Bögen zu jeder Seite. Darüber verläuft eine mit „c“ beschriftete Kurve aus jeweils 1 großen Bogen zu jeder Seite. Ganz oben überspannt ein einzelner, sehr großer, mit „d“ beschrifteter Bogen die gesamte Länge.
+Ein gestreckter Dipol, dessen Länge mit 40 m angegeben ist. Über dem Dipol sind Stromkurven eingezeichnet. Diese bestehen jeweils aus aneinandergereihten Bögen, die unten an zwei Punkten den Dipol berühren und sich gleichmäßig über die Länge des gesamten Dipols verteilen. Die Form der einzelnen Bögen entspricht den positiven Anteilen einer Sinuskurve.
+Kurve a setzt sich aus acht niedrigen Bögen zusammen.
+Kurve b setzt sich aus vier Bögen zusammen. Die Bögen sind doppelt so hoch wie bei Kurve a.
+Kurve c setzt sich aus zwei Bögen zusammen. Die Bögen sind doppelt so  wie bei Kurve b.
+Kurve d besteht aus nur noch einem Bogen, der sich über die gesamte Länge des Dipols erstreckt. Der Bogen ist doppelt so hoch wie bei Kurve c.

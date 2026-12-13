@@ -1,6 +1,14 @@
 % Author: Dr. Matthias Jung, DL9MJ
 % Year: 2020
+
+
+
+
+
+
 \begin{circuitikz}
+    %\tikzstyle{help lines}=[blue!50];
+    %\draw[style=help lines] (-6,-4) grid (16,4);
     \draw(0,0) to [short] ++(3.5,0)
                node[circ](dx1){}
                to [short] ++(1.5,0);
@@ -17,4 +25,5 @@
 
     \draw(U1A) to[open, v=$U_\mathrm{E}$] (U1B);
     \draw(U2A) to[open, v^=$U_\mathrm{A}$] (U2B);
+
 \end{circuitikz}

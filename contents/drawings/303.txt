@@ -1,5 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-1) Kurze Zusammenfassung: Schaltbild eines Transformators mit der Beschriftung ü 1:4, links mit den Anschlüssen a und b und rechts einer angeschlossenen Last R.
-
-2) Detaillierte Beschreibung: Links sind zwei Anschlussklemmen mit kleinen Kreisen beschriftet „a“ (oben) und „b“ (unten), die zu einer senkrechten Spule (Primärwicklung) führen. Rechts daneben stehen zwei parallele vertikale Linien als Kopplungssymbol, gefolgt von einer zweiten senkrechten Spule (Sekundärwicklung). Über den Spulen steht in zwei Zeilen der Text „ü“ und darunter „1:4“. Von der Sekundärwicklung führen oben und unten lange horizontale Leiter nach rechts und bilden einen rechteckigen Stromkreis. Auf der rechten Seite ist ein Rechtecksymbol zwischen oberem und unterem Leiter eingesetzt und mit „R“ beschriftet (Widerstand).
+Ein Schaltbild. Ein Transformator. Die Kontakte der Primärseite sind mit a und b beschriftet. An die Sekundärseite ist ein mit R bezeichneter Widerstand angeschlossen. Der Transformator ist beschriftet mit ü 1 zu 4.

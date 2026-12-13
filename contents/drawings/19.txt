@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Modulationshüllkurve eines CW-Signals aus einem einzigen Impuls mit nach links und rechts abgeflachten Enden.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt die horizontale Modulationshüllkurve eines CW-Signals bestehend aus einem einzigen Impuls mit grauer Innenfläche und schwarzer Umrandung. Die Enden der Hüllkurve sind nach links und rechts abgeflacht.
+Die Amplitude des Signals steigt verzögert an, bleibt eine gewisse Zeit konstant und fällt dann verzögert ab.

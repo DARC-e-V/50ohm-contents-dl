@@ -1,3 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Ein Schaltplan mit drei rechteckigen Widerständen, von denen zwei mit "200 Ω" und einer mit "100 Ω" beschriftet sind. Die Schaltung zeigt eine parallele Verbindung mit einem weiteren Widerstand, der mit einem Pfeil und dem Buchstaben "R" gekennzeichnet ist.
+Ein Schaltbild. Auf der linken Seite zwei Kontakte übereinander. Der obere Kontakt ist an einen waagrecht dargestellten Widerstand mit 200 Ohm angeschlossen, auf den ein weiterer Widerstand mit ebenfalls 200 Ohm folgt. Von der Leitung zwischen diesen beiden Widerständen zweigt ein vertikal dargestellter Widerstand mit 100 Ohm ab, der auf der anderen Seite an den unteren Kontakt angeschlossen ist. Hinter dem zweiten der 200-Ohm-Widerstände zweigt ein horizontal dargestellter, veränderbarer Widerstand ab, der auf der anderen Seite ebenfalls an den unteren Kontakt angeschlossen ist.

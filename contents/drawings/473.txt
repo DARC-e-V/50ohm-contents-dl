@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Schematische Darstellung zweier Spulen mit jeweils einem Anschlusspunkt an beiden Enden; beide Spulen mit gleicher Windungszahl; zweite Spule doppelte Länge der ersten Spule.
-
-2) Ausführliche Beschreibung: Die schematische Darstellung zeigt zwei Spulen mit jeweils einem Anschlusspunkt an beiden Enden und sieben Windungen. Die zweite Spule ist weiter auseinandergezogen und hat die doppelte Länge gegenüber der ersten Spule.
+Eine schematische Darstellung zweier Spulen mit jeweils sechs Windungen und gleichem Querschnitt. Die zweite Spule ist doppelt so lang wie die erste Spule.

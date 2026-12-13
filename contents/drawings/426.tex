@@ -10,14 +10,14 @@
     \draw(0.0,6.0)
         node[anchor=south] () {+}
         to [short, o-*] ++(0,-1) coordinate (a1)
-        to [short] ++(-0,-1) node[genericshape, anchor=north, scale=0.75](resistor){};
+        to [short] ++(-0,-0.5) node[genericshape, anchor=north, scale=0.75](resistor){};
     \draw(resistor.south)
-        to [short,-*] ++(0,-1) coordinate (a2)
+        to [short,-*] ++(0,-0.5) coordinate (a2)
         to [short] ++(0,-0.5)
         node[npn, tr circle, anchor=C] (tr) {};
     \draw(resistor.south west) -- (resistor.north east);
 
-    \draw(tr.E) to [short] ++(0,-0.5)
+    \draw(tr.E) to [short] ++(0,-0.0)
                 node [rground] () {};
 
     \draw[dashed](tr.B) -- ++(-0.5,0); 

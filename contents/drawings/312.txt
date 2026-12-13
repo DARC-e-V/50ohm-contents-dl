@@ -1,5 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-1) Kurze Zusammenfassung: Ein horizontaler Leitungszug mit der Beschriftung „Z1“ hat in der Mitte eine senkrechte, wie eine Leiter gezeichnete Doppelader nach unten, deren unteres Ende mit „Z2“ beschriftet ist.
-
-2) Detaillierte Beschreibung: Eine kräftige, waagerechte Linie verläuft von links nach rechts; nahe beiden Enden befinden sich jeweils zwei kleine, offene Kreise auf der Linie. Oberhalb der mittleren Stelle der Linie steht der Text „Z1“. An dieser mittleren Stelle sind zwei dicht beieinanderliegende schwarze Punkte zu sehen, von denen aus ein senkrechtes Element nach unten führt. Dieses Element besteht aus zwei parallelen, vertikalen Linien, die durch mehrere kurze, horizontale Striche verbunden sind (leiterartige Darstellung). Am unteren Ende enden die beiden vertikalen Linien jeweils in einem einzelnen schwarzen Punkt; darunter steht der Text „Z2“. Weitere Symbole, Maße oder Achsen sind nicht vorhanden.
+Eine senkrechte Paralleldrahtleitung (Hühnerleiter) mit fünf Sprossen, die nach oben zu einer waagerechten Dipolantenne führt. Die Dipolantenne besteht aus zwei Drähten, einer vom Einspeisepunkt aus nach links abgespannt, der andere nach rechts. Der Anfang der Leitung am unteren Ende ist bezeichnet mit Z tiefgestellt 2. Der Einspeisepunkt oben am Dipol ist beschriftet mit Z tiefgestellt 1.

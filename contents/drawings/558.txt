@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Schaltplan in rechteckiger Leitungsführung mit einer Spannungsquelle links, einem Widerstand rechts und einem nach rechts zeigenden Pfeil im unteren Leiter.
-
-2) Ausführliche Beschreibung: Der Schaltplan enthält einen geschlossenen Schaltkreis mit einer Spannungsquelle links (unten eine längere, schmale Linie, oben eine kurze, dickere Linie), einem Widerstand rechts und einem nach rechts zeigenden Pfeil im unteren horizontalen Leiter.
+Ein Stromkreis. Ein Widerstand ist an eine Batterie angeschlossen. Der Minuspol der Batterie zeigt nach oben. Auf der Leitung, die vom Pluspol der Batterie zum Widerstand führt, befindet sich eine kleine Pfeilspitze, die in Richtung des Widerstands weist.

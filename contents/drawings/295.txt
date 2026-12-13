@@ -1,3 +1,2 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Das Bild zeigt ein Diagramm mit einer sinusförmigen Welle. Die horizontale Achse ist mit "t" beschriftet, die vertikale Achse mit "U_A". Die vertikale Achse hat Markierungen bei 2 V, 1 V, 0 V, -1 V und -2 V. Die Welle beginnt bei 0 V, steigt bis 1 V, sinkt durch 0 V auf -1 V, und kehrt dann nach 0 V zurück.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U tiefgestellt A.
+Eingezeichnet ist eine sinusförmige Kurve mit zwei Perioden. Die Amplitude beträgt 1,5 V. Horizontale Hilfslinien sind eingezeichnet bei 1 V und -1 V sowie bei 2 V und -2 V.

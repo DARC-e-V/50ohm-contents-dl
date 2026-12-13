@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Horizontale Linie mit einem in der Mitte eingefügten Schaltzeichen.
-
-2) Ausführliche Beschreibung: Eine horizontale Linie verläuft über die gesamte Breite. Etwa in der Mitte ist das folgende Schaltzeichen eingezeichnet: ein nach rechts zeigendes Dreieck, dessen Spitze an einen vertikalen Strich anstößt. Der Leiter geht durch das Schaltzeichen hindurch. Vom Dreieck sind zwei kurze Pfeile schräg nach rechts unten gerichtet. Es sind keine Beschriftungen oder Maße vorhanden.
+Ein Schaltzeichen. Ein gleichseitiges Dreieck, dessen eine Ecke nach rechts zeigt. Die rechte Ecke des Dreiecks berührt die Mitte einer senkrechten Linie, deren Höhe der Seitenlänge des Dreiecks entspricht. Das Dreieck wird durch eine waagerechte Mittellinie geteilt, die rechts und links in je einen Anschluss übergeht. Unterhalb des Dreiecks weisen zwei zueinander parallele Pfeile nach rechts unten.

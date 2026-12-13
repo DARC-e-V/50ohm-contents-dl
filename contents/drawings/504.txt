@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Diagramm mit einer vertikalen Achse („U“) und einer horizontalen Achse („t“) sowie einer Kurve aus geraden Linien um die Nulllinie.
-
-2) Ausführliche Beschreibung: Rechtwinkliges Koordinatensystem mit einer vertikalen Achse (Beschriftung „U“) und einer horizontalen Achse (Beschriftung „t“). Die Kurve beginnt links an der Nulllinie, steigt zunächst als gerade Linie in den positiven Bereich zu einem spitzen Maximum, fällt dann geradlinig ab, schneidet die Nulllinie und erreicht in der rechten Bildhälfte ein spitzes Minimum im negativen Bereich. Anschließend steigt sie wieder geradlinig an und endet kurz vor dem rechten Bildrand an der Nulllinie. Es gibt keine Skalenmarken, Zahlen oder weiteren Beschriftungen.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U.
+Ausgehend vom Nullpunkt des Diagramms steigt die Kurve linear bis zum positiven Maximum an, sinkt anschließend linear auf das negative Minimum ab und steigt schließlich wieder linear bis zur Nulllinie an.

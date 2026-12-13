@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Horizontale Linie, die in der Mitte aufgetrennt ist; an den Trennstellen befinden sich zwei Kontaktpunkte; eine Linie führt von dem linken Punkt schräg nach oben rechts bis oberhalb des rechten Punktes, ohne diesen zu berühren.
-
-2) Ausführliche Beschreibung: Das Schaltzeichen besteht aus einer  horizontalen Linie, die in der Mitte aufgetrennt ist. An den Trennstellen befinden sich zwei Kontaktpunkte. Vom linken Punkt führt eine Linie schräg nach oben rechts bis oberhalb des rechten Punktes, ohne diesen zu berühren. Es gibt keine Beschriftungen oder weiteren Bauteile.
+Ein Schaltzeichen. Zwei nebeneinanderliegende Punkte mit Abstand dazwischen. An beiden Punkten je ein Anschluss nach rechts beziehungsweise links außen. Am linken Punkt eine leicht nach oben rechts gerichtete Linie, deren Länge dem Abstand zwischen den beiden Punkten entspricht.

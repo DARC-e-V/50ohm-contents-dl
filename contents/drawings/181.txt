@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Schaltplan mit einem einzigen horizontalen Leiter und jeweils einem Anschlusspunkt links und rechts; darin Widerstand, Spule, Kondensator in Reihe geschaltet.
-
-2) Ausführliche Beschreibung: Die Abbildung besteht aus einem Schaltplan mit einem einzigen horizontalen Leiter und jeweils einem Anschlusspunkt links und rechts. Darin sind ein Widerstand, eine Spule und ein Kondensator in Reihe geschaltet.
+Ein Schaltbild. Zwischen zwei Kontakten befindet sich eine Reihenschaltung aus einem Widerstand, einer Spule und einem Kondensator.

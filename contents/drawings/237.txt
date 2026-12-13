@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Schematische Darstellung einer horizontalen Drahtantenne mit zwei Einspeisepunkten „X   X“ in der Mitte; links und rechts jeweils zwei Schwingkreise (innen „b“, außen „a“) aus einer Spule und einem Kondensator parallel geschaltet.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt die schematische Darstellung einer horizontalen Drahtantenne mit zwei Einspeisepunkten „X   X“ in der Mitte. In beiden Teilstücken links und rechts der Einspeisung befinden sich jeweils zwei Schwingkreise aus einer Spule und einem Kondensator in Parallelschaltung. Die beiden inneren Schwingkreise sind mit „b“ bezeichnet, die beiden äußeren mit „a“.
+Ein Sperrkreis-Dipol mit jeweils zwei Sperrkreisen links und rechts. Die beiden äußeren Sperrkreise sind beschriftet mit a, die beiden inneren mit b.

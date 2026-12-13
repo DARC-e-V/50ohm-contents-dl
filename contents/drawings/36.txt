@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Sinusförmige Kurve in einem Koordinatensystem ohne Achsenbeschriftung.
-
-2) Ausführliche Beschreibung: Das Bild zeigt ein rechteckiges Diagramm mit einem Gitternetz ohne Achsenbeschriftung. Eine Sinuskurve verläuft von links nach rechts: Sie startet am linken Rand auf der Nulllinie, steigt zu einem Maximum, fällt über die Nulllinie hinaus nach unten zu einem Minimum und steigt dann wieder bis zur Nulllinie.
+Ein Oszillogramm. Die x-Achse ist unterteilt in acht Skalenteile. Die y-Achse ist unterteilt in sechs Skalenteile.
+Dargestellt ist eine sinusförmige Kurve mit einer Amplitude von drei Skalenteilen und einer Periodendauer von acht Skalenteilen.

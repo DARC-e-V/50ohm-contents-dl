@@ -1,3 +1,2 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Ein Diagramm mit horizontaler Achse bezeichnet als "f" und vertikaler Achse als "Amplitude". Auf der horizontalen Achse sind diskrete Frequenzpunkte markiert bei 1/T, 2/T, 3/T, 4/T, 5/T, 6/T und 7/T. Es gibt vertikale Balken an den Punkten 1/T, 3/T, 5/T und 7/T.
+Ein Säulendiagramm. Die x-Achse ist mit f beschriftet, die y-Achse mit Amplitude. Die x-Achse ist beschriftet mit Werten von Bruchanfang 1 geteilt durch T Bruchende bis Bruchanfang 7 geteilt durch T Bruchende.
+Säulen sind bei den Werten Bruchanfang 1 geteilt durch T Bruchende, Bruchanfang 3 geteilt durch T Bruchende, Bruchanfang 5 geteilt durch T Bruchende sowie Bruchanfang 7 geteilt durch T Bruchende eingezeichnet. Die Höhe der Säule bei Bruchanfang 1 geteilt durch T Bruchende beträgt etwas mehr als die Hälfte der Höhe der sichtbaren y-Achse. Die Höhe der restlichen Säulen nimmt exponentiell ab, wobei die Höhe der Säule bei Bruchanfang 7 geteilt durch T Bruchende noch etwa ein Sechstel der Höhe der ersten Säule ausmacht.

@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Diagramm mit einer waagerechten Achse „f“, einer vertikalen, nicht bezeichneten Achse und einem dachförmigen Bereich zwischen zwei vertikalen Linien unterschiedlicher Länge.
-
-2) Ausführliche Beschreibung: Ein Koordinatensystem hat eine horizontale Achse mit der Beschriftung „f“ und eine nicht näher bezeichnete vertikale Achse. Zwei vertikale Linien - eine längere und rechts davon eine kürzere - beginnen auf der Grundlinie, ihre Enden sind miteinander verbunden. In der Mitte der dargestellten Kurvenform steht unter der horizontalen Achse die Beschriftung „f_T“. Weitere Skalen, Zahlen oder Gitterlinien sind nicht vorhanden.
+Ein Diagramm mit ausschließlich positiven Werten. Die x-Achse ist mit f beschriftet.
+Kurz hinter dem Wert f tiefgestellt T steigt die Kurve erst senkrecht an und fällt anschließend erst weniger steil, linear und schließlich senkrecht auf die x-Achse ab.

@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Koordinatensystem ohne Achsenbeschriftung; sinusförmige Kurve.
-
-2) Ausführliche Beschreibung: Das Bild zeigt ein Koordinatensystem ohne Achsenbeschriftung. Eine Sinuskurve verläuft von links nach rechts. Sie beginnt am linken Rand auf der Nulllinie, steigt zu einem Maximum, fällt über die Nulllinie hinaus zu einem Minimum, steigt wieder zu einem Maximum und fällt dann zur Nulllinie zurück.
+Ein Diagramm. Eingezeichnet ist eine sinusförmige Kurve.

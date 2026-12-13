@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Modulationshüllkurve eines AM-Signals mit leicht abgeflachten Enden der einzelnen Schwingungen.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt die horizontale Modulationshüllkurve eines AM-Signals. Die leicht abgeflachten Enden jeder einzelnen Schwingung bilden eine wellenartige Form spiegelbildlich um die Nulllinie. Die Kurve ist mit einer grauen Innenfläche und schwarzer Umrandung gezeichnet.
+Die Amplitude verändert sich periodisch in Wellenform, ist jedoch nie gleich null.
