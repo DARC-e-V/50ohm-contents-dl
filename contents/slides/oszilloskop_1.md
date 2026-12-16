@@ -62,6 +62,10 @@ $0,05 \cdot \frac{1}{\qty{10^{-3}}{\second}} = 0,05 \cdot \qty{10^3}{\hertz} = \
 ---
 [question:EI302]
 --- 
+[question:EI305]
+--- 
+[question:EI306]
+--- 
 [question:EB409]
 <note>
 * Lösungsweg auf der nächsten Folie
