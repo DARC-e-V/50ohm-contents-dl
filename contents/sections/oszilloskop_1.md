@@ -39,6 +39,8 @@ $f = \dfrac{1}{\qty{250}{\nano\second}} = \qty{4}{\mega\hertz}$.
 [question:EB411]
 [question:EB410]
 [question:EI302]
+[question:EI305]
+[question:EI306]
 
 ---
 
