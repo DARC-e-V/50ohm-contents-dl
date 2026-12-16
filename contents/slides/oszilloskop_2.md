@@ -83,4 +83,4 @@ $\begin{split} P_{\textrm{PEP}} &= \frac{U_{\textrm{eff}}^2}{R} = \frac{\left(\f
 [picture:57:e_impuls:Impuls in einem Oszilloskop] 
 </right>
 ---
-[question:EI303]
+[question:AI307]
