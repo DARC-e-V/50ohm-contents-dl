@@ -1,3 +1,2 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Ein Schaltplan zeigt vier Widerstände, die mit R1, R2, R3 und R4 beschriftet sind. Diese sind in einem rechteckigen Muster angeordnet. Eine Quelle, gekennzeichnet mit einem "G", befindet sich links. In der Mitte ist ein Messgerät mit einem Zeiger dargestellt. Es gibt zwei Punkte, die als A und B markiert sind, und sie befinden sich auf einer horizontalen Linie, die das Messgerät verbindet.
+Ein Schaltbild. An einen Generator für Gleichstrom ist eine Reihenschaltung aus einem Widerstand R tiefgestellt 1 und einem Widerstand R tiefgestellt 2 angeschlossen. Parallel dazu befindet sich eine weitere Reihenschaltung aus einem Widerstand R tiefgestellt 3 und einem Widerstand R tiefgestellt 4.
+Von der Leitung zwischen R tiefgestellt 1 und R tiefgestellt 2 zweigt eine Leitung ab und führt zu einem mit A beschrifteten Kontakt. An den Kontakt A ist die eine Seite eines Messgeräts angeschlossen. Die andere Seite des Messgeräts ist an einen mit B bezeichneten Kontakt angeschlossen, der wiederum mit der Leitung zwischen den Widerständen R tiefgestellt 3 und R tiefgestellt 4 verbunden ist.

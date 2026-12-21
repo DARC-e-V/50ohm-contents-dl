@@ -1,6 +1,16 @@
 % Author: Dr. Matthias Jung, DL9MJ
 % Year: 2020
+
+
+
+
+
+
+
 \begin{circuitikz}[american]
+    %\tikzstyle{help lines}=[blue!50];
+    %\draw[style=help lines] (0,0) grid (6,6);
+    
     \draw (0, 2.55) node [](){G};
     \draw[thick] (-0.15, 2.3) -- ++(0.3,0);
 
@@ -22,4 +32,5 @@
     \draw(C4)  to [short,-o] ++(1,0)
                to [rmeter,-o] ++ (2,0)
                to (C2);
+
 \end{circuitikz}

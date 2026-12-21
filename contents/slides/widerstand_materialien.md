@@ -5,8 +5,6 @@
 * Dadurch nur für niedrige Frequenzen geeignet
 
 ---
-[question:EC101]
----
 ## Metallschichtwiderstand
 * Widerstandsmaterial als dünne Schicht auf einem Träger
 * Hohe Widerstandswerte möglich
@@ -14,15 +12,11 @@
 * Geringe Temperaturabhängigkeit
 
 ---
-[question:EC102]
----
 ## Metalloxidschichtwiderstand
 * Ähnlich wie Metallschichtwiderstand
 * Induktionsarm
 * Für hohe Frequenzen geeignet
 
----
-[question:EC103]
 ---
 [question:EC104]
 

@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Horizontale Linie mit dem Symbol für eine Spannungsquelle in der Mitte; links steht die Ziffer „1“, rechts die Ziffer „2“.
-
-2) Eine horizontale Linie verläuft von links nach rechts. Links außerhalb der Linie steht die Ziffer „1“, rechts die Ziffer „2“. Etwa in der Mitte befindet sich das Symbol für eine Spannungsquelle: zwei kurze, parallele, senkrechte Linien mit kleinem Abstand; die linke Linie ist länger und schmaler als die rechte. Weitere Bauteile, Beschriftungen oder Achsen sind nicht vorhanden.
+Ein Schaltzeichen. Zwei parallele, senkrechte Linien mit geringem Abstand zueinander. Die linke Linie ist länger als die rechte. Die rechte, kürzere Linie ist dicker dargestellt. Links und rechts je ein Anschluss im rechten Winkel zur Linie. Der Anschluss an der längeren Linie ist mit 1 beschriftet, der Anschluss an der kürzeren und dickeren Linie mit 2.

@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Horizontale Linie mit einem Symbol aus einem liegenden Rechteck in der Mitte.
-
-2) Ausführliche Beschreibung: Eine horizontale Linie ist in der Mitte durch ein liegendes Rechteck unterbrochen. Es sind keine Beschriftungen, Maße, Achsen oder weiteren Bauteile vorhanden.
+Ein horizontal gestrecktes Rechteck mit jeweils einem Anschluss an der rechten und der linken Seite.

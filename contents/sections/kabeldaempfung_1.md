@@ -25,16 +25,10 @@ Unter den Kabelverlusten versteht man alle Verluste, die in Kabeln entstehen. Zu
 
 [question:EG307]
 
----
-<margin>
-[picture:202:e_kabeldaempfung_diagramm:Kabeldämpfungsdiagramm im Anhang der Formelsammlung]
-</margin>
+In einer Kabeldämpfungstabelle, wie der Formelsammlung beiliegend, finden wir Dämpfungen verschiedener Kabel in Abhängigkeit der Frequenz. Die Dämpfung ist oft in Bezug auf $\qty{100}{\meter}$ angegeben. Hat ein Kabel eine andere Länge, dann können wir die Dämpfung in $\unit{\dB}$ entsprechend umrechnen. Hierzu teilen wir die tatsächliche Kabellänge durch $\qty{100}{\meter}$ und multiplizieren das Ergebnis mit der Dämpfung, die ein $\qty{100}{\meter}$ langes Kabel hätte.
 
-In einem Kabeldämpfungsdiagramm, wie der Formelsammlung beiliegend, finden wir Dämpfungen verschiedener Kabel in Abhängigkeit der Frequenz. Die Dämpfung ist oft in Bezug auf $\qty{100}{\meter}$ angegeben. Ist ein Kabel kürzer, dann können wir die Dämpfung in $\unit{\dB}$ entsprechend umrechnen. Hierzu teilen wir die tatsächliche Kabellänge durch $\qty{100}{\meter}$ und multiplizieren das Ergebnis mit der Dämpfung, die ein $\qty{100}{\meter}$ langes Kabel hätte.
-
-[question:EG312]
 [question:EG311]
-[question:EG313]
-[question:EG314]
-[question:EG315]
-[question:EG316]
+[question:EG317]
+[question:EG318]
+[question:EG319]
+[question:EG320]

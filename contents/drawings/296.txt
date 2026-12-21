@@ -1,3 +1,2 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Ein Diagramm mit einer horizontalen Achse, die mit "t" beschriftet ist, und einer vertikalen Achse, die mit "U_A" beschriftet ist. Die vertikale Achse hat Markierungen bei -2 V, -1 V, 0 V, 1 V und 2 V. Eine wellenförmige Linie verläuft zwischen den Punkten 2 V und -2 V entlang der Zeitachse.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U tiefgestellt A.
+Eingezeichnet ist eine sinusartige Kurve mit zwei Perioden, die jedoch ausschließlich aus geraden Linien besteht. Ausgehend vom Nullpunkt steigt die Kurve leicht schräg linear bis zum Maximum an, verläuft dort waagerecht, fällt leicht schräg linear bis zum Minimum ab, verläuft dort waagerecht und so weiter. Die Amplitude beträgt 1 V. Horizontale Hilfslinien sind eingezeichnet bei 1 V und -1 V sowie bei 2 V und -2 V.

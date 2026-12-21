@@ -1,7 +1,13 @@
 % Author: Dr. Matthias Jung, DL9MJ
 % Year: 2020
 % TG226
+
+
+
+
 \begin{circuitikz}
+    %\tikzstyle{help lines}=[blue!50];
+    %\draw[style=help lines] (0,-2) grid (10,4);
     \draw (3,3) node[mixer, box] (mix) {} ++(1,0);
     \draw (mix.west) node[inputarrow, rotate=0] {} to [short] ++(-1.5,0);
     \draw (mix.east) to [short] ++( 1.5,0) to node[inputarrow, rotate=0]{} ++ (0,0);

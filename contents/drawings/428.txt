@@ -1,14 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Kurzfassung: Vertikal ausgerichteter Schaltplan mit Plus-Anschluss oben, in Serie angeordneter Diode, einem rechteckigen Bauteil (Relais-Spule), einem Transistor als Treiber unten und einem rechts separat gezeichneten, über eine gestrichelte Linie mechanisch gekoppelten Schließerkontakt.
-
-Detailbeschreibung:
-- Links verläuft eine durchgehende vertikale Leitung von oben nach unten.
-- Ganz oben ist ein kleiner Kreis mit der Beschriftung “+”; daran schließt die linke Vertikalleitung an.
-- Etwas darunter liegt in dieser Vertikalleitung ein Diodensymbol (Dreieck mit Querstrich) in Serie.
-- Weiter unten folgt ein Rechteck mit diagonaler Linie darin; von seiner rechten Seite geht eine kurze gestrichelte horizontale Verbindung nach rechts (mechanische Kopplung).
-- Die linke Vertikalleitung führt vom unteren Anschluss des Rechtecks weiter nach unten zu einem Transistor-Symbol in einem Kreis (BJT mit Pfeil).
-- Unter dem Transistor endet die Vertikalleitung an einem kurzen horizontalen Anschlussstrich (Rückleiter/Minus-Anschluss).
-- Rechts im Bild verläuft eine zweite, separate vertikale Leitung; in ihrer Mitte befindet sich ein einpoliger, geöffneter Kontakt (Schließerkontakt) mit schrägem beweglichem Kontaktstück zwischen zwei ausgefüllten Anschlussknoten.
-- Ober- und unterhalb dieses Kontakts ist die rechte Vertikalleitung gestrichelt dargestellt (Anschluss zu weiteren, nicht gezeigten Teilen).
-- Es sind keine Bauteilwerte angegeben; die einzige Text-/Zeichenbeschriftung ist “+” oben.
+Ein Schaltbild. Ein NPN-Transistor. Der Emitter ist gegen Masse geschaltet. Die Basis ist mit einem Minuszeichen gekennzeichnet. Oberhalb des Kollektors befindet sich ein mit einem Pluszeichen gekennzeichneter Kontakt.
+Zwischen diesen Kontakt und den Kollektor sind in Reihe eine Diode und ein elektromechanischer Antrieb mit einer Wicklung geschaltet. Der Antrieb betätigt einen Schalter, der geöffnet dargestellt ist.
+Die Diode ist so geschaltet, dass ihre Anode mit dem Kontakt und ihre Kathode mit dem Antrieb verbunden ist.

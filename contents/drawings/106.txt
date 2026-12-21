@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Diagramm aus einem rechteckigen Gitter und einer Kurve mit abgeflachten Maxima und Minima.
-
-2) Ausführliche Beschreibung: Das Diagramm zeigt ein rechteckiges Gitter bestehend aus sieben vertikalen und sieben horizontalen Gitterlinien. Die Achsen haben keine Beschriftung. Die Kurve beginnt links an der mittleren Gitterlinie, steigt an bis zu einem Maximum unterhalb der sechsten horizontalen Gitterlinie von unten. Hier gibt es eine kleine horizontale Abflachung, bevor die Kurve spiegelbildlich zu einem Minimum oberhalb der zweiten horizontalen Gitterlinie abfällt. Auch hier gibt es eine kleine horizontale Abflachung. Danach steigt die Kurve wieder zu einem Maximum mit Abflachung an und endet danach am rechten Bildrand in der Mitte.
+Ein Oszillogramm. Eingezeichnet ist eine sinusförmige Kurve mit eineinhalb Perioden. Jedoch sind die Maxima und Minima abgeschnitten, sodass die Kurve an diesen Stellen ein kleines Stück horizontal verläuft.

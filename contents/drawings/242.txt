@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „f“ und einer vertikalen Achse „U“; in der Mitte eine schmale, V-förmige Kurve, deren Minimum nahe der Nulllinie liegt. In der Mitte der Kurve eine gestrichelte vertikale Linie.
-
-2) Ausführliche Beschreibung: Ein Koordinatensystem hat eine horizontale Achse mit der Beschriftung „f“ und eine vertikale Achse mit der Beschriftung „U“. In der Mitte gibt es eine schmale, V-förmige Kurve, deren Minimum nahe der Nulllinie liegt. In der Mitte der Kurve verläuft eine gestrichelte vertikale Linie. Es sind keine weiteren Beschriftungen oder Maße vorhanden.
+Ein Diagramm. Die x-Achse ist mit f beschriftet, die y-Achse mit U.
+In der Mitte der x-Achse ist eine senkrechte, gestrichelte Linie eingezeichnet. Die eingezeichnete Kurve beginnt im oberen Viertel des Diagramms, jedoch erst ein Stück vor der gestrichelten Linie. Von dort aus fällt die Kurve zunächst steil linear ab. Ein Stück vor der gestrichelten Linie macht die Kurve einen Bogen und steigt wieder steil linear an. Die Kurvenstücke links und rechts der gestrichelten Linie entsprechen einander spiegelbildlich. Das Minimum liegt ein Stück über der x-Achse.

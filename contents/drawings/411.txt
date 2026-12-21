@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Diagramm aus Quadraten mit einer horizontalen Achse „Zeit“ und einer vertikalen Achse „Wert“; kleine Kreise an den Schnittpunkten einiger Quadrate, die eine sinusförmige Kurve oberhalb und unterhalb der Nulllinie bilden.
-
-2) Ausführliche Beschreibung: Ein Koordinatensystem hat eine horizontale Achse mit der Beschriftung „Zeit“ und eine vertikale Achse mit der Beschriftung „Wert“. Über das Koordinatensystem verteilt ist ein Gitternetz aus kleinen Quadraten eingezeichnet. An den Schnittpunkten einiger Quadrate gibt es kleine Kreise, die eine sinusförmige Kurve oberhalb und unterhalb der Nulllinie bilden.
+Ein Diagramm. Die x-Achse ist mit Zeit beschriftet, die y-Achse mit Wert.
+Eingezeichnet sind siebzehn Punkte, die gleichmäßig verteilt dem Verlauf einer gedachten sinusartigen Kurve mit einer Periode folgen, die jedoch stufig verläuft. Die Amplitude entspricht drei Stufen. Durch jeden Punkt verlaufen eine vertikale sowie eine horizontale Hilfslinie.

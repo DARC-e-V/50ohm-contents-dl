@@ -1,3 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Schaltplan mit drei Widerständen, bezeichnet als \( R_1 \), \( R_2 \) und \( R_3 \). Rechts ist ein N-Channel-MOSFET platziert, der von \( R_3 \) gespeist wird. Die obere Verbindung hat die Beschriftung \( U_B \).
+Ein Schaltbild. Mittig ein selbstsperrender N-Kanal-MOSFET, dessen Source auf Masse geschaltet ist. Oben ein Kontakt, der mit U tiefgestellt B beschriftet ist. Von dem Kontakt führt eine Leitung zu einem Widerstand R tiefgestellt 1, der mit einem weiteren Widerstand R tiefgestellt 2 in Reihe geschaltet ist. R tiefgestellt 2 ist auf der anderen Seite ebenfalls auf Masse geschaltet. Von der Leitung zwischen R tiefgestellt 1 und R tiefgestellt 2 zweigt eine Leitung zum Gate des Transistors ab. Ein dritter Widerstand R tiefgestellt 1 ist zwischen den Kontakt U tiefgestellt B sowie den Drain-Anschluss des Transistors geschaltet.

@@ -1,5 +1,2 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-1) Kurze Zusammenfassung: Ein Zeitdiagramm zeigt eine stufenförmige Spannung U_A, die zwischen −1 V und +1 V verläuft.
-
-2) Detaillierte Beschreibung: Links steht die vertikale Achse mit der Beschriftung „U_A“ und einem Pfeil nach oben; Skalenmarken sind bei „2 V“, „1 V“, „−1 V“ und „−2 V“ eingezeichnet, und eine dünne horizontale Linie markiert „0 V“. Unten verläuft die waagerechte Achse „t“ mit Pfeil nach rechts. Die gezeichnete Kurve ist eine rechteckstufige Treppe: Sie beginnt knapp über 0 V, steigt in kleinen Stufen bis exakt „1 V“ und bildet dort ein kurzes Plateau, fällt dann stufenweise über die Nulllinie hinweg bis exakt „−1 V“ mit Plateau, steigt danach wieder stufenweise auf „1 V“ und fällt im weiteren Verlauf erneut stufenweise über 0 V bis „−1 V“, wo sie am rechten Rand in einem Plateau endet. Die Kurve bleibt stets innerhalb der Marken ±1 V; die Marken bei ±2 V werden nicht erreicht.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U tiefgestellt A.
+Eingezeichnet ist eine sinusartige Kurve mit zwei Perioden, die jedoch in größeren Schritten stufig verläuft und an den Maxima und Minima abgeflacht ist. Die Amplitude beträgt 1 V. Horizontale Hilfslinien sind eingezeichnet bei 1 V und -1 V sowie bei 2 V und -2 V.

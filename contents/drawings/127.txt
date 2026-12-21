@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Horizontale Linie mit einem Schaltzeichen bestehend aus einem Rechteck mit zwei kleinen, schräg nach unten links gerichteten Pfeilen.
-
-2) Ausführliche Beschreibung: Eine horizontale Linie ist in der Mitte durch ein Schaltzeichen unterbrochen, das aus einem Rechteck mit zwei kleinen, schräg nach unten links gerichteten Pfeilen auf der Oberseite besteht.
+Ein horizontal gestrecktes Rechteck mit jeweils einem Anschluss an der rechten und der linken Seite. Über dem Rechteck befinden sich zwei parallele Pfeile, die von rechts oben in Richtung des Rechtecks weisen.

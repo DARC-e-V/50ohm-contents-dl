@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Horizontale Linie mit einem Symbol aus einer dünnen vertikalen und einer dickeren vertikalen Linie in der Mitte.
-
-2) Ausführliche Beschreibung: Eine horizontale Linie ist in der Mitte durch ein Symbol aus einer dünnen vertikalen und einer dickeren vertikalen Linie unterbrochen. Es sind keine Beschriftungen, Maße, Achsen oder weiteren Bauteile vorhanden.
+Ein Schaltzeichen. Zwei parallele, senkrechte Linien mit geringem Abstand zueinander. Die linke Linie ist länger als die rechte. Die rechte, kürzere Linie ist dicker dargestellt. Links und rechts je ein Anschluss im rechten Winkel zur Linie.

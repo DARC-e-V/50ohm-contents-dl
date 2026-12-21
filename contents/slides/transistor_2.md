@@ -63,8 +63,6 @@ $R_1 = \frac{U-U_{\textrm{BE}}}{I_{\textrm{B}}} = \frac{\qty{12}{\volt} - \qty{0
 Nachteil der Schaltung ist eine schlecht kontrollierte Stromverstärkung
 </note>
 ---
-[question:AC518]
----
 ### Arbeitspunktstabilisation
 
 <left>

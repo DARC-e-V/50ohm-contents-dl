@@ -1,3 +1,6 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Schaltplan mit einer Spannungsquelle, zwei Widerständen, einem Transistor und mehreren Kondensatoren. Der Transistor hat einen Pfeil am Emitter, der nach unten zeigt. Die Beschriftungen enthalten "R1", "RC", "IB", "IC" und "0,6 V". Verbindungen sind durch Linien dargestellt, die an den genannten Bauteilen angeschlossen sind.
+Ein Schaltbild. Auf der rechten Seite drei Kontakte übereinander, der obere ist mit einem Plus-Zeichen beschriftet, der untere mit einem Minus-Zeichen. Auf der linken Seite zwei Kontakte übereinander, mittig und unten.
+Die unteren Kontakte auf der linken und der rechten Seite sind direkt miteinander verbunden und auf Masse geschaltet.
+Oben links befindet sich ein Kondensator, der auf der einen Seite auf Masse geschaltet und auf der anderen Seite mit dem mit Plus bezeichneten Kontakt verbunden ist.
+In der Mitte der Zeichnung befindet sich ein NPN-Transistor, dessen unterer Anschluss an den Minus-Leiter angeschlossen ist. Die Basis-Emitter-Spannung beträgt 0,6 V.
+Der obere der beiden Kontakte auf der linken Seite ist an einen Kondensator angeschlossen, dessen anderer Anschluss mit dem linken Anschluss des Transistors verbunden ist. Hier fließt ein Strom I tiefgestellt B. Ein Widerstand R tiefgestellt 1 ist oben mit dem Plus-Leiter und unten mit der Leitung zwischen dem Kondensator und dem linken Anschluss des Kondensators verbunden.
+Ein mit R tiefgestellt C beschrifteter Widerstand verbindet den Plus-Leiter mit dem oberen Anschluss des Transistors. Zwischen Widerstand und Transistor fließt ein Strom I tiefgestellt C. Von dieser Verbindung zweigt ein Kondensator ab, der auf der anderen Seite an den mittleren Kontakt auf der rechten Seite der Zeichnung angeschlossen ist.

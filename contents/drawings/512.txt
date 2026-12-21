@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Horizontale Linie mit einem Schaltzeichen aus vier gleichmäßigen, nach oben gewölbten Halbbögen in der Mitte.
-
-2) Ausführliche Beschreibung: Eine horizontale Linie ist in der Mitte durch mehrere gleichmäßige, nach oben gewölbte Halbbögen unterbrochen. Es sind keine Beschriftungen, Maße, Achsen oder weiteren Bauteile vorhanden.
+Vier nebeneinanderliegende, aneinander anschließende und nach unten geöffnete Halbkreise. Links und rechts je ein Anschluss.

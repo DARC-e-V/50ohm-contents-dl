@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Schaltplan in rechteckiger Leitungsführung mit zwei Anschlusspunkten (oben und unten) und vier parallelen Zweigen: links ein Kondensator „C_1“, in der Mitte eine Spule, rechts ein Kondensator „C_2“ und ganz rechts ein Kondensator „C_3“.
-
-2) Ausführliche Beschreibung: Der Schaltplan enthält einen rechteckigen Schaltkreis mit zwei Anschlusspunkten (oben und unten) und vier parallelen Zweigen, die oben und unten in Verzweigungspunkten zusammengeführt werden. Links ist ein Kondensator „C_1“ eingezeichnet, in der Mitte eine Spule, rechts davon ein Kondensator „C_2“ und ganz rechts ein Kondensator „C_3“.
+Ein Schaltbild. Eine Parallelschaltung eines Kondensators C tiefgestellt 1, einer Spule, eines Kondensators C tiefgestellt 2 sowie eines Kondensators C tiefgestellt 3.

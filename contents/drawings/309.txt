@@ -1,3 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Diagramm einer Antenne mit einem Pfeil von links nach rechts oben, der 41,5 m anzeigt. In der Mitte ist ein quadratisches Element mit der Beschriftung "1:6". Ein vertikales Rohr führt von diesem Element nach unten. Ein weiterer Pfeil nach links zeigt 13,8 m.
+Eine senkrechte Koaxialleitung, an deren oberem Ende sich ein Quadrat befindet. In dem Quadrat ist ein Verhältnis von 1 zu 6 angegeben. Rechts und links an das Quadrat schließen sich horizontale Drähte an, die an den Enden abgespannt sind. Der linke Draht ist kürzer als der rechte. Als gesamte Breite über beide Drähte sind 41,5 m angegeben. Die Breite des linken Drahts beträgt 13,8 m.

@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Diagramm eines Hüllkurvendemodulators mit einer horizontalen Achse „t“ und einer vertikalen Achse „U“; Kurve besteht aus einer um die Nulllinie laufenden Sinuskurve.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt das Diagramm eines Hüllkurvendemodulators mit einer horizontalen Achse „t“ und einer vertikalen Achse „U“. Die Kurve besteht aus einer um die Nulllinie laufenden Sinuskurve.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U.
+Eingezeichnet ist eine sinusförmige Kurve mit eineinhalb Perioden.

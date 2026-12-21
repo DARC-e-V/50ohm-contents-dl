@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Horizontale Linie mit einem Schaltzeichen mit einem nach rechts zeigenden Dreieck und einem senkrechten Strich an der Dreiecksspitze.
-
-2) Ausführliche Beschreibung: Eine durchgehende horizontale Linie ist in der Mitte mit einem Schaltzeichen aus einem nach rechts zeigenden Dreieck und einem senkrechten Strich an der Dreiecksspitze unterbrochen. Es sind keine Beschriftungen, Maße, Achsen oder weiteren Bauteile vorhanden.
+Ein Schaltzeichen. Ein gleichseitiges Dreieck, dessen eine Ecke nach rechts zeigt. Die rechte Ecke des Dreiecks berührt die Mitte einer senkrechten Linie, deren Höhe der Seitenlänge des Dreiecks entspricht. Das Dreieck wird durch eine waagerechte Mittellinie geteilt, die rechts und links in je einen Anschluss übergeht.

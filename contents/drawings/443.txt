@@ -1,11 +1,6 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-1) Kurze Zusammenfassung:
-Schaltbild mit zwei parallelen Horizontalleitungen, zwei senkrechten Verbindungen, vier nummerierten Kreisen (1–4) und einem quadratischen Symbol mit Dreieck, beschriftet „PA“, sowie den Randtexten „zum Netzteil“ links und „zum TX“ rechts.
-
-2) Detaillierte Beschreibung:
-- Links steht vertikal der Text „zum Netzteil“, rechts vertikal „zum TX“.
-- Oben verläuft eine horizontale Leitung von einem offenen Anschlusskreis links zu einem offenen Anschlusskreis rechts. Auf dieser Leitung sind zwei ausgefüllte Verbindungspunkte (Knoten) eingezeichnet: einer nahe links, einer etwa in der Mitte. Zwischen dem linken Knoten und dem mittleren Knoten liegt ein Kreis mit der Ziffer „2“. Zwischen dem mittleren Knoten und dem rechten offenen Anschluss liegt ein Kreis mit der Ziffer „4“.
-- Unten verläuft parallel eine zweite horizontale Leitung, ebenfalls mit offenen Anschlusskreisen links und rechts. Auf ihr befinden sich ein ausgefüllter Verbindungspunkt nahe links und ein weiterer in der Mitte.
-- Eine linke senkrechte Verbindung verbindet die oberen und unteren Knoten nahe der linken Seite; auf dieser Senkrechten sitzt ein Kreis mit der Ziffer „1“.
-- Eine mittige senkrechte Verbindung verbindet die mittleren Knoten der oberen und unteren Leitung; von oben nach unten befinden sich darauf: ein Kreis mit der Ziffer „3“, darunter ein Quadrat mit einem nach rechts zeigenden Dreieck darin, daneben die Beschriftung „PA“, darunter die Verbindung zum unteren Knoten.
+Ein Schaltbild. Auf der linken und der rechten Seite je zwei Kontakte übereinander. Die beiden oberen Kontakte sind direkt miteinander verbunden. Ebenso sind die beiden unteren Kontakte direkt miteinander verbunden. Die linken Kontakte führen laut Beschriftung zum Netzteil, die rechten zum TX. In der Mitte der Zeichnung befindet sich ein mit PA bezeichneter Verstärkerblock. Ein Anschluss ist mit der Leitung zwischen den oberen Kontakten verbunden, der andere mit der unteren Leitung.
+Eingezeichnet sind vier Stellen, an denen ein Strom- bzw. Spannungsmessgerät eingesetzt werden kann.
+Stelle 1: Auf der Netzteilseite, parallel zum Endverstärker.
+Stelle 2: In der oberen Leitung, vor der Abzweigung zum Endverstärker.
+Stelle 3: In der Abzweigung zum Endverstärker, oberhalb des Verstärkers.
+Stelle 4: In der oberen Leitung, hinter der Abzweigung zum Endverstärker.

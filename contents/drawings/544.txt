@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Lange vertikale Linie mit drei horizontalen parallelen, sich nach unten verjüngenden Linien am unteren Ende.
-
-2) Ausführliche Beschreibung: Das Schaltzeichen besteht aus einer durchgehenden vertikalen Linie. Am unteren Ende sind drei horizontale, parallele Linien zu sehen, deren Länge im Verhältnis zueinander nach unten hin jeweils abnimmt. Es gibt keine Achsen, Maßstäbe, Text- oder Zahlenbeschriftungen und keine weiteren Bauteilsymbole.
+Ein Schaltzeichen. Drei zentriert übereinander angeordnete waagerechte Linien. Die Breite der Linien nimmt von oben nach unten ab. Ein nach oben gerichteter Anschluss an der oberen Linie.

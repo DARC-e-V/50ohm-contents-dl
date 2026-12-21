@@ -15,11 +15,3 @@
 ---
 
 [question:AG219]
-
----
-
-[question:AG220]
-
----
-
-[question:AG221]

@@ -1,8 +1,9 @@
 % Authors:
-%	Dr. Matthias Jung, DL9MJ
+%	Prof. Dr. Matthias Jung, DL9MJ
 %	Stephan Kregel, DG1HXJ
 %	Dr. Christoph Fischer, DC6GF
-% Year: 2020/2021/2025
+% Year: 2020/2021/2025/2026
+
 \begin{circuitikz}[european]
     \draw(0,0) coordinate(u0)
 		to [short, o-*] ++(4,0) coordinate(u1)
@@ -15,17 +16,17 @@
 		to [short, i={$I_\mathrm{B}$}] ++(1,0)
 		node[npn, tr circle, anchor=B](trans){};
 	\draw(trans.E)
-		to [short,-*] ++(0,-0.5) coordinate(h1)
+		to [short,-*] ++(0,0) coordinate(h1)
 		to [R,-*] (trans.E|-u1)
 		node[rground](){};
+	\draw(trans.C)
+		to [C,name={h17},*-o] (trans.C-|u2) coordinate(m2);
 	\draw(h1)
-		to [short,-] ++(1,0) coordinate(h2)
+		to [short,-] (h1-|h17) coordinate(h2)
 		to [C,-*] (h2|-u2);
 	\draw(trans.C)
-		to [C,*-o] (trans.C-|u2) coordinate(m2);
-	\draw(trans.C)
-		to [open] ++(0.5,0) coordinate(h1)
-		to [open, straight voltages, v^>={$U_\mathrm{CE}$}] ++(0,-2);
+		to [open] ++(0.75,0) coordinate(h1)
+		to [open, straight voltages, v^>={$U_\mathrm{CE}$}] (h1|-trans.E);
 	\draw(trans.C)
 		to [R, i<={$I_\mathrm{C}$},-*] ++(0,4) coordinate(o1)
 		to [short, -o] (o1-|u2)

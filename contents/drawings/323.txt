@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Schaltplan zeigt eine Spannungsquelle mit +13,8 V und 0 V. Ein Widerstand \( R_V \) ist in Reihe geschaltet. Ein Zener-Diode ist parallel zu einem anderen Widerstand \( R_L \) verbunden. Die Ströme \( I_Z \) durch die Diode und \( I_L \) durch den Widerstand \( R_L \) sind mit Pfeilen markiert.
+Ein Schaltbild. Auf der linken und der rechten Seite je zwei Kontakte übereinander. Der obere linke Kontakt ist beschriftet mit +13,8 V, der untere linke mit 0 V.
+Die unteren beiden Kontakte sind direkt miteinander verbunden. Die oberen beiden Kontakte sind durch einen Widerstand R tiefgestellt V verbunden. Hinter dem Widerstand zweigt eine Z-Diode ab. Die Kathode ist an die obere Leitung angeschlossen, die Anode an die untere. In Richtung Kathode fließt ein Strom I tiefgestellt Z.
+An die Kontakte auf der rechten Seite ist ein Widerstand R tiefgestellt angeschlossen. Vom oberen Kontakt in Richtung Widerstand fließt ein Strom I tiefgestellt L.

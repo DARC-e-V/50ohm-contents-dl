@@ -1,3 +1,4 @@
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „t“ („0“, danach acht Markierungen nach rechts ohne Beschriftung) und einer vertikalen Achse „U“ (keine Markierungen); zwei Sinuskurven mit gleicher Amplitude um die Nulllinie; Sinuskurve „a“ oberhalb der Nulllinie beginnend mit Maximum bei der ersten Markierung und Minimum bei der fünften Markierung); Sinuskurve „b“ im Nullpunkt beginnend mit Maximum bei der zweiten Markierung und Minimum bei der sechsten Markierung.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt ein Koordinatensystem mit einer horizontalen Achse „t“, beginnend bei „0“ und mit acht Markierungen nach rechts ohne Beschriftung, und einer vertikalen Achse „U“ ohne Markierungen. Zwei Sinuskurven verlaufen um die Nulllinie. Sinuskurve „a“ hat ihr erstes Maximum bei der ersten Markierung und ihr Minimum bei der fünften Markierung. Sinuskurve „b“ beginnt im Nullpunkt und hat ihr Maximum bei der zweiten Markierung und ihr Minimum bei der sechsten Markierung. Sie hat also eine Phasendifferenz von einer Markierung gegenüber der ersten Sinuskurve.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U.
+Eingezeichnet sind zwei sinusförmige Kurven mit gleicher Amplitude und Periode.
+Kurve a schneidet die x-Achse bei den Werten 3 und 7.
+Kurve b schneidet die x-Achse bei den Werten 0, 4 und 8.

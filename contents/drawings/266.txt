@@ -1,11 +1,4 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-1) Kurze Zusammenfassung:
-Polares Strahlungsdiagramm mit einer dicken, nach rechts gerichteten Hauptkeule und einer sehr kleinen Rückkeule nach links, überlagert von einer waagerechten Achse mit Skala und Beschriftungen.
-
-2) Detaillierte Beschreibung:
-- Im Bild liegt ein graues Polargitter mit konzentrischen Kreisbögen und radialen Linien; am rechten Rand sind Winkelangaben „40°“, „30°“, „20°“, „10°“, „0°“, „350°“, „340°“, „330°“ und „320°“ eingetragen. Die Richtung 0° zeigt nach rechts.
-- Eine waagerechte Linie bildet die Bezugsachse und endet rechts in einem Pfeil. Am Pfeil steht „0°“ sowie darunter die Achsenbeschriftung „E / E_max“. Rechts neben der Achse steht die Zahl „1“. Entlang der rechten Achsenhälfte sind von rechts nach links die Buchstaben „a“, „b“, „c“, „d“ über der Skala vermerkt; auf der Linie darunter stehen die Zahlen „0,8“, „0,6“ und „0,4“.
-- Eine dicke, geschlossene schwarze Kurve zeigt die Richtcharakteristik: Sie bildet nach rechts (um 0°) eine breite, tropfenförmige Hauptkeule, deren Spitze die Marke „1“ an der Achse erreicht. Die Kurve verläuft oberhalb der Achse etwas flacher und unterhalb stärker ausladend, bleibt jedoch grob annähernd symmetrisch zur Horizontalen.
-- Nach links (um 180°) befindet sich eine sehr kleine, geschlossene Nebenkeule nahe dem Achsenmittelpunkt.
-- Links der Bildmitte, auf der waagerechten Achse, stehen mehrere schmale, senkrechte Striche unterschiedlicher Höhe dicht nebeneinander.
+Ein Richtdiagramm. Ein Polarkoordinatensystem. Die x-Achse ist beschriftet mit Bruchanfang E geteilt durch E tiefgestellt max Bruchende und reicht bis zum Wert 1. Oberhalb der x-Achse sind Hilfslinien eingezeichnet bei 10 Grad, 20 Grad, 30 Grad und 40 Grad. Unterhalb sind Hilfslinien eingezeichnet bei 350 Grad, 340 Grad, 330 Grad und 320 Grad.
+In das Diagramm eingezeichnet sind eine horizontal ausgerichtete Yagi-Uda-Antenne sowie die dazugehörige Richtkeule. Die Direktoren befinden sich rechts vom Nullpunkt. Links vom Nullpunkt ist die kleinere Schleife der Richtkeule eingezeichnet, rechts davon die große.
+Die Richtkeule reicht in x-Richtung bis zum Wert 1. Oberhalb der x-Achse tangiert die Form die 40-Grad-Linie, unterhalb die 320-Grad-Linie.
+Auf der x-Achse sind folgende Punkte markiert: a bei 1, b bei 0,85, c bei 0,7 und d bei 0,5.

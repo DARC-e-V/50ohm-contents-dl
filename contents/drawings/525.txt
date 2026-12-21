@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Blockschaltbild mit Signalfluss von links nach rechts: Antenne, Filter, Verstärker, Gleichrichter, weiterer Verstärker, Lautsprecher.
-
-2) Ausführliche Beschreibung: Gezeigt ist ein Blockschaltbild aus mehreren, mit einer horizontalen Linie verbundenen Baugruppen. Ganz links befindet sich ein Antennensymbol (V-förmiges Symbol). Rechts davon steht ein Block mit drei wellenförmigen Linien (Filter), von denen die obere und die untere Wellenlinie durchgestrichen ist. Rechts davon folgt ein Block mit einem nach rechts zeigenden Dreieck (Verstärker). Der nächste Block enthält ein Diodensymbol, bestehend aus aus einem nach rechts zeigenden Dreieck und rechts davon einer vertikalen Linie. Darauf folgt ein weiterer Block mit einem nach rechts zeigenden Dreieck (Verstärker). Ganz rechts steht ein Lautsprecher-Symbol, gezeigt als schmaler Block mit einer nach rechts sich öffnenden Membran. Weitere Beschriftungen sind nicht vorhanden.
+Ein Blockschaltbild. Folgende Funktionsblöcke sind hintereinandergeschaltet:
+Antenne, Filter, Verstärker, Demodulator, Verstärker, Lautsprecher.

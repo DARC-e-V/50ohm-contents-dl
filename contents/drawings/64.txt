@@ -1,5 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Kurz-Zusammenfassung: Eine horizontale Linie mit der Beschriftung „0 V“ zeigt drei wiederkehrende, bogenförmige Pulse oberhalb der Linie, getrennt durch flache Abschnitte auf Null.
-
-Detaillierte Beschreibung: Eine waagerechte Grundlinie verläuft von links nach rechts und endet rechts in einem Pfeil; links neben der Linie steht die Beschriftung „0 V“. Oberhalb dieser Nulllinie erscheinen drei identische, glatte Hügelformen: Jeder Puls steigt von der Nulllinie sanft an, hat einen einzelnen runden Scheitelpunkt und fällt wieder auf die Nulllinie zurück. Zwischen den Pulsen verläuft die Linie gerade auf „0 V“. Es gibt keine vertikale Achse, keine Gitterlinien und keine weiteren Beschriftungen.
+Eine x-Achse, die am linken Rand mit 0 V beschriftet ist. Eingezeichnet ist eine Sinuskurve, deren negative Anteile fehlen, sodass nur die Bögen oberhalb der x-Achse dargestellt sind.

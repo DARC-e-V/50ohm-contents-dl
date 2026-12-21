@@ -1,5 +1,2 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-1) Kurz: Stufenförmiger Verlauf über der Zeit mit mehreren Plateaus ober- und unterhalb der horizontalen Achse.
-
-2) Details: Ein Achsenkreuz mit Pfeilen zeigt eine vertikale Achse links, beschriftet mit „Wert“, und eine horizontale Achse mit Pfeil nach rechts, beschriftet mit „Zeit“. Feine horizontale Rasterlinien füllen den Hintergrund; es gibt keine Zahlen- oder Einheitenangaben. Auf der Zeitachse verläuft eine stufenförmige, waagerecht segmentierte Linie: Sie beginnt knapp rechts der vertikalen Achse etwas oberhalb der horizontalen Achse, steigt in mehreren gleich hohen Stufen zu einem oberen Plateau an, fällt anschließend stufenweise ab, überschreitet die horizontale Achse nach unten, erreicht ein unteres Plateau, bleibt dort kurz und steigt dann wieder stufenweise an. Die Linie endet nahe dem rechten Bildrand knapp unterhalb der horizontalen Achse; dort befindet sich auf der Zeitachse eine kleine senkrechte Markierung.
+Ein Diagramm. Die x-Achse ist mit Zeit beschriftet, die y-Achse mit Wert.
+Eingezeichnet ist eine sinusartige Kurve mit einer Periode, die jedoch stufig verläuft. Die Amplitude entspricht drei Stufen. Horizontale Hilfslinien sind auf Höhe der Stufen eingezeichnet.

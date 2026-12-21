@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „t“ und einer vertikalen Achse „U_2“; Kurve unterhalb der Nulllinie mit den negativen Anteilen einer Sinusform mit einem flacheren und einem tieferen Minimum.
-
-2) Ausführliche Beschreibung: Die Abbildung zeigt ein Koordinatensystem mit einer horizontalen Achse „t“ und einer vertikalen Achse „U_2“. Eine Kurve liegt ausschließlich unterhalb der Nulllinie und enthält die negativen Anteile einer Sinusform, zunächst mit einem flacheren, dann mit einem tieferen Minimum.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U tiefgestellt 2.
+Eingezeichnet ist eine sinusartige Kurve mit zwei Perioden, deren Amplitude in der zweiten Periode größer ist als in der ersten.
+Die positiven Anteile der Kurve fehlen, sodass lediglich ein kleinerer und ein größerer Bogen unterhalb der x-Achse dargestellt sind.

@@ -1,1 +1,1 @@
-TODO
+Das Bild zeigt einen Graphen mit einer wellenförmigen Kurve. Die Welle ist in einem grauen Bereich gezeichnet. Es gibt zwei gestrichelte horizontale Linien, von denen eine oberhalb und eine mittig des grauen Bereichs verläuft. Die Abstände zur oberen Linie sind mit "Ū_mod" und "Ū_T" beschriftet. Auf beiden Achsen befinden sich Pfeilspitzen, die auf die Fortsetzung der Achsen deuten.

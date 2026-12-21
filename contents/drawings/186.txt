@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „t“ und einer vertikalen Achse „U“. Eine Kurve beginnt oben links, führt zunächst steil nach unten und nähert sich dann allmählich der „t“-Achse an.
-
-2) Ausführliche Beschreibung: Ein Koordinatensystem hat eine horizontale Achse mit der Beschriftung „t“ und eine vertikale Achse mit der Beschriftung „U“. Eine Kurve beginnt oben links, führt zunächst steil nach unten und nähert sich dann allmählich der „t“-Achse an. Es sind keine weiteren Beschriftungen oder Maße vorhanden.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U.
+Die eingezeichnete Kurve beginnt bei einem Wert größer Null und sinkt exponentiell, um sich schließlich an die x-Achse anzuschmiegen.

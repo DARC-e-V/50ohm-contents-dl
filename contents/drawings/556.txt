@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Schaltplan in rechteckiger Leitungsführung mit einer Spannungsquelle links („10 V“) und einem Widerstand rechts („100 Ω“).
-
-2) Ausführliche Beschreibung: Der Schaltplan enthält einen geschlossenen Schaltkreis mit einer Spannungsquelle links („10 V“) (unten eine kurze, dickere Linie, oben eine längere, schmale Linie) und einem Widerstand rechts („100 Ω“).
+Ein Stromkreis. Ein Widerstand mit 100 Ohm ist an eine Batterie mit 10 V angeschlossen.

@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Anzeigefeld eines Frequenzzählers mit der Anzeige „145.00137 MHz“ und einem „X“ über der 7.
-
-2) Ausführliche Beschreibung: Gezeigt ist das Anzeigefeld eines Frequenzzählers mit der Anzeige „145.00137“. Rechts vom Anzeigefeld steht die Einheit „MHz“. Oberhalb der 7 steht ein „X“.
+Eine digitale Anzeige, bestehend aus acht Siebensegmentanzeigen. Angezeigt wird der Wert 145,00137 MHz. Mit einem X gekennzeichnet ist die fünfte Nachkommastelle (Ziffer 7).

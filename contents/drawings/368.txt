@@ -1,3 +1,4 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Ein Schaltplan zeigt zwei miteinander verbundene Schaltkreise. Links sind die Klemmen L1, PE und N mit einem Kondensator C1 verbunden. Ein Transformator in der Mitte ist mit den Klemmen 1 und 2 auf der linken Seite und 3 und 4 auf der rechten Seite verbunden. Rechts befinden sich die Klemmen L1' und N', die über die Kondensatoren C2 und C3 miteinander verbunden sind.
+Ein Schaltbild. Auf der linken Seite drei Kontakte übereinander. Der obere ist beschriftet mit L1, der mittlere mit PE und der untere mit N. Der PE-Kontakt ist auf Masse geschaltet. Auf der rechten Seite zwei Kontakte übereinander. Der obere ist beschriftet mit L1 Strich, der untere mit N Strich.
+In der Mitte befindet sich ein senkrecht ausgerichteter Transformator T. Die Anschlüsse der Primärseite sind beschriftet mit 1 und 2, die der Sekundärseite mit 3 und 4. An den Anschlüssen 1 und 3 befindet sich jeweils ein dicker schwarzer Punkt.
+Anschluss 1 ist an den Kontakt N angeschlossen, Anschluss 2 an den Kontakt L1, Anschluss 3 an den Kontakt N Strich und Anschluss 4 an den Kontakt L1 Strich.
+Ein Kondensator C tiefgestellt 1 verbindet die Leitungen zu den Kontakten L1 und N. Zwei hintereinander geschaltete Kondensatoren C tiefgestellt 2 und C tiefgestellt 3 verbinden die Leitungen zu den Kontakten L1 Strich und N Strich. Die Verbindung zwischen den beiden Kondensatoren ist zudem auf Masse geschaltet.

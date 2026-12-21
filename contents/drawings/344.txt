@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Das Bild zeigt einen Schaltplan mit vier Widerständen, die als Rechtecke dargestellt sind. Die Widerstände sind mit R1, R2, R3 und R4 beschriftet. Die Widerstände sind in einer Brückenschaltung angeordnet. Oben rechts ist ein Punkt mit der Bezeichnung "a" und unten rechts ein Punkt mit der Bezeichnung "b". Alle Bauteile sind durch Linien miteinander verbunden.
+Ein Schaltbild. Zwei Widerstände R tiefgestellt 1 und R tiefgestellt 2 in Reihe. Parallel dazu zwei weitere Widerstände R tiefgestellt 3 und R tiefgestellt 4.
+R tiefgestellt 1 und R tiefgestellt 3 sind an einen mit a beschrifteten Kontakt angeschlossen. R tiefgestellt 2 und R tiefgestellt 4 sind an einen mit b beschrifteten Kontakt angeschlossen.
+Von der Leitung zwischen R tiefgestellt 1 und R tiefgestellt 2 führt eine Verbindung zu der Leitung zwischen R tiefgestellt 3 und R tiefgestellt 4. Auf dieser Verbindung befinden sich zwei weitere, unbenannte Kontakte.

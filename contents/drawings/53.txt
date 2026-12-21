@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Sinusförmige Kurve in einem Koordinatensystem mit den Achsenbeschriftungen „3 V/Div.“ (vertikal) und „3 µs/Div.“ (horizontal).
-
-2) Ausführliche Beschreibung: Das Bild zeigt ein rechteckiges Diagramm mit einem Gitternetz. Links am Rand steht die vertikale Achsenbeschriftung „3 V/Div.“, unten rechts die horizontale Achsenbeschriftung „3 µs/Div.“. Eine Sinuskurve verläuft von links nach rechts: Sie startet am linken Rand auf der Nulllinie, steigt zu einem Maximum, fällt über die Nulllinie hinaus zu einem Minimum, steigt wieder zu einem Maximum und endet am rechten Rand in einem Minimum.
+Ein Oszillogramm. Die x-Achse ist beschriftet mit 3 Mikrosekunden pro Div. und ist unterteilt in sieben Skalenteile. Die y-Achse ist beschriftet mit 3 V pro Div. und ist unterteilt in sechs Skalenteile.
+Dargestellt ist eine sinusförmige Kurve mit einer Amplitude von zwei Skalenteilen und einer Periodendauer von vier Skalenteilen.

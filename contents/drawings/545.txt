@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Horizontale Linie, aus der in der Mitte eine vertikale Linie nach oben ragt.
-
-2) Ausführliche Beschreibung: Das Schaltzeichen besteht aus einer dicken horizontalen Linie, aus der in der Mitte eine etwas dünnere vertikale Linie nach oben ragt. Es gibt keine Beschriftungen, Achsen oder weiteren grafischen Elemente.
+Ein Schaltzeichen. Eine kurze waagerechte Linie mit einem nach oben gerichteten Anschluss.

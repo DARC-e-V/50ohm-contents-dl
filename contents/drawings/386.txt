@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Ein Diagramm zeigt eine sinusförmige Welle, die sich entlang einer horizontalen Zeitachse \( t \) erstreckt. Die Amplitude ist auf der vertikalen Achse \( U \) angegeben. Die Wellenlänge ist in Abschnitten von \( T \), \( 2T \), und \( 3T \) markiert. Die Kurve beginnt und endet mit gestrichelten Linien.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U.
+Eingezeichnet ist eine Sinusschwingung.
+Im Bereich der negativen x-Werte sowie jenseits der dritten Periode im positiven Bereich, ist die Kurve gestrichelt dargestellt. Die Enden der ersten, zweiten sowie dritten Periode im positiven Wertebereich sind gekennzeichnet mit T, 2T sowie 3T.

@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Schaltplan in rechteckiger Leitungsführung aus zwei horizontalen Leitern und mit zwei Anschlusspunkten links; im oberen horizontalen Zweig ein Widerstand „R_1“ und im rechten vertikalen Teil zwei parallel geschaltete Widerstände, beschriftet mit „R_2“ und „R_3“.
-
-2) Ausführliche Beschreibung: Der Schaltplan enthält einen rechteckigen Schaltkreis aus zwei horizontalen Leitern Leitern und mit zwei Anschlusspunkten links oben und unten. Im oberen horizontalen Zweig gibt es einen Widerstand „R_1“. Im rechten vertikalen Teil liegt ein Widerstand, beschriftet mit „R_2“, und parallel dazu ein dritter Widerstand „R_3“. Ein horizontaler Leiter führt vom unteren Ende der beiden vertikalen Widerstände zum unteren Anschlusspunkt. Es sind keine weiteren Zahlen, Werte oder Textbeschriftungen vorhanden.
+Ein Schaltbild. Ein Widerstand R tiefgestellt 1 ist vor eine Parallelschaltung zweier Widerstände R tiefgestellt 2 und R tiefgestellt 3 geschaltet.

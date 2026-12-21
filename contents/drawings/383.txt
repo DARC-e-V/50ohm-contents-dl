@@ -1,3 +1,1 @@
-1) Kurzbeschreibung: Horizontale Linie mit dem Symbol für eine Diode in der Mitte zwischen den mit 1 und 2 beschrifteten Anschlüssen.
-
-2) Ausführliche Beschreibung: Eine durchgehende horizontale Linie, an deren linken Ende die Ziffer „1“ und am rechten Ende die Ziffer „2“ steht. Etwa in der Mitte der Linie ist ein Diodensymbol eingezeichnet: ein Dreieck, das nach rechts zeigt und dessen Spitze an einen vertikalen Strich stößt. Weitere Bauteile, Beschriftungen oder Achsen sind nicht vorhanden.
+Ein Schaltzeichen. Ein gleichseitiges Dreieck, dessen eine Ecke nach rechts zeigt. Die rechte Ecke des Dreiecks berührt die Mitte einer senkrechten Linie, deren Höhe der Seitenlänge des Dreiecks entspricht. Das Dreieck wird durch eine waagerechte Mittellinie geteilt, die rechts und links in je einen Anschluss übergeht. Der linke Anschluss ist mit 1 beschriftet, der rechte mit 2.

@@ -1,3 +1,4 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Ein Schaltplan zeigt einen Transformator in der Mitte mit den Anschlüssen 1, 2, 3 und 4. Links ist ein Kondensator C1 zwischen den Punkten L1 und dem Anschluss 2 des Transformators. Rechts sind zwei Kondensatoren C2 und C3 parallel geschaltet zwischen den Punkten L1' und N'. Die Punkte N und PE sind durch eine Linie verbunden.
+Ein Schaltbild. Auf der linken Seite drei Kontakte übereinander. Der obere ist beschriftet mit L1, der mittlere mit N und der untere mit PE. Auf der rechten Seite ebenfalls drei Kontakte übereinander. Der obere ist beschriftet mit L1 Strich, der mittlere mit N Strich und der untere mit PE. Die beiden PE-Kontakte sind über einen horizontalen Leiter miteinander verbunden und auf Masse geschaltet.
+In der Mitte befindet sich ein senkrecht ausgerichteter Transformator T. Die Anschlüsse der Primärseite sind beschriftet mit 1 und 2, die der Sekundärseite mit 3 und 4. An den Anschlüssen 1 und 3 befindet sich jeweils ein dicker schwarzer Punkt.
+Anschluss 1 ist an den Kontakt N angeschlossen, Anschluss 2 an den Kontakt L1, Anschluss 3 an den Kontakt N Strich und Anschluss 4 an den Kontakt L1 Strich.
+Ein Kondensator C tiefgestellt 1 verbindet die Leitungen zu den Kontakten L1 und N. Die Leitung zum Kontakt N ist zudem über eine Abzweigung mit dem PE-Leiter verbunden. Zwei hintereinander geschaltete Kondensatoren C tiefgestellt 2 und C tiefgestellt 3 verbinden die Leitungen zu den Kontakten L1 Strich und N Strich.

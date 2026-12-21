@@ -1,3 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Ein Schaltplan zeigt eine vertikale Anordnung von elektrischen Komponenten: oben ist ein Pluszeichen, gefolgt von einem Knotenpunkt. Eine Diode ist unten links mit der Spitze nach links ausgerichtet. Rechts daneben ist ein Rechteck mit einem Dreieckssymbol, verbunden mit einer gestrichelten Linie nach rechts. Unten ist ein Kreis mit einem Pfeil im Inneren, der nach unten zeigt. Die vertikalen Leitungen verbinden die Komponenten miteinander.
+Ein Schaltbild. Ein NPN-Transistor. Der Emitter ist gegen Masse geschaltet. Die Basis ist mit einem Minuszeichen gekennzeichnet. Oberhalb des Kollektors befindet sich ein mit einem Pluszeichen gekennzeichneter Kontakt.
+Zwischen diesen Kontakt und den Kollektor ist ein elektromechanischer Antrieb mit einer Wicklung geschaltet. Der Antrieb  betätigt einen Schalter, der geöffnet dargestellt ist.
+Eine Diode ist parallel zu dem elektromechanischen geschaltet, die Anode auf der Seite zum Kollektor, die Kathode auf der Seite zum Kontakt oben.

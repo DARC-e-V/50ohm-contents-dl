@@ -1,5 +1,3 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-1) Kurzbeschreibung: Koordinatendiagramm U über t mit einer periodischen Sägezahnkurve; die Zeitpunkte T, 2T und 3T sind an der t‑Achse markiert.
-
-2) Detailbeschreibung: Links steht eine vertikale Achse mit Pfeil nach oben und der Beschriftung „U“, unten eine waagerechte Achse mit Pfeil nach rechts und der Beschriftung „t“. Die Kurve zeigt zwischen 0 und T einen geradlinig ansteigenden Verlauf; kurz vor T fällt sie senkrecht auf einen niedrigen Wert ab. Dasselbe Muster wiederholt sich zwischen T und 2T sowie zwischen 2T und 3T: jeweils linearer Anstieg und anschließend ein senkrechter Abfall. An der Zeitachse sind die Markierungen „T“, „2T“ und „3T“ in Höhe der jeweiligen Abfallstellen eingetragen. Vor t=0 ist die Kurve als gestrichelter, ansteigender Abschnitt angedeutet; nach 3T ist ebenfalls eine gestrichelte, ansteigende Fortsetzung eingezeichnet.
+Ein Diagramm. Die x-Achse ist mit t beschriftet, die y-Achse mit U.
+Eingezeichnet ist eine Sägezahnschwingung.
+Im Bereich der negativen x-Werte sowie jenseits der dritten Periode im positiven Bereich, ist die Kurve gestrichelt dargestellt. Die Enden der ersten, zweiten sowie dritten Periode im positiven Wertebereich sind gekennzeichnet mit T, 2T sowie 3T.

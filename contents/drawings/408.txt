@@ -1,3 +1,2 @@
-1) Kurzbeschreibung: Diagramm mit einer horizontalen Achse „Zeit“ und einer vertikalen Achse „Wert“; sinusförmige Kurve entlang der Nulllinie.
-
-2) Ausführliche Beschreibung: Ein Koordinatensystem hat eine horizontale Achse mit der Beschriftung „Zeit“ und eine vertikale Achse mit der Beschriftung „Wert“. Eine sinusförmige Kurve läuft über die gesamte Bildbreite entlang der Nulllinie. Weitere Beschriftungen oder Maße sind nicht vorhanden.
+Ein Diagramm. Die x-Achse ist mit Zeit beschriftet, die y-Achse mit Wert.
+Eingezeichnet ist eine sinusförmige Kurve mit einer Periode.
