@@ -1,19 +1,19 @@
 In der Klasse E haben wir uns auch schon mit der Spule beschäftigt. Bei Gleichstrom hat die Spule im eingeschwungenen Zustand einen sehr kleinen Widerstand. Die Spule wirkt dann wie ein Stück Draht. Beim Wechselstrom jedoch, zeigt die Spule, ähnlich wie ein Kondensator, einen Wechselstromwiderstand $X_{\textrm{L}}$, das heißt, obwohl der Spulendraht nur einen sehr kleinen ohmschen Widerstand (Leiterwiderstand) besitzt, fließt ein Strom, der aber mit steigender Frequenz der Wechselspannung kleiner wird:
 
-$|X_{L}| = \omega \cdot L = 2\cdot\pi\cdot f \cdot L$
+$|X_\textrm{L}| = \omega \cdot L = 2\cdot\pi\cdot f \cdot L$
 
-Aus der Formel lässt sich erkennen, dass der Wechselstromwiderstand mit zunehmender Frequenz ansteigt und mit abnehmender Frequenz sinkt. Im gegensatz zum Kondensator ist der Wechelstromwiderstand einer Spule positiv. 
+Aus der Formel lässt sich erkennen, dass der Wechselstromwiderstand mit zunehmender Frequenz ansteigt und mit abnehmender Frequenz sinkt.
 
 <indepth>
-Warum ist der induktive Blindwiderstand positiv? Der Hintergrund liegt wieder in der komplexen Wechselstromrechnung, die für die Amateurfunkprüfung nicht zwingend erforderlich ist.
+Warum wird manchmal vom Betrag des Blindwiderstands gesprochen? Der Hintergrund liegt wieder in der komplexen Wechselstromrechnung, die für die Amateurfunkprüfung nicht zwingend erforderlich ist.
 
 Für Leserinnen und Leser mit Kenntnissen in komplexen Zahlen sei jedoch angemerkt, dass die korrekte Darstellung des induktiven Blindwiderstands eigentlich
 
-$X_L = j\omega L$
+$X_\textrm{L} = j\omega L = j|X_\textrm{L}|$
 
 lautet. Dabei steht $j$ wieder für die imaginäre Einheit $\sqrt{-1}$.
 
-Daraus wird ersichtlich, dass der induktive Blindwiderstand nicht nur positiv, sondern auch komplex ist. Das positive Vorzeichen beschreibt dabei die Phasenlage zwischen Strom und Spannung an der Spule welche wir in diesem Kapitel noch genauer betrachten.
+Daraus wird ersichtlich, dass der induktive Blindwiderstand nicht nur positiv, sondern auch komplex (sogar rein imaginär) ist. Das positive Vorzeichen beschreibt dabei die Phasenlage zwischen Strom und Spannung an der Spule welche wir in diesem Kapitel noch genauer betrachten.
 </indepth>
 
 [question:AC202]
@@ -22,10 +22,10 @@ Daraus wird ersichtlich, dass der induktive Blindwiderstand nicht nur positiv, s
 
 ---
 
-Mit einem vektoriellen Network Analyzer (VNA) lässt sich die Veränderung des induktiven Blindwiderstandes $X_L$ in Abhängigkeit von der Frequenz darstellen (vgl. Abbildung [ref:a_XL_Verlauf]). 
+Mit einem vektoriellen Network Analyzer (VNA) lässt sich die Veränderung des induktiven Blindwiderstandes $X_\textrm{L}$ in Abhängigkeit von der Frequenz darstellen (vgl. Abbildung [ref:a_XL_Verlauf]). 
 
 <margin>
-[photo:265:a_XL_Verlauf:Veränderung des induktiven Blindwiderstandes $X_L$ einer Spule von $\qty{500}{\kilo\hertz}$ bis $\qty{10}{\mega\hertz}$]
+[photo:265:a_XL_Verlauf:Veränderung des induktiven Blindwiderstandes $X_\textrm{L}$ einer Spule von $\qty{500}{\kilo\hertz}$ bis $\qty{10}{\mega\hertz}$]
 </margin>
 
 Versuche nun die folgende Frage durch die obige Formel zu beantworten. Achte dabei besonders auf die Einheiten bzw. die Zehnerpotenzen, damit du die richtigen Ergebnisse erhältst.
@@ -34,7 +34,7 @@ Versuche nun die folgende Frage durch die obige Formel zu beantworten. Achte dab
 
 ---
 
-Ähnlich wie beim Kondensator tritt auch bei der Spule eine Phasenverschiebung zwischen Spannung und Strom auf. Diese beträgt $\qty{+90}{\degree}$, wobei der Strom der Spannung nacheilt, wie in Abbildung [ref:a_Blindleistung_Spule] dargestellt. Die rote Linie in Abbildung [ref:a_XL_Verlauf] zeigt die Phasenlage des induktiven Blindwiderstandes $X_L$ bei ca. $\qty{+90}{\degree}$.
+Ähnlich wie beim Kondensator tritt auch bei der Spule eine Phasenverschiebung zwischen Spannung und Strom auf. Diese beträgt $\qty{+90}{\degree}$, wobei der Strom der Spannung nacheilt, wie in Abbildung [ref:a_Blindleistung_Spule] dargestellt. Die rote Linie in Abbildung [ref:a_XL_Verlauf] zeigt die Phasenlage des induktiven Blindwiderstandes $X_\textrm{L}$ bei ca. $\qty{+90}{\degree}$.
 
 <tip>
 Merkhilfe: Bei der Induktivit*äää*t kommt der Strom zu sp*äää*t!
@@ -56,13 +56,13 @@ Sollte eine Spule bei Hochfrequenzanwendungen warm werden, dann besitzt sie Verl
 
 ---
 
-Nun haben wir den kapazitiven Blindwiderstand $X_C$ des Kondensators und den induktiven Blindwiderstand $X_L$ der Spule kennengelernt. Beide Größen sind frequenzabhängig und bilden zusammen mit dem ohmschen Widerstand $R$ die sogenannte *Impedanz* $Z$ eines Bauteils.
+Nun haben wir den kapazitiven Blindwiderstand $X_\textrm{C}$ des Kondensators und den induktiven Blindwiderstand $X_\textrm{L}$ der Spule kennengelernt. Beide Größen sind frequenzabhängig und bilden zusammen mit dem ohmschen Widerstand $R$ die sogenannte *Impedanz* $Z$ eines Bauteils.
 
-Die Blindwiderstände $X_L$ und $X_C$ wirken dabei entgegengesetzt und können sich gegenseitig teilweise oder vollständig aufheben. Für die Verrechnung der Blindwiderstände mit dem ohmschen Widerstand ist jedoch keine einfache algebraische Addition möglich, sondern eine geometrische Addition notwendig. Diese erfolgt mithilfe des Satzes des Pythagoras (vgl. Abbildung [ref:a_impedanzdreieck]).
+Die Blindwiderstände $X_\textrm{L}$ und $X_\textrm{C}$ wirken dabei entgegengesetzt und können sich gegenseitig teilweise oder vollständig aufheben. Für die Verrechnung der Blindwiderstände mit dem ohmschen Widerstand ist jedoch keine einfache algebraische Addition möglich, sondern eine geometrische Addition notwendig. Diese erfolgt mithilfe des Satzes des Pythagoras (vgl. Abbildung [ref:a_impedanzdreieck]).
 
 Das Ergebnis ist die Impedanz $Z$, die den komplexen Gesamtwiderstand eines Bauteils beschreibt. Der Betrag der Impedanz $|Z|$ entspricht dem sogenannten Scheinwiderstand:
 
-$Z = \sqrt{R^2 + (X_L - X_C)^2}$ 
+$Z = \sqrt{R^2 + (X_\textrm{L} - X_\textrm{C})^2}$ 
 
 oder vereinfacht (vgl. Formelsammlung – Stichwort: Scheinwiderstand):
 
@@ -75,7 +75,7 @@ In der Hochfrequenztechnik spielt die Impedanz eine zentrale Rolle, da sie das V
 </margin>
 
 <indepth>
-Die Impedanz $Z$ ist eine komplexe Größe, die sowohl den ohmschen Widerstand $R$ als auch die Blindwiderstände $X_L$ und $X_C$ berücksichtigt ($Z = R + j\cdot X$).
+Die Impedanz $Z$ ist eine komplexe Größe, die sowohl den ohmschen Widerstand $R$ als auch die Blindwiderstände $X_\textrm{L}$ und $X_\textrm{C}$ berücksichtigt ($Z = R + j\cdot X$).
 </indepth>
 
 [question:AA101]
@@ -83,7 +83,7 @@ Die Impedanz $Z$ ist eine komplexe Größe, die sowohl den ohmschen Widerstand $
 <tip>
 Wirkwiderstand $\qty{100}{\ohm}$ und Blindwiderstand $\qty{100}{\ohm}$ in Reihenschaltung ergeben einen Scheinwiderstand (Impedanz) von $\qty{141}{\ohm}$.
 Das Ergebnis entsteht durch geometrische Addition der beiden Widerstände über ein rechtwinkliges Dreieck nach dem den Satz des Pythagoras $a^2 + b^2 = c^2$.
-Für die Widerstände bedeutet dies: $R^2 + X_L^2 = Z^2$
+Für die Widerstände bedeutet dies: $R^2 + X_\textrm{L}^2 = Z^2$
 $Z = \sqrt{(\qty{100}{\ohm})^2 + (\qty{100}{\ohm})^2} = \qty{141}{\ohm}$
 </tip>
 

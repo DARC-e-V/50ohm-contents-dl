@@ -141,7 +141,7 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}
 ---
 ### Spulenverluste
 
-* Verlustfaktor $\tan(\delta) = \frac{R}{X_L}$
+* Verlustfaktor $\tan(\delta) = \frac{R}{X_\textrm{L}}$
 * Verluste im Leiter
 
 ---
