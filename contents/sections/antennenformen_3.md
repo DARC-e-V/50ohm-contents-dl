@@ -20,22 +20,22 @@ Eine andere Möglichkeit ist ein Transformator (vgl. Abbildung [ref:a_unun_1_49]
 
 <margin>
 [photo:332:a_unun_1_49:1 zu 49 Un-Un zur Anpassung einer endgespeisten Halbwellenantenne]
-[picture:315:a_endspeisung_1:Endgespeister Halbwellendipol mit Pigtail]
-[picture:260:a_endspeisung_2:Endgespeister Halbwellendipol mit Koaxialkabel als Gegengewicht]
+[picture:954:a_endspeisung_1:Endgespeister Halbwellendipol mit Pigtail]
+[picture:955:a_endspeisung_2:Endgespeister Halbwellendipol mit Koaxialkabel als Gegengewicht]
 </margin>
 
 <attention>
 Hinsichtlich der *Impedanztransformation* (Transformation des Widerstands) geht das Windungsverhältnis eines Transformators im Quadrat ein, d.h. ein Transformator mit einem Windungsverhältnis von 1:7 sorgt für eine 1:49-Impedanztransformation. Bei Baluns und Un-Uns ist oft nicht angegeben, ob es sich um das Windungs- oder das Impedanzverhältnis handelt. Es besteht also die Möglichkeit der Verwechselung. Üblich ist die Angabe des Impedanzverhältnisses. Bei einem Transformator mit einem Windungsverhältnis ($ü$) von 1:7 spricht man dann z. B. von einem 1:49-Un-Un.
 </attention>
 
-Als Gegengewicht wird oft ein kurzes Drahtende (mindestens ein zwanzigstel der Wellenlänge), vgl. Abbildung [ref:a_endspeisung_1] oder ein Teil der koaxialen Zuleitung (mindests $\qty{0.05}{\lambda}$) verwendet, vgl. Abbildung [ref:a_endspeisung_2]. Eine Mantelwellensperre (Abkürzung MWS) verhindert, dass das weitere Zuleitungskabel zum Teil der Antenne wird.
+Als Gegengewicht wird oft ein kurzes Drahtende, vgl. Abbildung [ref:a_endspeisung_1] oder ein Teil der koaxialen Zuleitung verwendet (jeweils mindestens ein zwanzigstel der längsten Wellenlänge, also $\qty{0,05}{\lambda_\textrm{max}}$), vgl. Abbildung [ref:a_endspeisung_2]. Eine Mantelwellensperre (Abkürzung MWS) verhindert, dass das weitere Zuleitungskabel zum Teil der Antenne wird.
 
 [question:AG123]
 [question:AG124]
 
 ---
 
-Anstelle eines Fuchskreises oder Transformators kann auch eine Zweidrahtleitung der Länge $\lambda / 4$ verwendet werden. Dann spricht man von einer *Zeppelinantenne* (vgl. Abbildung[ref:a_zeppelinantenn]). Wie eine Leitung eine Impedanz transformiert werden wir in einem späteren Abschnitt noch genauer betrachten.
+Anstelle eines Fuchskreises oder Transformators kann auch eine Zweidrahtleitung der Länge $\lambda / 4$ verwendet werden. Dann spricht man von einer *Zeppelinantenne* (vgl. Abbildung [ref:a_zeppelinantenne]). Wie eine Leitung eine Impedanz transformiert werden wir in einem späteren Abschnitt noch genauer betrachten.
 
 Die Bezeichnung geht auf den Einsatz dieser Antennen an Luftschiffen zurück. Durch die $\lambda / 4$ lange Zweidrahtleitung tritt die hohe Spannung erst an ihrem Ende und damit weit entfernt vom gasgefüllten Luftschiff auf (vgl. Abbildung [ref:a_zeppelinantenne_foto]).
 
