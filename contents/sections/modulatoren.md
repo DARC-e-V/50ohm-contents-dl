@@ -160,7 +160,7 @@ Eine Kapazitätsdiode wird in Sperrrichtung betrieben. Ihre Kapazität hängt da
 Zur Frequenzmodulation wird der Gleichspannung an der Kapazitätsdiode das NF-Signal überlagert. Dadurch ändert sich ihre Kapazität im Takt des NF-Signals und die Oszillatorfrequenz wird entsprechend nach oben und unten verschoben. Auf diese Weise entsteht ein frequenzmoduliertes Signal.
 
 <margin>
-[picture:155:a_fm_modulator:FM-Modulator mit Kapazitäts-Diode]
+[picture:951:a_fm_modulator:FM-Modulator mit Kapazitäts-Diode]
 </margin>
 
 [question:AD508]
