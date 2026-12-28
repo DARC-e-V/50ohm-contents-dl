@@ -3,9 +3,9 @@ Den Bipolartransistor hatten wir bereits in den Ausbildungsunterlagen zur Klasse
 Der Bipolartransistor besteht aus drei Halbleiterzonen, die abwechselnd n- und p-dotiert sind. Die Zonen bezeichnet man als Emitter, Basis und Kollektor. Beim *npn-Transistor* ist der Emitter n-, die Basis p- und der Kollektor n-dotiert. Beim pnp-Transistor ist es entsprechend ein p-Emitter, eine n-Basis und ein p-Kollektor. 
 
 Die Abbildung [ref:a_bipolartransistor_aus] zeigt einen npn-Transistor im ausgeschalteten Zustand.
-Sobald die Basis-Emitter-Spannung $U_\mathrm{BE}$ durch Einschalten des Schalters angelegt wird (typisch $\approx \qtyrange{0,6}{0,7}{\volt}$ bei Silizium), wird die Basis-Emitter-Diode leitend. Dadurch fließt ein kleiner Basisstrom $I_\mathrm{B}$ (vgl. Abbildung [ref:a_bipolartransistor_ein]).
+Sobald die Basis-Emitter-Spannung $U_\textrm{BE}$ durch Einschalten des Schalters angelegt wird (typisch $\approx \qtyrange{0,6}{0,7}{\volt}$ bei Silizium), wird die Basis-Emitter-Diode leitend. Dadurch fließt ein kleiner Basisstrom $I_\textrm{B}$ (vgl. Abbildung [ref:a_bipolartransistor_ein]).
 
-Dieser kleine Basisstrom bewirkt, dass aus dem Emitter viele Elektronen in die dünne Basis eingebracht werden. Da die Basis sehr schmal ist, gelangen die meisten dieser Ladungsträger weiter zum Kollektor. Dort werden sie durch die anliegende Kollektor-Emitter-Spannung $U_\mathrm{CE}$ "abgesaugt", der Kollektorstrom $I_\mathrm{C}$ fließt. Er ist um den Faktor $B$ größer als der Basisstrom, wobei $B$ die sogenannte Stromverstärkung des Transistors ist. Typische Werte für $B$ liegen im Bereich von $\num{20}$ bis $\num{500}$.
+Dieser kleine Basisstrom bewirkt, dass aus dem Emitter viele Elektronen in die dünne Basis eingebracht werden. Da die Basis sehr schmal ist, gelangen die meisten dieser Ladungsträger weiter zum Kollektor. Dort werden sie durch die anliegende Kollektor-Emitter-Spannung $U_\textrm{CE}$ "abgesaugt", der Kollektorstrom $I_\textrm{C}$ fließt. Er ist um den Faktor $B$ größer als der Basisstrom, wobei $B$ die sogenannte Stromverstärkung des Transistors ist. Typische Werte für $B$ liegen im Bereich von $\num{20}$ bis $\num{500}$.
 
 <margin>
 [picture:1071:a_bipolartransistor_aus:NPN Bipolartransistor im augeschaltenen Zustand]
@@ -18,25 +18,25 @@ Es empfiehl sich z.B. den NPN-Transistor zu merken. Bei PNP ist dann alles umgek
 
 [question:AC504]
 
-Physikalisch steuert die Basis-Emitter-Spannung $U_{BE}$ den Kollektorstrom $I_C$ und zwar exponentiell. Beim npn-Transistor gilt zum Beispiel:
+Physikalisch steuert die Basis-Emitter-Spannung $U_\textrm{BE}$ den Kollektorstrom $I_\textrm{C}$ und zwar exponentiell. Beim npn-Transistor gilt zum Beispiel:
 
-$I_C = I_S \cdot e^{\frac{U_{BE}}{U_T}}$
+$I_\textrm{C} = I_\textrm{S} \cdot e^{\frac{U_\textrm{BE}}{U_\textrm{T}}}$
 
-$I_S$ ist der Sättigungsstrom, der stark von der Bauart des Transistors abhängt. Er ist dem Datenblatt zu entnehmen. $U_T$ ist die sogenannte Temperaturspannung, die bei Raumtemperatur etwa $\qty{26}{\milli\volt}$ beträgt.
+$I_\textrm{S}$ ist der Sättigungsstrom, der stark von der Bauart des Transistors abhängt. Er ist dem Datenblatt zu entnehmen. $U_\textrm{T}$ ist die sogenannte Temperaturspannung, die bei Raumtemperatur etwa $\qty{26}{\milli\volt}$ beträgt.
 
-Ein Unterschied zum später betrachteten Feldeffekt-Transistor ist, dass beim Bipolartransistor immer auch ein Strom im Eingang (der Basis) fließt, der Basisstrom $I_B$. Auch er ist exponentiell von $U_{BE}$ abhängig, wobei $I_S$ um einen Faktor $B$ kleiner ist als beim Kollektorstrom.
+Ein Unterschied zum später betrachteten Feldeffekt-Transistor ist, dass beim Bipolartransistor immer auch ein Strom im Eingang (der Basis) fließt, der Basisstrom $I_\textrm{B}$. Auch er ist exponentiell von $U_\textrm{BE}$ abhängig, wobei $I_\textrm{S}$ um einen Faktor $B$ kleiner ist als beim Kollektorstrom.
 
-$I_B = \frac{I_S}{B} \cdot e^{\frac{U_{BE}}{U_T}}$
+$I_\textrm{B} = \frac{I_\textrm{S}}{B} \cdot e^{\frac{U_\textrm{BE}}{U_\textrm{T}}}$
 
 Der Faktor $B$ ist also der Quotient aus Kollektor- und Basisstrom:
 
-$B = \frac{I_C}{I_B}$
+$B = \frac{I_\textrm{C}}{I_\textrm{B}}$
 
-Auch wenn der Bipolartransistor physikalisch über $U_\mathrm{BE}$ gesteuert wird, bezeichnet man ihn als *stromgesteuert*, weil er nur dann leitet, wenn ein Basisstrom fließt.
+Auch wenn der Bipolartransistor physikalisch über $U_\textrm{BE}$ gesteuert wird, bezeichnet man ihn als *stromgesteuert*, weil er nur dann leitet, wenn ein Basisstrom fließt.
 
 [question:AC501]
 
-Ein Transistor wird als "leitend" in "Durchlassrichtung" bezeichnet, wenn ein signifikanter Kollektorstrom fließt. Dazu muss die Basis-Emitter-Diode stets in Flussrichtung geschaltet sein, also $U_{BE}$ positiv bei npn- und negativ bei pnp-Transistoren. Die Kollektor-Basis-Diode dagegen muss sperren, denn es sollen keine Ladungsträger aus dem Kollektor in die Basis injiziert werden.
+Ein Transistor wird als "leitend" in "Durchlassrichtung" bezeichnet, wenn ein signifikanter Kollektorstrom fließt. Dazu muss die Basis-Emitter-Diode stets in Flussrichtung geschaltet sein, also $U_\textrm{BE}$ positiv bei npn- und negativ bei pnp-Transistoren. Die Kollektor-Basis-Diode dagegen muss sperren, denn es sollen keine Ladungsträger aus dem Kollektor in die Basis injiziert werden.
 
 [question:AC505]
 
@@ -65,26 +65,26 @@ Die nächste Schaltung zeigt eine typische Arbeitspunkteinstellung für den Bipo
 [question:AC517]
 
 <indepth>
-Dies ist eine gute Schaltung, welche auch in der Praxis häufig verwendet wird, weil der Kollektorstrom vor allem durch den Emitterwiderstand $R_E$ festgelegt wird, der eine Serien-Gegenkopplung darstellt:
+Dies ist eine gute Schaltung, welche auch in der Praxis häufig verwendet wird, weil der Kollektorstrom vor allem durch den Emitterwiderstand $R_\textrm{E}$ festgelegt wird, der eine Serien-Gegenkopplung darstellt:
 
-Steigt der Kollektorstrom $I_C$, so steigt auch der Emitterstrom $I_E$. Dadurch fällt am Emitterwiderstand $R_E$ eine größere Spannung ab. Der Emitter wird also positiver. Da die Basisspannung durch den Spannungsteiler aus $R_1$ und $R_2$ nahezu konstant bleibt, wird die Basis-Emitter-Spannung $ U_{BE} = U_B - U_E $ kleiner.
+Steigt der Kollektorstrom $I_\textrm{C}$, so steigt auch der Emitterstrom $I_\textrm{E}$. Dadurch fällt am Emitterwiderstand $R_\textrm{E}$ eine größere Spannung ab. Der Emitter wird also positiver. Da die Basisspannung durch den Spannungsteiler aus $R_1$ und $R_2$ nahezu konstant bleibt, wird die Basis-Emitter-Spannung $ U_\textrm{BE} = U_\textrm{B} - U_\textrm{E} $ kleiner.
 
 Eine kleinere Basis-Emitter-Spannung bedeutet, dass der Transistor weniger leitend wird. Der ursprünglich angestiegene Strom wird dadurch wieder reduziert.
 
 Die Schaltung wirkt also Änderungen des Stroms automatisch entgegen. Deshalb spricht man von einer Gegenkopplung. Steigt der Strom, wird der Transistor etwas „zugedreht“. Sinkt der Strom, wird der Transistor wieder stärker leitend. Dadurch stabilisiert sich der Arbeitspunkt der Schaltung.
 </indepth>
 
-Das Basispotential wird über den Spannungsteiler $R_1$ und $R_2$ festgelegt. Da über dem Emitterwiderstand $R_E$ $\qty{1}{\volt}$ abfallen soll, muss das Basispotential $\qty{1,6}{\volt}$ betragen. Bei einem Kollektorstrom von $\qty{2}{\milli\ampere}$ und einer Stromverstärkung von $\num{200}$ beträgt der Basisstrom $\qty{10}{\micro\ampere}$. Da der Strom durch $R_2$ der zehnfache Basisstrom fließen soll, fließt durch $R_1$ der elffache Basisstrom, also $\qty{110}{\micro\ampere}$. Über $R_1$ fällt die Differenz der Betriebsspannung ($\qty{10}{\volt}$) und dem Basispotential ab, also $\qty{8,4}{\volt}$. Nun können wir $R_1$ bestimmen:
+Das Basispotential wird über den Spannungsteiler $R_1$ und $R_2$ festgelegt. Da über dem Emitterwiderstand $R_\textrm{E}$ $\qty{1}{\volt}$ abfallen soll, muss das Basispotential $\qty{1,6}{\volt}$ betragen. Bei einem Kollektorstrom von $\qty{2}{\milli\ampere}$ und einer Stromverstärkung von $\num{200}$ beträgt der Basisstrom $\qty{10}{\micro\ampere}$. Da der Strom durch $R_2$ der zehnfache Basisstrom fließen soll, fließt durch $R_1$ der elffache Basisstrom, also $\qty{110}{\micro\ampere}$. Über $R_1$ fällt die Differenz der Betriebsspannung ($\qty{10}{\volt}$) und dem Basispotential ab, also $\qty{8,4}{\volt}$. Nun können wir $R_1$ bestimmen:
 
 $R_1 = \frac{\qty{8,4}{\volt}}{\qty{110}{\micro\ampere}} = \qty{76,4}{\kilo\ohm}$
 
 [question:AC519]
 
-Wenn $R_1$ durch den Fehler nicht von Strom durchflossen, so fällt an $R_2$ keine Spannung ab - die Basis liegt auf Massepotential. Dann ist $U_{BE} \geq \qty{0,6}{\volt}$ nicht erfüllt, und der Transistor ist stromlos. Da am Kollektorwiderstand $R_C$ keine Spannung abfällt, steigt das Kollektorpotential auf die Betriebsspannung an.
+Wenn $R_1$ durch den Fehler nicht von Strom durchflossen, so fällt an $R_2$ keine Spannung ab - die Basis liegt auf Massepotential. Dann ist $U_\textrm{BE} \geq \qty{0,6}{\volt}$ nicht erfüllt, und der Transistor ist stromlos. Da am Kollektorwiderstand $R_\textrm{C}$ keine Spannung abfällt, steigt das Kollektorpotential auf die Betriebsspannung an.
 
 [question:AC520]
 
-Bei dem hier gegebenen Fehlerbild ist $R_2$ stromlos. Die Basis ist über $R_1$ mit der Betriebsspannung verbunden. Über diesen Pfad wird ein Basisstrom injiziert. Bei der üblichen Dimensionierung (Querstrom ist der zehnfache reguläre Basisstrom) ist der Basisstrom 11-fach höher als der reguläre Basisstrom - der Kollektorstrom wird sehr stark ansteigen, der Spannungsabfall an $R_C$ steigt stark an, die Kollektor-Emitter-Spannung sinkt auf den Sättigungswert von etwa $\qty{0,1}{\volt}$ ab. Der Kollektorstrom wird nur durch $R_C$ begrenzt.
+Bei dem hier gegebenen Fehlerbild ist $R_2$ stromlos. Die Basis ist über $R_1$ mit der Betriebsspannung verbunden. Über diesen Pfad wird ein Basisstrom injiziert. Bei der üblichen Dimensionierung (Querstrom ist der zehnfache reguläre Basisstrom) ist der Basisstrom 11-fach höher als der reguläre Basisstrom - der Kollektorstrom wird sehr stark ansteigen, der Spannungsabfall an $R_\textrm{C}$ steigt stark an, die Kollektor-Emitter-Spannung sinkt auf den Sättigungswert von etwa $\qty{0,1}{\volt}$ ab. Der Kollektorstrom wird nur durch $R_\textrm{C}$ begrenzt.
 
 ---
 
@@ -119,7 +119,7 @@ Allen Feldeffekt-Transistoren (oder *FETs*) gemein ist, dass im normalen Betrieb
 [picture:1074:a_fet_schnitt_ein:FET im Querschnitt, leitend]
 </margin>
 
-Die Abbildungen [ref:a_fet_schnitt_aus] und [ref:a_fet_schnitt_ein] zeigen den Querschnitt eines n-Kanal-MOSFETs im gesperrten und im leitenden Zustand. Im oberen Bild ist keine ausreichende Gate-Source-Spannung $U_{GS}$ angelegt. Zwischen den n-dotierten Bereichen von Source und Drain befindet sich das p-dotierte Substrat, sodass kein leitfähiger Kanal vorhanden ist. Der Transistor sperrt, und zwischen Source und Drain kann kein Strom fließen.
+Die Abbildungen [ref:a_fet_schnitt_aus] und [ref:a_fet_schnitt_ein] zeigen den Querschnitt eines n-Kanal-MOSFETs im gesperrten und im leitenden Zustand. Im oberen Bild ist keine ausreichende Gate-Source-Spannung $U_\textrm{GS}$ angelegt. Zwischen den n-dotierten Bereichen von Source und Drain befindet sich das p-dotierte Substrat, sodass kein leitfähiger Kanal vorhanden ist. Der Transistor sperrt, und zwischen Source und Drain kann kein Strom fließen.
 
 Wird am Gate eine positive Spannung gegenüber Source angelegt (vgl. Abbildung [ref:a_fet_schnitt_ein]), entsteht durch die isolierende SiO$_2$-Schicht hindurch ein elektrisches Feld. Dieses Feld zieht Elektronen an die Oberfläche des p-dotierten Substrats direkt unterhalb des Gates. Dadurch bildet sich dort ein leitfähiger n-Kanal, der Source und Drain miteinander verbindet. Der MOSFET wird leitend, und es kann ein Strom zwischen Drain und Source fließen.
 
@@ -146,7 +146,7 @@ Die senkrechte Linie symbolisiert den Kanal, die oben (Drain) und unten (Source)
 Bei den folgenden Fragen geht es darum, bestimmte FET-Typen ihrem Schaltsymbol zuzuordnen. Dazu ein paar Grundregeln:
 
 * Der Strom im Kanal kann entweder von Elektronen oder von Löchern getragen werden. Wir sprechen im ersten Fall von einem *n-Kanal-FET*, im zweiten Fall von einem *p-Kanal-FET*.
-* Wir können FETs auch danach unterscheiden, ob für eine Gate-Source-Spannung $U_{GS}=0$ ein Strom im Kanal fließt oder nicht. Sie heißen dann entweder *selbstleitend* oder *selbstsperrend*. 
+* Wir können FETs auch danach unterscheiden, ob für eine Gate-Source-Spannung $U_\textrm{GS}=0$ ein Strom im Kanal fließt oder nicht. Sie heißen dann entweder *selbstleitend* oder *selbstsperrend*. 
 * Schließlich können wir FETs danach unterscheiden, ob die Gate-Elektrode eine Diode ist, oder eine Kondensator-Struktur. Ist Gate eine Diode, sprechen wir von einem Sperrschicht-FET. Beispiele sind der JFET (junction field effect transistor) und der MESFET (metal semiconductor field effect transistor). Beim MESFET ist die Gate-Diode eine Schottky-Diode. Bei einem *Isolierschicht-FET* ist die Gate-Elektrode durch einen Isolator (ein Dielektrikum) vom Kanal getrennt. Die anliegende Spannung steuert die Dichte von Ladungsträgern im Kanal. Ist der Isolator ein Oxid, zum Beispiel Siliziumdioxid, sprechen wir auch von einem MOSFET (metal oxide semiconductor FET). Wegen ihrer Verwendung in Digitalschaltkreisen sind MOSFETs mit sehr weitem Abstand die häufigsten Transistortypen.
 
 Der Pfeil zeigt an, ob es sich um einen n- oder p-Kanal-FET handelt. Wie bei der Diode zeigt der Pfeil auf die Kathode, also den n-dotierten Bereich. Zeigt also der Pfeil auf den Kanal, handelt es sich um einen n-Kanal-FET. Beim Sperrschicht-FET trägt das Gate den Kanal, beim Isolierschicht-FET ist der Pfeil zwischen Kanal und der sogenannten Bulk-Schicht zu sehen, die unter dem Kanal liegt und meist intern mit der Source-Elektrode verbunden ist.
@@ -167,7 +167,7 @@ Im folgenden wollen wir auch ein paar MOSFET-Schaltungen betrachten, die auf den
 
 In den Gate-Anschluss eines MOSFETs fließt kein Gleichstrom. Daher handelt es sich im einen *unbelasteten* Spannungsteiler und es gilt:
 
-$U_{GS} = \frac{R_2}{R_1 + R_2} \cdot U_B = \frac{\qty{1}{\kilo\ohm}}{\qty{11}{\kilo\ohm}} \cdot \qty{44}{\volt} = \qty{4}{\volt}$
+$U_\textrm{GS} = \frac{R_2}{R_1 + R_2} \cdot U_\textrm{B} = \frac{\qty{1}{\kilo\ohm}}{\qty{11}{\kilo\ohm}} \cdot \qty{44}{\volt} = \qty{4}{\volt}$
 
 [question:AC522]
 

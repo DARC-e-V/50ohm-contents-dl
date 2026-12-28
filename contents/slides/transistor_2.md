@@ -41,8 +41,8 @@ Höherer Faktor benötigt kleineren Basistrom zur Steuerung eines größeren Kol
 [question:AC515]
 ---
 #### Lösungsweg
-* Die Größe von $R_1$ stellt den Basisstrom $I_B$ ein
-* $I_B$ ist um 298 kleiner als $I_C$
+* Die Größe von $R_1$ stellt den Basisstrom $I_\textrm{B}$ ein
+* $I_\textrm{B}$ ist um 298 kleiner als $I_\textrm{C}$
 * Für die Spannung an $R_1$ muss der Transistorverlust abgezogen werden
 
 ---
