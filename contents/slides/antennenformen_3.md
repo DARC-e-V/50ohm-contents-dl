@@ -1,7 +1,7 @@
 ## Endspeisung des Halbwellendipols
 
 <left>
-[picture:310:a_antennenformen_fuchskreis:Fuchskreis]
+[picture:954:a_antennenformen_fuchskreis:Fuchskreis]
 </left>
 
 <right>
@@ -26,7 +26,7 @@
 ### Gegengewicht bei der Impedanzanpassung
 
 <left>
-[picture:260:a_antennenformen_endfed_multiband:Endgespeiste, resonante Multibandantenne]
+[picture:955:a_antennenformen_endfed_multiband:Endgespeiste, resonante Multibandantenne]
 </left>
 
 <right>
