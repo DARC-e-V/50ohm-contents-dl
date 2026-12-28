@@ -41,8 +41,8 @@ Höherer Faktor benötigt kleineren Basistrom zur Steuerung eines größeren Kol
 [question:AC515]
 ---
 #### Lösungsweg
-* Die Größe von $R_1$ stellt den Basisstrom $I_B$ ein
-* $I_B$ ist um 298 kleiner als $I_C$
+* Die Größe von $R_1$ stellt den Basisstrom $I_\textrm{B}$ ein
+* $I_\textrm{B}$ ist um 298 kleiner als $I_\textrm{C}$
 * Für die Spannung an $R_1$ muss der Transistorverlust abgezogen werden
 
 ---
@@ -66,45 +66,20 @@ Nachteil der Schaltung ist eine schlecht kontrollierte Stromverstärkung
 ### Arbeitspunktstabilisation
 
 <left>
-[picture:361:a_bauteile_arbeitspunkteinstellung:Transistorschaltung mit Basisspannungsteiler]
+[picture:362:a_bauteile_arbeitspunkteinstellung:Transistorschaltung mit Basisspannungsteiler]
 </left>
 <right>
 * Arbeitspunkt wird über den Spannungsteiler eingestellt
 * Querstrom durch $R_2$ soll so hoch sein, damit der Basisstrom keinen großen Einfluss auf den Arbeitspunkt hat
 </right>
 <note>
-Kollektorstrom hängt exponentiell von der Basis-Emitter-Spannung ab; Toleranz der Widerstände kann große Auswirkungen auf den Kollektorstrom haben. Starke Temperaturabhängigkeit im Transistor kann Kollektorstrom beeinflussen.
+Kollektorstrom wird durch den Emitterwiderstand festgelegt, der eine Serien-Gegenkopplung darstellt: Bei höherem Strom durch dem Emitterwiderstand, steigt die Spannung am Emitter und die Spannung zwischen Basis und Emitter wird kleiner.
+Eine kleinere Basis-Emitter-Spannung bedeutet, dass der Transistor weniger leitend wird. Der ursprünglich angestiegene Strom wird dadurch wieder reduziert.
+Die Schaltung wirkt also Änderungen des Stroms automatisch entgegen. Deshalb spricht man von einer Gegenkopplung. Steigt der Strom, wird der Transistor etwas „zugedreht“. Sinkt der Strom, wird der Transistor wieder stärker leitend. Dadurch stabilisiert sich der Arbeitspunkt der Schaltung.
 </note>
 
 ---
 [question:AC516]
-
---- style="font-size: smaller;"
-#### Lösungsweg
-<left>
-* gegeben: $U = \qty{10}{\volt}$
-* gegeben: $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
-* gegeben: $B = 200$
-</left>
-<right>
-* gegeben: $U_{\textrm{R2}} = \qty{0,6}{\volt}$
-* gegeben: $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
-* gesucht: $R_1$
-</right>
-
-<fragment>
-$B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}} \Rightarrow I_{\textrm{B}} = \frac{I_{\textrm{C}}}{B} = \frac{\qty{2}{\milli\ampere}}{200} = \qty{10}{\micro\ampere}$
-</fragment>
-<fragment>
-$U_{\textrm{R1}} = U - U_{\textrm{R2}} = \qty{10}{\volt} - \qty{0,6}{\volt} = \qty{9,4}{\volt}$
-</fragment>
-<fragment>
-$I_{\textrm{R1}} = I_{\textrm{B}} + I_{\textrm{R2}} = I_{\textrm{B}} + 10 \cdot I_{\textrm{B}} = \qty{110}{\micro\ampere}$
-</fragment>
-<fragment>
-$R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{9,4}{\volt}}{\qty{110}{\micro\ampere}} \approx \qty{85,5}{\kilo\ohm}$
-</fragment>
-
 ---
 [question:AC517]
 ---
