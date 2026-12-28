@@ -2,15 +2,16 @@
 
 <left>
 * Bestehen aus einer Gitterstruktur
-* 4 geteilte Elektronen auf der äußeren Schale
-* Sind eigentlich Isolatoren
+* Vier Elektronen auf der äußeren Schale
+* Sind bei Raumtemperatur schlechte Leiter
 * Können durch Temperaturanstieg, Licht oder Dotierung zu Leitern werden
 </left>
 <right>
 [picture:854:a_silizium_halbleiter:Silizium Halbleiterkristall]
 </right>
 <note>
-Häufige Halbleitergrundstoffe: Silizium (Si), Germanium (Ge), Galliumarsenid (GaAs), Indiumphosphid (InP), Zinkoxid (ZnO)
+* Häufige Halbleitergrundstoffe: Silizium (Si), Germanium (Ge), Galliumarsenid (GaAs), Indiumphosphid (InP), Zinkoxid (ZnO)
+* Bei sehr tiefen Temperaturen sind Halbleiter Isolatoren, bei Raumtemperatur können abhängig von der Bandlücke bereits Elektronen ins Leitungsband übertreten die dann zur Leitfähigkeit beitragen
 </note>
 ---
 [question:AB104]
