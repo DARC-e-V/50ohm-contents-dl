@@ -1,6 +1,6 @@
 * Mittels Transistoren lassen sich, abhängig von der Art der Schaltung, alle Arten von Signalen (Digital, NF oder HF) verstärken.
 * Dabei ist die Ausgangsleistung gegenüber der Eingangsleistung größer.
-* Es ist eine Spannungsquelle notwendig.
+* Es ist eine Energiequelle (z.B. Spannungsquelle) notwendig.
 * Wir haben im Kapitel Transistor schon gesehen, wie das funktioniert.
 
 ---
@@ -36,7 +36,7 @@
 * NF-Verstärker finden im Amateurfunk zum Beispiel bei der Anhebung des Signals für eine Ausgabe im Lautsprecher Anwendung
 </left>
 <right>
-[picture:763:e_nf_verstaerker:Schaltbild eines NF-Verstärkers]
+[picture:879:e_nf_verstaerker:Schaltbild eines NF-Verstärkers]
 </right>
 
 ---
