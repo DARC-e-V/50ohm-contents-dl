@@ -5,13 +5,13 @@
     <table>
         <tr>
             <td>
-                Periode:
+                Wellenlänge:
             </td>
             <td>
                 <input type="range" class="slider" value="69" min="50" max="1000" data-lambda-input>
             </td>
             <td>
-                $\lambda$=<div data-lambda-output style="display:inline-block;">1s</div> und $f$=<div data-lambda-frequency-output style="display:inline-block;">1Hz</div>
+                $\lambda$=<div data-lambda-output style="display:inline-block;">0,69 m</div> und $f$=<div data-lambda-frequency-output style="display:inline-block;">434,48 MHz</div>
           </td>
         </tr>
     </table>
@@ -30,6 +30,10 @@
             let lambda = 0.69;
             const max = 2*Math.PI*1/lambda*2;
             const steps = Math.PI/128;
+
+            function formatNumber(value) {
+                return value.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            }
 
             const sine = new Chart(canvas, {
                 type: 'scatter',
@@ -97,13 +101,13 @@
                 sine.update();
 
                 // Set Text:
-                lambdaOutput.innerHTML = lambda+"m";
-                frequencyOutput.innerHTML = (299.792458/lambda).toFixed(2)+" MHz";
+                lambdaOutput.innerHTML = formatNumber(lambda)+" m";
+                frequencyOutput.innerHTML = formatNumber(299.792458/lambda)+" MHz";
             }
 
             generateValues(0, max, steps);
 
-            lambdaInput.addEventListener("change", function() {
+            lambdaInput.addEventListener("input", function() {
                 lambda = this.value/100;
                 generateValues(0, max, steps);
             });

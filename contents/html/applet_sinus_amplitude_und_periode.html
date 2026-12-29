@@ -19,10 +19,10 @@
                 Periode:
             </td>
             <td>
-                <input type="range" class="slider" value="1" min="1" max="10" data-sinus-period>
+                <input type="range" class="slider" value="100" min="35" max="330" step="5" data-sinus-period>
             </td>
             <td>
-                $T$=<div data-sinus-period-output style="display:inline-block;">1s</div> und $f$=<div data-sinus-frequency-output style="display:inline-block;">1Hz</div>
+                $T$=<div data-sinus-period-output style="display:inline-block;">100 ns</div> und $f$=<div data-sinus-frequency-output style="display:inline-block;">10,00 MHz</div>
           </td>
         </tr>
     </table>
@@ -39,10 +39,16 @@
             const frequencyOutput = applet.querySelector('[data-sinus-frequency-output]');
             const canvas = applet.querySelector('[data-sinus-chart]');
 
+            // Dargestellt wird immer 1 µs (1000 ns), die Periode p ist in ns angegeben.
+            // Der Bereich von 35 ns bis 330 ns entspricht etwa 3 MHz bis 30 MHz (Kurzwelle).
             let a = 50;
-            let p = 1;
-            const max = 2*Math.PI*1/p*4;
-            const steps = Math.PI/128;
+            let p = 100;
+            const max = 1000;
+            const steps = 1;
+
+            function formatNumber(value) {
+                return value.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            }
 
             const sine = new Chart(canvas, {
                 type: 'scatter',
@@ -78,15 +84,15 @@
                         },
                         x: {
                             min: 0,
-                            max: 24,
+                            max: 1000,
                             title: {
                                 display: true,
                                 text: 'Zeit'
                             },
                             ticks: {
-                                stepSize: 1,
+                                stepSize: 100,
                                 callback: function(val, index) {
-                                    return val+"s";
+                                    return val+" ns";
                                 },
                             }
                         }
@@ -111,18 +117,18 @@
 
                 // Set Text:
                 amplitudeOutput.innerHTML = a+"%";
-                periodOutput.innerHTML = p+"s";
-                frequencyOutput.innerHTML = (1/p).toFixed(2)+" Hz";
+                periodOutput.innerHTML = p+" ns";
+                frequencyOutput.innerHTML = formatNumber(1000/p)+" MHz";
             }
 
             generateValues(0, max, steps);
 
-            amplitudeInput.addEventListener("change", function() {
+            amplitudeInput.addEventListener("input", function() {
                 a = this.value;
                 generateValues(0, max, steps);
             });
 
-            periodInput.addEventListener("change", function() {
+            periodInput.addEventListener("input", function() {
                 p = this.value;
                 generateValues(0, max, steps);
             });
