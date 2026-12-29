@@ -13,5 +13,5 @@ Viele Inhalte überschneiden sich bewusst mit dem [Amateurfunkkurs der Klasse N]
 
 Wir danken allen Mitwirkenden am Fragenkatalog, an den SWL-Unterlagen und an der Ausbildungsplattform *50ohm.de*. Ohne die Arbeit vieler ehrenamtlicher Helferinnen und Helfer und die Unterstützung der gesamten DARC-Community wäre dieses Angebot nicht möglich.
 
-vy 73 (Viele Grüße) und 55 (Viel Erfolg) wünschen
+Wir wünschen euch viel Erfolg und rufen euch fröhlich zu: "vy 73" (Amateurfunkabkürzung für "viele Grüße")
 Matthias Jung (DL9MJ) und Florian Schmid (DL1FLO)
