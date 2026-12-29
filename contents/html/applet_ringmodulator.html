@@ -1,13 +1,13 @@
 Mit dem folgenden Applet kann man beide Schaltzustände des Ringmodulators getrennt betrachten. Dabei werden die Schwellspannungen der Diode vernachlässigt und angenommen, dass die Übertrager 1:1 übertragen. Außerdem wird für $U_2$ eine rechteckförmige Spannung angenommen. Das führt dazu, dass hart umgeschaltet wird. Ein Ausgangsfilter muss die hohen Frequenzen, die dadurch entstehen, später filtern.<br><br>
 
-<html>
-    <button id="button0">Keine Aktion</button>
-    <button id="button1">Fall 1: U₂ &gt; 0, U₃ = U₁</button>
-    <button id="button2">Fall 2: U₂ &lt; 0, U₃ = −U₁</button>
+<div class="ringmodulator-applet">
+    <button data-ringmodulator-state="0">Keine Aktion</button>
+    <button data-ringmodulator-state="1">Fall 1: U₂ &gt; 0, U₃ = U₁</button>
+    <button data-ringmodulator-state="2">Fall 2: U₂ &lt; 0, U₃ = −U₁</button>
 
-    <img id="ringmodulator" width="100%" style="display: block; margin-top: 1rem;" alt="Schaltzustände des Ringmodulators"/>
+    <img data-ringmodulator-image width="100%" style="display: block; margin-top: 1rem;" alt="Schaltzustände des Ringmodulators"/>
 
-    <div id="ringmodulator-formula1" class="ringmodulator-formula" style="display: none; margin-top: 1rem;">
+    <div data-ringmodulator-formula="1" class="ringmodulator-formula" style="display: none; margin-top: 1rem;">
         Die Ausgangsspannung ergibt sich also zu: 
         
         <br>
@@ -21,7 +21,7 @@ Mit dem folgenden Applet kann man beide Schaltzustände des Ringmodulators getre
         Die Multiplikation von $U_1$ und $U_2$ funktioniert!
     </div>
 
-    <div id="ringmodulator-formula2" class="ringmodulator-formula" style="display: none; margin-top: 1rem;">
+    <div data-ringmodulator-formula="2" class="ringmodulator-formula" style="display: none; margin-top: 1rem;">
         Die Ausgangsspannung ergibt sich also zu:
 
         <br>
@@ -36,35 +36,34 @@ Mit dem folgenden Applet kann man beide Schaltzustände des Ringmodulators getre
     </div>
 
     <script>
-        const images = [
-            "/pictures/1122.svg",
-            "/pictures/1123.svg",
-            "/pictures/1124.svg",
-        ];
+        (function () {
+            const applet = document.currentScript.closest('.ringmodulator-applet');
+            const imageElement = applet.querySelector('[data-ringmodulator-image]');
+            const formulas = applet.querySelectorAll('[data-ringmodulator-formula]');
+            const images = [
+                "/pictures/1122.svg",
+                "/pictures/1123.svg",
+                "/pictures/1124.svg",
+            ];
 
-        document.getElementById("button0").addEventListener("click", function() {
-            showState(0);
-        });
-
-        document.getElementById("button1").addEventListener("click", function() {
-            showState(1);
-        });
-
-        document.getElementById("button2").addEventListener("click", function() {
-            showState(2);
-        });
-
-        function showState(index = 0) {
-            document.querySelector("#ringmodulator").src = images[index];
-            document.querySelectorAll(".ringmodulator-formula").forEach(function(formula) {
-                formula.style.display = "none";
+            applet.querySelectorAll('[data-ringmodulator-state]').forEach(function(button) {
+                button.addEventListener("click", function() {
+                    showState(Number(button.dataset.ringmodulatorState));
+                });
             });
 
-            if (index > 0) {
-                document.querySelector("#ringmodulator-formula" + index).style.display = "block";
-            }
-        }
+            function showState(index = 0) {
+                imageElement.src = images[index];
+                formulas.forEach(function(formula) {
+                    formula.style.display = "none";
+                });
 
-        showState(0);
+                if (index > 0) {
+                    applet.querySelector('[data-ringmodulator-formula="' + index + '"]').style.display = "block";
+                }
+            }
+
+            showState(0);
+        })();
     </script>
-</html>
+</div>

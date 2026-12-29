@@ -1,19 +1,19 @@
-<div class="container" style="max-width:860px;">
+<div class="pm-applet container" style="max-width:860px;">
     <div class="mb-2">
         <div class="small text-secondary fw-semibold mb-1">Modulierendes Signal (Nachricht)</div>
-        <canvas id="fmpm-c0" height="140" class="w-100 d-block rounded"></canvas>
+        <canvas data-pm-canvas="0" height="140" class="w-100 d-block rounded"></canvas>
     </div>
     <div class="mb-2">
         <div class="small text-secondary fw-semibold mb-1">Trägersignal (unmoduliert)</div>
-        <canvas id="fmpm-c1" height="70" class="w-100 d-block rounded"></canvas>
+        <canvas data-pm-canvas="1" height="70" class="w-100 d-block rounded"></canvas>
     </div>
     <div class="mb-2">
         <div class="small text-secondary fw-semibold mb-1">FM – Frequenz des Trägers folgt dem Signal-Wert</div>
-        <canvas id="fmpm-c2" height="70" class="w-100 d-block rounded"></canvas>
+        <canvas data-pm-canvas="2" height="70" class="w-100 d-block rounded"></canvas>
     </div>
     <div class="mb-3">
         <div class="small text-secondary fw-semibold mb-1">PM – Phase des Trägers folgt dem Signal-Wert direkt</div>
-        <canvas id="fmpm-c3" height="70" class="w-100 d-block rounded"></canvas>
+        <canvas data-pm-canvas="3" height="70" class="w-100 d-block rounded"></canvas>
     </div>
     <hr>
     <div class="d-flex flex-column gap-3">
@@ -22,7 +22,7 @@
                 <label class="col-form-label col-form-label-sm">Signalform</label>
             </div>
             <div class="col">
-                <select class="form-select form-select-sm" id="fmpm-shape">
+                <select class="form-select form-select-sm" data-pm-shape>
                     <option value="sine">Sinus</option>
                     <option value="square">Rechteck</option>
                     <option value="saw">Sägezahn</option>
@@ -31,11 +31,12 @@
             </div>
         </div>
     </div>
-</div>
 
 <script>
 (function () {
-  const IDS    = ['fmpm-c0','fmpm-c1','fmpm-c2','fmpm-c3'];
+  const applet = document.currentScript.closest('.pm-applet');
+  const shapeSelect = applet.querySelector('[data-pm-shape]');
+  const canvases = Array.from(applet.querySelectorAll('[data-pm-canvas]'));
   const COLORS = ['#1D9E75','#888780','#378ADD','#D85A30'];
   const N = 1200;
   const FC = 8;
@@ -54,10 +55,10 @@
 
   function draw() {
     const depth     = DEPTH;
-    const shape     = document.getElementById('fmpm-shape').value;
+    const shape     = shapeSelect.value;
     const gridCount = 24;
 
-    const cvs = IDS.map(id => document.getElementById(id));
+    const cvs = canvases;
     const dpr = window.devicePixelRatio || 1;
     const w   = cvs[0].offsetWidth || 800;
 
@@ -150,9 +151,10 @@
     });
   }
 
-  document.getElementById('fmpm-shape').addEventListener('change', draw);
+  shapeSelect.addEventListener('change', draw);
 
-  new ResizeObserver(draw).observe(document.getElementById('fmpm-c0'));
+  new ResizeObserver(draw).observe(canvases[0]);
   draw();
 })();
 </script>
+</div>

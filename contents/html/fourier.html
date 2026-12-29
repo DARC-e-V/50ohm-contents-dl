@@ -1,38 +1,37 @@
-<html>
 		<style>
       /* HTML5 display-role reset for older browsers */
-      article, aside, details, figcaption, figure, 
-      footer, header, hgroup, menu, nav, section {
+      .fourier-applet article, .fourier-applet aside, .fourier-applet details, .fourier-applet figcaption, .fourier-applet figure, 
+      .fourier-applet footer, .fourier-applet header, .fourier-applet hgroup, .fourier-applet menu, .fourier-applet nav, .fourier-applet section {
 	      display: block;
       }
-      blockquote, q {
+      .fourier-applet blockquote, .fourier-applet q {
 	      quotes: none;
       }
-      blockquote:before, blockquote:after,
-      q:before, q:after {
+      .fourier-applet blockquote:before, .fourier-applet blockquote:after,
+      .fourier-applet q:before, .fourier-applet q:after {
 	      content: '';
 	      content: none;
       }
-      table {
+      .fourier-applet table {
 	      border-collapse: collapse;
 	      border-spacing: 0;
       }
 
-      :focus {
+      .fourier-applet :focus {
         outline: 0;
       }
 
       /* END RESET */
 
 
-      #presets,
-      #cameraPresets,
-      #numberOfFreqs {
+      .fourier-applet [data-fourier-presets],
+      .fourier-applet [data-fourier-camera-presets],
+      .fourier-applet [data-fourier-number-of-freqs] {
         display: inline-block;
         margin-left: 1em;
       }
       
-      button {
+      .fourier-applet button {
         border: 0;
         background: #ddd;
         color: #000;
@@ -45,49 +44,55 @@
       }
   
 
-			#input {
+			.fourier-applet [data-fourier-input] {
         margin: 20px;
 			  display: grid;
 			  grid-template-columns: 5em 1fr 1fr;
 			}
-			#input .head {
+			.fourier-applet [data-fourier-input] .head {
 			  font-weight: bold;
 			  text-align: center;
 			}
-			#input .frequency {
+			.fourier-applet [data-fourier-input] .frequency {
 			  text-align: right;
 			  padding-right: 0.3em;
 			}
-			canvas {
+			.fourier-applet canvas {
 			  margin-top: 20px;
 			  width: 100%;
 			  background: #fff;
 			}
-			#out1 {
+			.fourier-applet #out1 {
 			  width: 400px;
 			}
 		</style>
+<div class="fourier-applet">
   <br>
   <p><b>Zeit-/Frequenzdomäne</b></p>
   <p>Im folgenden Applett kann man das ausprobieren: Mit den Frequenzreglern kann man die Amplitude der einzelnen Sinusschwingungen erhöhen. Mit dem Preset "Rechteck" kann man sehen, dass ein Rechteck aus vielen Sinusschwingungen besteht.</p>
-	  <div id="presets">
+	  <div data-fourier-presets>
 	    Presets: 
 	  </div>
-	  <div id="cameraPresets">
+	  <div data-fourier-camera-presets>
 	    Ansicht: 
 	  </div>
-	  <div id="numberOfFreqs">
+	  <div data-fourier-number-of-freqs>
 	    Anzahl Frequenzen:
-	    <input type="range" id="numOfFreqs" min=1 max=30 value=9>
+	    <input type="range" data-fourier-num-of-freqs min=1 max=30 value=9>
 	  </div>
 	  <div>
-	    <canvas></canvas>
+	    <canvas data-fourier-canvas></canvas>
 	  </div>
-	  <div id="input">
+	  <div data-fourier-input>
 	  </div>
 	
 		<script src="https://50ohm.de/assets/three/three.js"></script>
 		<script>
+    (function () {
+      const applet = document.currentScript.closest('.fourier-applet');
+
+      // Ehemals implizit globale Variablen, jetzt auf dieses Applet beschränkt:
+      var phase, amplitude, freqline, diffX, diffY, target_position;
 		
 		  var amplitudesSquare = [];
 		  
@@ -157,7 +162,7 @@
       cameras[0] = new THREE.PerspectiveCamera( 25, 2, 0.1, 1000 );
       cameras[1] = new THREE.OrthographicCamera(- 0.5 * aspect, 0.5 * aspect, 0.5, -0.5, 0.01, 1000 );
       camera = cameras[0];
-      const canvas = document.querySelector("canvas")
+      const canvas = applet.querySelector('[data-fourier-canvas]')
 
       const renderer = new THREE.WebGLRenderer({
         premultipliedAlpha: false,
@@ -183,12 +188,12 @@
             if (! amplitude)
               amplitude = preset.defaultAmplitude;
             amplitudes[j] = amplitude;
-            document.getElementById('amplitude' + j).value = amplitude;
+            applet.querySelector('[data-fourier-amplitude="' + j + '"]').value = amplitude;
             var phase = preset.phases[j];
             if (! phase)
               phase = preset.defaultPhase;
             phases[j] = phase;
-            document.getElementById('phase' + j).value = phase;
+            applet.querySelector('[data-fourier-phase="' + j + '"]').value = phase;
           }
           render();
         }
@@ -196,8 +201,8 @@
 
       function inputChangeCallback(i, norender) {
         return function() {
-          amplitudes[i] = document.getElementById('amplitude' + i).value;
-          phases[i] = document.getElementById('phase' + i).value;
+          amplitudes[i] = applet.querySelector('[data-fourier-amplitude="' + i + '"]').value;
+          phases[i] = applet.querySelector('[data-fourier-phase="' + i + '"]').value;
           if (lines[0] && ! norender) {
             render();
           }
@@ -206,16 +211,15 @@
       
       function initInput() {
       
-        const numOfFreqsEl = document.getElementById("numOfFreqs");
+        const numOfFreqsEl = applet.querySelector("[data-fourier-num-of-freqs]");
         numOfFreqsEl.addEventListener("input", function() {
-          const numOfFreqsEl = document.getElementById("numOfFreqs");
           numOfFreqs = numOfFreqsEl.value;
           initFreqInput(true);
           initScene();
           render();
         })
       
-        const cameraPresetsEl = document.getElementById("cameraPresets");
+        const cameraPresetsEl = applet.querySelector("[data-fourier-camera-presets]");
         for (var i = 0; i < cameraPresets.length; i++) {
           const cameraPreset = cameraPresets[i];
           const el = document.createElement("button");
@@ -224,7 +228,7 @@
           el.addEventListener("click", cameraPresetClickedCallback(cameraPreset));
         }
       
-        const presetsEl = document.getElementById("presets");
+        const presetsEl = applet.querySelector("[data-fourier-presets]");
         for (var i = 0; i < presets.length; i++) {
           const preset = presets[i];
           const el = document.createElement("button");
@@ -239,7 +243,7 @@
       }
       
       function initFreqInput(norender = false) {
-        const inputEl = document.getElementById("input");
+        const inputEl = applet.querySelector("[data-fourier-input]");
         inputEl.innerHTML = '<div class="head"></div><div class="head">Amplitude</div><div class="head">Phase</div>';
         for (var i = 0; i < numOfFreqs; i++) {
           const labelEl = document.createElement("div");
@@ -249,7 +253,7 @@
           const range1El = document.createElement("input");
           inputEl.appendChild(range1El);
           range1El.type = "range";
-          range1El.id = "amplitude" + i;
+          range1El.dataset.fourierAmplitude = i;
           range1El.min = 0;
           range1El.max = 1;
           range1El.step = 0.01;
@@ -260,7 +264,7 @@
           const range2El = document.createElement("input");
           inputEl.appendChild(range2El);
           range2El.type = "range";
-          range2El.id = "phase" + i;
+          range2El.dataset.fourierPhase = i;
           range2El.min = 0;
           range2El.max = 1;
           range2El.step = 0.01;
@@ -460,6 +464,6 @@
       initInput();
       initScene();
       render();
-          
+    })();
     </script>
-</html>
+</div>

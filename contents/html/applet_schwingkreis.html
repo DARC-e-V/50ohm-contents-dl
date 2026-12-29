@@ -1,56 +1,58 @@
-<html>
-    <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+<div class="schwingkreis-applet">
+    <img data-schwingkreis-image width="100%"/><br>
+    <img data-schwingkreis-image2 width="100%"/>
 
-    <img id="SK" width="100%"/><br>
-    <img id="SK2" width="100%"/>
-    
     <script>
-        url = new URL(window.location.href);
-        url.pathname = url.pathname.replace(/[^/]+$/, 'pictures/');
-        base_url = url.href.split("#")[0];
-      
-        const asgnimage = [
-            "891.svg",
-            "892.svg",
-            "893.svg",
-            "894.svg",
-            "895.svg",
-            "896.svg",
-            "897.svg",
-            "898.svg",
-            "899.svg",
-        ];
-      
-        const asgnimage2 = [
-            "1027.svg",
-            "1028.svg",
-            "1029.svg",
-            "1030.svg",
-            "1031.svg",
-            "1032.svg",
-            "1033.svg",
-            "1034.svg",
-            "1035.svg",
-      ];
+        (function () {
+            const applet = document.currentScript.closest('.schwingkreis-applet');
+            const imageElement = applet.querySelector('[data-schwingkreis-image]');
+            const imageElement2 = applet.querySelector('[data-schwingkreis-image2]');
 
-        // Default index to 0
-        function cycle(index = 0) {
+            const url = new URL(window.location.href);
+            url.pathname = url.pathname.replace(/[^/]+$/, 'pictures/');
+            const base_url = url.href.split("#")[0];
 
-            // Set your image
-            document.querySelector('#SK').src = base_url + asgnimage[index];
-            document.querySelector('#SK2').src = base_url + asgnimage2[index];
+            const asgnimage = [
+                "891.svg",
+                "892.svg",
+                "893.svg",
+                "894.svg",
+                "895.svg",
+                "896.svg",
+                "897.svg",
+                "898.svg",
+                "899.svg",
+            ];
+
+            const asgnimage2 = [
+                "1027.svg",
+                "1028.svg",
+                "1029.svg",
+                "1030.svg",
+                "1031.svg",
+                "1032.svg",
+                "1033.svg",
+                "1034.svg",
+                "1035.svg",
+            ];
+
+            // Default index to 0
+            function cycle(index = 0) {
+
+                // Set your image
+                imageElement.src = base_url + asgnimage[index];
+                imageElement2.src = base_url + asgnimage2[index];
 
 
-            // If you reach the end of the array set index to zero
-            // otherwise increment it
-            let nextIndex = index === asgnimage.length - 1 ? 0 : ++index;
+                // If you reach the end of the array set index to zero
+                // otherwise increment it
+                let nextIndex = index === asgnimage.length - 1 ? 0 : ++index;
 
-            // Call `cycle` again passing in the new `index`
-            setTimeout(cycle, 2000, nextIndex);
-        }
+                // Call `cycle` again passing in the new `index`
+                setTimeout(cycle, 2000, nextIndex);
+            }
 
-        cycle();
-
+            cycle();
+        })();
     </script>
-</html>
+</div>

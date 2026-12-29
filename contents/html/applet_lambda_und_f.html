@@ -1,111 +1,116 @@
+<script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
 
-
-<html>
-    <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+<div class="lambda-applet">
     <p>Hier gibt es die Möglichkeit das Ganze nochmal auszuprobieren. An dem Regler kann man die Wellenlänge $\lambda$ einstellen. Die Frequenz wird automatisch berechnet.</p>
     <table>
         <tr>
             <td>
-                Periode:
+                Wellenlänge:
             </td>
             <td>
-                <input type="range" class="slider" value="69" min="50" max="1000" id="period">
+                <input type="range" class="slider" value="69" min="50" max="1000" data-lambda-input>
             </td>
             <td>
-                $\lambda$=<div id="twl" style="display:inline-block;">1s</div> und $f$=<div id="tfrequency" style="display:inline-block;">1Hz</div>
+                $\lambda$=<div data-lambda-output style="display:inline-block;">0,69 m</div> und $f$=<div data-lambda-frequency-output style="display:inline-block;">434,48 MHz</div>
           </td>
         </tr>
     </table>
-  <p><canvas id="Sine" style="max-height:200px;"></canvas></p>
-    
+  <p><canvas data-lambda-chart style="max-height:200px;"></canvas></p>
+
     <script>
         // Script by DL9MJ, 2024
-        var a = 75;
-        var lambda = 0.69;
-        var max = 2*Math.PI*1/lambda*2;
-        var steps = Math.PI/128;
+        (function () {
+            const applet = document.currentScript.closest('.lambda-applet');
+            const lambdaInput = applet.querySelector('[data-lambda-input]');
+            const lambdaOutput = applet.querySelector('[data-lambda-output]');
+            const frequencyOutput = applet.querySelector('[data-lambda-frequency-output]');
+            const canvas = applet.querySelector('[data-lambda-chart]');
 
-        sine = new Chart("Sine", {
-            type: 'scatter',
-            data: {
-                labels: [],
-                datasets: [
-                    {
-                        fill: false,
-                        pointRadius: 0,
-                        lineTension: 0.8,
-                        showLine: true,
-                        borderColor: "#00AEDF",
-                        data: [],
-                    },
-                ]
-            },    
-            options: {
-                responsive:true,
-                plugins: {
-                    legend: {
-                        display: false,
-                    }
+            const a = 75;
+            let lambda = 0.69;
+            const max = 2*Math.PI*1/lambda*2;
+            const steps = Math.PI/128;
+
+            function formatNumber(value) {
+                return value.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            }
+
+            const sine = new Chart(canvas, {
+                type: 'scatter',
+                data: {
+                    labels: [],
+                    datasets: [
+                        {
+                            fill: false,
+                            pointRadius: 0,
+                            lineTension: 0.8,
+                            showLine: true,
+                            borderColor: "#00AEDF",
+                            data: [],
+                        },
+                    ]
                 },
-                scales: {
-                    y: {
-                        min: -100,
-                        max: +100,
-                        ticks: {
-                            callback: function(value, index, ticks) {
-                                return value + "%";
+                options: {
+                    responsive:true,
+                    plugins: {
+                        legend: {
+                            display: false,
+                        }
+                    },
+                    scales: {
+                        y: {
+                            min: -100,
+                            max: +100,
+                            ticks: {
+                                callback: function(value, index, ticks) {
+                                    return value + "%";
+                                }
+                            }
+                        },
+                        x: {
+                            min: 0,
+                            max: 10,
+                            title: {
+                                display: true,
+                                text: 'Abstand'
+                            },
+                            ticks: {
+                                stepSize: 1,
+                                callback: function(val, index) {
+                                    return val+"m";
+                                },
                             }
                         }
                     },
-                    x: {
-                        min: 0,
-                        max: 10,
-                        title: {
-                            display: true,
-                            text: 'Abstand'
-                        },
-                        ticks: {
-                            stepSize: 1,
-                            callback: function(val, index) {
-                                return val+"m";
-                            },
-                        }
-                    }
-                },
-            }
-        });
+                }
+            });
 
-        generateValues(0, max, steps);
+            function generateValues(i1, i2, step = 1) {
+                // Reset all values:
+                sine.data.datasets[0].data = [];
+                sine.data.labels = [];
 
-        $("#amplitude").on("change", function() {
-            a = $(this).val();
-            generateValues(0, max, steps);
-        });
+                // Generate new Data:
+                for (let x = i1; x <= i2; x += step) {
+                    // Set I:
+                    sine.data.datasets[0].data.push(a*Math.sin(2*Math.PI*1/lambda*x));
+                    sine.data.labels.push(x);
+                }
 
-        $("#period").on("change", function() {
-            lambda = $(this).val()/100;
-            generateValues(0, max, steps);
-        });
+                // Update Graphs
+                sine.update();
 
-        function generateValues(i1, i2, step = 1) {
-            // Reset all values:
-            sine.data.datasets[0].data = [];
-            sine.data.labels = [];
-
-            // Generate new Data:
-            for (let x = i1; x <= i2; x += step) {
-                // Set I:
-                sine.data.datasets[0].data.push(a*Math.sin(2*Math.PI*1/lambda*x));
-                sine.data.labels.push(x);
+                // Set Text:
+                lambdaOutput.innerHTML = formatNumber(lambda)+" m";
+                frequencyOutput.innerHTML = formatNumber(299.792458/lambda)+" MHz";
             }
 
-            // Update Graphs
-            sine.update();
+            generateValues(0, max, steps);
 
-            // Set Text:
-            $('#twl').html(lambda+"m");
-            $('#tfrequency').html((299.792458/lambda).toFixed(2)+" MHz"); 
-        }
+            lambdaInput.addEventListener("input", function() {
+                lambda = this.value/100;
+                generateValues(0, max, steps);
+            });
+        })();
     </script>
-</html>
+</div>

@@ -1,16 +1,16 @@
-<html>
-    <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+<script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+
+<div class="fading-applet">
     <table>
         <tr>
             <td>
                 <p>Amplitude: </p>
             </td>
             <td>
-                <input type="range" class="slider" value="80" min="0" max="100" id="amplitude">
+                <input type="range" class="slider" value="80" min="0" max="100" data-fading-amplitude>
             </td>
             <td>
-                <div id="amplitudeV">80%</div>
+                <div data-fading-amplitude-output>80%</div>
             </td>
         </tr>
         <tr>
@@ -18,23 +18,30 @@
                 <p>Phase:</p>
             </td>
             <td>
-                <input type="range" class="slider" value="180" min="0" max="360" id="phase">
+                <input type="range" class="slider" value="180" min="0" max="360" data-fading-phase>
             </td>
             <td>
-                <div id="phaseV"> 180 &deg; </div>
+                <div data-fading-phase-output> 180 &deg; </div>
             </td>
         </tr>
     </table>
-    <canvas id="FADING" style="width:100%; height:300px;"></canvas>
+    <canvas data-fading-chart style="width:100%; height:300px;"></canvas>
     
-    <canvas id="SUM" style="width:100%; height:300px;"></canvas>
+    <canvas data-fading-sum style="width:100%; height:300px;"></canvas>
     <br>
     
     <script>
-        var amplitude = 80;
-        var phase = 180;
+    (function () {
+        const applet = document.currentScript.closest('.fading-applet');
+        const amplitudeInput = applet.querySelector('[data-fading-amplitude]');
+        const amplitudeOutput = applet.querySelector('[data-fading-amplitude-output]');
+        const phaseInput = applet.querySelector('[data-fading-phase]');
+        const phaseOutput = applet.querySelector('[data-fading-phase-output]');
 
-        fading = new Chart("FADING", {
+        let amplitude = 80;
+        let phase = 180;
+
+        const fading = new Chart(applet.querySelector('[data-fading-chart]'), {
             type: "line",
             data: {
                 labels: [],
@@ -83,7 +90,7 @@
             }
         });
 
-        sum = new Chart("SUM", {
+        const sum = new Chart(applet.querySelector('[data-fading-sum]'), {
             type: "line",
             data: {
                 labels: [],
@@ -125,18 +132,6 @@
         });
 
 
-        generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
-
-        $("#amplitude").on("input", function() {
-            amplitude = $(this).val();
-            generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
-        });
-
-        $("#phase").on("input", function() {
-            phase = $(this).val();
-            generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
-        });
-
         function generateValues(i1, i2, step = 1) {
             // Reset all values:
             fading.data.datasets[0].data = []; // Nutzsignal
@@ -162,11 +157,22 @@
             sum.update();
 
             // Set Text:
-            $('#amplitudeV').html(amplitude+"%"); 
-            $('#phaseV').html(phase+"&deg;");
-            //$('#ares').html(Math.round(Math.sqrt(i*i+q*q))+"%"); 
-            //$('#phires').html(Math.round((Math.atan2(i,q)*180)/Math.PI)+"&deg;");
+            amplitudeOutput.innerHTML = amplitude+"%";
+            phaseOutput.innerHTML = phase+"&deg;";
 
         }
+
+        generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
+
+        amplitudeInput.addEventListener("input", function() {
+            amplitude = this.value;
+            generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
+        });
+
+        phaseInput.addEventListener("input", function() {
+            phase = this.value;
+            generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
+        });
+    })();
     </script>
-</html>
+</div>
