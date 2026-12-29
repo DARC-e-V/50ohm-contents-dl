@@ -1,33 +1,30 @@
-<html>
-    <div class="text-start" id="attenuator-calculator">
+<div class="attenuator-applet text-start">
         <p>Mit diesem Applet können symmetrische T- und Pi-Dämpfungsglieder für ein 50-Ω-System berechnet werden.</p>
 
         <div class="row g-3 align-items-end">
             <div class="col-12 col-sm-6">
-                <label class="form-label" for="attenuator-db">Dämpfung in dB</label>
-                <input class="form-control" id="attenuator-db" type="number" min="0.1" max="100" step="0.1" value="6" inputmode="decimal">
+                <label class="form-label">Dämpfung in dB</label>
+                <input class="form-control" data-attenuator-db aria-label="Dämpfung in dB" type="number" min="0.1" max="100" step="0.1" value="6" inputmode="decimal">
             </div>
 
             <div class="col-12 col-sm-6">
-                <label class="form-label" for="attenuator-impedance">Systemimpedanz</label>
-                <input class="form-control" id="attenuator-impedance" type="text" value="50 Ω" readonly>
+                <label class="form-label">Systemimpedanz</label>
+                <input class="form-control" aria-label="Systemimpedanz" type="text" value="50 Ω" readonly>
             </div>
 
             <div class="col-12 col-sm-6">
                 <span class="form-label d-block">Schaltungsform</span>
                 <div class="form-check form-check-inline">
-                    <input class="form-check-input" id="attenuator-pi" type="radio" name="attenuator-topology" value="pi" checked>
-                    <label class="form-check-label" for="attenuator-pi">Pi</label>
+                    <label class="form-check-label"><input class="form-check-input" data-attenuator-topology type="radio" name="attenuator-topology" value="pi" checked>Pi</label>
                 </div>
                 <div class="form-check form-check-inline">
-                    <input class="form-check-input" id="attenuator-t" type="radio" name="attenuator-topology" value="t">
-                    <label class="form-check-label" for="attenuator-t">T</label>
+                    <label class="form-check-label"><input class="form-check-input" data-attenuator-topology type="radio" name="attenuator-topology" value="t">T</label>
                 </div>
             </div>
 
             <div class="col-12 col-sm-6">
-                <label class="form-label" for="attenuator-series">Normreihe</label>
-                <select class="form-select" id="attenuator-series">
+                <label class="form-label">Normreihe</label>
+                <select class="form-select" data-attenuator-series aria-label="Normreihe">
                     <option value="E12">E12</option>
                     <option value="E24" selected>E24</option>
                     <option value="E48">E48</option>
@@ -36,23 +33,29 @@
             </div>
         </div>
 
-        <p class="text-danger mt-3" id="attenuator-error" role="alert" hidden></p>
+        <p class="text-danger mt-3" data-attenuator-error role="alert" hidden></p>
 
-        <div class="mt-4" id="attenuator-output">
+        <div class="mt-4" data-attenuator-output>
             <p class="mb-1">Die idealen Widerstandswerte betragen:</p>
-            <div id="attenuator-ideal-result"></div>
+            <div data-attenuator-ideal-result></div>
 
-            <p class="mb-1">Die nächsten Widerstandswerte aus der <span id="attenuator-series-name">E24</span>-Reihe betragen:</p>
-            <div id="attenuator-standard-result"></div>
+            <p class="mb-1">Die nächsten Widerstandswerte aus der <span data-attenuator-series-name>E24</span>-Reihe betragen:</p>
+            <div data-attenuator-standard-result></div>
 
             <p class="mb-1">Mit diesen Normwerten wird folgende Dämpfung erreicht:</p>
-            <div id="attenuator-achieved-result"></div>
+            <div data-attenuator-achieved-result></div>
         </div>
-    </div>
 
     <script>
         (function() {
             "use strict";
+
+            const applet = document.currentScript.closest(".attenuator-applet");
+            const topologyName = "attenuator-topology-" + Math.random().toString(36).slice(2);
+            const topologyInputs = applet.querySelectorAll("[data-attenuator-topology]");
+            topologyInputs.forEach(function(input) {
+                input.name = topologyName;
+            });
 
             const impedance = 50;
             const preferredValues = {
@@ -62,13 +65,13 @@
                 E96: [1.00, 1.02, 1.05, 1.07, 1.10, 1.13, 1.15, 1.18, 1.21, 1.24, 1.27, 1.30, 1.33, 1.37, 1.40, 1.43, 1.47, 1.50, 1.54, 1.58, 1.62, 1.65, 1.69, 1.74, 1.78, 1.82, 1.87, 1.91, 1.96, 2.00, 2.05, 2.10, 2.15, 2.21, 2.26, 2.32, 2.37, 2.43, 2.49, 2.55, 2.61, 2.67, 2.74, 2.80, 2.87, 2.94, 3.01, 3.09, 3.16, 3.24, 3.32, 3.40, 3.48, 3.57, 3.65, 3.74, 3.83, 3.92, 4.02, 4.12, 4.22, 4.32, 4.42, 4.53, 4.64, 4.75, 4.87, 4.99, 5.11, 5.23, 5.36, 5.49, 5.62, 5.76, 5.90, 6.04, 6.19, 6.34, 6.49, 6.65, 6.81, 6.98, 7.15, 7.32, 7.50, 7.68, 7.87, 8.06, 8.25, 8.45, 8.66, 8.87, 9.09, 9.31, 9.53, 9.76]
             };
 
-            const attenuationInput = document.getElementById("attenuator-db");
-            const seriesSelect = document.getElementById("attenuator-series");
-            const output = document.getElementById("attenuator-output");
-            const error = document.getElementById("attenuator-error");
-            const idealResult = document.getElementById("attenuator-ideal-result");
-            const standardResult = document.getElementById("attenuator-standard-result");
-            const achievedResult = document.getElementById("attenuator-achieved-result");
+            const attenuationInput = applet.querySelector("[data-attenuator-db]");
+            const seriesSelect = applet.querySelector("[data-attenuator-series]");
+            const output = applet.querySelector("[data-attenuator-output]");
+            const error = applet.querySelector("[data-attenuator-error]");
+            const idealResult = applet.querySelector("[data-attenuator-ideal-result]");
+            const standardResult = applet.querySelector("[data-attenuator-standard-result]");
+            const achievedResult = applet.querySelector("[data-attenuator-achieved-result]");
             const latexResults = [idealResult, standardResult, achievedResult];
             let katexWaitTimer = null;
 
@@ -200,7 +203,7 @@
 
             function calculate() {
                 const attenuation = attenuationInput.valueAsNumber;
-                const topology = document.querySelector('input[name="attenuator-topology"]:checked').value;
+                const topology = applet.querySelector("[data-attenuator-topology]:checked").value;
                 const seriesName = seriesSelect.value;
 
                 if (!Number.isFinite(attenuation) || attenuation <= 0 || attenuation > 100) {
@@ -245,7 +248,7 @@
                     achievedResult,
                     "a_\\mathrm{erreicht}=" + decimalLatex(actualAttenuation, 2, 2) + "\\,\\mathrm{dB}"
                 );
-                document.getElementById("attenuator-series-name").textContent = seriesName;
+                applet.querySelector("[data-attenuator-series-name]").textContent = seriesName;
                 if (!katexIsReady()) {
                     renderResultsWhenKatexIsReady();
                 }
@@ -253,11 +256,11 @@
 
             attenuationInput.addEventListener("input", calculate);
             seriesSelect.addEventListener("change", calculate);
-            document.querySelectorAll('input[name="attenuator-topology"]').forEach(function(input) {
+            topologyInputs.forEach(function(input) {
                 input.addEventListener("change", calculate);
             });
 
             calculate();
         }());
     </script>
-</html>
+</div>

@@ -1,39 +1,33 @@
 Mit dem folgenden Applet kann man beide Halbperioden getrennt anschauen.<br><br>
 
-<html>
-    <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+<div class="gleichrichter-applet">
+    <button data-gleichrichter-state="0">Keine Aktion</button>
+    <button data-gleichrichter-state="1">1. Halbperiode</button>
+    <button data-gleichrichter-state="2">2. Halbperiode</button>
 
-    <button id="button0">Keine Aktion</button>
-    <button id="button1">1. Halbperiode</button>
-    <button id="button2">2. Halbperiode</button>
+    <img data-gleichrichter-image width="100%"/>
 
-    <img id="GR1" width="100%"/>
-    
     <script>
-        const image = [
-            "https://50ohm.de/pictures/959.svg",
-            "https://50ohm.de/pictures/960.svg",
-            "https://50ohm.de/pictures/961.svg",
-        ];
+        (function () {
+            const applet = document.currentScript.closest('.gleichrichter-applet');
+            const imageElement = applet.querySelector('[data-gleichrichter-image]');
+            const image = [
+                "https://50ohm.de/pictures/959.svg",
+                "https://50ohm.de/pictures/960.svg",
+                "https://50ohm.de/pictures/961.svg",
+            ];
 
-        document.getElementById('button0').addEventListener('click', function() {
+            applet.querySelectorAll('[data-gleichrichter-state]').forEach(function(button) {
+                button.addEventListener('click', function() {
+                    cycle(Number(button.dataset.gleichrichterState));
+                });
+            });
+
+            function cycle(index = 0) {
+                imageElement.src = image[index];
+            }
+
             cycle(0);
-        });
-
-        document.getElementById('button1').addEventListener('click', function() {
-            cycle(1);
-        });
-
-        document.getElementById('button2').addEventListener('click', function() {
-            cycle(2);
-        });
-
-        function cycle(index = 0) {
-            document.querySelector('#GR1').src = image[index];
-        }
-
-        cycle(0);
-
+        })();
     </script>
-</html>
+</div>
