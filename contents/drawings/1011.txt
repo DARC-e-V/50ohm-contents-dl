@@ -1,5 +1,1 @@
-Dieser Alt-Text wurde noch nicht überprüft.
-
-Zusammenfassung: Ein vollständig schwarzes, inhaltsloses Bild.
-
-Details: Die Grafik zeigt eine durchgehend schwarze Fläche ohne erkennbare Linien, Symbole, Bauteile, Diagramme, Achsen oder Textbeschriftungen; es sind keine Kontraste oder Strukturen sichtbar.
+Die Abbildung zeigt eine Weltkarte mit den Umrissen der Kontinente. Über die Karte ist eine farbige Fläche gelegt, die von Dunkelblau über Hellblau, Grün und Gelb bis Dunkelrot verläuft. Das dunkelrote Zentrum liegt über dem Golf von Guinea vor der Westküste Afrikas. Rot sind fast ganz Afrika, der Südatlantik und die Ostspitze Südamerikas. Nach außen gehen die Farben ringförmig über Gelb und Grün in Hellblau über, das etwa bis Nordeuropa, Indien, die Ostküste Nordamerikas und die Westküste Südamerikas reicht. Der übrige Teil der Erde, also der Westen Nordamerikas, der Pazifik, Ostasien und Australien, ist dunkelblau. Rechts am Bildrand befindet sich eine Farbleiste von 0 (dunkelblau) bis 35 (dunkelrot) mit den Beschriftungen 0, 10, 20 und 30, die die Farbskala kennzeichnet.

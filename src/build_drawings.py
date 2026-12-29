@@ -4,6 +4,45 @@
 import tempfile
 import subprocess
 import pathlib
+import re
+
+# pdftocairo emulates some PDF compositing operations with an SVG filter that
+# pulls two groups of the same document into <feImage> elements and adds them
+# with <feComposite operator="arithmetic" k2="1" k3="1">. Firefox does not
+# support <feImage> references to elements, so such drawings stay empty there:
+# https://bugzilla.mozilla.org/show_bug.cgi?id=455986
+_FEIMAGE_FILTER = re.compile(
+    r'<filter id="(?P<id>[\w-]+)"[^>]*>\s*'
+    r'<feImage xlink:href="#(?P<source>[\w-]+)" result="source"[^>]*/>\s*'
+    r'<feImage xlink:href="#(?P<destination>[\w-]+)" result="destination"[^>]*/>\s*'
+    r'<feComposite in="source" in2="destination" operator="arithmetic" '
+    r'k1="0" k2="1" k3="1" k4="0"[^>]*/>\s*'
+    r'</filter>\s*')
+
+_FILTERED_RECT = r'<g filter="url\(#{id}\)"(?P<attrs>[^>]*)>\s*<rect [^>]*/>\s*</g>'
+
+
+def remove_feimage_filters(svg):
+    """Replace pdftocairo's <feImage> compositing filters by plain SVG.
+
+    The two groups are clipped by complementary masks, so adding them equals
+    drawing one on top of the other, which every browser can render.
+    """
+    for match in _FEIMAGE_FILTER.finditer(svg):
+        usage = re.compile(_FILTERED_RECT.format(id=re.escape(match["id"])))
+        replacement = (f'<g\\g<attrs>>\n'
+                       f'<use xlink:href="#{match["destination"]}"/>\n'
+                       f'<use xlink:href="#{match["source"]}"/>\n'
+                       f'</g>')
+        svg, count = usage.subn(replacement, svg)
+        if count:
+            svg = svg.replace(match[0], "", 1)
+
+    if "<feImage" in svg:
+        print("Warning: SVG still contains <feImage>, it will not be shown in Firefox.")
+
+    return svg
+
 
 def build_drawing(id, width=9.0):
 
@@ -53,6 +92,11 @@ def build_drawing(id, width=9.0):
         # Convert the PDF to SVG and store it in the drawings folder:
         subprocess.run(f"pdftocairo -svg {build_path}/{id}.pdf - > {drawings_path}/{id}.svg",
                        shell=True, check=True, stdin=subprocess.DEVNULL)
+
+        # Make the SVG work in Firefox:
+        svg_file = drawings_path / f"{id}.svg"
+        svg = svg_file.read_text(encoding="utf-8")
+        svg_file.write_text(remove_feimage_filters(svg), encoding="utf-8", newline="\n")
 
         return True
 
