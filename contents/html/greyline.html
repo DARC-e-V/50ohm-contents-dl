@@ -1,20 +1,33 @@
-<html>
-<div id="grayline">
-<script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
+<div class="greyline-applet">
 <p>
-  <div id="mapbox" width="100%">
-    <canvas id="map">
+  <div data-greyline-mapbox width="100%">
+    <canvas data-greyline-map>
         Your browser does not support HTML5 canvas.
     </canvas>
 </div>
 </p>
-Aktuelle Zeit: <div id="twl" style="display:inline-block;">time</div>
-<div id="slidebox" style="width: 100%;">
-    <input type="range" class="slider" value="0" min="0" max="24" id="time" style="width: 100%;">
-    <button onclick="drawDayNightMap(true)">Zurücksetzen</button>
+Aktuelle Zeit: <div data-greyline-time-output style="display:inline-block;">time</div>
+<div style="width: 100%;">
+    <input type="range" class="slider" value="0" min="0" max="24" data-greyline-time style="width: 100%;">
+    <button data-greyline-reset>Zurücksetzen</button>
 </div>
 
 <script>
+(function () {
+    const applet = document.currentScript.closest('.greyline-applet');
+
+    // Ehemals implizit globale Variablen, jetzt auf dieses Applet beschränkt:
+    var
+        year, month, day, hour, minute, second, deltaT, dayfraction, JD0h, JD,
+        T, T2, T3, T4, T5, JDE, TE, TE2, TE3, TE4,
+        TE5, Tau, Tau2, Tau3, Tau4, Tau5, x, delta_psi, delta_eps, eps0,
+        eps, GHAAtrue, Lsun_true, Lsun_prime, R, lambda, RAsun, SHAsun, DECsun, Dsun,
+        GHAsun, SDsun, HPsun, EOT, Lmoon_mean, D, Msun_mean, Mmoon_mean, F, A1,
+        A2, A3, fE, fE2, fD, fMms, fMmm, fF, coeffs, coeffc,
+        fD2, fMms2, fMmm2, fF2, coeffs2, lambdaMm, betaM, dEM, lambdaMapp, RAmoon,
+        SHAmoon, DECmoon, Dmoon, GHAmoon, pixelDegW, pixelDegH, edgeOffset, centerDegW, centerDegH, range,
+        value, hours, minutes;
+
     // Source: Henning Umland, http://www.celnav.de/longterm.htm
     // (C) 2011 g/christensen (gchristnsn@gmail.com)
     // Adopted by DL9MJ
@@ -791,21 +804,20 @@ Aktuelle Zeit: <div id="twl" style="display:inline-block;">time</div>
             GHAmoon = trunc(GHAAtrue - RAmoon);
         }
     }
-</script>
-<script>
+
     // (C) 2011 g/christensen (gchristnsn@gmail.com)
     // Adopted by DL9MJ
 
     // Map dimensions
     var mapImage = new Image(); 
-    var mapbox = document.getElementById("mapbox");
-    var canvas = document.getElementById("map");
+    var mapbox = applet.querySelector("[data-greyline-mapbox]");
+    var canvas = applet.querySelector("[data-greyline-map]");
     var mapWidth = mapbox.getBoundingClientRect().width;
     var mapHeight = mapWidth/2;
     canvas.width = mapWidth;
     canvas.height = mapHeight;
 
-    var slider = document.getElementById("time");
+    var slider = applet.querySelector("[data-greyline-time]");
 
     // Update the current slider value (each time you drag the slider handle)
     slider.oninput = function() {
@@ -868,7 +880,6 @@ Aktuelle Zeit: <div id="twl" style="display:inline-block;">time</div>
     
     function clearCanavs()
     {
-        var canvas = document.getElementById("map"); 
         const context = canvas.getContext('2d');
         context.clearRect(0, 0, canvas.width, canvas.height);
     }
@@ -883,12 +894,12 @@ Aktuelle Zeit: <div id="twl" style="display:inline-block;">time</div>
     function drawDayNightMap(current = true)
     {
         clearCanavs();
-        var ctx = map.getContext("2d");	
+        var ctx = canvas.getContext("2d");	
     
         ctx.drawImage(mapImage, 0, 0, mapWidth, mapHeight);
     
         var date;
-        range = document.getElementById('time');
+        range = slider;
         if(current == true) {
             date = new Date();
             value = date.getHours() + date.getMinutes()/60;
@@ -901,7 +912,7 @@ Aktuelle Zeit: <div id="twl" style="display:inline-block;">time</div>
             date = new Date(current.getUTCFullYear(),current.getUTCMonth(),current.getDate(),hours,minutes)
         }
         performCalculations(date);
-        $('#twl').html(date);
+        applet.querySelector("[data-greyline-time-output]").textContent = date;
     
         var northSun = DECsun >= 0;
         var startFrom = northSun? 0: (mapHeight - 1);
@@ -934,9 +945,13 @@ Aktuelle Zeit: <div id="twl" style="display:inline-block;">time</div>
         // Mond, falls man ihn mal braucht: 
         //drawCircle(ctx, pixelX(GHAmoon), pixelY(DECmoon), 5, "#FFFFFF");
     }		
-</script>
-<script language="javascript">
-	window.onload=init;
+
+    applet.querySelector("[data-greyline-reset]").addEventListener("click", function () {
+        drawDayNightMap(true);
+    });
+
+    window.addEventListener("load", init);
+})();
 </script>
 </div>
-</html>
+

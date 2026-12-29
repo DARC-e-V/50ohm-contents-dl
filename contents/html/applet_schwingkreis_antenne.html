@@ -1,38 +1,39 @@
-<html>
-    <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+<div class="schwingkreis-antenne-applet">
+    <img data-schwingkreis-antenne-image width="100%"/>
 
-    <img id="SK" width="100%"/>
-    
     <script>
-        const asgnimage = [
-            "https://50ohm.de/pictures/925.svg",
-            "https://50ohm.de/pictures/926.svg",
-            "https://50ohm.de/pictures/927.svg",
-            "https://50ohm.de/pictures/928.svg",
-            "https://50ohm.de/pictures/929.svg",      
-            "https://50ohm.de/pictures/930.svg",
-            "https://50ohm.de/pictures/929.svg",           
-            "https://50ohm.de/pictures/928.svg",
-            "https://50ohm.de/pictures/927.svg",
-            "https://50ohm.de/pictures/926.svg", 
-        ];
+        (function () {
+            const applet = document.currentScript.closest('.schwingkreis-antenne-applet');
+            const imageElement = applet.querySelector('[data-schwingkreis-antenne-image]');
 
-        // Default index to 0
-        function cycle(index = 0) {
+            const asgnimage = [
+                "https://50ohm.de/pictures/925.svg",
+                "https://50ohm.de/pictures/926.svg",
+                "https://50ohm.de/pictures/927.svg",
+                "https://50ohm.de/pictures/928.svg",
+                "https://50ohm.de/pictures/929.svg",
+                "https://50ohm.de/pictures/930.svg",
+                "https://50ohm.de/pictures/929.svg",
+                "https://50ohm.de/pictures/928.svg",
+                "https://50ohm.de/pictures/927.svg",
+                "https://50ohm.de/pictures/926.svg",
+            ];
 
-            // Set your image
-            document.querySelector('#SK').src = asgnimage[index];
+            // Default index to 0
+            function cycle(index = 0) {
 
-            // If you reach the end of the array set index to zero
-            // otherwise increment it
-            let nextIndex = index === asgnimage.length - 1 ? 0 : ++index;
+                // Set your image
+                imageElement.src = asgnimage[index];
 
-            // Call `cycle` again passing in the new `index`
-            setTimeout(cycle, 1000, nextIndex);
-        }
+                // If you reach the end of the array set index to zero
+                // otherwise increment it
+                let nextIndex = index === asgnimage.length - 1 ? 0 : ++index;
 
-        cycle();
+                // Call `cycle` again passing in the new `index`
+                setTimeout(cycle, 1000, nextIndex);
+            }
 
+            cycle();
+        })();
     </script>
-</html>
+</div>

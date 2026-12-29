@@ -1,11 +1,10 @@
-<html>
 <style>
     /* ---- Applet Card ---- */
-    .applet-card {
+    .nyquist-applet .applet-card {
       overflow: hidden;
     }
 
-    .applet-header {
+    .nyquist-applet .applet-header {
       background: #f5f5f5;
       padding: 12px 20px;
       font-size: 14px;
@@ -14,25 +13,25 @@
       display: flex;
       align-items: center;
     }
-    .applet-header .material-icons { font-size: 18px; color: var(--primary); }
+    .nyquist-applet .applet-header .material-icons { font-size: 18px; color: var(--primary); }
 
-    .applet-body { padding: 20px; }
+    .nyquist-applet .applet-body { padding: 20px; }
 
     /* ---- Canvas panels ---- */
-    .panel {
+    .nyquist-applet .panel {
       margin-bottom: 16px;
     }
-    .panel-label {
+    .nyquist-applet .panel-label {
       margin-bottom: 6px;
       display: flex;
       align-items: center;
       gap: 6px;
     }
-    .panel-label .dot {
+    .nyquist-applet .panel-label .dot {
       width: 10px; height: 10px; border-radius: 50%;
       display: inline-block;
     }
-    canvas {
+    .nyquist-applet canvas {
       display: block;
       width: 100%;
       border: 1px solid var(--border);
@@ -41,7 +40,7 @@
     }
 
     /* ---- Controls ---- */
-    .controls {
+    .nyquist-applet .controls {
       background: #f9f9f9;
       border: 1px solid var(--border);
       border-radius: 6px;
@@ -49,18 +48,18 @@
       margin-bottom: 16px;
     }
 
-    .control-row {
+    .nyquist-applet .control-row {
       display: flex;
       align-items: center;
       gap: 16px;
       flex-wrap: wrap;
     }
 
-    .control-value {
+    .nyquist-applet .control-value {
       text-align: right;
     }
 
-    .status-row {
+    .nyquist-applet .status-row {
       display: flex;
       align-items: center;
       gap: 12px;
@@ -68,43 +67,43 @@
       margin-top: 12px;
     }
 
-    .nyquist-info {
+    .nyquist-applet .nyquist-info {
       font-size: 13px;
       color: var(--text-secondary);
     }
 
     /* ---- Info box ---- */
-    .info-box {
+    .nyquist-applet .info-box {
       margin-top: 20px;
       padding: 14px 18px;
       background: "#DAEEFA";
       border-left: 4px solid var(--primary);
       border-radius: 0 4px 4px 0;
     }
-    .info-box strong { font-weight: 700; }
+    .nyquist-applet .info-box strong { font-weight: 700; }
 
     /* ---- Legend ---- */
-    .legend {
+    .nyquist-applet .legend {
       display: flex;
       gap: 20px;
       flex-wrap: wrap;
       margin-bottom: 16px;
       font-size: 13px;
     }
-    .legend-item {
+    .nyquist-applet .legend-item {
       display: flex;
       align-items: center;
       gap: 6px;
     }
-    .legend-line {
+    .nyquist-applet .legend-line {
       width: 24px; height: 3px; border-radius: 2px;
     }
-    .legend-circle {
+    .nyquist-applet .legend-circle {
       width: 10px; height: 10px; border-radius: 50%;
     }
 
     /* ---- Formula ---- */
-    .formula-box {
+    .nyquist-applet .formula-box {
       margin-top: 20px;
       background: #263238;
       color: #eceff1;
@@ -113,16 +112,17 @@
       font-size: 13px;
       line-height: 1.8;
     }
-    .formula-box .comment { color: #78909c; }
-    .formula-box .keyword { color: #80cbc4; }
-    .formula-box .func { color: #ffcc02; }
+    .nyquist-applet .formula-box .comment { color: #78909c; }
+    .nyquist-applet .formula-box .keyword { color: #80cbc4; }
+    .nyquist-applet .formula-box .func { color: #ffcc02; }
 
     @media (max-width: 600px) {
-      .control-row { flex-direction: column; align-items: flex-start; }
-      .control-value { text-align: left; }
+      .nyquist-applet .control-row { flex-direction: column; align-items: flex-start; }
+      .nyquist-applet .control-value { text-align: left; }
     }
 </style>
 
+<div class="nyquist-applet">
   <div class="applet-card">
     <div class="applet-body">
 
@@ -130,8 +130,8 @@
       <div class="controls">
         <div class="control-row">
           <span class="control-label">Abtastrate $f_\text{s}$:</span>
-          <input type="range" id="sliderFs" min="1.0" max="8.0" step="0.025" value="3.0">
-          <span class="control-value" id="labelFs">3.0 kHz</span>
+          <input type="range" data-nyquist-fs min="1.0" max="8.0" step="0.025" value="3.0">
+          <span class="control-value" data-nyquist-fs-output>3.0 kHz</span>
         </div>
       </div>
 
@@ -141,7 +141,7 @@
           <span class="dot" style="background:var(--signal-color)"></span>
           Originalsignal — Sinus mit 1kHz
         </div>
-        <canvas id="canvasOriginal" height="300"></canvas>
+        <canvas data-nyquist-original height="300"></canvas>
       </div>
 
       <!-- Panel 2: Sampled signal -->
@@ -150,7 +150,7 @@
           <span class="dot" style="background:var(--sample-color)"></span>
           Abgetastetes Signal
         </div>
-        <canvas id="canvasSampled" height="300"></canvas>
+        <canvas data-nyquist-sampled height="300"></canvas>
       </div>
 
       <!-- Panel 3: Reconstructed signal -->
@@ -159,19 +159,21 @@
           <span class="dot" style="background:var(--recon-color)"></span>
           Rekonstruiertes Signal 
         </div>
-        <canvas id="canvasRecon" height="300"></canvas>
+        <canvas data-nyquist-recon height="300"></canvas>
       </div>
 
       <!-- Info box -->
-      <div class="info-box" id="infoBox">
+      <div class="info-box" data-nyquist-info>
         <strong>✓ Nyquist-Bedingung erfüllt:</strong>
         f<sub>s</sub> = 3.0 kHz ≥ 2 · 1 kHz. Das rekonstruierte Signal stimmt mit dem Original überein.
       </div><br>
     </div>
   </div>
-</main>
 
 <script>
+(function () {
+const applet = document.currentScript.closest('.nyquist-applet');
+
 // ============================================================
 //  Signal- und Darstellungsparameter
 // ============================================================
@@ -330,9 +332,9 @@ class Plot {
 let plotOrig, plotSamp, plotRecon;
 
 function initPlots() {
-  plotOrig  = new Plot(document.getElementById('canvasOriginal'));
-  plotSamp  = new Plot(document.getElementById('canvasSampled'));
-  plotRecon = new Plot(document.getElementById('canvasRecon'));
+  plotOrig  = new Plot(applet.querySelector('[data-nyquist-original]'));
+  plotSamp  = new Plot(applet.querySelector('[data-nyquist-sampled]'));
+  plotRecon = new Plot(applet.querySelector('[data-nyquist-recon]'));
 }
 
 // ============================================================
@@ -390,7 +392,7 @@ function render(fs) {
 }
 
 function updateUI(fs, ok) {
-  const infoBox   = document.getElementById('infoBox');
+  const infoBox   = applet.querySelector('[data-nyquist-info]');
 
   const ratio     = (fs / F_SIG).toFixed(2);
   const fAlias    = Math.abs(fs - F_SIG).toFixed(2);  // Aliasing-Frequenz (vereinfacht)
@@ -417,8 +419,8 @@ function updateUI(fs, ok) {
 // ============================================================
 //  Event-Listener & Init
 // ============================================================
-const slider  = document.getElementById('sliderFs');
-const labelFs = document.getElementById('labelFs');
+const slider  = applet.querySelector('[data-nyquist-fs]');
+const labelFs = applet.querySelector('[data-nyquist-fs-output]');
 
 slider.addEventListener('input', () => {
   const fs = parseFloat(slider.value);
@@ -443,5 +445,6 @@ window.addEventListener('load', () => {
   labelFs.textContent = fs.toFixed(2) + ' kHz';
   render(fs);
 });
+})();
 </script>
-</html>
+</div>

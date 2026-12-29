@@ -1,6 +1,6 @@
-<html>
-  <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
-  <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+<script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+
+<div class="rectangle-applet">
 
   <p>Hier kann die Fourier-Näherung eines symmetrischen Rechtecksignals mit einer variablen Anzahl ungerader Harmonischer untersucht werden. Die Schalter erlauben Werte von 1 bis 500.</p>
 
@@ -8,20 +8,22 @@
     <tr>
       <td>Harmonische $N$:</td>
       <td>
-        <input type="range" id="harmonicsRange" min="1" max="499" value="1" step="2">
+        <input type="range" data-rectangle-range min="1" max="499" value="1" step="2">
       </td>
       <td>
-        <input type="number" id="harmonicsInput" min="1" max="499" value="1" step="2" style="width: 6em;">
+        <input type="number" data-rectangle-input min="1" max="499" value="1" step="2" style="width: 6em;">
       </td>
     </tr>
   </table>
 
-  <canvas id="rectangleFourierChart" style="width:100%; height:260px;"></canvas>
+  <canvas data-rectangle-chart style="width:100%; height:260px;"></canvas>
 
   <script>
-    const chartCanvas = document.getElementById('rectangleFourierChart');
-    const harmonicsRange = document.getElementById('harmonicsRange');
-    const harmonicsInput = document.getElementById('harmonicsInput');
+  (function () {
+    const applet = document.currentScript.closest('.rectangle-applet');
+    const chartCanvas = applet.querySelector('[data-rectangle-chart]');
+    const harmonicsRange = applet.querySelector('[data-rectangle-range]');
+    const harmonicsInput = applet.querySelector('[data-rectangle-input]');
     const xMin = -1.5 * Math.PI;
     const xMax = 1.5 * Math.PI;
 
@@ -155,5 +157,7 @@
     });
 
     updateChart();
+  })();
   </script>
-</html>
+</div>
+

@@ -1,22 +1,25 @@
-<html>
-    <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+<script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+
+<div class="spektrum-applet">
 
     <p>
     Durch Druck auf den nächsten Button, wird das Mikrofon des Browsers
     aktiviert. Danach kann man das Spektrum der eigenen Sprache betrachten.
     </p>
     <p>
-        <button onclick="start()">Mikrofon Einschalten</button>
+        <button data-spektrum-start>Mikrofon Einschalten</button>
     </p>
     <p>
-        <canvas id="Spectrum" style="max-height:200px;"></canvas>
+        <canvas data-spektrum-chart style="max-height:200px;"></canvas>
     </p>
-    Stärkste Amplitude bei der Frequenz $f$ = <div id="mainfrequency" style="display:inline-block;">0</div> $\unit{\hertz}$<br>
+    Stärkste Amplitude bei der Frequenz $f$ = <div data-spektrum-mainfrequency style="display:inline-block;">0</div> $\unit{\hertz}$<br>
 
     <script type="text/javascript">
+    (function () {
+        const applet = document.currentScript.closest('.spektrum-applet');
+        const mainfrequencyDomElement = applet.querySelector('[data-spektrum-mainfrequency]');
 
-        spectrum = new Chart("Spectrum", {
+        const spectrum = new Chart(applet.querySelector('[data-spektrum-chart]'), {
             type: 'scatter',
             data: {
                 labels: [],
@@ -76,8 +79,8 @@
             }
         });
 
-        var initialized = false;
-        var binSize = 0;
+        let initialized = false;
+        let binSize = 0;
 
         const getBigBinIndex = (frequencyBins) => {
             let biggestIndex = 0;
@@ -112,7 +115,6 @@
                     const bigBinIndex = getBigBinIndex(frequencyData);
                     const mainFrequencyStart = Math.floor(bigBinIndex * audioContext.sampleRate / fftSize);
 
-                    const mainfrequencyDomElement = document.getElementById('mainfrequency');
                     mainfrequencyDomElement.textContent = mainFrequencyStart;
 
                     lastUpdate = timestamp;
@@ -156,6 +158,8 @@
                 initialized = true;
             }
         }
-        
+
+        applet.querySelector('[data-spektrum-start]').addEventListener('click', start);
+    })();
     </script>
-</html>
+</div>

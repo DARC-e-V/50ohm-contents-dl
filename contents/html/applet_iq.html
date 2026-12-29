@@ -1,16 +1,16 @@
-<html>
-    <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+<script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+
+<div class="iq-applet">
     <table>
         <tr>
             <td>
                 <p style="color:#00AEDF">$I(t)=$</p>
             </td>
             <td>
-                <input type="range" class="slider" value="0" min="-100" max="100" id="ipoints">
+                <input type="range" class="slider" value="0" min="-100" max="100" data-iq-i>
             </td>
             <td>
-                <div id="ipercent">50%</div>
+                <div data-iq-i-output>50%</div>
             </td>
         </tr>
         <tr>
@@ -18,29 +18,38 @@
                 <p style="color:#40C08C">$Q(t)=$</p>
             </td>
             <td>
-                <input type="range" class="slider" value="0" min="-100" max="100" id="qpoints">
+                <input type="range" class="slider" value="0" min="-100" max="100" data-iq-q>
             </td>
             <td>
-                <div id="qpercent">50%</div>
+                <div data-iq-q-output>50%</div>
             </td>
         </tr>
     </table>
   <br>
-    <canvas id="IQ" style="width:100%; min-height:100px; max-width:600px"></canvas>
+    <canvas data-iq-chart style="width:100%; min-height:100px; max-width:600px"></canvas>
     
-    $A=$<div id="ares" style="display:inline;">0</div> und $\phi=$<div id="phires" style="display:inline;">0</div>
+    $A=$<div data-iq-amplitude-output style="display:inline;">0</div> und $\phi=$<div data-iq-phase-output style="display:inline;">0</div>
     
-    <canvas id="SUM" style="width:100%; min-height:100px; max-width:600px"></canvas>
+    <canvas data-iq-sum style="width:100%; min-height:100px; max-width:600px"></canvas>
     <br>
     Man kann das auch als Konstellationsdiagramm betrachten:
     <br>
-    <canvas id="KONST" style="max-height:200px; max-width:200px"></canvas>
+    <canvas data-iq-constellation style="max-height:200px; max-width:200px"></canvas>
     
     <script>
-        var i = 0;
-        var q = 0;
+    (function () {
+        const applet = document.currentScript.closest('.iq-applet');
+        const iInput = applet.querySelector('[data-iq-i]');
+        const qInput = applet.querySelector('[data-iq-q]');
+        const iOutput = applet.querySelector('[data-iq-i-output]');
+        const qOutput = applet.querySelector('[data-iq-q-output]');
+        const amplitudeOutput = applet.querySelector('[data-iq-amplitude-output]');
+        const phaseOutput = applet.querySelector('[data-iq-phase-output]');
 
-        iq = new Chart("IQ", {
+        let i = 0;
+        let q = 0;
+
+        const iq = new Chart(applet.querySelector('[data-iq-chart]'), {
             type: "line",
             data: {
                 labels: [],
@@ -88,7 +97,7 @@
             }
         });
 
-        sum = new Chart("SUM", {
+        const sum = new Chart(applet.querySelector('[data-iq-sum]'), {
             type: "line",
             data: {
                 labels: [],
@@ -128,7 +137,7 @@
             }
         });
 
-        konst = new Chart("KONST", {
+        const konst = new Chart(applet.querySelector('[data-iq-constellation]'), {
             type: 'bubble',
             
             data: {
@@ -189,18 +198,6 @@
             }
         });
 
-        generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
-
-        $("#ipoints").on("change", function() {
-            i = $(this).val();
-            generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
-        });
-
-        $("#qpoints").on("change", function() {
-            q = $(this).val();
-            generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
-        });
-
         function generateValues(i1, i2, step = 1) {
             // Reset all values:
             iq.data.datasets[0].data = [];
@@ -231,11 +228,25 @@
             konst.update();
 
             // Set Text:
-            $('#ipercent').html(i+"%"); 
-            $('#qpercent').html(q+"%");
-            $('#ares').html(Math.round(Math.sqrt(i*i+q*q))+"%"); 
-            $('#phires').html(Math.round((Math.atan2(q,i)*180)/Math.PI)+"&deg;");
+            iOutput.innerHTML = i+"%";
+            qOutput.innerHTML = q+"%";
+            amplitudeOutput.innerHTML = Math.round(Math.sqrt(i*i+q*q))+"%";
+            phaseOutput.innerHTML = Math.round((Math.atan2(q,i)*180)/Math.PI)+"&deg;";
 
         }
+
+        generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
+
+        iInput.addEventListener("change", function() {
+            i = this.value;
+            generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
+        });
+
+        qInput.addEventListener("change", function() {
+            q = this.value;
+            generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
+        });
+    })();
     </script>
-</html>
+</div>
+

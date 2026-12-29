@@ -1,5 +1,4 @@
-<html>
-    <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
+<div class="sprungdistanz-applet">
 <p>Hier kann man das Ganze interaktiv ausprobieren. Wenn der Abstrahlwinkel flach ist steigt die Reichweite. Ist der Abstrahlwinkel steil, so verkürzt sich die Reichweite.</p><br>
     <table>
         <tr>
@@ -7,21 +6,25 @@
                 Abstrahlwinkel $\alpha$:
             </td>
             <td>
-                <input type="range" class="slider" value="0" min="0" max="90" id="beamAngle">
+                <input type="range" class="slider" value="0" min="0" max="90" data-sprungdistanz-angle>
             </td>
             <td>
-                <div id="beamAngleField" style="display:inline-block;">0</div> &deg;.
+                <div data-sprungdistanz-angle-output style="display:inline-block;">0</div> &deg;.
             </td>
         </tr>
     </table>
-    <canvas id="myCanvas" style="border:0px; width:100%; display: block;">
+    <canvas data-sprungdistanz-canvas style="border:0px; width:100%; display: block;">
         Sorry, your browser does not support canvas.
         </canvas>
         
-        <script>            
+        <script>
+        (function () {
+        const applet = document.currentScript.closest('.sprungdistanz-applet');
+        const angleInput = applet.querySelector('[data-sprungdistanz-angle]');
+        const angleOutput = applet.querySelector('[data-sprungdistanz-angle-output]');
 
         // Setup Canvas:
-        const canvas = document.getElementById("myCanvas");
+        const canvas = applet.querySelector('[data-sprungdistanz-canvas]');
         const ctx = canvas.getContext("2d");
 
         // Functions:
@@ -68,15 +71,15 @@
 
         function intersectionCircle(s, r, radius) {
             // I'm already proud of the derivation :-P So my Abi wasn't in vain after all 
-            sp = s.sp(r);
-            lambda1 = -1*(sp) + Math.sqrt(Math.pow(sp,2)-s.sp(s)+Math.pow(radius,2));
+            const sp = s.sp(r);
+            const lambda1 = -1*(sp) + Math.sqrt(Math.pow(sp,2)-s.sp(s)+Math.pow(radius,2));
             return s.add(r.factor(lambda1));
         }
 
         function intersectionCircle2(s, r, radius) {
             // I'm already proud of the derivation :-P So my Abi wasn't in vain after all 
-            sp = s.sp(r);
-            lambda2 = -1*(sp) - Math.sqrt(Math.pow(sp,2)-s.sp(s)+Math.pow(radius,2));
+            const sp = s.sp(r);
+            const lambda2 = -1*(sp) - Math.sqrt(Math.pow(sp,2)-s.sp(s)+Math.pow(radius,2));
             return s.add(r.factor(lambda2));
         }
 
@@ -133,62 +136,62 @@
             ctx.scale(1, -1);
 
             // Origin:
-            M = new Vector(0,0);
+            const M = new Vector(0,0);
 
             // Set Radius
             var radiusEarth = 100;
             var radiusAtmosphere = 180;
 
             // Sender Point:
-            S = new Vector(-radiusEarth/Math.sqrt(2),radiusEarth/Math.sqrt(2));
+            const S = new Vector(-radiusEarth/Math.sqrt(2),radiusEarth/Math.sqrt(2));
 
             // Draw Antenna:
-            antennaTop = S.factor(1.2);
-            antennaMiddle = S.factor(1.1);
-            antennaRadius = antennaTop.length();
+            const antennaTop = S.factor(1.2);
+            const antennaMiddle = S.factor(1.1);
+            const antennaRadius = antennaTop.length();
             drawLine(ctx,S, antennaTop, "#000000", 1);
-            ast1 = S.rotate(0.75*Math.PI).norm();
-            ast2 = S.rotate(0.25*Math.PI).norm();
-            end1 = intersectionCircle2(antennaMiddle, ast1, antennaRadius);
-            end2 = intersectionCircle(antennaMiddle, ast2, antennaRadius);
+            const ast1 = S.rotate(0.75*Math.PI).norm();
+            const ast2 = S.rotate(0.25*Math.PI).norm();
+            const end1 = intersectionCircle2(antennaMiddle, ast1, antennaRadius);
+            const end2 = intersectionCircle(antennaMiddle, ast2, antennaRadius);
             drawLine(ctx, antennaMiddle, end1, "#000000", 1);
             drawLine(ctx, antennaMiddle, end2, "#000000", 1);
 
             // Create Vector nomalized orthogonal to the Senderpoint:
-            Sorth = S.ort().norm();
+            const Sorth = S.ort().norm();
 
             // Draw Earth and Atmosphere:
             drawCircle(ctx, M, radiusEarth, "#49ace9", "", 1);
             drawCircle(ctx, M, radiusAtmosphere, "", "#ffbab5", 25);
 
             // Rotate this normalized vector with the beaming angle:
-            beam1 = Sorth.rotate(angle*Math.PI/180);
+            const beam1 = Sorth.rotate(angle*Math.PI/180);
 
             // Create the point where the beam intersects with the Atmosphere
-            cp1 = intersectionCircle(S, beam1, radiusAtmosphere);
+            const cp1 = intersectionCircle(S, beam1, radiusAtmosphere);
 
             // Draw beam 1:
             drawLine(ctx, S, cp1, "#fe756c", 3);
 
             // Calculate the angle between cp1neg and beam 1 neg:
-            cbAngle = cp1.angle(beam1);
+            const cbAngle = cp1.angle(beam1);
 
             // Calculate cp1neg:
-            cp1neg = cp1.negate();
+            const cp1neg = cp1.negate();
 
             // Rotate cp1neg by the cbAngle and normalize it:
-            beam2 = cp1neg.rotate(cbAngle).norm();
+            const beam2 = cp1neg.rotate(cbAngle).norm();
 
             // Create the point where the beam intersects with the Earth Circle
-            cp2 = intersectionCircle2(cp1, beam2, radiusEarth);
+            const cp2 = intersectionCircle2(cp1, beam2, radiusEarth);
 
             // Draw beam 2:
             drawLine(ctx, cp1, cp2, "#fe756c", 3);
 
             // Create the point where ground reference intersects with Atmosphere
-            gp1 = intersectionCircle(S, Sorth, radiusAtmosphere);
+            const gp1 = intersectionCircle(S, Sorth, radiusAtmosphere);
             drawLine(ctx, S, gp1, "#999999", 1);
-            gp2 = intersectionCircle2(S, Sorth, radiusAtmosphere);
+            const gp2 = intersectionCircle2(S, Sorth, radiusAtmosphere);
             drawLine(ctx, S, gp2, "#999999", 1);
 
             // Draw Angle
@@ -197,12 +200,12 @@
 
         drawScene(ctx, 0);
 
-        $("#beamAngle").on("change", function() {
+        angleInput.addEventListener("change", function() {
             console.log("DRAW");
-            angle = $(this).val();
+            const angle = this.value;
             drawScene(ctx, angle);
-            $('#beamAngleField').html(angle); 
+            angleOutput.innerHTML = angle;
         });
-
+        })();
         </script>
-</html>
+</div>
